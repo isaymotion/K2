@@ -11,6 +11,17 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '2.1.0',
+    date: '2027-01-02',
+    title: 'Section 13.6: drug treatment of depression and bipolar disorder',
+    items: [
+      { type: 'chapter', text: 'Section 13.6a, Mood Disorders, Pharmacologic Treatment I: Depression and Principles of Bipolar Care. 21 guide sections, 252 high-yield facts, 208 cards including 67 clinical cases with explanations, a pre-test and section checks, and 4 updates since the book.', ch: 'ch13-06a', href: '#/c/ch13-06a/guide', link: 'Open Section 13.6a' },
+      { type: 'chapter', text: 'Section 13.6b, Mood Disorders, Pharmacologic Treatment II: Acute Mania and Bipolar Depression. 15 guide sections, 223 high-yield facts, 199 cards including 69 clinical cases with explanations, a pre-test and section checks, and 4 updates since the book.', ch: 'ch13-06b', href: '#/c/ch13-06b/guide', link: 'Open Section 13.6b' },
+      { type: 'chapter', text: 'Section 13.6c, Mood Disorders, Pharmacologic Treatment III: Maintenance, Bipolar II and Comorbidity. 12 guide sections, 160 high-yield facts, 161 cards including 54 clinical cases with explanations, a pre-test and section checks, and 3 updates since the book.', ch: 'ch13-06c', href: '#/c/ch13-06c/guide', link: 'Open Section 13.6c' },
+      { type: 'update', text: 'Update boxes in 13.6 cover cariprazine and lumateperone as add-ons in depression, esketamine without an oral antidepressant, the MAOI washout, lumateperone in bipolar depression, the lithium and suicide trial, the 8-week versus 52-week antidepressant trial, and two safety checks the book leaves out: valproate in women who could become pregnant and HLA-B*1502 testing before carbamazepine. Printed dose ranges that could not be checked overnight stay in the tables but are not tested.' }
+    ]
+  },
+  {
     version: '2.0.0',
     date: '2027-01-02',
     title: 'First clinical sections: the interview, schizophrenia and mood disorders',

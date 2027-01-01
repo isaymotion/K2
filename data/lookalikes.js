@@ -592,5 +592,212 @@ KS.lookalikes = [
       "label": "Anxiety Disorders versus Depression"
     }
   ]
+},
+{
+  "id": "nonssri-1306a",
+  "title": "Four antidepressants that are easy to mix up",
+  "summary": "Bupropion, mirtazapine, vilazodone and vortioxetine are often grouped as newer agents. Their receptor actions and side effects point to different patients.",
+  "items": [
+    "Bupropion",
+    "Mirtazapine",
+    "Vilazodone",
+    "Vortioxetine"
+  ],
+  "rows": [
+    [
+      "Main action",
+      "Mostly noradrenergic and dopaminergic",
+      "Blocks alpha-2 receptors, releasing serotonin and norepinephrine",
+      "SSRI plus 5HT1A partial agonist",
+      "Serotonin transporter blocker that also acts on several serotonin receptors"
+    ],
+    [
+      "Effect in more than 30%",
+      "Headaches",
+      "Somnolence",
+      "None",
+      "None"
+    ],
+    [
+      "Effects in 10% to 30%",
+      "Insomnia, dry mouth, nausea",
+      "Weight gain, increased appetite, constipation, dry mouth",
+      "Diarrhea, nausea, headaches",
+      "Nausea"
+    ],
+    [
+      "Clinical feel",
+      "Activating",
+      "Sedating",
+      "Few sexual effects and little weight gain",
+      "Better cognition scores in trials"
+    ],
+    [
+      "Patient who may fit",
+      "Depressed smoker who wants to quit",
+      "Severe insomnia",
+      "Worry about sexual effects or weight",
+      "Troubling cognitive symptoms"
+    ],
+    [
+      "Main caution",
+      "Lowers the seizure threshold",
+      "Weight gain and daytime sleepiness",
+      "Gut upset and headaches",
+      "Nausea"
+    ]
+  ],
+  "keys": [
+    "**Bupropion wakes, mirtazapine sedates**: one is activating and the other causes somnolence in more than 30% of patients.",
+    "**Vilazodone** acts like an SSRI combined with **buspirone**.",
+    "**Vortioxetine** is the one with trial gains in **cognition**."
+  ],
+  "links": [
+    {
+      "ch": "ch13-06a",
+      "sec": "s1306a-a8",
+      "label": "Matching First-Line and Novel Drugs to the Patient"
+    },
+    {
+      "ch": "ch13-06a",
+      "sec": "s1306a-b1",
+      "label": "Antidepressant Doses and Side-Effect Frequency"
+    }
+  ]
+},
+{
+  "id": "moodstabilizers-1306b",
+  "title": "Four mood stabilizers, two poles",
+  "summary": "Lithium, valproate, carbamazepine and lamotrigine are often grouped together, but they differ by pole, by the use of levels and by their main safety check.",
+  "items": [
+    "Lithium",
+    "Valproate",
+    "Carbamazepine",
+    "Lamotrigine"
+  ],
+  "rows": [
+    [
+      "Acute mania (single drug)",
+      "First-line",
+      "First-line",
+      "Second-line",
+      "Not recommended"
+    ],
+    [
+      "Acute bipolar depression (single drug)",
+      "First-line",
+      "Second-line",
+      "Third-line",
+      "First-line"
+    ],
+    [
+      "Patient it suits",
+      "Classic euphoric mania; mania, depression, euthymia pattern; family history",
+      "Irritable or mixed mania, substance use, brain trauma, many past episodes",
+      "Later-line use when weight gain is a concern",
+      "Frequent depressions with infrequent, mild manias"
+    ],
+    [
+      "Serum level in mania",
+      "0.8 to 1.2 mEq/L likely needed",
+      "Linear: aim for at least 94 µg/mL",
+      "No link to effect",
+      "Not used: ineffective in mania"
+    ],
+    [
+      "Speed",
+      "Separates from placebo by day 7 in mania",
+      "Day 7 in mania; day 5 or earlier with loading",
+      "About 1 week to 10 days in mania",
+      "Weeks, because of slow titration"
+    ],
+    [
+      "Main safety check",
+      "Kidney function and toxicity signs",
+      "Pregnancy risk and contraception",
+      "HLA-B*1502 and drug interactions",
+      "Slow titration because of Stevens-Johnson syndrome"
+    ]
+  ],
+  "keys": [
+    "**Lamotrigine** is a drug for the depressive pole: first-line in bipolar depression, ineffective in acute mania.",
+    "**Lithium** fits euphoric mania with few past episodes; **valproate** fits irritable or mixed mania with many, but not a woman who could become pregnant.",
+    "Levels guide **lithium** and **valproate** in mania. Dose **carbamazepine** by clinical effect."
+  ],
+  "links": [
+    {
+      "ch": "ch13-06b",
+      "sec": "s1306b-a3",
+      "label": "Divalproex and Other Anticonvulsants in Acute Mania"
+    },
+    {
+      "ch": "ch13-06b",
+      "sec": "s1306b-a8",
+      "label": "Choosing a First-Line Treatment for Acute Mania"
+    },
+    {
+      "ch": "ch13-06b",
+      "sec": "s1306b-b5",
+      "label": "Choosing First-Line Treatment"
+    }
+  ]
+},
+{
+  "id": "maint-poles-1306c",
+  "title": "Which pole does the maintenance drug protect?",
+  "summary": "Four first-line maintenance drugs that differ in the pole they prevent and in their main limits.",
+  "items": [
+    "Lithium",
+    "Lamotrigine",
+    "Quetiapine",
+    "Aripiprazole"
+  ],
+  "rows": [
+    [
+      "Prevents mania",
+      "Yes",
+      "Only marginally",
+      "Yes",
+      "Yes"
+    ],
+    [
+      "Prevents depression",
+      "Yes, perhaps slightly less than mania",
+      "Yes, robustly",
+      "Yes, equally to mania",
+      "No"
+    ],
+    [
+      "Who benefits in trials",
+      "Patients well on any acute drug",
+      "Mainly acute responders to it",
+      "Acute responders to it",
+      "Mainly acute responders to it"
+    ],
+    [
+      "Point to remember",
+      "Toxicity is an emergency; taper when stopping",
+      "Titrate slowly because of rash; more risk with valproate",
+      "Also works added to lithium or divalproex",
+      "Oral or monthly injection; also an add-on"
+    ]
+  ],
+  "keys": [
+    "Mostly **depressive** course: think lamotrigine, lithium or quetiapine, not aripiprazole alone.",
+    "Mostly **manic** course or past severe mania: **lamotrigine alone** is not enough.",
+    "**Lithium** is the one first-line drug that prevents relapse whether or not it treated the acute episode."
+  ],
+  "links": [
+    {
+      "ch": "ch13-06c",
+      "sec": "s1306c-a3",
+      "label": "Antipsychotics for maintenance"
+    },
+    {
+      "ch": "ch13-06c",
+      "sec": "s1306c-a5",
+      "label": "Choosing a maintenance drug: lines of treatment"
+    }
+  ]
 }
 ];

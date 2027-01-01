@@ -4,6 +4,18 @@
 (function () {
   var DM = function (q) { return 'https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=' + encodeURIComponent(q); };
   KS.sourceLinks = [
+    /* ch13-06b */
+    {"m": "Psychiatric News 2022, Caplyta approved for bipolar depression", "label": "Psychiatric News, 2022: Caplyta now approved for bipolar depression", "url": "https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2022.2.31"},
+    {"m": "Katz 2022, Lithium Treatment in the Prevention of Repeat Suicide-Related Outcomes", "label": "Katz IR et al., Lithium treatment in the prevention of repeat suicide-related outcomes in veterans, JAMA Psychiatry 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600458"},
+    {"m": "Yatham 2023, Duration of Adjunctive Antidepressant Maintenance", "label": "Yatham LN et al., Duration of adjunctive antidepressant maintenance in bipolar I depression, N Engl J Med 2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37530824/"},
+    /* ch13-06a */
+    {"m": "AbbVie 2022, Vraylar approved as adjunctive treatment for MDD", "label": "AbbVie, December 16, 2022: FDA approves Vraylar (cariprazine) as adjunctive treatment for major depressive disorder", "url": "https://news.abbvie.com/2022-12-16-U-S-FDA-Approves-VRAYLAR-R-cariprazine-as-an-Adjunctive-Treatment-for-Major-Depressive-Disorder"},
+    {"m": "Caplyta prescribing information (DailyMed)", "label": "Label: Caplyta (lumateperone), DailyMed", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db730b06-6351-47fd-8183-e61e61bbead5"},
+    {"m": "Johnson & Johnson 2025, Spravato approved as monotherapy", "label": "Johnson & Johnson, January 21, 2025: Spravato approved as monotherapy for treatment-resistant depression", "url": "https://www.jnj.com/innovativemedicine/us/news-center/neuroscience/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression"},
+    {"m": "Depakote prescribing information (FDA)", "label": "Label: Depakote (divalproex sodium), FDA", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018723s065lbl.pdf"},
+    {"m": "Tegretol prescribing information (FDA)", "label": "Label: Tegretol (carbamazepine), FDA", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/018927s039lbl.pdf"},
+    {"m": "FDA 2018 statement on HLA-B*1502", "label": "NCBI MedGen: carbamazepine and HLA-B*15:02, with the FDA statement", "url": "https://ncbi.nlm.nih.gov/medgen/C3277286"},
+    {"m": "Nardil prescribing information (Pfizer)", "label": "Label: Nardil (phenelzine), Pfizer", "url": "https://labeling.pfizer.com/showlabeling.aspx?id=638"},
     /* ch13-03a */
     {"m": "Hu J, Mansur R, McIntyre RS, Mixed specifier for bipolar mania and depression (2014)", "label": "Hu J, Mansur R, McIntyre RS, Mixed specifier for bipolar mania and depression: highlights of DSM-5 changes, Prim Care Companion CNS Disord 2014;16(2)", "url": "https://www.psychiatrist.com/pcc/mixed-specifier-bipolar-mania-depression-highlights"},
     {"m": "Frontiers in Psychiatry 2021, DSM-5 criterion of increased energy or activity for mania", "label": "Frontiers in Psychiatry 2021: How does adding the DSM-5 criterion increased energy/activity for mania change the bipolar landscape?", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930230"},

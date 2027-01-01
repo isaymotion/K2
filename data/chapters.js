@@ -59,6 +59,21 @@ KS.manifest = [
     id: 'ch13-03c', number: '13.3c', title: 'Mood Disorders, Clinical Features III: Differential Diagnosis', short: 'Mood Differential Diagnosis',
     summary: 'How to tell mood disorders from grief, anxiety, personality problems, substance use, physical illness, dementia, schizophrenia and schizoaffective disorder.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-06a', number: '13.6a', title: 'Mood Disorders, Pharmacologic Treatment I: Depression and Principles of Bipolar Care', short: 'Depression: Drug Treatment',
+    summary: 'Drug treatment of major depression, from first choice and measurement-based care to switching, add-ons, ECT, ketamine and maintenance, then the first principles of bipolar care: recognition, monitoring, adherence and suicide risk.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-06b', number: '13.6b', title: 'Mood Disorders, Pharmacologic Treatment II: Acute Mania and Bipolar Depression', short: 'Mania and Bipolar Depression',
+    summary: 'Suicide risk in bipolar disorder, treatment of acute mania from the emergency room to ECT, and first-line to third-line treatment of acute bipolar depression.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-06c', number: '13.6c', title: 'Mood Disorders, Pharmacologic Treatment III: Maintenance, Bipolar II and Comorbidity', short: 'Bipolar maintenance and BP II',
+    summary: 'Long-term prevention in bipolar I disorder, treatment of bipolar II disorder, and safe management of comorbid anxiety, PTSD, OCD, substance use and ADHD.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   }
 ];
 

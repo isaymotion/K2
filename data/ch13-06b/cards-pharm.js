@@ -1,0 +1,15 @@
+/* Section 13.6b, Mood Disorders, Pharmacologic Treatment II: Acute Mania and Bipolar Depression: pharmacology cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch13-06b", "pharm", [
+  {"id":"p1306b-aa01","tag":"First-generation antipsychotics","q":"By what mechanism is haloperidol thought to treat acute mania?","a":"Blockade of dopamine **D2 receptors**, which reduces **dopamine transmission**."},
+  {"id":"p1306b-aa02","tag":"Atypical monotherapy","q":"What is the receptor action of cariprazine?","a":"**Partial agonism** at dopamine **D2 and D3** receptors."},
+  {"id":"p1306b-aa03","tag":"Combination and other agents","q":"Which enzyme does tamoxifen inhibit, and which mood stabilizers act on the same pathway?","a":"**Protein kinase C (PKC)**. **Lithium** and **valproate** also alter PKC signaling and reduce specific isoforms."},
+  {"id":"p1306b-aa04","tag":"Later lines and ECT","q":"How does carbamazepine affect drug metabolism?","a":"It **induces hepatic microsomal enzymes**, which speeds its **own** metabolism and that of **other drugs**."},
+  {"id":"p1306b-aa05","tag":"Assessment, emergency care","q":"Why may sublingual asenapine act quickly?","a":"It bypasses **first-pass metabolism**, provided the patient does not eat or drink for 10 minutes."},
+  {"id":"p1306b-aa06","tag":"Divalproex, other anticonvulsants","q":"How do lithium, valproate and carbamazepine differ in the use of serum levels for antimanic effect?","a":"**Lithium** has a target range. **Valproate** has a **linear** level-response link. **Carbamazepine** levels do **not** relate to antimanic effect."},
+  {"id":"p1306b-bb01","tag":"Atypical antipsychotics","q":"Can an SSRI other than fluoxetine be paired with olanzapine for bipolar depression?","a":"It is **likely** to work, but only the **fluoxetine** pairing has been tested."},
+  {"id":"p1306b-bb02","tag":"Antidepressants and adjuncts","q":"How does ketamine act, and how is it given for depression?","a":"It is a **noncompetitive NMDA antagonist**, infused at a **subanesthetic** dose."},
+  {"id":"p1306b-bb03","tag":"Antidepressants and adjuncts","q":"Why might N-acetylcysteine help in mood disorders?","a":"It is a **glutathione precursor**, so it is expected to protect against **oxidative stress**."},
+  {"id":"p1306b-bb04","tag":"Lithium and anticonvulsants","q":"Why may short trials underestimate lamotrigine in bipolar depression?","a":"Slow titration, needed because of **Stevens-Johnson syndrome**, delays the target dose until **week 5 or 6** of a 7- to 10-week trial."},
+  {"id":"p1306b-bb05","tag":"First-line choice","q":"Which two first-line drugs for bipolar depression are relatively weight-neutral?","a":"**Lurasidone** and **cariprazine**."},
+  {"id":"p1306b-bb06","tag":"Antidepressants and adjuncts","q":"What drug class do ketamine and riluzole share, and how do they differ in the evidence?","a":"Both are **glutamatergic modulators**. Ketamine acts **rapidly**; riluzole has only limited **open-label** support and did not sustain ketamine's effect."}
+]);
