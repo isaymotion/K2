@@ -19,6 +19,46 @@ KS.manifest = [
     id: 'ch01-01', number: '1.1', title: 'The Neuroscience of Psychiatry', short: 'Neuroscience of psychiatry',
     summary: 'Why brain science belongs in the psychiatric formulation: the advances changing the field, a case in which genetics and pharmacology shape the plan, a map of the neural sciences, and the limits of what is known.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-01a', number: '7.1a', title: 'Psychiatric Interview and Mental Status Examination I: Principles, History and Examination', short: 'Interview, History and MSE',
+    summary: 'How to prepare for, open, conduct and close a first psychiatric interview, take the full history, and record the mental status examination with risk, insight, judgment and cognition.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-01b', number: '7.1b', title: 'Psychiatric Interview and Mental Status Examination II: Formulation, Techniques and Difficult Interviews', short: 'Formulation and Hard Interviews',
+    summary: 'How to write a formulation, share recommendations, use helpful interview techniques, avoid obstructive ones, and handle psychosis, suicide and violence risk, deception, interpreters, recording, forensic work and video visits.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-02a', number: '12.2a', title: 'Phenomenology of Schizophrenia I: Diagnostic Criteria and Psychotic Symptoms', short: 'Criteria and Psychotic Symptoms',
+    summary: 'How schizophrenia came to be defined, the current diagnostic criteria, why subtypes gave way to dimensions, and how to recognize and assess hallucinations and delusions.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-02b', number: '12.2b', title: 'Phenomenology of Schizophrenia II: Negative Symptoms, Disorganization and Associated Features', short: 'Negative and Disorganized Signs',
+    summary: 'Negative symptoms and the deficit syndrome, disorganization and catatonia, depression and anxiety, trauma, obsessions, agitation, violence, suicide and insight in schizophrenia, with a full case history.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-12', number: '12.12', title: 'Schizophrenia: Pharmacologic Treatment', short: 'Schizophrenia: Drug Treatment',
+    summary: 'How to choose, start, dose and monitor drugs for psychosis in schizophrenia, manage movement and metabolic side effects, use clozapine for resistant illness, and prevent relapse.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-03a', number: '13.3a', title: 'Mood Disorders, Clinical Features I: Moods, Depressive and Manic Syndromes', short: 'Mood: Depressive & Manic Signs',
+    summary: 'From normal mood and temperament to the depressive and manic syndromes: core signs, psychosis, suicide risk, sleep and body changes, hypomania, and how mood disorders are classified.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-03b', number: '13.3b', title: 'Mood Disorders, Clinical Features II: Depressive and Bipolar Disorders', short: 'Depressive & bipolar features',
+    summary: 'Mood disorder criteria from DSM-5-TR and both ICD editions side by side, then the bedside picture of chronic depression, dysthymia, mania, mixed states, hypomania, cyclothymia, rapid cycling and atypical depression.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-03c', number: '13.3c', title: 'Mood Disorders, Clinical Features III: Differential Diagnosis', short: 'Mood Differential Diagnosis',
+    summary: 'How to tell mood disorders from grief, anxiety, personality problems, substance use, physical illness, dementia, schizophrenia and schizoaffective disorder.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   }
 ];
 

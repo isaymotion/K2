@@ -11,6 +11,22 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '2.0.0',
+    date: '2027-01-02',
+    title: 'First clinical sections: the interview, schizophrenia and mood disorders',
+    items: [
+      { type: 'chapter', text: 'Section 7.1a, Psychiatric Interview and Mental Status Examination I: Principles, History and Examination. 23 guide sections, 308 high-yield facts, 291 cards including 101 clinical cases with explanations, a pre-test and section checks and 6 updates since the book.', ch: 'ch07-01a', href: '#/c/ch07-01a/guide', link: 'Open Section 7.1a' },
+      { type: 'chapter', text: 'Section 7.1b, Psychiatric Interview and Mental Status Examination II: Formulation, Techniques and Difficult Interviews. 14 guide sections, 187 high-yield facts, 165 cards including 65 clinical cases with explanations, a pre-test and section checks and 3 updates since the book.', ch: 'ch07-01b', href: '#/c/ch07-01b/guide', link: 'Open Section 7.1b' },
+      { type: 'chapter', text: 'Section 12.2a, Phenomenology of Schizophrenia I: Diagnostic Criteria and Psychotic Symptoms. 13 guide sections, 158 high-yield facts, 196 cards including 69 clinical cases with explanations, a pre-test and section checks and 2 updates since the book.', ch: 'ch12-02a', href: '#/c/ch12-02a/guide', link: 'Open Section 12.2a' },
+      { type: 'chapter', text: 'Section 12.2b, Phenomenology of Schizophrenia II: Negative Symptoms, Disorganization and Associated Features. 21 guide sections, 255 high-yield facts, 250 cards including 85 clinical cases with explanations, a pre-test and section checks and 1 update since the book.', ch: 'ch12-02b', href: '#/c/ch12-02b/guide', link: 'Open Section 12.2b' },
+      { type: 'chapter', text: 'Section 12.12, Schizophrenia: Pharmacologic Treatment. 19 guide sections, 255 high-yield facts, 247 cards including 88 clinical cases with explanations, a pre-test and section checks and 6 updates since the book.', ch: 'ch12-12', href: '#/c/ch12-12/guide', link: 'Open Section 12.12' },
+      { type: 'chapter', text: 'Section 13.3a, Mood Disorders, Clinical Features I: Moods, Depressive and Manic Syndromes. 18 guide sections, 246 high-yield facts, 254 cards including 87 clinical cases with explanations, a pre-test and section checks and 2 updates since the book.', ch: 'ch13-03a', href: '#/c/ch13-03a/guide', link: 'Open Section 13.3a' },
+      { type: 'chapter', text: 'Section 13.3b, Mood Disorders, Clinical Features II: Depressive and Bipolar Disorders. 29 guide sections, 357 high-yield facts, 318 cards including 109 clinical cases with explanations, a pre-test and section checks and 2 updates since the book.', ch: 'ch13-03b', href: '#/c/ch13-03b/guide', link: 'Open Section 13.3b' },
+      { type: 'chapter', text: 'Section 13.3c, Mood Disorders, Clinical Features III: Differential Diagnosis. 12 guide sections, 153 high-yield facts, 163 cards including 54 clinical cases with explanations, a pre-test and section checks.', ch: 'ch13-03c', href: '#/c/ch13-03c/guide', link: 'Open Section 13.3c' },
+      { type: 'update', text: 'These sections keep the textbook’s content as printed. Where a figure, dose or criterion could not be checked against a current source overnight, it stays in the study guide but is not used as a card or case answer. Verified corrections and newer facts are in the update boxes.' }
+    ]
+  },
+  {
     version: '1.1.0',
     date: '2027-01-01',
     title: 'Boards Prep: a three-year study plan',

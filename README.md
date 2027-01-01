@@ -1,6 +1,6 @@
 # Kaplan Comprehensive (K2)
 
-Version 1.1.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
+Version 2.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
 
 Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters.js`). The drug reference, glossary and clinical tools are carried over from Kaplan Study and cite their own sources (the drug reference and glossary: Synopsis of Psychiatry, 12th edition).
 
@@ -9,6 +9,14 @@ Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters
 | Section | Guide sections | High-yield items | Cards |
 | --- | --- | --- | --- |
 | 1.1 The Neuroscience of Psychiatry | 4 | 42 | 76 |
+| 7.1a Psychiatric Interview and Mental Status Examination I: Principles, History and Examination | 23 | 308 | 291 |
+| 7.1b Psychiatric Interview and Mental Status Examination II: Formulation, Techniques and Difficult Interviews | 14 | 187 | 165 |
+| 12.2a Phenomenology of Schizophrenia I: Diagnostic Criteria and Psychotic Symptoms | 13 | 158 | 196 |
+| 12.2b Phenomenology of Schizophrenia II: Negative Symptoms, Disorganization and Associated Features | 21 | 255 | 250 |
+| 12.12 Schizophrenia: Pharmacologic Treatment | 19 | 255 | 247 |
+| 13.3a Mood Disorders, Clinical Features I: Moods, Depressive and Manic Syndromes | 18 | 246 | 254 |
+| 13.3b Mood Disorders, Clinical Features II: Depressive and Bipolar Disorders | 29 | 357 | 318 |
+| 13.3c Mood Disorders, Clinical Features III: Differential Diagnosis | 12 | 153 | 163 |
 
 App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com
 

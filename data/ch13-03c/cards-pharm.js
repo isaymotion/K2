@@ -1,0 +1,15 @@
+/* Section 13.3c, Mood Disorders, Clinical Features III: Differential Diagnosis: pharmacology cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch13-03c", "pharm", [
+  {"id":"p1303c-aa01","tag":"Substance use","q":"Which group of mood stabilizers is drawing emerging interest for dually diagnosed patients?","a":"**Anticonvulsant** mood stabilizers, including careful combinations."},
+  {"id":"p1303c-aa02","tag":"Unipolar versus bipolar","q":"How does refractory depression differ from repeated loss of antidepressant efficacy?","a":"**Refractory**: drugs from **three different classes** failed. **Loss of efficacy**: the drug worked first and then faded, **at least three times**."},
+  {"id":"p1303c-aa03","tag":"Substance use","q":"What do serotonin reuptake inhibitors add in dually diagnosed patients?","a":"They help accompanying **social phobia** and **anxiety**."},
+  {"id":"p1303c-aa04","tag":"Substance use","q":"Which change should be watched for when a dually diagnosed patient starts an antidepressant?","a":"A **switch into hypomania**, which can unmask a bipolar disorder."},
+  {"id":"p1303c-aa05","tag":"Diagnostic approach","q":"What is a thymoleptic, and how can a past response to one help diagnosis?","a":"A **mood-active drug**. A clear response in the **patient or a relative** supports a mood disorder."},
+  {"id":"p1303c-aa06","tag":"Diagnostic approach","q":"Which drug complication can follow when a missed mood disorder is treated with conventional neuroleptics?","a":"**Tardive dyskinesia**, which was avoidable."},
+  {"id":"p1303c-bb01","tag":"Physical disease","q":"Withdrawal from which substances is linked with the onset of depression?","a":"**Amphetamine or cocaine**, **alcohol**, and **sedative-hypnotics** (Table 13.3-13)."},
+  {"id":"p1303c-bb02","tag":"Physical disease","q":"Which cancer, antituberculous, and immune drugs are linked with the onset of depression?","a":"**Vincristine** and **vinblastine**; **cycloserine**; **interferon**."},
+  {"id":"p1303c-bb03","tag":"Schizophrenia","q":"Which drug treatment do patients with postmanic depression miss when they are labeled schizophrenic and given a classic neuroleptic alone?","a":"**Thymoleptic** (mood-active) treatment."},
+  {"id":"p1303c-bb04","tag":"Schizophrenia","q":"What do modern antipsychotics tend to achieve in schizophrenia, and what may they fail to prevent?","a":"They tend to keep many patients **out of the hospital** but may not prevent an overall **downhill course**."},
+  {"id":"p1303c-bb05","tag":"Schizoaffective disorder","q":"Which treatments may be combined in the long run for delusions that persist between mood episodes?","a":"**Continued thymoleptic** treatment, **ECT** if necessary, and **empathic psychotherapy**."},
+  {"id":"p1303c-bb06","tag":"Schizoaffective disorder","q":"How do as-needed older neuroleptics and atypical antipsychotics compare for delusions between mood episodes?","a":"As-needed neuroleptics **failed to clear** the affect-laden experiences. **Atypical** agents are more likely to help."}
+]);

@@ -1,0 +1,15 @@
+/* Section 12.2b, Phenomenology of Schizophrenia II: Negative Symptoms, Disorganization and Associated Features: pharmacology cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch12-02b", "pharm", [
+  {"id":"p1202b-aa01","tag":"Course and causes","q":"What negative-type effects have been reported with excessive antipsychotic doses?","a":"**Blunted affect, reduced motor activity, poor grooming and hygiene, and anhedonia**."},
+  {"id":"p1202b-aa02","tag":"Course and causes","q":"How can medication-induced negative symptoms be told apart from primary ones?","a":"Only by a **full illness history** or **empiric trials of medication adjustment**. The two look alike."},
+  {"id":"p1202b-aa03","tag":"Course and causes","q":"Why are extrapyramidal rating scales a poor proxy for medication-induced negative symptoms?","a":"Scores may **stay stable** even when a dose change is large enough to reduce the negative symptoms."},
+  {"id":"p1202b-aa04","tag":"Course and causes","q":"When are antipsychotics expected to improve negative symptoms?","a":"When the negative symptoms rise **with an exacerbation of psychosis**, as shown in recently admitted patients."},
+  {"id":"p1202b-aa05","tag":"Deficit syndrome","q":"How do negative symptoms of the deficit syndrome respond to medication?","a":"**Poorly**. They also respond poorly to **social skills training**."},
+  {"id":"p1202b-bb01","tag":"Depression","q":"Which drug class can produce a syndrome that looks identical to major depression in schizophrenia?","a":"**Antipsychotic medications**. Guilt, nihilism, poor self-esteem and clear mood symptoms point to a primary mood state instead."},
+  {"id":"p1202b-bb02","tag":"Catatonia frequency","q":"How might antipsychotic treatment affect the frequency of catatonia?","a":"Even **infrequent or inconsistent** treatment may have a **protective** effect, which may help explain lower rates in industrialized societies."},
+  {"id":"p1202b-bb03","tag":"Catatonia frequency","q":"Which two treatments preceded the fall in catatonia in the Western world?","a":"**Convulsive therapies** and **antipsychotic medications**."},
+  {"id":"p1202b-cc01","tag":"Agitation and Hostility","q":"Which antipsychotic side effects raise the risk of agitation and hostility?","a":"**Extrapyramidal symptoms** as a group, with **akathisia** and **tardive dyskinesia** named in particular."},
+  {"id":"p1202b-cc02","tag":"Illustrative Case","q":"How was Mr. A's drug-induced parkinsonism managed?","a":"The antipsychotic was **lowered** and an **as-needed anticholinergic** was prescribed, with review in **2 weeks**."},
+  {"id":"p1202b-cc03","tag":"Illustrative Case","q":"What happened to Mr. A's oral dyskinesia on and off effective antipsychotic dosing?","a":"It **disappeared** with regular treatment and **returned** once he was on a low dose."},
+  {"id":"p1202b-cc04","tag":"Violence Comorbidity, Homicide","q":"How does medication nonadherence relate to violence in schizophrenia?","a":"It is linked to **increased** violence and often occurs together with **substance abuse**."}
+]);
