@@ -120,10 +120,13 @@
     c.id = id; c.shared = true; TOPICS.push(c);
   });
   function topic(id) { return TOPICS.filter(function (x) { return x.id === id; })[0]; }
-  /* A step with '{ch}' in `at`, or with needs:'chapter', waits for the first section; needs:'helpers' for the first helper. */
+  /* A step with '{ch}' in `at`, or with needs:'chapter', waits for the first section; needs:'helpers' for the first helper;
+     needs:'saved:<key>' for something the app has stored under that key (e.g. a plan that has been set up). */
   function firstChapter() { var m = window.KS && window.KS.manifest; return m && m[0] ? m[0].id : ''; }
   function usable(s) {
     if ((s.needs === 'chapter' || String(s.at || '').indexOf('{ch}') >= 0) && !firstChapter()) return false;
+    var k = /^saved:(.+)$/.exec(s.needs || '');
+    if (k) { try { if (localStorage.getItem((H.prefix || '') + k[1]) == null) return false; } catch (e) { return false; } }
     return !(s.needs === 'helpers' && !(window.KS && (window.KS.helpers || []).length));
   }
   function stepsOf(tp) { return (tp && tp.tour || []).filter(usable); }

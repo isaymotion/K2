@@ -8,8 +8,8 @@ window.KS = window.KS || {};
 KS.lookalikes = [
   {
     "id": "omics0101",
-    "title": "The 'omics terms in Section 1.1",
-    "summary": "Section 1.1 uses five related words for the levels at which genes are studied. They are easy to mix up, so they are set side by side here.",
+    "title": "The 'omics terms",
+    "summary": "Five related words name the levels at which genes and their effects are studied. They are easy to mix up, so they are set side by side here.",
     "items": [
       "Genome",
       "Transcriptome",
@@ -27,7 +27,7 @@ KS.lookalikes = [
         "Genomic predictors of how safe and effective a treatment will be"
       ],
       [
-        "Example from the section",
+        "Example",
         "Rare variants and GWAS regions that raise risk for schizophrenia, autism or bipolar disorder",
         "Levels of gene expression in a tissue",
         "Protein levels measured in brain tissue",
@@ -35,12 +35,12 @@ KS.lookalikes = [
         "Predicting which drug will be safe and work for one patient"
       ],
       [
-        "What the author says it may offer",
+        "What it may offer psychiatry",
         "Clues to where, in which cells and when in development a disorder begins",
         "A link from gene to cell function",
         "A link from gene to cell function",
         "A growing source of biomarkers",
-        "A route to personalized treatment; he calls the area challenging"
+        "A route to personalized treatment; a challenging area"
       ]
     ],
     "keys": [

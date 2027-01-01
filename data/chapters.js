@@ -17,13 +17,14 @@ KS.add = function (id, key, value) {
 KS.manifest = [
   {
     id: 'ch01-01', number: '1.1', title: 'The Neuroscience of Psychiatry', short: 'Neuroscience of psychiatry',
-    summary: 'The opening essay of the Neural Sciences chapter: why brain science belongs in the psychiatric formulation, what has changed since the last edition, a case conference in which genetics and pharmacology shaped the plan, and a map of the 30 neuroscience sections that follow.',
+    summary: 'Why brain science belongs in the psychiatric formulation: the advances changing the field, a case in which genetics and pharmacology shape the plan, a map of the neural sciences, and the limits of what is known.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   }
 ];
 
-/* Shared data loaded with the chapters: glossary and diagnostic helpers. */
+/* Shared data loaded with the chapters: the Boards Prep study plan, glossary and diagnostic helpers. */
 KS.extraFiles = [
+  'data/boards.js',
   'data/glossary/g1.js',
   'data/glossary/g2.js',
   'data/glossary/g3.js',

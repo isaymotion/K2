@@ -459,7 +459,8 @@
       case 'mistakes': return renderMistakes();
       case 'weak': return renderWeak();
       case 'tools': return TOOLS ? TOOLS.route(p) : renderMissing();
-      case 'bee': return BEE ? BEE.route(p) : renderMissing();
+      case 'boards': return BOARDS ? BOARDS.route(p) : renderMissing();
+      case 'bee': location.replace('#/boards'); return;   // old links
       case 'bookmarks': return renderBookmarks();
       case 'exam':
         if (p[1] === 'run') return renderExamRun();
@@ -524,12 +525,12 @@
       '<div class="wrap home2 home2--study">' +
         '<section class="cont" aria-label="Sections" style="text-align:center">' + heroArt() + '<h2 class="cont__t">First section coming soon</h2>' +
           '<p class="cont__m">Study guides, high-yield lists and flashcards appear here as each section is added. The drug reference, clinical tools and glossary are ready now.</p></section>' +
+        (BOARDS && BOARDS.homeTile() ? '<div class="duo">' + BOARDS.homeTile() + '</div>' : '') +
         '<h2 class="home2__label">Library and practice</h2><div class="swipe">' +
           tool('#/drugs', 'Drugs', (KS.drugs || []).length + ' drugs by class: mechanism, dosing, side effects, monitoring; compare and drill') +
           tool('#/tools', 'Clinical tools', 'Rating scales and dose and level calculators') +
           tool('#/glossary', 'Glossary', (KS.glossary || []).length + ' signs and symptoms') +
           tool('#/updates', 'Post-publication updates', 'Approvals, label changes and guideline updates') +
-          (BEE ? BEE.homeTile() : '') +
           tool('#/how-to-use', 'How to Use', 'A short tour of the app') +
         '</div>' +
       '</div>';
@@ -601,7 +602,6 @@
         '<div class="tools">' +
           '<a class="tool" href="#/exam"><span class="tool__name">Board-style exam</span><span class="tool__meta">' + (lastExam ? 'Last score ' + pct(lastExam.score, lastExam.total) + '%' : 'Timed clinical cases from every chapter') + '</span></a>' +
           '<a class="tool" href="#/tools"><span class="tool__name">Clinical tools</span><span class="tool__meta">Rating scales (PHQ-9, GAD-7, AIMS, CIWA-Ar, COWS, C-SSRS) and dose and level calculators</span></a>' +
-          (BEE ? BEE.homeTile() : '') +
           '<a class="tool" href="#/weak"><span class="tool__name">Weak topics</span><span class="tool__meta">Your exam answers and flashcard ratings, pooled by topic, weakest first</span></a>' +
           '<a class="tool" href="#/mistakes"><span class="tool__name">Mistakes</span><span class="tool__meta">' + (mk ? plural(mk, 'case') + ' to revisit' : 'Cases you miss collect here') + '</span></a>' +
           '<a class="tool" href="#/glossary"><span class="tool__name">Glossary</span><span class="tool__meta">' + (KS.glossary || []).length + ' signs and symptoms</span></a>' +
@@ -640,6 +640,7 @@
         '<div class="duo">' +
           '<a class="duo__card" href="#/review"><span class="duo__k">Today’s review</span><span class="duo__v"><b>' + s.due + '</b> due' + (s.newToday ? ' · <b>' + s.newToday + '</b> new' : '') + '</span></a>' +
           '<a class="duo__card" href="#/exam"><span class="duo__k">Practice exam</span><span class="duo__s">' + (lastExam ? 'Last score ' + pct(lastExam.score, lastExam.total) + '%' : 'Timed cases from the chapters you choose') + '</span></a>' +
+          (BOARDS ? BOARDS.homeTile() : '') +   // empty until Boards Prep is set up
         '</div>' +
         '<h2 class="home2__label">In this chapter</h2><div class="hubs hubs--modes">' + tiles + '</div>' +
         '<h2 class="home2__label">Library and practice</h2><div class="swipe">' + lib + '</div>' +
@@ -3306,7 +3307,8 @@
      this device (keeping the more advanced record of each card) or replaces everything, and a snapshot taken
      just before makes the last import undoable. */
   var BACKUP_FORMAT = 'k2-study-companion-progress';
-  var BACKUP_TYPES = { srs: 'o', mistakes: 'o', bookmarks: 'o', examHistory: 'a', teachSessions: 'a', newToday: 'o', seenNews: 'v', hyQuiz: 'b', reviewPrefs: 'o', examPrefs: 'o', deckPrefs: 'o', teachPrefs: 'o', handoutPrefs: 'o', glLinks: 'b', theme: 's', prepost: 'o', textSize: 's', ttsRate: 's', voice: 's', voiceSpeed: 'n', laPrefs: 'o' };
+  var BACKUP_TYPES = { srs: 'o', mistakes: 'o', bookmarks: 'o', examHistory: 'a', teachSessions: 'a', newToday: 'o', seenNews: 'v', hyQuiz: 'b', reviewPrefs: 'o', examPrefs: 'o', deckPrefs: 'o', teachPrefs: 'o', handoutPrefs: 'o', glLinks: 'b', theme: 's', prepost: 'o', textSize: 's', ttsRate: 's', voice: 's', voiceSpeed: 'n', laPrefs: 'o',
+    boardsPrefs: 'o', boardsStats: 'o', boardsHistory: 'a', boardsPeople: 'a', boardsSess: 'o', boardsTeamNames: 'a', boardsRapidPrefs: 'o' };
   var BACKUP_KEYS = Object.keys(BACKUP_TYPES);
   function typeOk(v, t) {
     if (t === 'o') return v && typeof v === 'object' && !Array.isArray(v);
@@ -3368,7 +3370,14 @@
     union('examHistory', 'id', 20); union('teachSessions', 'id', 10);
     var sv = newerVersion(cur.seenNews, inc.seenNews); if (sv !== undefined) out.seenNews = sv;
     var nt = cur.newToday || inc.newToday; if (nt) out.newToday = nt;
-    ['hyQuiz', 'reviewPrefs', 'examPrefs', 'deckPrefs', 'teachPrefs', 'handoutPrefs', 'glLinks', 'theme'].forEach(function (k) { if (out[k] === undefined && inc[k] !== undefined) out[k] = inc[k]; });
+    ['hyQuiz', 'reviewPrefs', 'examPrefs', 'deckPrefs', 'teachPrefs', 'handoutPrefs', 'glLinks', 'theme',
+      'boardsPrefs', 'boardsStats', 'boardsHistory', 'boardsPeople', 'boardsSess', 'boardsTeamNames', 'boardsRapidPrefs'].forEach(function (k) { if (out[k] === undefined && inc[k] !== undefined) out[k] = inc[k]; });
+    if (cur.boardsPrefs && inc.boardsPrefs) {   // Boards Prep: this device's dates, the ticks of both
+      var bd = {}, da = cur.boardsPrefs.done || {}, db = inc.boardsPrefs.done || {}, bp = {};
+      Object.keys(db).forEach(function (k) { bd[k] = db[k]; }); Object.keys(da).forEach(function (k) { bd[k] = da[k]; });
+      Object.keys(cur.boardsPrefs).forEach(function (k) { bp[k] = cur.boardsPrefs[k]; });
+      bp.done = bd; out.boardsPrefs = bp;
+    }
     return out;
   }
   function applyData(data) {
@@ -3626,6 +3635,7 @@
   var INDEX = null;
   var KIND = {
     howto: { label: 'Guide', css: 'guide' },
+    boards: { label: 'Study plan', css: 'guide' },
     guide: { label: 'Study guide', css: 'guide' },
     hy: { label: 'High yield', css: 'hy' },
     diagnosis: { label: 'Diagnosis card', css: 'dx' },
@@ -3662,6 +3672,7 @@
     if (!GL) buildGloss();
     GL.list.forEach(function (g) { INDEX.push({ ch: null, kind: 'glossary', title: g.t, text: g.d, src: g.src, href: '#/glossary/' + g.slug }); });
     if (DRUG) DRUG.searchEntries().forEach(function (e) { INDEX.push(e); });
+    if (BOARDS) BOARDS.searchItems().forEach(function (e) { INDEX.push({ ch: null, kind: 'boards', src: 'Study tools', title: e.title, text: e.text, href: e.href }); });
     (KS.lookalikes || []).forEach(function (c) {
       INDEX.push({ ch: null, kind: 'compare', title: c.title, src: 'Look-alikes', text: plain(c.title + ' ' + (c.summary || '') + ' ' + c.items.join(' ') + ' ' + c.rows.map(function (r) { return r.join(' '); }).join(' ') + ' ' + (c.keys || []).join(' ')), href: '#/compare/' + c.id });
     });
@@ -3837,7 +3848,7 @@
     exam: '<circle cx="12" cy="13" r="7.5"/><path d="M12 9.5V13l2.5 2M9.5 3h5"/>',
     mistakes: '<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4.5M12 17.5v.01"/>',
     weak: '<path d="M4 20h16M7 16v-4M12 16V8M17 16v-7"/>',
-    bee: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/>',
+    boards: '<path d="M5 5h14v15H5zM5 10h14M9 3v4M15 3v4"/><path d="M9 15l2 2 4-4"/>',
     bookmark: '<path d="M6.5 3.5h11v17l-5.5-4.5-5.5 4.5z"/>',
     pill: '<rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-35 12 12)"/><path d="M9.3 8.1l5.2 7.6"/>',
     book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7"/>',
@@ -3858,7 +3869,7 @@
     { tkey: 'nav.home', href: '#/', icon: 'home', group: 'Start', key: '' },
     { tkey: 'nav.review', href: '#/review', icon: 'review', group: 'Study tools', key: 'review', badge: 'review' },
     { tkey: 'nav.exam', href: '#/exam', icon: 'exam', group: 'Study tools', key: 'exam' },
-    { tkey: 'nav.bee', href: '#/bee', icon: 'bee', group: 'Study tools', key: 'bee' },
+    { tkey: 'nav.boards', href: '#/boards', icon: 'boards', group: 'Study tools', key: 'boards' },
     { tkey: 'nav.mistakes', href: '#/mistakes', icon: 'mistakes', group: 'Study tools', key: 'mistakes', badge: 'mistakes' },
     { tkey: 'nav.weak', href: '#/weak', icon: 'weak', group: 'Study tools', key: 'weak' },
     { tkey: 'nav.bookmarks', href: '#/bookmarks', icon: 'bookmark', group: 'Study tools', key: 'bookmarks' },
@@ -4469,7 +4480,7 @@
   applyStatic();
   buildNav();
 
-  var DRUG = null, TOOLS = null, BEE = null;
+  var DRUG = null, TOOLS = null, BOARDS = null;
 
   /* What js/present.js needs. `present` says which guide blocks each length shows ("callout:kind" for boxes). */
   KS._app = {
@@ -4496,10 +4507,11 @@
       });
       DRUG.inject();
     }
-    if (KS.beeModule) BEE = KS.beeModule({
+    if (KS.boardsModule && KS.boards) BOARDS = KS.boardsModule({
       esc: esc, fmt: fmt, store: store, plural: plural, shuffle: shuffle, toast: toast, setView: setView, main: function () { return main; },
       setCleanup: function (fn) { view.cleanup = fn; }, chapter: chapter, allChapters: allChapters, renderMissing: renderMissing,
-      cards: function () { return CARDS; }, startExam: startExam, weakData: weakData, quizLink: quizLink
+      cards: function () { return CARDS; }, startExam: startExam, weakData: weakData, quizLink: quizLink,
+      tally: function (ch) { var k = []; DECKS.forEach(function (d) { k = k.concat(deckKeys(ch, d.key)); }); return tallyKeys(k); }
     });
     if (KS.toolsModule) TOOLS = KS.toolsModule({ esc: esc, fmt: fmt, plural: plural, toast: toast, setView: setView, main: function () { return main; }, chapter: chapter, renderMissing: renderMissing });
     indexCards();

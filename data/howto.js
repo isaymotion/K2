@@ -3,7 +3,7 @@
    Point at .ch-head, not .modes, on the study guide: scrolling down to .modes slides the jump bar over the tabs. */
 window.HOWTO = {
   prefix: 'k2:v1:',
-  restore: ['last', 'recentPages', 'teachPrefs', 'beePlan'],   // tours open the first section, Quiz Bee prep and Teaching mode; put the reader's own place, plan and choices back afterwards
+  restore: ['last', 'recentPages', 'teachPrefs', 'boardsPrefs'],   // tours open the first section, Boards Prep and Teaching mode; put the reader's own place, plan and choices back afterwards
   quick: ['around', 'chapters', 'review', 'lookup', 'display', 'backup'],
   topics: [
     {
@@ -62,15 +62,17 @@ window.HOWTO = {
       ]
     },
     {
-      id: 'bee', title: 'Get ready for the Quiz Bee', summary: 'Study plan, rapid fire and team rounds',
+      id: 'boards', title: 'Follow the three-year Boards Prep plan', summary: 'What to study each week, for every year of residency',
       body: [
-        'Open **Quiz Bee prep** in the menu. It has a countdown to June, a study plan and the book divided across the four weeks of June.',
-        'For each week, **Rapid fire** gives you timed questions and **Team round** lets a group take turns on one phone.',
-        'The weeks start as an even split of the book. When the real division is announced, change it with **Edit the weeks**.'
+        'Open **Boards Prep** in the menu and choose your year. The plan covers the whole textbook in 156 weeks, clinical chapters first. Add your board exam date if you have one.',
+        { list: ['**This week** lists your sections. Tick each one when you have studied it, in the app or in the book.', '**Plan** shows all three years. Use **Move to** beside a chapter to study it in another year.', 'Every quarter ends with a review week and every year with a mock exam. The third year closes with a final review.'] },
+        'If you fall behind, tap **Catch up**. What you have not ticked is spread over the study weeks left this year. **Undo catch up** puts the weeks back.',
+        '**Rapid fire** gives you timed questions, and **Team round** lets your batch take turns on one phone. Until more sections are in the app, practise with **all**.'
       ],
       tour: [
-        { needs: 'chapter', at: '#/bee', target: 'main a[href="#/bee/plan"]', title: 'Follow a study plan', text: 'See which chapters to study each week from now until June.' },
-        { needs: 'chapter', at: '#/bee', target: 'main a[href="#/bee/rapid/w1/mix"]', title: 'Practice under time', text: 'Rapid fire gives you timed questions from that week’s chapters.' }
+        { at: '#/boards', target: ['#bd-week h2', '.bd-hero', { sel: '#bd-setup .seg', title: 'Start with your year', text: 'Choose your year level and the plan begins at the right week. Your board exam date is optional.' }], title: 'This week’s sections', text: 'Each week has its own list. Tick a section when you have studied it.' },
+        { needs: 'saved:boardsPrefs', at: '#/boards', target: 'main a[href="#/boards/plan"]', title: 'See all three years', text: 'The plan shows every week. You can move a chapter to another year there.' },
+        { needs: 'saved:boardsPrefs', at: '#/boards', target: 'main a[href="#/boards/rapid/all/mix"]', title: 'Practice under time', text: 'Rapid fire gives you timed questions from the sections in the app.' }
       ]
     },
     {
