@@ -1,0 +1,2 @@
+- c1202a-bb24: distractor 'Residual schizophrenia' uses a subtype removed in DSM-5 (see the subtype update box). The key (Encephalopathy) is sound; the why-not line notes the removal.
+- No other stem, choice or keyed answer looked wrong.

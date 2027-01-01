@@ -1,0 +1,13 @@
+{
+ "intro": "Treatment of major depressive disorder starts with the right diagnosis, a check of safety and comorbidity, and a clear goal of remission. This entry covers the choice of a first antidepressant, side effects, measurement-based follow-up, and the steps that follow a failed trial, from a higher dose to add-on drugs, ECT and newer treatments. It ends with the first principles of bipolar care: early recognition, safety monitoring, prevention of recurrence, and attention to adherence and suicide risk.",
+ "objectives": [
+  "Distinguish MDD with mixed features from bipolar disorder in a depressed patient",
+  "Define response, remission and treatment-resistant depression, and use rating scales to track them",
+  "Select a first antidepressant from the symptom profile, receptor actions and side effects",
+  "Recognize serious antidepressant risks, including hyponatremia, bleeding, serotonin syndrome and mood elevation",
+  "Plan the next step after a failed trial: optimize, switch or add",
+  "Compare the V-method and the X-method, and sort the MAO inhibitors by enzyme and reversibility",
+  "Apply baseline tests, safety checks and follow-up when starting a drug for bipolar disorder"
+ ],
+ "seed": "b"
+}

@@ -1,0 +1,245 @@
+{
+ "intro": "Hallucinations and delusions are only part of schizophrenia. Negative symptoms predict disability better than psychosis does, and disorganization may be the most heritable symptom group. Depression, anxiety, trauma, obsessions, agitation, suicide risk and poor insight add to the burden, and each can be mistaken for something else.",
+ "objectives": [
+  "Define the five categories of negative symptoms and tell them apart in a patient.",
+  "Separate primary negative symptoms and the deficit syndrome from medication effects, psychosis, depression and deprivation.",
+  "Recognize disorganized speech, affect and behavior, and count the signs needed for catatonia.",
+  "Distinguish depression from negative symptoms and antipsychotic effects, and name the scale of choice.",
+  "Describe how anxiety disorders, trauma and obsessive-compulsive symptoms change the course of schizophrenia.",
+  "Identify the factors that raise the risk of agitation, violence and suicide.",
+  "Assess the four dimensions of insight and explain why better insight can carry a cost."
+ ],
+ "summary": "Negative symptoms and the deficit syndrome, disorganization and catatonia, depression and anxiety, trauma, obsessions, agitation, violence, suicide and insight in schizophrenia, with a full case history.",
+ "short": "Negative and Disorganized Signs",
+ "glossary": [
+  [
+   "Negative symptoms",
+   "Losses or reductions of normal mental functions, in contrast to positive symptoms, which are added to normal function.",
+   "Section 12.2b"
+  ],
+  [
+   "Avolition",
+   "Loss of will or drive, seen as difficulty starting and sustaining purposeful activity.",
+   "Section 12.2b"
+  ],
+  [
+   "Anhedonia",
+   "Loss of the ability to take pleasure in experiences, activities or relationships.",
+   "Section 12.2b"
+  ],
+  [
+   "Asociality",
+   "Social withdrawal marked by indifference to relationships and a weaker drive to socialize.",
+   "Section 12.2b"
+  ],
+  [
+   "Affective blunting",
+   "Reduced or absent expression of emotion in the face, voice and gestures.",
+   "Section 12.2b"
+  ],
+  [
+   "Alogia",
+   "Poverty of speech: a reduced amount of speech, with delayed, short answers and little spontaneous talk.",
+   "Section 12.2b"
+  ],
+  [
+   "Poverty of content of speech",
+   "A normal amount of speech that conveys little meaning; it is a disorganization symptom.",
+   "Section 12.2b"
+  ],
+  [
+   "Deficit syndrome",
+   "Several enduring negative symptoms in schizophrenia that are not due to secondary causes.",
+   "Section 12.2b"
+  ],
+  [
+   "Secondary negative symptoms",
+   "Negative symptoms that come from something other than the core disease, such as medication, psychosis, depression or a deprived environment.",
+   "Section 12.2b"
+  ],
+  [
+   "Theory of mind",
+   "The ability to grasp what another person is likely to be thinking in a known situation.",
+   "Section 12.2b"
+  ],
+  [
+   "Formal thought disorder",
+   "A disturbance in the form of thinking, not its content, seen in speech.",
+   "Section 12.2b"
+  ],
+  [
+   "Derailment",
+   "A shift of topic between clauses.",
+   "Section 12.2b"
+  ],
+  [
+   "Incoherence",
+   "A shift within a clause.",
+   "Section 12.2b"
+  ],
+  [
+   "Negativism",
+   "Not responding, or resisting automatically, when instructed or stimulated.",
+   "Section 12.2b"
+  ],
+  [
+   "Echopraxia",
+   "Unconscious copying of another person's actions.",
+   "Section 12.2b"
+  ],
+  [
+   "Mannerism",
+   "A normal action performed as an odd caricature of itself.",
+   "Section 12.2b"
+  ],
+  [
+   "Calgary Depression Scale for Schizophrenia",
+   "A nine-item scale that stresses psychic symptoms and separates depression from negative symptoms.",
+   "Section 12.2b"
+  ],
+  [
+   "Postpsychotic depression",
+   "Depression that follows a psychotic episode, attributed to demoralization and growing insight.",
+   "Section 12.2b"
+  ],
+  [
+   "Clinical insight",
+   "The aspects of insight that affect care or show themselves in clinical settings.",
+   "Section 12.2b"
+  ],
+  [
+   "Cognitive insight",
+   "The ability to reflect on one's own thinking and on how certain it is.",
+   "Section 12.2b"
+  ]
+ ],
+ "lookalike": {
+  "id": "negsource-1202b",
+  "title": "Withdrawn and flat: primary, medication, psychosis or depression?",
+  "summary": "Four routes to the same quiet, inactive patient. Separate them by what drives the picture and what changes it.",
+  "items": [
+   "Primary negative symptoms",
+   "Medication effect",
+   "Positive symptoms",
+   "Depression"
+  ],
+  "rows": [
+   [
+    "What drives it",
+    "The disease process itself",
+    "Antipsychotic treatment, above all excessive doses",
+    "Fear from persecutory delusions, or attention captured by hallucinations",
+    "A mood disorder"
+   ],
+   [
+    "Useful clue",
+    "The least variable symptoms, enduring over time",
+    "Looks the same as primary symptoms; extrapyramidal scores may not change",
+    "Withdrawal follows from the beliefs or voices",
+    "Low mood, guilt, poor self-esteem and nihilism"
+   ],
+   [
+    "Expected course",
+    "Likely to persist throughout the illness",
+    "An exception to the one-year guide",
+    "Often remits within a year",
+    "Often remits within a year"
+   ],
+   [
+    "What to do with it",
+    "Consider it after a year without improvement and after medication changes",
+    "Take a full history or try adjusting the medication",
+    "Antipsychotics are expected to help when it rises with psychosis",
+    "Treat the mood disorder; monitor with the Calgary Depression Scale"
+   ]
+  ],
+  "keys": [
+   "**Time** helps: secondary symptoms, medication effects aside, often clear within **a year**.",
+   "A stable **extrapyramidal score** does not rule out a **medication** cause.",
+   "Sleep, appetite and energy do not separate depression here; **guilt, nihilism and poor self-esteem** do.",
+   "Call it **primary** only when medication, psychosis, depression and circumstances do not explain it."
+  ],
+  "links": [
+   {
+    "ch": "ch12-02b",
+    "sec": "s1202b-a5",
+    "label": "Course and Secondary Causes"
+   },
+   {
+    "ch": "ch12-02b",
+    "sec": "s1202b-a6",
+    "label": "Primary Negative Symptoms and the Deficit Syndrome"
+   },
+   {
+    "ch": "ch12-02b",
+    "sec": "s1202b-b5",
+    "label": "Depression in Schizophrenia"
+   }
+  ]
+ },
+ "pretest": [
+  "c1202b-aa01",
+  "c1202b-aa14",
+  "c1202b-aa19",
+  "c1202b-bb07",
+  "c1202b-bb19",
+  "c1202b-cc07",
+  "c1202b-cc10",
+  "c1202b-cc20"
+ ],
+ "visual": {
+  "sec": "s1202b-c2",
+  "block": {
+   "type": "heatmap",
+   "title": "Partial symptoms and full diagnoses in schizophrenia",
+   "cols": [
+    "Symptoms or attacks",
+    "Full diagnosis"
+   ],
+   "rows": [
+    {
+     "label": "PTSD",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Depression",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Panic",
+     "v": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Obsessions and compulsions",
+     "v": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Social phobia",
+     "v": [
+      0,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "No figure given",
+    "About 10 to 15 percent",
+    "About 25 to 45 percent",
+    "Up to 75 or 80 percent"
+   ],
+   "note": "Study designs differ, so read the pattern and not the exact figures."
+  }
+ }
+}

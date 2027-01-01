@@ -1,0 +1,13 @@
+{
+ "intro": "Three diagnostic systems (**DSM-5-TR** plus the **ICD-10** and **ICD-11**) describe the same mood disorders but count symptoms, name conditions and grade severity differently. Side-by-side tables cover major depression, persistent depression, bipolar I and II disorders, and cyclothymia. The clinical sections then show how these illnesses look at the bedside: chronic depression and dysthymia, mania and its causes, mixed states, hypomania, rapid cycling and atypical depression.",
+ "objectives": [
+  "Compare how DSM-5-TR differs from ICD-10 and ICD-11 in the criteria for major depression, persistent depression, bipolar I, bipolar II and cyclothymic disorders",
+  "Distinguish mania from hypomania by duration, impact, and the required change in mood together with activity or energy",
+  "Separate bipolar from unipolar depression using past highs, age at onset, sleep, movement and family history",
+  "Recognize chronic depression, dysthymia, double depression and depression outside the main categories",
+  "Identify acute, secondary, chronic and mixed mania and the risks that come with each",
+  "Take a history of hypomania by asking about energized behavior first and by using collateral information",
+  "Describe rapid cycling, atypical depression and hysteroid dysphoria and their links to bipolar II disorder"
+ ],
+ "seed": "f"
+}

@@ -1,0 +1,11 @@
+({ chapter: "ch07-01b", guide: [
+ { sec: "s0701b-a1", block: { year: 2022, title: "DSM-5-TR uses ICD-10-CM codes; ICD-11 is not yet used for US coding",
+   text: "**DSM-5-TR** (March 2022) is the current edition. Its diagnostic codes are **ICD-10-CM** codes, the only official coding system in the United States since **October 1, 2015**. **ICD-11** came into effect at the World Health Organization on **January 1, 2022**, but the United States has not yet adopted it for clinical coding. So a DSM-5-TR diagnosis maps to an ICD-10-CM code, not to an ICD-11 code. Check which classification and codes your own hospital and country use.",
+   source: "APA, DSM-5-TR coding and recording procedures; Psychiatric News, Facts About DSM-5-TR (2022); WHO ICD-11 in effect from 1 January 2022" } },
+ { sec: "s0701b-b4", block: { year: 2022, title: "Correction: malingering, factitious disorder and the two kinds of gain",
+   text: "Deliberate feigning takes two forms that must be kept apart. In **malingering**, symptoms are falsely produced or grossly exaggerated for an **external incentive**, such as avoiding work, military duty or prosecution, or obtaining money or drugs; DSM-5-TR lists it as a condition that may be a focus of clinical attention, **not a mental disorder**. In **factitious disorder**, the deception occurs **without obvious external rewards**; the person seeks the patient role itself. Writers who use the older terms call the wish for the sick role **primary gain** and the external benefit **secondary gain**. Symptoms that are not intentionally produced, as in somatic symptom and related disorders, are neither.",
+   source: "StatPearls, Malingering; Psychiatric Times, Challenges in assessing and managing malingering, factitious disorder and related somatic disorders; American Journal of Psychiatry Residents' Journal 2018, factitious disorder" } },
+ { sec: "s0701b-b6", block: { year: 2013, title: "From culture-bound syndromes to cultural concepts of distress",
+   text: "DSM-5 (**2013**) replaced the term culture-bound syndromes with **cultural concepts of distress** and introduced the **Cultural Formulation Interview**, a set of **16 questions** with an informant version and supplementary modules. DSM-5-TR keeps both.",
+   source: "APA: Cultural Formulation Interview" } }
+] })

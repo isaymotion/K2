@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s1217a-a1",
+  "old_fact": "UNVERIFIED: life dates printed for Langfeldt and Meynert, 'Swaziland, South Africa', spelling 'Hollander', Kraepelin edition for paraphrenia, Kahlbaum 1863 term, the German relapse-rate reasoning",
+  "new_fact": "keep as source without the impossible dates (omit dates that cannot be right); do not test any of these",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1217a-a1",
+  "old_fact": "DSM-5 named as the current edition",
+  "new_fact": "DSM-5-TR (2022) is current; criteria for these disorders are unchanged in substance",
+  "cards_must_change": false
+ }
+]

@@ -1,0 +1,230 @@
+{
+ "intro": "Suicide risk in mood disorders is highest during depressive and mixed episodes, and much of it can be reduced. This entry shows how to gather risk and protective factors, turn them into a formulation, and ask about suicidal thoughts, plans, access to means and timing. It then covers the suicidal crisis, suicidality during antidepressant treatment, long-term treatment and prevention in primary care and the community.",
+ "objectives": [
+  "Build a suicide risk formulation from risk status, risk state, available resources and foreseeable changes",
+  "Identify the mood states, comorbidities and course features that raise suicide risk",
+  "Ask about suicidal thoughts, plan, access to means and time frame in a calm and respectful way",
+  "Recognize warning signs and the constricted thinking of a person in crisis",
+  "Manage acute suicide danger, including the choice between admission and observed care at home",
+  "Respond to suicidality that appears during antidepressant treatment and look for hidden bipolarity",
+  "Plan long-term treatment, aftercare and prevention, stating the limits of the evidence"
+ ],
+ "summary": "How to assess and formulate suicide risk in mood disorders, talk with a person in crisis, manage acute danger, respond to suicidality on antidepressants and plan long-term prevention.",
+ "short": "Suicidal Behavior",
+ "glossary": [
+  [
+   "Suicide risk formulation (SRF)",
+   "The step that turns assessment data into four judgments that guide triage, treatment, management and prevention.",
+   "Section 13.5"
+  ],
+  [
+   "Risk status",
+   "How the patient's risk compares with that of a stated group.",
+   "Section 13.5"
+  ],
+  [
+   "Risk state",
+   "How the risk now compares with the same patient's baseline or another chosen time.",
+   "Section 13.5"
+  ],
+  [
+   "Foreseeable changes",
+   "Events that could happen soon and would quickly raise the risk.",
+   "Section 13.5"
+  ],
+  [
+   "Psychache",
+   "Unbearable mental pain, from which suicide may partly be an effort to escape.",
+   "Section 13.5"
+  ],
+  [
+   "Psychological autopsy",
+   "A reconstruction of a person's state of mind before death through interviews with people who knew the person.",
+   "Section 13.5"
+  ],
+  [
+   "Suicide attempt",
+   "Self-harm carried out with intent to die.",
+   "Section 13.5"
+  ],
+  [
+   "Deliberate self-harm",
+   "Intentional injury with no apparent suicidal intent, kept separate from suicidal behavior.",
+   "Section 13.5"
+  ],
+  [
+   "With mixed features",
+   "The DSM-5 wording added to a manic or major depressive episode in which symptoms of the other pole are also present.",
+   "Section 13.5"
+  ],
+  [
+   "Cyclothymic temperament",
+   "A temperament marked by frequent, lasting instability of mood, behavior and thinking, linked with higher suicide risk.",
+   "Section 13.5"
+  ],
+  [
+   "Hyperthymic temperament",
+   "An affective temperament linked with lower suicide risk and strongly related to psychological resilience.",
+   "Section 13.5"
+  ],
+  [
+   "Stress-diathesis model",
+   "The view that suicidal behavior arises from a current stressor together with a predisposition such as impulsive, aggressive or pessimistic traits.",
+   "Section 13.5"
+  ],
+  [
+   "Affect mastery",
+   "The capacity to regulate one's own emotions, absent at birth and acquired gradually.",
+   "Section 13.5"
+  ],
+  [
+   "Perturbation",
+   "Inner distress that supplies the motivation for suicide.",
+   "Section 13.5"
+  ],
+  [
+   "Constriction",
+   "Tunnel vision in which the person cannot see any valid way to lessen the suffering.",
+   "Section 13.5"
+  ],
+  [
+   "Is Path Warm",
+   "The American Association of Suicidology mnemonic for ten warning signs of suicide.",
+   "Section 13.5"
+  ],
+  [
+   "Activation syndrome",
+   "A mixed or agitated picture that appears when an antidepressant mobilizes hidden hypomanic symptoms within a depression.",
+   "Section 13.5"
+  ],
+  [
+   "Gatekeepers",
+   "Community members such as clergy, police, teachers, social workers and peer helpers who take part in prevention.",
+   "Section 13.5"
+  ]
+ ],
+ "lookalike": {
+  "id": "riskformulation-1305",
+  "title": "Status, state, resources or foreseeable change?",
+  "summary": "The four judgments of a suicide risk formulation sound alike. Each answers a different question and belongs to a different step of the plan.",
+  "items": [
+   "Risk status",
+   "Risk state",
+   "Available resources",
+   "Foreseeable changes"
+  ],
+  "rows": [
+   [
+    "Question",
+    "How does the risk compare with that of a stated group?",
+    "Is the risk higher or lower than at baseline or another chosen time?",
+    "What strengths can support safety in the crisis?",
+    "What could soon raise the risk quickly?"
+   ],
+   [
+    "Compared with",
+    "Other people",
+    "The patient's own past",
+    "No comparison",
+    "No comparison"
+   ],
+   [
+    "Sample note",
+    "\"Higher risk than most patients on this ward.\"",
+    "\"Lower risk than at last month's visit.\"",
+    "\"His sister can stay with him tonight.\"",
+    "\"A bad result at next week's hearing could raise the risk quickly.\""
+   ],
+   [
+    "Bedside step",
+    "Compare with a named group",
+    "Compare with the patient's baseline",
+    "Look for support",
+    "Look ahead to what would call for a fresh look at the plan"
+   ]
+  ],
+  "keys": [
+   "**Status** looks sideways at other people. **State** looks back at the same patient.",
+   "**Resources** are strengths available in the crisis. **Foreseeable changes** are events that have not happened yet.",
+   "A list of risk factors is **not** a formulation: record the judgment and the response that follows."
+  ],
+  "links": [
+   {
+    "ch": "ch13-05",
+    "sec": "s1305-a2",
+    "label": "From risk assessment to risk formulation"
+   }
+  ]
+ },
+ "pretest": [
+  "c1305-aa04",
+  "c1305-aa10",
+  "c1305-aa26",
+  "c1305-aa27",
+  "c1305-bb10",
+  "c1305-bb20",
+  "c1305-bb30",
+  "c1305-bb35"
+ ],
+ "visual": {
+  "sec": "s1305-a7",
+  "block": {
+   "type": "heatmap",
+   "title": "Suicide risk by current mood state",
+   "cols": [
+    "Suicide risk"
+   ],
+   "rows": [
+    {
+     "label": "Severe major depressive episode",
+     "v": [
+      3
+     ]
+    },
+    {
+     "label": "Mixed state or mixed features",
+     "v": [
+      3
+     ]
+    },
+    {
+     "label": "Psychotic features in a major episode",
+     "v": [
+      2
+     ]
+    },
+    {
+     "label": "Depression with subthreshold (hypo)manic symptoms",
+     "v": [
+      2
+     ]
+    },
+    {
+     "label": "Minor depression or pure dysthymia",
+     "v": [
+      1
+     ]
+    },
+    {
+     "label": "Pure mania or hypomania",
+     "v": [
+      0
+     ]
+    },
+    {
+     "label": "Euthymia after recovery",
+     "v": [
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Extremely rare",
+    "Not markedly raised",
+    "Raised",
+    "High"
+   ],
+   "note": "A mood state can change quickly, so establish the current state at every visit. A low cell is not a reason to skip the question."
+  }
+ }
+}

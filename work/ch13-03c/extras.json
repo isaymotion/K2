@@ -1,0 +1,235 @@
+{
+ "intro": "Mood disorders are easily mistaken for grief, anxiety, personality problems, substance use, physical illness and psychotic disorders. No laboratory test settles the question, so diagnosis rests on a systematic clinical approach. The weighing of borderline personality disorder against mood disorder is contested, and each position is given with the school that holds it.",
+ "objectives": [
+  "Apply the six-part clinical approach to a confusing presentation",
+  "Distinguish normal bereavement from a depressive disorder",
+  "Separate anxiety disorders from depression by symptom profile and course",
+  "Recognize clues to bipolar disorder in a depressed patient",
+  "Describe the mood-first view of borderline personality disorder and who holds it",
+  "Assess mood symptoms in patients with substance use, physical illness, stupor or cognitive decline",
+  "Compare mood psychoses with schizophrenia and schizoaffective disorder"
+ ],
+ "summary": "How to tell mood disorders from grief, anxiety, personality problems, substance use, physical illness, dementia, schizophrenia and schizoaffective disorder.",
+ "short": "Mood Differential Diagnosis",
+ "glossary": [
+  [
+   "State dependent",
+   "Describes a measure that shifts with the patient's current condition, such as an active mood episode, and so may not show lasting traits.",
+   "Section 13.3c"
+  ],
+  [
+   "Postaffective",
+   "Describes personality difficulty regarded as following from a mood disorder.",
+   "Section 13.3c"
+  ],
+  [
+   "Mood-first view",
+   "The position associated with Hagop Akiskal that favors diagnosing and treating the mood disorder over the personality disorder when both seem present.",
+   "Section 13.3c"
+  ],
+  [
+   "Mummification",
+   "Leaving a dead person's possessions precisely as they were in life, a sign of serious psychopathology in the bereaved.",
+   "Section 13.3c"
+  ],
+  [
+   "Guilt of omission",
+   "Guilt over things left undone that might have prevented a death; it fits ordinary grief.",
+   "Section 13.3c"
+  ],
+  [
+   "Guilt of commission",
+   "Guilt over things the person did; it is not typical of grief.",
+   "Section 13.3c"
+  ],
+  [
+   "Affective equivalent",
+   "A periodic phobia or obsession with a single symptom that is viewed as a form of mood disorder because of family history and response to thymoleptic agents.",
+   "Section 13.3c"
+  ],
+  [
+   "Thymoleptic",
+   "A mood-active drug.",
+   "Section 13.3c"
+  ],
+  [
+   "Refractory depression",
+   "Depression in which antidepressants from three different classes have failed.",
+   "Section 13.3c"
+  ],
+  [
+   "Depressive mixed state",
+   "Major depression with racing thoughts, sexual arousal, irritable hostility and psychomotor excitement.",
+   "Section 13.3c"
+  ],
+  [
+   "Dual diagnosis",
+   "Mood and substance use disorders diagnosed together in the same patient.",
+   "Section 13.3c"
+  ],
+  [
+   "Pseudodepression",
+   "A depression-like picture created by a physical illness, its care or the stress of being in the hospital.",
+   "Section 13.3c"
+  ],
+  [
+   "Pseudodementia",
+   "A name, sometimes misleading, for cognitive symptoms that are caused by depression and resemble dementia.",
+   "Section 13.3c"
+  ],
+  [
+   "Organic stupor",
+   "Stupor caused by drugs or acute intracranial events; the main alternative to affective stupor.",
+   "Section 13.3c"
+  ],
+  [
+   "Cycloid psychosis",
+   "Another name for narrowly defined schizoaffective psychosis, with full mood and schizophrenic symptoms almost together in every episode.",
+   "Section 13.3c"
+  ],
+  [
+   "Explanatory delusion",
+   "A delusion that is the patient's attempt to account for what the mood illness feels like.",
+   "Section 13.3c"
+  ]
+ ],
+ "lookalike": {
+  "id": "anxdep-1303c",
+  "title": "Anxiety disorder or depressive disorder?",
+  "summary": "The two share many symptoms. Theme of thought, order of onset and course help to separate them.",
+  "items": [
+   "Anxiety disorder",
+   "Depressive disorder"
+  ],
+  "rows": [
+   [
+    "Theme of thought",
+    "Perceived danger",
+    "Perceived loss"
+   ],
+   [
+    "Main affect",
+    "Severe tension and panic",
+    "Severe sadness"
+   ],
+   [
+    "Behavior",
+    "Phobic avoidance",
+    "Anhedonia, loss of interest"
+   ],
+   [
+    "View of the future",
+    "Doubt and uncertainty",
+    "Hopelessness, suicidal thoughts"
+   ],
+   [
+    "Order of onset",
+    "Anxiety features prominent before the present illness",
+    "Anxiety mainly during depressive episodes"
+   ],
+   [
+    "Follow-up",
+    "Symptoms persist",
+    "Symptoms tend to remit"
+   ]
+  ],
+  "keys": [
+   "Ask about the theme: **danger** points to anxiety and **loss** points to depression.",
+   "Draw a timeline: anxiety that **predates** the illness suggests an anxiety disorder.",
+   "Look for the robust markers of depression: **hopelessness, suicidal ideation, self-reproach, psychomotor retardation and early-morning awakening**."
+  ],
+  "links": [
+   {
+    "ch": "ch13-03c",
+    "sec": "s1303c-a3",
+    "label": "Anxiety Disorders versus Depression"
+   }
+  ]
+ },
+ "pretest": [
+  "c1303c-aa01",
+  "c1303c-aa04",
+  "c1303c-aa09",
+  "c1303c-aa17",
+  "c1303c-aa25",
+  "c1303c-bb02",
+  "c1303c-bb09",
+  "c1303c-bb16"
+ ],
+ "visual": {
+  "sec": "s1303c-a2",
+  "block": {
+   "type": "heatmap",
+   "title": "Grief or depressive disorder: where each sign points",
+   "cols": [
+    "Ordinary grief",
+    "Depressive disorder"
+   ],
+   "rows": [
+    {
+     "label": "Seen as a normal reaction",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Mood responds to surroundings",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Marked psychomotor retardation",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Guilt of commission",
+     "v": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Delusions of worthlessness or sin",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Active suicidal ideation",
+     "v": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Mummification of belongings",
+     "v": [
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Severe anniversary reactions",
+     "v": [
+      0,
+      2
+     ]
+    }
+   ],
+   "legend": [
+    "Not expected",
+    "Rare or not typical",
+    "Warning sign",
+    "Typical or strong pointer"
+   ],
+   "note": "Shading is a study aid that ranks the entries of the comparison table; it does not show measured frequencies. The column for depressive disorder refers to the melancholic picture for mood reactivity."
+  }
+ }
+}

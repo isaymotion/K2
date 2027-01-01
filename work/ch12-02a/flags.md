@@ -1,0 +1,10 @@
+# Flags for research, entry ch12-02a (most important first)
+- s1202a-a4: the guide says DSM-IV-TR accepted one core symptom. Check: DSM-IV-TR needed two Criterion A symptoms, or one if delusions were bizarre or hallucinations were a running commentary or conversing voices; DSM-5 (2013) removed that special rule and now requires two symptoms with at least one being delusions, hallucinations or disorganized speech; DSM-5-TR (2022) kept this. One correction box with the current Criterion A rule.
+- s1202a-a3: the guide says the Research Diagnostic Criteria kept a 6-month total duration. Check RDC (Spitzer, Endicott, Robins 1978: 2 weeks) against Feighner 1972 and DSM-III 1980 (6 months).
+- s1202a-a3: the guide says DSM-III removed the onset limit of age 45. Check: DSM-III introduced onset before 45; DSM-III-R (1987) removed it.
+- s1202a-a2, s1202a-a4: the guide says ICD-11 eliminated the special weight of first-rank symptoms and names only 'other primary psychotic disorders' for illness under one month. Check ICD-11 6A20 schizophrenia essential features (still lists experiences of influence, passivity or control as a core symptom; at least two symptoms for one month or more) and 6A23 acute and transient psychotic disorder.
+- s1202a-a5: catatonia called a 'separate category' in DSM-5; check: specifier for other disorders, catatonic disorder due to another medical condition, unspecified catatonia. Subtypes were removed in DSM-5 (2013), not first in DSM-5-TR.
+- s1202a-a3: 'Adolph Mayer' is printed; confirm Adolf Meyer. s1202a-a1: Bleuler dated 1911; confirm he introduced the term schizophrenia in 1908 and published the monograph in 1911.
+- s1202a-a6: BPRS described as 16 items; confirm Overall and Gorham 1962 (16 items) and the commonly used 18-item version.
+- s1202a-b3: extracampine hallucination defined by an example of a sound heard through the knee; confirm the standard definition (a hallucination outside the normal sensory field).
+- s1202a-b7: bizarre delusions glossed as physically impossible; confirm the DSM-5-TR definition (clearly implausible, not understandable to same-culture peers, not derived from ordinary life experiences).

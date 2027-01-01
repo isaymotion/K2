@@ -1,0 +1,20 @@
+({ chapter: "ch07-01a", guide: [
+ { sec: "s0701a-b3", block: { year: 2022, title: "DSM-5-TR is the current edition",
+   text: "The American Psychiatric Association published **DSM-5-TR**, the text revision of DSM-5, in **March 2022**. Where this section names DSM-5, check criteria, wording and codes against DSM-5-TR.",
+   source: "DSM-5-TR: overview of what's new and what's changed" } },
+ { sec: "s0701a-a4", block: { year: 1998, title: "Correction: the author is Shawn Christopher Shea",
+   text: "The book prints the name as Sean Shea. The author of these interviewing methods is **Shawn Christopher Shea**, M.D. His suicide interviewing strategy is the **Chronological Assessment of Suicide Events** (the **CASE Approach**), published in the Journal of Clinical Psychiatry in **1998**.",
+   source: "Shea SC, The Chronological Assessment of Suicide Events, J Clin Psychiatry 1998" } },
+ { sec: "s0701a-d2", block: { year: 2003, title: "Correction: thought broadcasting is not thought insertion",
+   text: "The book's table gives thought broadcasting the same definition as thought insertion. They differ. **Thought broadcasting** is the belief that one's own thoughts **escape and can be heard or known by other people**, sometimes as if spoken aloud or sent out through radio or television. **Thought insertion** is the belief that thoughts have been **put into** one's mind from outside. **Thought withdrawal** is the belief that thoughts are being **taken out**. Published definitions of thought broadcasting vary on one point: whether the patient also hears the thoughts aloud.",
+   source: "SAGE Encyclopedia of Abnormal and Clinical Psychology, Thought Broadcasting; British Journal of Psychiatry, definitions of thought broadcast" } },
+ { sec: "s0701a-d3", block: { year: 1996, title: "Hypnagogic and hypnopompic hallucinations are common in healthy people",
+   text: "These experiences do not by themselves point to a sleep disorder. In a community survey of **4,972** people in the United Kingdom (Ohayon and colleagues, **1996**), **37 percent** reported hypnagogic hallucinations and **12.5 percent** reported hypnopompic hallucinations, far more than narcolepsy could explain. They were more common in people with insomnia, excessive daytime sleepiness or a mental disorder. A later survey of **13,057** people in three countries found them unrelated to any specific pathology in more than half of cases. Hypnopompic hallucinations in a person with excessive daytime sleepiness are the better clue to narcolepsy.",
+   source: "Ohayon MM et al., Hypnagogic and hypnopompic hallucinations: pathological phenomena?, Br J Psychiatry 1996; Ohayon MM, Prevalence of hallucinations in the general population, Psychiatry Res 2000" } },
+ { sec: "s0701a-d4", block: { year: 1998, title: "Correction: the exact name of the CASE approach",
+   text: "CASE stands for the **Chronological Assessment of Suicide Events**. It covers four time frames in order: the **presenting** suicidal ideation or behavior, **recent** ideation and behaviors, **past** ideation and behaviors, and **immediate** ideation during the interview itself.",
+   source: "Shea SC, The Chronological Assessment of Suicide Events, J Clin Psychiatry 1998; Carlat Psychiatry Report, Dr. Shawn Shea on assessing suicidality (2004)" } },
+ { sec: "s0701a-d6", block: { year: 2026, title: "The MoCA is not free to use without conditions",
+   text: "The MoCA's publisher now requires **training and certification** for certain clinicians and researchers who give the paper test. The official course takes about **one hour**. The publisher states that it is free for students, faculty members, academic researchers and publicly operated healthcare institutions, with proof of status, and that neuropsychologists are exempt. Check the current terms on the official MoCA site before you use the test.",
+   source: "MoCA Cognition, Training and Certification" } }
+] })

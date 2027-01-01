@@ -1,0 +1,8 @@
+({ chapter: "ch12-02a", guide: [
+ { sec: "s1202a-a4", block: { year: 2013, title: "Correction: how Criterion A changed from DSM-IV to DSM-5",
+   text: "In **DSM-IV** and DSM-IV-TR, two Criterion A symptoms were needed, but **one was enough** if the delusions were **bizarre** or the hallucinations were a running commentary or **two or more voices conversing**. **DSM-5 (2013)** removed that special rule, because first-rank symptoms are not specific to schizophrenia and bizarre delusions are hard to judge reliably. Since DSM-5, and still in **DSM-5-TR**, **two** Criterion A symptoms are always required, and **at least one** must be **delusions, hallucinations or disorganized speech**.",
+   source: "APA, Highlights of Changes from DSM-IV-TR to DSM-5; Tandon R et al., Definition and description of schizophrenia in the DSM-5 (2013)" } },
+ { sec: "s1202a-a5", block: { year: 2013, title: "Subtypes ended with DSM-5, and catatonia became a specifier",
+   text: "The classic subtypes (paranoid, disorganized, catatonic, undifferentiated and residual) were removed in **DSM-5 (2013)**, not first in DSM-5-TR, because of limited diagnostic stability, low reliability and poor validity. **Catatonia** is now mainly a **specifier** that can be added to schizophrenia and to depressive, bipolar and other disorders, and is no longer a subtype of psychosis. DSM-5 also added **severity ratings** for the symptom dimensions.",
+   source: "APA, Highlights of Changes from DSM-IV-TR to DSM-5; Psychiatric News 2013, DSM-5 fine-tunes diagnostic criteria for psychosis; Psychiatric Times, Psychotic disorders in DSM-5" } }
+] })

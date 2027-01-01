@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1306c-a2",
+  "old_fact": "valproate and carbamazepine with no pregnancy or HLA warning; carbamazepine level printed in micrograms per liter",
+  "new_fact": "two safety checks as in the update box; keep the unit note (micrograms per mL is the usual unit); no card gives the level",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306c-a6",
+  "old_fact": "Canadian antidepressant continuation trial awaited",
+  "new_fact": "Yatham 2023 result as in the update box",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306c-b1",
+  "old_fact": "quetiapine is the only drug with adequate placebo-controlled evidence in bipolar II depression; lumateperone recent",
+  "new_fact": "lumateperone approved December 2021 for bipolar I and II depression",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306c-a1",
+  "old_fact": "UNVERIFIED: lithium maintenance level 0.8 to 1.2, cariprazine long-term trial due 2022, ziprasidone first-line for mania, 6-month limit on add-on atypicals, PTSD anticonvulsant preference, SAD 39% survey attribution, vortioxetine in GAD, pregabalin and gabapentin having no risk",
+  "new_fact": "keep as source; do not test as card or case answers",
+  "cards_must_change": true
+ }
+]

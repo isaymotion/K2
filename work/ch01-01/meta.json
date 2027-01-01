@@ -1,12 +1,12 @@
 {
- "intro": "Section 1.1 opens the textbook's first chapter, Neural Sciences. It is a short essay by John H. Krystal on why brain science belongs in everyday psychiatry. It lists what has changed since the last edition, works through a case conference in which genetics and pharmacology shaped the formulation, maps the 30 neuroscience sections that follow, and ends with a call for both ambition and humility.",
+ "intro": "Psychiatry's organ is the brain, so this first section sets out why neuroscience belongs in everyday clinical thinking. It covers the advances that are changing the field, a case in which genetics and pharmacology shape the formulation of one patient with features of three disorders, a map of the neural sciences you will meet in the rest of Chapter 1, and an honest account of how much is still unknown.",
  "objectives": [
-  "Explain why the author says neuroscience belongs in the psychiatric formulation, and name the technologies and fields he credits for recent progress.",
-  "Describe the path he hopes for from rare gene variants to disease-modifying treatment, and the example he uses.",
-  "Use the case study to explain how shared genetic risk blurs the lines between schizophrenia, autism spectrum disorder and bipolar disorder.",
-  "Compare the rationale the author gives for adding lamotrigine and for adding valproate to clozapine.",
-  "Place each group of neuroscience sections by theme, and define genome, transcriptome, proteome, epigenomics and pharmacogenomics as the section uses them.",
-  "State the author's closing points on the limits of current knowledge and the reasons to keep going."
+  "Explain why neuroscience belongs in the biopsychosocial formulation, and name the technologies and fields driving recent progress.",
+  "Describe the path from a rare gene variant to a disease-modifying treatment, with spinal muscular atrophy as the model.",
+  "Explain how shared genetic risk blurs the lines between schizophrenia, autism spectrum disorder and bipolar disorder.",
+  "Compare the rationale and evidence for adding lamotrigine and for adding valproate to clozapine.",
+  "Place each area of the neural sciences in its group, and define genome, transcriptome, proteome, epigenomics and pharmacogenomics.",
+  "State the limits of current knowledge and the clinical, scientific and humanistic reasons to keep going."
  ],
  "seed": "b"
 }

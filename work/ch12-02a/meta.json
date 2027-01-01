@@ -1,0 +1,13 @@
+{
+ "intro": "Schizophrenia is diagnosed from clinical features alone, and the way those features are defined has changed greatly since Kraepelin and Bleuler. Broad, unreliable concepts gave way to explicit criteria, and subtypes gave way to symptom dimensions. Hallucinations and delusions are the most visible symptoms, yet neither proves the diagnosis, and both occur in other disorders and in people without illness.",
+ "objectives": [
+  "Compare the concepts of Kraepelin, Bleuler and Schneider and their effect on diagnosis",
+  "Trace the path from DSM-II to DSM-III and explain why explicit criteria were needed",
+  "Apply the DSM-5-TR rules on symptoms, duration, functioning and exclusions to a patient",
+  "Explain why subtypes were dropped and how symptom dimensions are rated",
+  "Recognize hallucinations in each sense and state what they do and do not prove",
+  "Assess command hallucinations and the beliefs that make a patient more likely to comply",
+  "Describe the themes, formation and reasoning errors of delusions in schizophrenia"
+ ],
+ "seed": "g"
+}

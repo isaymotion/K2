@@ -1,0 +1,199 @@
+({
+  title: "History, Diagnostic Criteria and Symptom Dimensions",
+  sections: [
+    { id: "s1202a-a1", title: "Origins of the Concept: Kraepelin and Bleuler", blocks: [
+      { type: "p", text: "Schizophrenia is still diagnosed **only from clinical features**. No **biomarker** has so far succeeded in making the diagnosis, predicting response to treatment or predicting course. The interview and the history carry the whole weight." },
+      { type: "p", text: "The idea of schizophrenia as a separate illness is fairly new, but the clinical picture is old. **Early Greek physicians** recorded patients who look much like those seen today. In Europe, psychosis became a subject for medical research and care only in the **18th century**. The label then covered a large mixed group: psychosis from medical disease (**general paresis**, syphilitic insanity) and the primary or **\"functional\"** psychoses (affective psychosis, schizophrenia). An orderly classification took **at least another half century**." },
+      { type: "h", text: "Two founders, two questions" },
+      { type: "p", text: "**Emil Kraepelin** asked how the illness turns out. He first set aside the organic psychoses. He then split the primary psychoses into **manic depressive psychosis** and **dementia praecox**, using **long-term prognosis and course** as the dividing line. Affective psychosis was assumed not to deteriorate. Dementia praecox was assumed to worsen and never reverse." },
+      { type: "p", text: "**Eugen Bleuler** asked what goes wrong in the mind. In 1911 he brought in the word **schizophrenia**, meaning a **splitting of psychic functions**. He cared less about course and more about psychological mechanism." },
+      { type: "table", caption: "Kraepelin and Bleuler compared", wide: true, head: ["Feature", "Emil Kraepelin (1856 to 1926)", "Eugen Bleuler (1857 to 1939)"], rows: [
+        ["Name used", "**Dementia praecox**, meaning dementia in the young; **Morel** had used it first", "**Schizophrenia**, introduced in 1911"],
+        ["Core problem", "Intellect, emotion and volition lose their **inner unity**", "Thought, emotion and behavior lose their **harmony**; psychic functions split"],
+        ["Main basis for diagnosis", "**Course and prognosis**", "**Primary symptoms** and the mechanism behind them"],
+        ["Scope", "Merged **paranoia, catatonia and hebephrenia** as subtypes of one illness", "Symptoms lie on a **continuum with normal behavior**"],
+        ["Lasting effect", "Foundation of **modern psychiatric classification**", "Decades of **diagnostic controversy** until formal criteria arrived"]
+      ] },
+      { type: "defs", title: "Bleuler's primary symptoms: the Four As", items: [
+        ["Associations", "Links between ideas are **abnormal**."],
+        ["Autism", "**Autistic** thinking and behavior."],
+        ["Affect", "Emotional expression is **abnormal**."],
+        ["Ambivalence", "The **fourth** primary symptom."]
+      ] },
+      { type: "list", title: "Bleuler's secondary (accessory) symptoms", items: [
+        "**Hallucinations**",
+        "**Delusions**",
+        "**Social withdrawal**",
+        "**Diminished drive**"
+      ] },
+      { type: "p", text: "Secondary symptoms were thought to depend on the person's **adaptive capacity** and on **circumstances in the environment**. So the most dramatic signs of the illness were, for Bleuler, not its core." },
+      { type: "callout", kind: "exam", title: "Course versus mechanism", text: "Kraepelin = **dementia praecox**, defined by deteriorating **course**. Bleuler = **schizophrenia**, defined by the **Four As** and loss of harmony between functions." },
+      { type: "callout", kind: "pearl", title: "Hallucinations were only accessory", text: "A classic trap: Bleuler ranked hallucinations and delusions as **secondary** symptoms. Social withdrawal and low drive were also secondary in his scheme." },
+      { type: "callout", kind: "caution", title: "Splitting is not split personality", text: "The name points to a split **between mental functions** such as thought, emotion and behavior. Explain this plainly when patients or families ask what the word means." }
+    ] },
+    { id: "s1202a-a2", title: "Kurt Schneider's First-Rank Symptoms", blocks: [
+      { type: "p", text: "**Kurt Schneider (1887 to 1967)** wanted a more **reliable** diagnosis. While classifying disorders of thought, he picked out the symptoms he saw as most characteristic of schizophrenia. These are the **first-rank symptoms**. They fall into three families: certain **auditory hallucinations**, loss of ownership of **thoughts**, and **passivity** (feelings, impulses, acts or body sensations imposed from outside). **Delusional perception** stands on its own." },
+      { type: "table", caption: "First-rank symptoms (see Table 12.2-1)", head: ["Symptom", "What the patient experiences"], rows: [
+        ["Audible thoughts", "Hearing one's **own voice or thoughts** spoken out loud"],
+        ["Voices arguing or discussing", "**Two or more voices** debate or talk together, most often about the patient"],
+        ["Voices commenting", "A voice gives a **running commentary** on what the patient does"],
+        ["Somatic passivity", "Touch or **visceral** hallucinations forced on the body by an outside agent; several types may combine"],
+        ["Thought withdrawal", "Thoughts are felt to be **taken out** of the mind"],
+        ["Thought insertion", "An outside agent **puts thoughts in**"],
+        ["Thought broadcasting", "Private thoughts seem **real to other people**, who hear them or pick them up by telepathy"],
+        ["Made feelings", "An outside agent imposes **emotions** that are not the patient's own"],
+        ["Made impulses or drives", "An outside agent imposes an **urge to act**"],
+        ["Made volitional acts", "**Actions** come from and are run by an outside agent, with the patient a passive participant"],
+        ["Delusional perception", "Something perceived takes on a **private, peculiar meaning** and at once becomes a delusion"]
+      ] },
+      { type: "h", text: "Telling the look-alikes apart" },
+      { type: "list", items: [
+        "Direction of travel separates the thought symptoms: **out** is withdrawal, **in** is insertion, **shared with everyone** is broadcasting.",
+        "The made phenomena differ by what is imposed: an **emotion**, an **urge**, or the **act itself**.",
+        "**Somatic passivity** is a bodily hallucination that the patient blames on an outside agent.",
+        "**Delusional perception** has two parts: a perception, then an **immediate** delusional reading of it."
+      ] },
+      { type: "h", text: "How much weight do they carry?" },
+      { type: "p", text: "At one time, **a single** first-rank symptom was sometimes treated as enough for the diagnosis. This applied only when **intoxication, brain injury and clear affective illness** were absent. That special status is gone. **DSM-5-TR** and ICD-11 have both removed the extra diagnostic weight once given to these symptoms." },
+      { type: "p", text: "Clinicians and researchers in different countries still worked from different concepts, and their rates of schizophrenia differed widely. That gap drove the search for shared, formal criteria." },
+      { type: "callout", kind: "exam", title: "Two voices or one commentator", text: "**Voices discussing the patient** and a **running commentary** are the best-known first-rank hallucinations. Since **DSM-5**, neither one is enough for the diagnosis by itself (see the update to the current criteria)." },
+      { type: "callout", kind: "pearl", title: "Ask who is in control", text: "A useful open question is whether the patient's thoughts, feelings and movements still feel like their own. The answer separates **made** experiences from ordinary urges, and **insertion** from unwanted thoughts the patient still owns." },
+      { type: "callout", kind: "caution", title: "Exclude other causes first", text: "Even when first-rank symptoms carried special weight, **intoxication, brain injury and affective illness** had to be excluded. Check for all three before reading such a symptom as schizophrenia." }
+    ] },
+    { id: "s1202a-a3", title: "From DSM-II to DSM-III: The Road to Reliable Criteria", blocks: [
+      { type: "p", text: "**DSM-II**, from the American Psychiatric Association (APA), leaned heavily on **Bleuler**. Psychological and psychosocial theories ruled American psychiatry, including those of **Harry Stack Sullivan**, Adolph Mayer and **Freud's followers**. The result was a **broad** concept, applied arbitrarily. Many conditions now placed elsewhere were called schizophrenia. Studies in the **1960s and 1970s** found **very low reliability**, both locally and between countries." },
+      { type: "p", text: "European clinicians often diagnosed **affective psychosis** where Americans diagnosed schizophrenia. Through the mid-20th century, schizophrenia as an admission diagnosis stayed steady in **London** over **40 years** but seemed to climb in **New York City**. The reason was unclear." },
+      { type: "table", caption: "Two studies that changed diagnosis", head: ["Study", "Method", "Finding"], rows: [
+        ["**US-UK Cross National Project**", "Compared admissions to hospitals in New York and London", "About **60%** of New York State admissions were called schizophrenia, and London had about **half** that rate. With **standardized interviews**, New York fell to the London level"],
+        ["**International Pilot Study of Schizophrenia (IPSS)**, run under the World Health Organization (WHO)", "**1,200** patients with psychosis in **nine countries**, interviewed with the **Present State Examination (PSE)**", "Schizophrenia looked **similar across cultures**. Rates of delusions, hallucinations, affective symptoms and first-rank symptoms were close in developing and developed countries"]
+      ] },
+      { type: "p", text: "The first study showed that the gap lay in the **diagnosticians**, not the patients. The second supported the view that uniform criteria were possible and would help clinicians and researchers communicate." },
+      { type: "steps", title: "Milestones toward current criteria", items: [
+        ["Feighner criteria, 1972", "Came from **Washington University in St. Louis** and named for the first author. They were strict and aimed for **homogeneous** groups. Active symptoms had to last **1 month**."],
+        ["Research Diagnostic Criteria (RDC), 1978", "Borrowed from **Feighner** and **Schneider**. They stressed how long symptoms last and whether **mood symptoms** are present. The active phase was cut to **2 weeks**, and total illness stayed at 6 months."],
+        ["Schedule for Affective Disorders and Schizophrenia (SADS)", "The **structured interview** developed alongside the formal criteria. It is the forerunner of several research interviews used today."],
+        ["DSM-III, 1980", "The first **narrow** DSM definition, with more weight on **Schneiderian** ideas, a **multiaxial** system and clear **exclusion criteria**."]
+      ] },
+      { type: "list", title: "Five principles behind the Feighner approach", items: [
+        "**Clinical description**",
+        "**Laboratory study**",
+        "**Delimitation** from other disorders",
+        "**Follow-up** studies",
+        "**Family** studies"
+      ] },
+      { type: "h", text: "What DSM-III changed" },
+      { type: "list", items: [
+        "The move from DSM-II to DSM-III was the **largest conceptual break** in the series and ended decades of American and European tradition.",
+        "Formal diagnosis now took in secondary diagnoses, effect on **functioning**, relevant **medical illness** and **severity**.",
+        "Course counted as well as the cross-sectional picture, with a minimum of **6 months** of symptoms.",
+        "The upper age limit for onset, 45 years, was removed.",
+        "The same guiding principles later shaped **DSM-IV and DSM-5**."
+      ] },
+      { type: "callout", kind: "exam", title: "Numbers to know", text: "New York about **60%**, London about **half** that. IPSS: **1,200** patients, **nine** countries, interview = **PSE**." },
+      { type: "callout", kind: "pearl", title: "Structure the interview, shrink the gap", text: "Two cities looked very different until everyone used the same **standardized interview**. Disagreement about a diagnosis often reflects the **method**, not the patient." },
+      { type: "callout", kind: "caution", title: "Read old charts with care", text: "A DSM-II era label of schizophrenia was **broad**. Some of those patients would now be classified elsewhere, for example with an **affective psychosis**. Go back to the symptoms and course." }
+    ] },
+    { id: "s1202a-a4", title: "Current Criteria: DSM-5-TR and ICD-11", blocks: [
+      { type: "p", text: "The systems in use are **DSM-5-TR** and the International Classification of Diseases, **ICD-11**. They agree on most of the concept, and both are **narrower** than older practice, above all in the United States. The differences that matter most are **duration**, **functioning** and the handling of **mood episodes**." },
+      { type: "list", title: "Core symptoms in DSM-5-TR (at least two needed)", items: [
+        "**Delusions**",
+        "**Hallucinations**",
+        "**Disorganized speech**",
+        "**Catatonic** or grossly disorganized behavior",
+        "**Negative symptoms**"
+      ] },
+      { type: "p", text: "DSM-5 appeared in **2013**, and its schizophrenia criteria carried over **unchanged** into DSM-5-TR. It kept the DSM-IV framework but raised the threshold: DSM-IV-TR could accept one core symptom, while DSM-5 asks for at least **two** (see the update). Running commentary, conversing voices and **bizarre delusions** lost their special standing. All delusions now count **equally**, whatever their content." },
+      { type: "table", caption: "DSM-5-TR and ICD-11 compared", wide: true, head: ["Criterion", "DSM-5-TR", "ICD-11"], rows: [
+        ["Total duration", "**6 months**, of which **1 month** or more is active", "1 month"],
+        ["Prodrome", "**Counts** toward the 6 months", "Does not count"],
+        ["Effect of treatment", "Active phase may be shorter if treatment **succeeds**", "Treatment does not shorten the required time"],
+        ["Loss of function", "**Required** in one or more major areas, such as work, relationships or self-care", "Not required; decline is not seen as inevitable"],
+        ["Duration not met", "**Schizophreniform disorder**", "Other primary psychotic disorders"],
+        ["Mood episode", "Absent during psychosis, or **brief** compared with the whole illness", "Allowed if schizophrenia criteria were met before the mood episode began"],
+        ["Known cause", "Excludes effects of a **substance, medication**, or neurologic or medical condition", "Very similar; these become secondary psychotic syndromes, filed under their cause"],
+        ["Subtypes", "**Removed** (see the update)", "Removed"]
+      ] },
+      { type: "h", text: "Filling the 6 months" },
+      { type: "defs", items: [
+        ["Active phase", "**Overt psychotic symptoms** for at least **1 month**, or less when treatment works."],
+        ["Prodromal symptoms", "Changes that come **before** clear psychosis."],
+        ["Residual symptoms", "**Weakened** psychotic or disorganized symptoms after psychosis settles: magical thinking, odd beliefs, **ideas of reference**, unusual perceptions, concrete or peculiar thinking, odd behavior or vague speech. **Negative symptoms** can count too."]
+      ] },
+      { type: "steps", title: "Working through a DSM-5-TR diagnosis", items: [
+        ["Count symptoms", "Look for at least **two** core symptoms. One must be **delusions, hallucinations or disorganized speech** (see the update)."],
+        ["Time the active phase", "At least **1 month**, unless treated successfully."],
+        ["Time the whole illness", "Add prodrome and residual phases to reach **6 months**."],
+        ["Check function", "Look for a **marked decline** in work, relationships or self-care."],
+        ["Exclude mood causes", "Rule out **mood disorder** and **schizoaffective disorder**."],
+        ["Exclude physical causes", "Rule out **substances, medication** and medical or neurologic illness."]
+      ] },
+      { type: "callout", kind: "exam", title: "Two symptoms, six months, lost function", text: "DSM-5-TR needs at least **two** core symptoms, and one must be **delusions, hallucinations or disorganized speech** (see the update). Add **6 months** of illness, **1 month** of it active, and a marked **loss of function**. If only the 6 months is missing, the diagnosis is **schizophreniform disorder**." },
+      { type: "callout", kind: "pearl", title: "Date the prodrome", text: "Ask the family when the patient first **changed**, not just when the voices began. In DSM-5-TR that earlier period can complete the 6 months. In ICD-11 it does not count." },
+      { type: "callout", kind: "caution", title: "Compare the timelines", text: "When mood episodes and psychosis overlap, chart **how long each lasted**. In DSM-5-TR, mood episodes must be **brief** relative to the psychotic illness, **residual** phase included." }
+    ] },
+    { id: "s1202a-a5", title: "Why Subtypes Were Dropped and What Replaced Them", blocks: [
+      { type: "p", text: "Kraepelin joined paranoia, catatonia and hebephrenia as subtypes of a single illness. Subtypes stayed in the manuals until recently but were always disputed, and their clinical use was repeatedly questioned. DSM-5-TR and ICD-11 no longer have them (see the update)." },
+      { type: "list", title: "Problems with the subtypes", items: [
+        "Only a **weak** link with biologic variables",
+        "Poor **stability** over the long term",
+        "Poor **predictive value** in clinics and in research"
+      ] },
+      { type: "p", text: "The **paranoid** subtype seemed the **most stable**. It and the **undifferentiated** type were the ones clinicians used more often." },
+      { type: "h", text: "Rating dimensions instead" },
+      { type: "p", text: "Schizophrenia varies between patients and **over time** in the same patient. To capture this, DSM-5 added a clinician-rated severity measure for psychosis to its assessment tools. ICD-11 takes a similar approach and describes individual symptoms over time." },
+      { type: "table", caption: "Clinician-Rated Dimensions of Psychosis: the DSM-5 symptom severity measure", head: ["Part", "Content"], rows: [
+        ["Five core dimensions", "**Delusions**, **hallucinations**, **disorganized speech**, **negative symptoms**, **abnormal psychomotor behavior**"],
+        ["Three added dimensions", "**Impaired cognition**, **depression**, **mania**"],
+        ["Scoring", "Each rated from **0** (absent) to **4** (present and severe)"],
+        ["Uses", "**Treatment planning**, tracking **outcome**, long-term **follow-up**"]
+      ] },
+      { type: "h", text: "Where catatonia went" },
+      { type: "p", text: "**Catatonia** is no longer a type of schizophrenia. DSM-5 made it a separate category, and DSM-5-TR keeps it there (see the update). It can be linked to several disorders, including **schizophrenia**, **schizoaffective disorder** and **mood disorders**." },
+      { type: "table", caption: "Subtypes and dimensions compared", head: ["Question", "Subtypes", "Dimensions"], rows: [
+        ["What is recorded?", "One **category** per patient", "A **severity score** for each symptom area"],
+        ["How is change over time handled?", "Poorly; labels were **unstable**", "Scores can be **repeated** at follow-up"],
+        ["Present status", "**Dropped** (see the update)", "Offered in the DSM-5 **assessment measures**"]
+      ] },
+      { type: "callout", kind: "exam", title: "Five plus three, scored 0 to 4", text: "Five core psychosis dimensions **plus cognition, depression and mania**, each scored **0 to 4**." },
+      { type: "callout", kind: "pearl", title: "Write a profile, not a type", text: "A note that lists the severity of hallucinations, negative symptoms and **cognition** tells the next clinician more than the word \"undifferentiated\", and it can be **compared** at the next visit." },
+      { type: "callout", kind: "caution", title: "Catatonia does not equal schizophrenia", text: "A catatonic patient may have a **mood disorder** or **schizoaffective disorder**. Look for the linked condition before settling on schizophrenia." }
+    ] },
+    { id: "s1202a-a6", title: "Rating Scales and Symptom Dimensions", blocks: [
+      { type: "p", text: "By the mid-20th century the word schizophrenia covered very different people. It was given to long-stay inpatients with constant hallucinations and bizarre behavior. It was also given to **independent working people** who were histrionic or had trouble making an **empathic connection** with a therapist. When drugs for depression and psychosis arrived in the **1950s**, this looseness became a real problem. The right treatment had to reach the right illness, and its effect had to be **measured**. Rating scales answered that need." },
+      { type: "table", caption: "Three rating instruments", wide: true, head: ["Instrument", "Origin", "Features", "Best known for"], rows: [
+        ["**Brief Psychiatric Rating Scale (BPRS)**", "**Overall and Gorham, 1962**; drawn from earlier scales and ratings of hundreds of patients", "Short (first form **16 items**), easy and reliable", "Measuring **treatment response**, first in inpatients and then in severe illness in any setting"],
+        ["**Present State Examination (PSE)**", "**John Wing** and colleagues, at about the same time", "**140** signs and symptoms; needs **experienced clinicians**; computer algorithms helped interpret it", "**Diagnostic reliability**; used in the New York-London project and the IPSS"],
+        ["**Positive and Negative Syndrome Scale (PANSS)**", "Adopted later than the BPRS", "Reliable; simpler to give and interpret than the PSE", "**Pharmacology studies** and the **five-factor** model"]
+      ] },
+      { type: "p", text: "The BPRS and PSE were both designed for a **wide range** of psychiatric disorders. The PSE still had its largest impact on schizophrenia research. The BPRS remains widely used in research and with long-term, severely ill patients." },
+      { type: "h", text: "What the IPSS profile showed" },
+      { type: "p", text: "Rural and urban samples worldwide had **similar group profiles**, although individual patients varied widely. Later follow-up, cross-country and within-country cultural studies agreed." },
+      { type: "list", title: "Most common symptoms across IPSS sites", items: [
+        "**Lack of insight** and a poor account of one's problems",
+        "**Suspiciousness**, lack of cooperation and **poor rapport**",
+        "**Ideas of reference**, persecutory delusions and delusional mood",
+        "**Flat affect** and gloomy thoughts",
+        "Auditory hallucinations of several kinds, **verbal** ones among them",
+        "**Thought alienation**"
+      ] },
+      { type: "h", text: "From symptoms to dimensions" },
+      { type: "steps", title: "How the factor models grew", items: [
+        ["1970s", "**Strauss, Carpenter and Bartko** grouped PSE ratings into **positive** symptoms, **negative** symptoms and **disorders of relating**."],
+        ["Mid-1980s", "Factor analysis by separate teams gave **three** dimensions: **psychotic** (hallucinations, delusions), **negative** (social withdrawal; blunted affect, interest and motivation) and **disorganization** (thought and behavior)."],
+        ["Broader scales", "More symptoms rated means more factors found. **Five** emerge reliably: **psychotic, negative, disorganization, agitation, and depression with anxiety**."],
+        ["Finer detail", "Disorganization can split into **motor and verbal** parts, and mood can separate from anxiety. One study with detailed early histories found that **premorbid function** and **educational achievement** formed separate factors, each with its own heritability."]
+      ] },
+      { type: "list", title: "How solid are the dimensions?", items: [
+        "The **negative** syndrome is the most stable over time. **Disorganization** is stable to a lesser degree.",
+        "Each subsyndrome relates in its own way to **demographics, cognition and heritability**.",
+        "**Many thousands** of patients rated with the PANSS, on several continents, show the same five factors.",
+        "A symptom's **meaning** may differ between cultures, yet the overall **structure** looks very consistent.",
+        "With the common scales, the factors appear unchanged by **age, severity, length of illness** or **a brief stop in medication**.",
+        "Symptoms within one subfactor still correlate best with others in the **same class**."
+      ] },
+      { type: "callout", kind: "exam", title: "Three factors, then five", text: "Three: **psychotic, negative, disorganization**. Five: add **depression and anxiety** and **agitation**." },
+      { type: "callout", kind: "pearl", title: "Use five factors at the bedside", text: "**Five factors** give a valid, practical way to organize symptoms when planning care. Finer subfactors matter mainly to **investigators** studying a narrow treatment or neurobiology question." },
+      { type: "callout", kind: "caution", title: "A scale is not the interview", text: "No scale was designed to limit the clinical interview, but scales and brief criteria have drawn attention away from **patients' own stories**. **Kenneth Kendler** found that early accounts held many symptoms, and especially **signs**, that the criteria, teaching and routine assessment have since lost." }
+    ] }
+  ]
+})

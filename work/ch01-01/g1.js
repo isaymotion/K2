@@ -2,17 +2,16 @@
   title: "The neuroscience of psychiatry",
   sections: [
     { id: "s0101-intro", title: "Why neuroscience matters to psychiatry", blocks: [
-      { type: "p", text: "This section of the textbook is by John H. Krystal, M.D. It opens the Neural Sciences chapter and introduces the **30** sections that follow. Its starting point is simple: psychiatry's main organ is the **brain**, so a full grasp of the field begins with brain science." },
-      { type: "p", text: "The author sees in these sections the early signs of an **explanatory science** in psychiatry: one that can begin to say why illness happens. He credits two kinds of change." },
+      { type: "p", text: "The **brain** is the main organ of psychiatry, so a full grasp of the field starts with brain science. Psychiatry is also beginning to become an **explanatory science**: one that can say why an illness happens, not only describe it. Two kinds of change are driving this." },
       { type: "defs", title: "What is driving the progress", items: [
         ["New technologies", "**Optogenetics**, **DREADDs** and **CRISPR** have changed how we understand the brain and its links with behavior."],
         ["Fields that have matured", "**Cognitive neuroimaging** and **psychiatric genetics** were once intellectual curiosities. They are now ways to answer real questions about behavior and mental illness."]
       ] },
-      { type: "h", text: "Ten years of change" },
-      { type: "p", text: "The author dates the previous edition to **2009** (see the correction below). To show how much can change between editions, the author cites **Gates Law**, a saying attributed to **Bill Gates**: people expect too much of one year and too little of **ten years**. The examples below are his evidence." },
-      { type: "table", caption: "Signs of progress since the previous edition", head: ["Area", "What has advanced", "Why it matters"], rows: [
-        ["Etiology", "**Genome sequencing** keeps finding more **rare gene variants** that raise the chance of **autism** and **schizophrenia** by a significant amount", "We are starting to learn in which brain regions and **cell types** the genes are most active, and at what point in **development** they matter most"],
-        ["Molecular mapping", "**Spatial transcriptomics** is emerging", "The author expects it to tie molecular findings to cells within specific **microcircuits**"],
+      { type: "h", text: "A decade of change" },
+      { type: "p", text: "**Gates Law**, a saying attributed to **Bill Gates**, holds that people expect too much of one year and too little of **ten years**. Psychiatric neuroscience fits the saying well. Roughly the past decade has brought advances in the causes, mechanisms and treatment of mental illness." },
+      { type: "table", caption: "What roughly a decade of research has added", head: ["Area", "What has advanced", "Why it matters"], rows: [
+        ["Etiology", "**Genome sequencing** keeps finding more **rare gene variants** that raise the risk of **autism** and **schizophrenia** by a significant amount", "We are starting to learn in which brain regions and **cell types** the genes are most active, and at what point in **development** they matter most"],
+        ["Molecular mapping", "**Spatial transcriptomics** is emerging", "It is expected to tie molecular findings to cells within specific **microcircuits**"],
         ["Pathophysiology", "**Optogenetics** in animals, **neuroimaging** in humans, and newer **intracortical** recording and stimulation studies", "They give insight into how depression and other disorders might appear in **neural circuits**"],
         ["Computation", "**Computational neuroscience** uses these results as its raw data", "It describes rigorously how neurons relate to **networks**, and networks to **behavior**"],
         ["Treatment", "More **neurostimulation** treatments for **mood disorders**; rapid antidepressant effects found with **ketamine** and the **psychedelics**", "The drug findings prompted basic research that shed light on the neurobiology of **stress**"]
@@ -20,79 +19,79 @@
       { type: "steps", title: "From gene finding to treatment: the hoped-for path", items: [
         ["Find the variant", "Sequencing identifies a **rare variant** linked to risk."],
         ["Place it", "Researchers ask where in the brain, in which **cells** and **when** in development the gene acts."],
-        ["Explain the illness", "This lays the groundwork for learning how brain development **goes off course** and produces a disorder."],
+        ["Explain the illness", "The answers lay the groundwork for learning how brain development **goes off course** and produces a disorder."],
         ["Modify the disease", "Knowing the molecular cause may open the way to **disease-modifying** treatment such as **gene therapy**. **Spinal muscular atrophy**, a Mendelian disorder, is the model example."]
       ] },
-      { type: "callout", kind: "exam", title: "Two antidepressants with new mechanisms", text: "Since the last edition the FDA has approved what the author counts as the first two antidepressants with a novel mechanism in more than **50 years**. **Esketamine** is for treatment-resistant depression and for depression when suicide risk is raised. **Brexanolone** is for **postpartum** depression." },
-      { type: "callout", kind: "pearl", title: "Beyond the category", text: "Psychiatry is moving away from seeing a patient only as an example of a **fixed diagnostic category** of the kind found in the DSM. The author predicts that adding **neurobiology** to the individual formulation will deepen understanding of the patient and suggest new ways to improve treatment." },
-      { type: "callout", kind: "caution", title: "Risk is not certainty", text: "Rare variants **contribute to risk**. The circuit findings show how disorders **might** be expressed in the brain. Gene therapy is offered as a possibility drawn from **Mendelian** disorders, not as a current psychiatric treatment." }
+      { type: "callout", kind: "exam", title: "Two antidepressants with new mechanisms", text: "**Esketamine** and **brexanolone** were the first antidepressants with new mechanisms to win FDA approval in over **50 years**. Esketamine is for **treatment-resistant** depression and for depression when **suicide risk** is raised. Brexanolone is for **postpartum** depression." },
+      { type: "h", text: "What this changes at the bedside" },
+      { type: "p", text: "A DSM diagnosis places a patient in a **static category**. Psychiatry is moving away from treating that category as the whole story. As clinicians grow more comfortable with **neurobiology**, they can add it to the formulation of each patient." },
+      { type: "callout", kind: "pearl", title: "Beyond the category", text: "Adding **neurobiology** to the individual formulation may deepen your understanding of the patient and suggest **new ways to improve treatment**." },
+      { type: "callout", kind: "caution", title: "Risk is not certainty", text: "Rare variants **contribute to risk**; they do not seal a diagnosis. Circuit findings show how disorders **might** be expressed in the brain. Gene therapy is a possibility drawn from **Mendelian** disorders, not a current psychiatric treatment." }
     ] },
-    { id: "s0101-case", title: "Case study: neuroscience in one formulation", blocks: [
-      { type: "p", text: "The author makes his point with a case conference. His first account of it was a **January 2012** blog for the **American College of Neuropsychopharmacology**. Psychiatry residents at **Yale** had asked him to interview a patient and then give them his formulation." },
-      { type: "case", title: "A young man whose features cross the categories", text: "A young man has had psychotic symptoms for many years and meets criteria for schizophrenia. Much of his intellect is preserved, but sustained attention and memory are weak. He shows little affective blunting, yet he struggles in many social and everyday roles. He recalls that as a child he was unusually absorbed by details of his surroundings that had nothing to do with people. In the interview he perseverates and becomes mildly irritable when challenged. Relatives have had schizophrenia and bipolar disorder. He feels clozapine has helped him most, and he also takes lamotrigine and valproate.", point: "He meets criteria for **schizophrenia**, but he also has features of **autism spectrum disorder** and a family history that includes **bipolar disorder**. One category does not explain the whole picture; genetics offers some clues." },
+    { id: "s0101-case", title: "A case that crosses diagnostic lines", blocks: [
+      { type: "p", text: "Some patients meet criteria for one disorder and still show features of another. This case shows how genetics and pharmacology can sharpen the formulation when that happens." },
+      { type: "case", title: "A young man whose features cross the categories", text: "A young man has had psychotic symptoms for many years and meets criteria for schizophrenia. Much of his intellect is preserved, but sustained attention and memory are weak. He shows little affective blunting, yet he struggles in many social and everyday roles. As a child he was unusually absorbed by details of his surroundings that had nothing to do with people. In the interview he perseverates and becomes mildly irritable when challenged. Relatives have had schizophrenia and bipolar disorder. He feels clozapine has helped him most, and he also takes lamotrigine and valproate.", point: "The diagnosis is **schizophrenia**, but there are also features of **autism spectrum disorder** and a family history that includes **bipolar disorder**. One category does not explain the whole picture; genetics offers some clues." },
       { type: "h", text: "Question 1: why do the categories overlap?" },
       { type: "defs", title: "Clues from history and genetics", items: [
         ["Bleuler", "He proposed **autistic thinking** as a core feature of schizophrenia. It is **no longer** part of the diagnosis."],
         ["Schizophrenia and ASD", "A growing number of **rare variants** with **relatively large** effects on schizophrenia risk also add to the risk for ASD."],
-        ["Pleiotropy", "The author suggests that the shared symptoms of schizophrenia and ASD might illustrate this: here, the same variants adding to risk for **more than one disorder**."],
+        ["Pleiotropy", "The same variants add to risk for **more than one disorder**. The shared symptoms of schizophrenia and ASD might be an example."],
         ["Schizophrenia and bipolar disorder", "Large **GWAS** report genome regions that seem to raise the risk for both, each by a fairly **modest** amount."]
       ] },
       { type: "h", text: "Question 2: why add these drugs to clozapine?" },
-      { type: "p", text: "Evidence to guide drug treatment when schizophrenia symptoms resist clozapine is **small**. The two anticonvulsants did not have equal support." },
+      { type: "p", text: "Evidence to guide drug treatment when schizophrenia symptoms resist clozapine is **small**. The two anticonvulsants in this case do not have equal support." },
       { type: "table", caption: "The two add-on drugs compared", head: ["Point", "Lamotrigine", "Valproate"], rows: [
-        ["Mechanistic support", "In animals and humans, alone or with clozapine, it lessens some effects of **NMDA receptor antagonists** that induce psychosis", "None was offered"],
-        ["Evidence as an add-on", "Later found **not generally effective**, except where symptoms had been **highly resistant** to treatment, clozapine included", "**No compelling** efficacy data"],
-        ["Other reason to use it", "Might protect against **seizures**, a risk with higher clozapine doses", "None offered; coprescription with antipsychotics is nevertheless **common**"],
-        ["Author's conclusion for this patient", "There **was** a rationale", "The same could **not** be said"]
+        ["Mechanistic support", "In animals and humans, alone or with clozapine, it lessens some effects of **NMDA receptor antagonists** that induce psychosis", "No comparable support"],
+        ["Evidence as an add-on", "**Not generally effective**, except where symptoms have been **highly resistant** to treatment, clozapine included", "**No compelling** efficacy data"],
+        ["Other points", "Might protect against **seizures**, a risk with higher clozapine doses", "Coprescription with antipsychotics is **common** despite the weak evidence"],
+        ["Is there a rationale for this patient?", "**Yes**", "**No** similar rationale"]
       ] },
       { type: "h", text: "Question 3: what does the \"bio\" stand for?" },
-      { type: "p", text: "Behind the residents' invitation lay an unspoken question about the **biopsychosocial** formulation. In the past its biologic part meant knowing **clinical neurology**, **medicine** and **psychopharmacology**. It left out basic neuroscience, and residencies did **not require** teaching in it." },
-      { type: "p", text: "Does studying **genetics** and **translational neuroscience** help a practicing psychiatrist? For this case the author's answer was a firm **yes**. His background shaped his **questions**, his **hypotheses** and his thinking about the **treatment plan**." },
+      { type: "p", text: "In the **biopsychosocial** formulation, the biologic part traditionally meant **clinical neurology**, **medicine** and **psychopharmacology**. Basic neuroscience was left out, and residencies did **not require** teaching in it." },
+      { type: "p", text: "Knowing **genetics** and **translational neuroscience** does make a difference in practice. In a case like this one it shapes the **questions** you ask, the **hypotheses** you form and your thinking about the **treatment plan**." },
       { type: "callout", kind: "exam", title: "Large and rare, modest and shared", text: "Schizophrenia with **ASD**: shared **rare** variants of relatively **large** effect. Schizophrenia with **bipolar disorder**: shared regions from **GWAS**, with relatively **modest** effect." },
       { type: "callout", kind: "pearl", title: "Toward personalized care", text: "Neurobiologic data, **together with other kinds of data**, are increasingly expected to support **personalized medicine**: a more systematic way of matching each patient to the right treatment." },
-      { type: "callout", kind: "caution", title: "Common is not the same as proven", text: "**Valproate** was often coprescribed with antipsychotics for schizophrenia without convincing evidence of benefit. Genetics has limits too: the author could not yet say how it would **guide treatment** for this patient, only that it might someday." },
-      { type: "callout", kind: "caution", title: "Date of the discussion", text: "The case was first presented in 2012 and is discussed against **DSM-IV** categories. That edition has since been replaced." }
+      { type: "callout", kind: "caution", title: "Common is not the same as proven", text: "**Valproate** is often coprescribed with antipsychotics for schizophrenia without convincing evidence of benefit. Ask what the evidence shows, not only what is usual." },
+      { type: "callout", kind: "caution", title: "Genetics explains more than it directs", text: "Genetic findings can help make sense of mixed features, but they do **not yet** show how to **treat** this patient. They might someday." }
     ] },
-    { id: "s0101-review", title: "Review of the neuroscience sections", blocks: [
-      { type: "p", text: "The rest of the chapter was planned to help neuroscience and clinical psychiatry inform each other. Experts were asked to be **rigorous** yet **accessible to clinicians**. Coverage is wide, but some topics were **left out**." },
-      { type: "steps", title: "How the material builds", items: [
-        ["Genetics", "One of the **elemental** questions the chapter starts from."],
+    { id: "s0101-review", title: "A map of the neural sciences", blocks: [
+      { type: "p", text: "The neural sciences are easier to learn from the bottom up. Start with genes and single cells, move to signals and networks, and finish with illness." },
+      { type: "steps", title: "From genes to illness", items: [
+        ["Genetics", "Genes and how they **vary**."],
         ["Neurons", "The **properties** of single nerve cells."],
         ["Chemical neurotransmission", "The **basics** of signaling by transmitters."],
         ["Cortical networks", "The networks and the **functions** they serve."],
         ["Pathophysiology", "How psychiatric **disorders** arise."]
       ] },
-      { type: "p", text: "The sections fall into **five** themed groups. The numbers below are those printed in the overview." },
-      { type: "table", wide: true, caption: "The five groups of neuroscience sections", head: ["Group", "Theme", "Sections and topics", "What it offers psychiatry"], rows: [
-        ["1", "**Structure and development**", "Brain organization (Section **1.2**); molecular and cellular control of development (Sections **1.3** and **1.4**)", "The core themes of how the brain is arranged and built"],
-        ["2", "**Signaling**", "Cellular and synaptic mechanisms (**1.5**); amino acids (1.5); neuropeptides (**1.6**); monoamines (**1.7**); neurotrophic factors (1.7); novel neurotransmitters (**1.8**); signaling inside neurons (**1.9** and **1.10**)", "How brain cells communicate and change, and how **transmitters and drugs** act inside them"],
-        ["3", "**Homeostasis and appetite**", "Psychoneuroendocrinology (**1.12**); immune-brain interactions (**1.13**); chronobiology (**1.14**); sleep and insomnia (**1.15**); pain (**1.16**); appetite (**1.17**)", "Themes implicated in **almost every** psychiatric condition"],
-        ["4", "**The 'omics**", "Genetics and brain biology (**1.18**); genomics (**1.19**); epigenomics (**1.20**); pharmacogenomics (**1.21**); animal models (**1.22**)", "Sources of psychiatric **risk and resilience**, and ways to test causes"],
-        ["5", "**Systems, cognitive and behavioral neuroscience**", "Systems neuroscience (**1.23**); computational modeling (**1.24**); human brain techniques (**1.25 to 1.28**); sense of self (**1.29**); learning theory and addiction (**1.30** and **1.31**)", "Methods for studying the human cortex, and links from circuits to **behavior**"]
+      { type: "table", wide: true, caption: "Five themes in the neural sciences, with section numbers for further reading", head: ["Theme", "Question it answers", "Sections", "Why it matters to psychiatry"], rows: [
+        ["**Structure and development**", "How is the brain arranged and built?", "1.2 Functional neuroanatomy; 1.3 Functional genomics of human brain development; 1.4 Neural development and neurogenesis", "**Molecular and cellular** mechanisms steer the development of an extremely complex organ"],
+        ["**Signaling**", "How do brain cells communicate and change?", "1.5 Cellular and synaptic signaling; 1.6 Amino acids; 1.7 Biogenic amines; 1.8 Neuropeptides; 1.9 Novel neurotransmitters; 1.10 Neurotrophic factors; 1.11 Intraneuronal signaling", "**Transmitters and drugs** produce their effects through these pathways"],
+        ["**Homeostasis and appetite**", "How does the brain keep the body in balance?", "1.12 Psychoneuroendocrinology; 1.13 Immune-brain interactions; 1.14 Chronobiology; 1.15 Sleep; 1.16 Pain systems; 1.17 Appetite", "These systems are implicated in **almost every** psychiatric condition"],
+        ["**The 'omics**", "How do genes and their products shape risk?", "1.18 Genome, transcriptome and proteome; 1.19 Gene mapping; 1.20 Epigenetics; 1.21 Pharmacogenetics; 1.22 Animal models", "They address psychiatric **risk and resilience**, and animal models test causes"],
+        ["**Systems, cognition and behavior**", "How do circuits give rise to mind and behavior?", "1.23 Systems neuroscience; 1.24 Computational modeling; 1.25 Magnetic resonance imaging and spectroscopy; 1.26 Electroencephalography; 1.27 PET and SPECT; 1.28 Functional connectivity; 1.29 Neuropsychiatry of self; 1.30 Learning theory; 1.31 Substance use disorders", "They offer ways to study the human cortex, the **sense of self**, and **addiction** through **learning theory**"]
       ] },
-      { type: "h", text: "Terms from the 'omics group" },
+      { type: "h", text: "Key terms" },
       { type: "defs", items: [
+        ["Intraneuronal signaling", "The chemical steps **inside** a neuron that carry forward the effects of transmitters and drugs."],
         ["Genome", "Where **genetic variation** comes from."],
         ["Transcriptome", "How strongly genes are **expressed**."],
         ["Proteome", "How much of each **protein** is present."],
-        ["Epigenomics", "Studies changes through which exposures such as **stress**, **abused substances** and **rewarding stimuli** can alter gene expression for a long time while the DNA sequence stays **the same**. Interest in it as a source of **biomarkers** is growing."],
-        ["Pharmacogenomics", "The search for genomic **predictors** of how safe and effective a treatment will be. The author calls this area **challenging**."],
+        ["Epigenomics", "The study of changes through which exposures such as **stress**, **abused substances** and **rewarding stimuli** can alter gene expression for a long time while the DNA sequence stays **the same**. Interest in it as a source of **biomarkers** is growing."],
+        ["Pharmacogenomics", "The search for genomic **predictors** of how safe and effective a treatment will be."],
         ["Animal models", "Also called **animal research platforms**. They allow **causal** hypotheses about brain structure, chemistry and function to be tested, so they are critical to **translational** neuroscience."]
       ] },
-      { type: "table", caption: "Techniques for studying the human cortex (Sections 1.25 to 1.28)", head: ["Family", "Methods named"], rows: [
+      { type: "table", caption: "Techniques for studying the human cortex", head: ["Family", "Methods"], rows: [
         ["Nuclear magnetic resonance", "**sMRI**, **fMRI**, **MRS** and **dwMRI/DTI**"],
         ["Cortical electrophysiology", "**EEG** and **MEG**"],
         ["Radiotracer imaging", "**PET** and **SPECT**"]
       ] },
       { type: "callout", kind: "exam", title: "Epigenomic change", text: "Lasting change in **gene expression** after an environmental exposure, with an **unaltered DNA sequence**, points to an **epigenomic** mechanism." },
-      { type: "callout", kind: "pearl", title: "Computational psychiatry", text: "Section 1.24 on **computational modeling** lays the foundation for **computational psychiatry**, the field's emerging focus on computation." },
-      { type: "callout", kind: "caution", title: "Check the section numbers", text: "The printed overview gives **1.5** and **1.7** to two topics each and gives **1.11** to none. Its stated group sizes also differ from its lists in groups 3 and 5. Use the **table of contents** to find a section." }
+      { type: "callout", kind: "pearl", title: "Computational psychiatry", text: "**Computational modeling** is the foundation of **computational psychiatry**, an emerging focus of the field." },
+      { type: "callout", kind: "caution", title: "Predicting drug response is hard", text: "**Pharmacogenomics** is a **challenging** area. Think of it as a search for predictors of safety and benefit, not as a settled answer to which drug will suit a patient." }
     ] },
-    { id: "s0101-concl", title: "Conclusions: progress with humility", blocks: [
-      { type: "p", text: "Two messages close the essay. Psychiatric neuroscience is moving **very fast**. Even so, psychiatrists must stay **humble** about how much is known of the biology and treatment of mental illness." },
-      { type: "h", text: "The scale of the problem" },
-      { type: "p", text: "The author borrows figures from Section **1.3** to show how complex the brain is." },
-      { type: "table", caption: "The brain in numbers (quoted from Section 1.3)", head: ["Component", "Estimate"], rows: [
+    { id: "s0101-concl", title: "What we still do not know", blocks: [
+      { type: "p", text: "Psychiatric neuroscience is moving **very fast**. Even so, psychiatrists need to stay **humble** about how much is known of the biology and treatment of mental illness. Part of the reason is the brain itself, which is extraordinarily complicated." },
+      { type: "table", caption: "The brain in numbers", head: ["Component", "Estimate"], rows: [
         ["Neurons", "About **86 billion**"],
         ["Glial cells", "Roughly the **same number** as neurons"],
         ["Myelinated axons", "**Hundreds of thousands** of kilometers in total"],
@@ -101,18 +100,19 @@
       { type: "h", text: "Where the field stands" },
       { type: "list", items: [
         "Basic parts of the **pathophysiology** of neuropsychiatric disorders are still not understood.",
-        "Reactions differ. Growing **complexity** puts some psychiatrists off, while growing **explanatory power** draws others in.",
-        "Psychiatry is **cautious** about applying advances to patients. Even so, the author thinks it probably **overestimates** what it knows.",
-        "He also thinks it **underestimates** how hard it is to work out **etiology**, pathophysiology, treatment and **prevention**."
+        "Growing **complexity** puts some psychiatrists off, while growing **explanatory power** draws others in.",
+        "Psychiatry is **cautious** about applying advances to patients, yet it probably **overestimates** what it knows.",
+        "It probably also **underestimates** how hard it is to work out **etiology**, pathophysiology, treatment and **prevention**."
       ] },
-      { type: "defs", title: "The threefold duty to go on", items: [
+      { type: "h", text: "Why the work must go on" },
+      { type: "p", text: "Limits in knowledge are a reason to keep learning. Psychiatrists have a duty both to expand what is known of the **neurobiology** of mental illness and to make sure it **improves care**. That duty has three sides." },
+      { type: "defs", title: "The threefold duty", items: [
         ["Clinical", "New knowledge should lead to **better practice**."],
         ["Scientific", "What we know of the **neurobiology** behind these disorders must keep growing."],
-        ["Humanistic", "The author names this as a **third** reason, next to the clinical and scientific ones."]
+        ["Humanistic", "The duty is a **human** one as well as a clinical and scientific one."]
       ] },
-      { type: "p", text: "He ends with thanks to the section authors, and to **Sean Hanrahan** and **Dr. Robert Boland**, who worked with him to shape the chapter. He read the sections several times and learned something new each time." },
       { type: "callout", kind: "exam", title: "Numbers to know", text: "The brain holds about **86 billion** neurons and a **roughly equal** count of glial cells." },
-      { type: "callout", kind: "pearl", title: "Talking with patients", text: "Humility and hope fit together. A clinician can say that **key mechanisms remain unknown** and also that research is **advancing quickly** with the aim of better care." },
+      { type: "callout", kind: "pearl", title: "Talking with patients", text: "Humility and hope fit together. You can say that **key mechanisms remain unknown** and also that research is **advancing quickly** with the aim of better care." },
       { type: "callout", kind: "caution", title: "Two errors to avoid", text: "Do not **overestimate** current knowledge, and do not **underestimate** the challenge that remains. Equally, the limits are no reason to **stop** the work." }
     ] }
   ]

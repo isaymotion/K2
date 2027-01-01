@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s1306b-a3",
+  "old_fact": "valproate and carbamazepine with no pregnancy or HLA warning",
+  "new_fact": "same two safety checks as the update box; cases with women of childbearing age on valproate must mention it",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306b-b1",
+  "old_fact": "prospective randomized data on lithium and suicide are awaited",
+  "new_fact": "VA trial (Katz 2022) stopped for futility at 519 participants; no reduction in repeat suicide-related events",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306b-b2",
+  "old_fact": "lumateperone is under FDA review for bipolar depression",
+  "new_fact": "approved December 2021 for bipolar I and II depression, monotherapy or with lithium or valproate, 42 mg daily",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306b-b6",
+  "old_fact": "stop the antidepressant within 8 weeks of remission; trial awaited",
+  "new_fact": "Yatham 2023: 52 vs 8 weeks, primary outcome not significant (31% vs 46%, HR 0.68, CI 0.43 to 1.10); fewer depressive relapses, more manic events; do not test the 8-week rule as settled",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306b-a5",
+  "old_fact": "UNVERIFIED: cariprazine 1.5 to 12 mg range, Swedish registry 2.8 figure, loxapine REMS status, tDCS NNT 2.69, cariprazine maintenance data, olanzapine-fluoxetine line, 'cluster bipolar disorder' misprint",
+  "new_fact": "keep as source; do not test as card or case answers",
+  "cards_must_change": true
+ }
+]

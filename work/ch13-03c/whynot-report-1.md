@@ -1,0 +1,2 @@
+- c1303c-bb05: the why says low cholesterol is left out because findings are inconsistent. This is in the source text but not in the guide (Table 13.3-13 summary or elsewhere), so learners cannot verify it from the guide. Keyed answer (interferon) is correct.
+- c1303c-aa27: stem asks for a "drug group"; choice A (thyrotropin-releasing hormone) is a single hormone, not a drug group. Cosmetic only.

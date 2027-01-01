@@ -1,0 +1,37 @@
+[
+ {
+  "m": "Caplyta prescribing information (DailyMed)",
+  "label": "Label: Caplyta (lumateperone), DailyMed",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db730b06-6351-47fd-8183-e61e61bbead5"
+ },
+ {
+  "m": "Psychiatric News 2022, Caplyta approved for bipolar depression",
+  "label": "Psychiatric News, 2022: Caplyta now approved for bipolar depression",
+  "url": "https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2022.2.31"
+ },
+ {
+  "m": "Depakote prescribing information (FDA)",
+  "label": "Label: Depakote (divalproex sodium), FDA",
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018723s065lbl.pdf"
+ },
+ {
+  "m": "Tegretol prescribing information (FDA)",
+  "label": "Label: Tegretol (carbamazepine), FDA",
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/018927s039lbl.pdf"
+ },
+ {
+  "m": "FDA 2018 statement on HLA-B*1502",
+  "label": "NCBI MedGen: carbamazepine and HLA-B*15:02, with the FDA statement",
+  "url": "https://ncbi.nlm.nih.gov/medgen/C3277286"
+ },
+ {
+  "m": "Katz 2022, Lithium Treatment in the Prevention of Repeat Suicide-Related Outcomes",
+  "label": "Katz IR et al., Lithium treatment in the prevention of repeat suicide-related outcomes in veterans, JAMA Psychiatry 2022",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600458"
+ },
+ {
+  "m": "Yatham 2023, Duration of Adjunctive Antidepressant Maintenance",
+  "label": "Yatham LN et al., Duration of adjunctive antidepressant maintenance in bipolar I depression, N Engl J Med 2023",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37530824/"
+ }
+]

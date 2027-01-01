@@ -1,0 +1,66 @@
+{
+ "intro": "Mood disorders disturb mood, movement, thinking and body rhythms together. This entry starts with the terms and the spectrum that runs from normal sadness and temperament to morbid mood. It then works through the depressive and manic syndromes sign by sign. It ends with how mood disorders are divided and how major depressive disorder relates to physical illness.",
+ "objectives": [
+  "Distinguish affect, mood, temperament and morbid mood states",
+  "Recognize the four spheres of the depressive syndrome at the bedside",
+  "Separate mood-congruent from mood-incongruent psychotic features in depression and mania",
+  "Identify the period of recovery when suicide risk is greatest and ask about suicide directly",
+  "Use atypical features, hypersomnia, stupor and seasonal change as clues to bipolar disorder",
+  "Differentiate mania, hypomania, cyclothymic disorder and hyperthymic temperament",
+  "Explain the arguments for a dichotomy and for a continuum between bipolar and depressive disorders"
+ ],
+ "summary": "From normal mood and temperament to the depressive and manic syndromes: core signs, psychosis, suicide risk, sleep and body changes, hypomania, and how mood disorders are classified.",
+ "short": "Mood: Depressive & Manic Signs",
+ "glossary": [
+  ["Affect", "The short-lived outward expression of emotion through face, voice, gesture and posture.", "Section 13.3a"],
+  ["Mood", "The sustained inner feeling state, shown only in subtle ways.", "Section 13.3a"],
+  ["Affective temperament", "A person's characteristic pattern of basal mood swings.", "Section 13.3a"],
+  ["Hyperthymic temperament", "A usual state of cheerfulness, high energy, confidence and sociability.", "Section 13.3a"],
+  ["Endoreactive mood", "A mood that, once released, persists on its own even after the stressor has gone.", "Section 13.3a"],
+  ["Maniacal grief", "A rare bereavement reaction in which elated overactivity takes the place of expected grief.", "Section 13.3a"],
+  ["Anhedonia", "Reduced consummatory pleasure: no enjoyment during the activity itself.", "Section 13.3a"],
+  ["Masked depression", "Depression that shows itself as physical complaints while sadness is denied; also called depressio sine depressione.", "Section 13.3a"],
+  ["Veraguth's fold", "A triangular upper eyelid fold near the nose, often associated with depression but not proof of it.", "Section 13.3a"],
+  ["Negative triad", "Negative judgments about oneself, one's world and one's future.", "Section 13.3a"],
+  ["Mood-congruent psychotic features", "Delusions or hallucinations that make sense given the prevailing pathologic mood.", "Section 13.3a"],
+  ["Nihilistic delusion", "A false fixed belief in depression that parts of one's body are missing.", "Section 13.3a"],
+  ["REM latency", "The time from sleep onset to the first REM period; it is markedly shortened in nearly two-thirds of depressed patients.", "Section 13.3a"],
+  ["Eutonia", "An unusual subjective sense of physical well-being in mania.", "Section 13.3a"],
+  ["Flight of ideas", "The manic patient's own experience of speeded-up thinking.", "Section 13.3a"],
+  ["Clang associations", "Links between ideas that rest on rhyme or chance perceptions.", "Section 13.3a"],
+  ["Dysphoric mania", "A mixed manic state dominated by lability and irritable hostility.", "Section 13.3a"],
+  ["Delirious mania", "Frenzied mania that ends in delirium and disorientation, once called Bell mania; it is a life-threatening emergency.", "Section 13.3a"],
+  ["Subbipolar dysthymia", "Dysthymia that may be a precursor of bipolar disorder and can cross into hypomania or mania; not a formal DSM-5 category.", "Section 13.3a"],
+  ["Pseudounipolar depression", "Recurrent depression that looks unipolar but may belong to the bipolar side.", "Section 13.3a"]
+ ],
+ "lookalike": {
+  "id": "highs-1303a",
+  "title": "Four kinds of high",
+  "summary": "Mania, hypomania, cyclothymic disorder and hyperthymic temperament can all bring energy and cheer. Duration, disruption and change from baseline separate them.",
+  "items": ["Mania", "Hypomania", "Cyclothymic disorder", "Hyperthymic temperament"],
+  "rows": [
+   ["Core picture", "Full manic syndrome", "Milder form, nonpsychotic and nondisruptive", "Partial syndrome with subthreshold lows and highs", "Ordinarily cheerful, energetic and outgoing"],
+   ["Time", "At least 1 week", "At least 4 days in DSM-5", "At least 2 years, steady or intermittent", "Early onset; tends to persist through adult life"],
+   ["Low periods", "Brief crying is common; mixed states occur", "Alternates with major depressive episodes in bipolar II", "Subdepressive periods alternate with brief hypomania", "Usually cheerful"],
+   ["Impairment", "Marked; may end in ruin or admission", "Not disruptive by definition, but the irritable form can impair over time", "Subtle but pervasive, from cumulative effect", "May favor leadership and success"],
+   ["Linked diagnosis", "Bipolar I disorder", "Bipolar II disorder", "An attenuated form of bipolar disorder", "Not a disorder, but may come before mood episodes"]
+  ],
+  "keys": [
+   "**Psychosis** is frequent in mania and **absent** in hypomania.",
+   "Ask whether the state is an **episode** or the person's **lifelong pattern**.",
+   "In cyclothymic disorder **lows alternate with highs**; in hyperthymic temperament the person is **usually cheerful**.",
+   "Ask **significant others**, because patients may not notice or may deny hypomania."
+  ],
+  "links": [
+   { "ch": "ch13-03a", "sec": "s1303a-c4", "label": "Hypomania and the bipolar II question" },
+   { "ch": "ch13-03a", "sec": "s1303a-c5", "label": "Classifying mood disorders: dichotomy or continuum" },
+   { "ch": "ch13-03a", "sec": "s1303a-a4", "label": "Affective temperaments" }
+  ]
+ },
+ "pretest": ["c1303a-aa11", "c1303a-aa25", "c1303a-bb03", "c1303a-bb16", "c1303a-bb19", "c1303a-bb24", "c1303a-cc07", "c1303a-cc15"],
+ "visual": { "sec": "s1303a-b6", "block": { "type": "heatmap", "title": "Body functions in melancholic depression, atypical depression and mania",
+  "cols": ["Melancholic", "Atypical", "Mania"],
+  "rows": [ { "label": "Appetite", "v": [0, 3, 1] }, { "label": "Sleep", "v": [0, 3, 0] }, { "label": "Sexual function or drive", "v": [0, 2, 3] } ],
+  "legend": ["Clearly reduced", "No clear change", "Sometimes increased", "Increased"],
+  "note": "In mania the need for sleep falls, yet the patient wakes energetic. Weight may still drop in mania because of overactivity and neglected eating." } }
+}

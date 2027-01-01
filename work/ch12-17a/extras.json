@@ -1,0 +1,236 @@
+{
+ "intro": "Not every psychosis is schizophrenia or a mood disorder. Brief psychotic disorder (DSM-5-TR) and its ICD-11 counterpart start suddenly and clear fully, schizophreniform disorder looks like schizophrenia but lasts under 6 months, and delusional disorder leaves most of the mental state intact. Duration, recovery and the range of symptoms tell them apart, and early diagnoses often change.",
+ "objectives": [
+  "Distinguish the DSM-5-TR brief category from the ICD-11 acute and transient category by onset, duration and recovery",
+  "Recognize the classic named syndromes behind these categories, such as cycloid psychosis and bouffée délirante",
+  "Exclude delirium, medical illness, substances and mood episodes in a sudden first psychosis",
+  "Apply the DSM-5-TR criteria and the good prognostic features for schizophreniform disorder",
+  "Explain to patients and families how often these diagnoses change and what outcome to expect",
+  "Apply the DSM-5-TR criteria, types and specifiers for delusional disorder",
+  "Compare the biologic, stress-related, psychodynamic and cognitive accounts of these disorders"
+ ],
+ "summary": "Brief psychotic disorder, its ICD-11 acute and transient counterpart, schizophreniform disorder, and the history, causes and criteria of delusional disorder, with the durations and findings that separate them.",
+ "short": "Brief and Delusional Psychoses",
+ "glossary": [
+  [
+   "Brief psychotic disorder",
+   "The DSM-5-TR psychosis that lasts from 1 day to just under 1 month and ends in full remission with a return to premorbid functioning.",
+   "Section 12.17a"
+  ],
+  [
+   "Acute and transient psychotic disorder",
+   "The ICD-11 psychosis that starts acutely without a prodrome, peaks within 2 weeks and lasts no more than 3 months.",
+   "Section 12.17a"
+  ],
+  [
+   "Brief reactive psychosis",
+   "The DSM-III forerunner of brief psychotic disorder, which required a significant stressor and emotional turmoil.",
+   "Section 12.17a"
+  ],
+  [
+   "Polymorphic symptomatology",
+   "Quick change in the type and strength of psychotic symptoms, from day to day or within one day.",
+   "Section 12.17a"
+  ],
+  [
+   "Marked stressor",
+   "An event that would badly strain almost anyone in the same circumstances and culture.",
+   "Section 12.17a"
+  ],
+  [
+   "Amentia",
+   "Meynert's remitting psychosis with confusion, perplexity, agitation and misidentification.",
+   "Section 12.17a"
+  ],
+  [
+   "Cycloid psychosis",
+   "A psychosis with confusion, ecstasy or intense anxiety, motility change and frequent recurrences, but a good prognosis.",
+   "Section 12.17a"
+  ],
+  [
+   "Bouffée délirante",
+   "A sudden psychosis with changing symptoms in a person with no psychiatric history, which remits with no residual symptoms.",
+   "Section 12.17a"
+  ],
+  [
+   "Psychogenic (reactive) psychosis",
+   "A Scandinavian concept of acute psychosis that follows external stress and has a better outlook than schizophrenia.",
+   "Section 12.17a"
+  ],
+  [
+   "Oneirophrenia",
+   "Acute confusion with dream-like or nightmarish perception, extreme fear, delusions and visual hallucinations.",
+   "Section 12.17a"
+  ],
+  [
+   "Schizophreniform disorder",
+   "A DSM-5-TR disorder with the symptoms of schizophrenia that lasts at least 1 month but under 6 months.",
+   "Section 12.17a"
+  ],
+  [
+   "Good prognostic features",
+   "A schizophreniform specifier that needs two of four: psychosis within 4 weeks of the first change, perplexity, good premorbid functioning, and affect that is not blunted or flat.",
+   "Section 12.17a"
+  ],
+  [
+   "Provisional diagnosis",
+   "The label used when schizophreniform disorder is diagnosed before the patient has recovered.",
+   "Section 12.17a"
+  ],
+  [
+   "Delusional disorder",
+   "One or more delusions for at least 1 month in a person who has never met criterion A for schizophrenia and whose functioning is otherwise largely spared.",
+   "Section 12.17a"
+  ],
+  [
+   "Erotomanic type",
+   "Delusional disorder in which the main belief is that someone else loves the patient.",
+   "Section 12.17a"
+  ],
+  [
+   "Bizarre content",
+   "A delusion specifier for beliefs that are clearly implausible, cannot be understood and do not come from ordinary life.",
+   "Section 12.17a"
+  ],
+  [
+   "Delusional parasitosis",
+   "A somatic delusion of infestation, linked to lower gray matter volume in the thalamus, putamen, insula and medial prefrontal areas.",
+   "Section 12.17a"
+  ],
+  [
+   "Jumping to conclusions",
+   "A thinking bias in which firm beliefs form on too little evidence.",
+   "Section 12.17a"
+  ]
+ ],
+ "lookalike": {
+  "id": "nonschizophrenia-psychoses-1217a",
+  "title": "Four psychoses that are not schizophrenia",
+  "summary": "These four diagnoses differ mainly in how long they last, which symptoms are needed and what happens to functioning.",
+  "items": [
+   "Brief psychotic disorder",
+   "Acute and transient psychotic disorder (ICD-11)",
+   "Schizophreniform disorder",
+   "Delusional disorder"
+  ],
+  "rows": [
+   [
+    "Duration",
+    "At least 1 day, under 1 month",
+    "Usually days to 1 month; 3 months at most",
+    "At least 1 month, under 6 months",
+    "At least 1 month (ICD-11: 3 months)"
+   ],
+   [
+    "Symptoms needed",
+    "One or more, including a delusion, hallucination or disorganized speech",
+    "Psychotic symptoms that change quickly, often with perplexity",
+    "Two of the five criterion A symptoms, one from the first three",
+    "One or more delusions; criterion A for schizophrenia never met"
+   ],
+   [
+    "Onset",
+    "Onset of psychosis; no time to peak is set",
+    "Acute, no prodrome, peak within 2 weeks",
+    "Similar to schizophrenia; onset within 4 weeks is a good sign",
+    "Builds slowly in Kraepelin's account"
+   ],
+   [
+    "Functioning",
+    "Returns to the premorbid level",
+    "Full recovery is usual, even between episodes",
+    "May drop in the episode, then returns to baseline within 6 months",
+    "Largely spared outside the delusion"
+   ],
+   [
+    "Sex ratio",
+    "More women",
+    "More women",
+    "Five times higher in men in a Finnish study",
+    "About equal; jealous type seems more common in men"
+   ],
+   [
+    "Course",
+    "Relapse is common, and the label often changes",
+    "39% to 47% recur over 3 to 4 years",
+    "45% to 75% change to schizophrenia or schizoaffective disorder in most studies",
+    "Usually chronic"
+   ]
+  ],
+  "keys": [
+   "Ask **how long** first: under 1 month is brief, and 1 month to under 6 months with two criterion A symptoms is schizophreniform.",
+   "A psychosis of 6 weeks that clears fully can fit the **ICD-11** acute and transient category but not DSM-5-TR brief psychotic disorder.",
+   "A delusion that stands **almost alone**, with functioning spared, points to delusional disorder.",
+   "If the patient has not recovered, write **provisional** and review the diagnosis."
+  ],
+  "links": [
+   {
+    "ch": "ch12-17a",
+    "sec": "s1217a-a3",
+    "label": "ICD-11 and DSM-5-TR Compared"
+   },
+   {
+    "ch": "ch12-17a",
+    "sec": "s1217a-b2",
+    "label": "Schizophreniform Disorder: History and Nosology"
+   },
+   {
+    "ch": "ch12-17a",
+    "sec": "s1217a-b8",
+    "label": "Delusional Disorder: Diagnostic Criteria"
+   }
+  ]
+ },
+ "pretest": [
+  "c1217a-aa05",
+  "c1217a-aa09",
+  "c1217a-aa17",
+  "c1217a-aa29",
+  "c1217a-bb04",
+  "c1217a-bb10",
+  "c1217a-bb23",
+  "c1217a-bb31"
+ ],
+ "visual": {
+  "sec": "s1217a-a2",
+  "block": {
+   "type": "chronology",
+   "title": "Classic descriptions of the brief psychoses",
+   "events": [
+    {
+     "year": 1889,
+     "label": "Meynert publishes on amentia"
+    },
+    {
+     "year": 1895,
+     "label": "Magnan and Legrain introduce bouffée délirante"
+    },
+    {
+     "year": 1916,
+     "label": "Wimmer describes psychogenic (reactive) psychosis"
+    },
+    {
+     "year": 1928,
+     "label": "Kleist writes on cycloid psychoses"
+    },
+    {
+     "year": 1939,
+     "label": "Langfeldt introduces schizophreniform psychosis"
+    },
+    {
+     "year": 1961,
+     "label": "Leonhard's paper on cycloid psychoses"
+    },
+    {
+     "year": 1981,
+     "label": "Perris and Brockington set criteria for cycloid psychosis"
+    },
+    {
+     "year": 1983,
+     "label": "Pull and colleagues set criteria for bouffée délirante"
+    }
+   ],
+   "note": "Cycloid psychosis and bouffée délirante both helped shape the ICD-10 acute and transient category."
+  }
+ }
+}

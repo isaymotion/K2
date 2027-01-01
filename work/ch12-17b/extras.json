@@ -1,0 +1,234 @@
+{
+ "intro": "Delusional disorder, schizoaffective disorder, and psychoses caused by drugs or medical illness can look alike at the bedside. The timeline, the cause and the company that the psychosis keeps tell them apart. Catatonia can accompany many mental and medical disorders and needs its own treatment. Some patients fit no specific disorder, or cannot yet be classified, and receive an other specified or unspecified diagnosis.",
+ "objectives": [
+  "Distinguish the types of delusional disorder and the risks that go with each",
+  "Separate delusional disorder from medical, substance-related, mood, obsessive-compulsive and personality disorders",
+  "Apply the DSM-5-TR requirements for schizoaffective disorder to a patient's timeline",
+  "Decide whether a psychosis is primary, substance/medication-induced or due to another medical condition",
+  "Recognize the signs of catatonia and tell it from neuroleptic malignant syndrome",
+  "Choose treatment and supportive care for severe catatonia",
+  "Use the other specified and unspecified categories correctly, including attenuated psychosis and shared delusions"
+ ],
+ "summary": "Types, differential and course of delusional disorder; schizoaffective disorder; psychosis caused by substances, medications or medical illness; catatonia; and the other specified and unspecified categories, with attenuated psychosis and shared delusions.",
+ "short": "Other Psychotic Disorders II",
+ "glossary": [
+  [
+   "Erotomanic type",
+   "Delusional disorder in which the patient is sure of being loved by someone else, usually a person of higher status; also called De Clerambault syndrome.",
+   "Section 12.17b"
+  ],
+  [
+   "Cotard syndrome",
+   "A delusion of having lost everything, including possessions, status, one's being and even internal organs.",
+   "Section 12.17b"
+  ],
+  [
+   "Fregoli syndrome",
+   "A misidentification syndrome in which different strangers are taken to be one persecutor in disguise.",
+   "Section 12.17b"
+  ],
+  [
+   "Capgras syndrome",
+   "A misidentification syndrome in which familiar people seem to have been replaced by identical-looking impostors.",
+   "Section 12.17b"
+  ],
+  [
+   "Anosognosia",
+   "Failure to recognize one's own disability; it can accompany right-sided cerebral infarction.",
+   "Section 12.17b"
+  ],
+  [
+   "Reduplicative paramnesia",
+   "The belief of being in different places at once.",
+   "Section 12.17b"
+  ],
+  [
+   "Lycanthropy",
+   "The false belief of being an animal, such as a wolf or a werewolf.",
+   "Section 12.17b"
+  ],
+  [
+   "Schizoaffective disorder",
+   "An illness in which a major mood episode overlaps with criterion A of schizophrenia, psychosis also occurs for 2 or more weeks without a mood episode, and mood symptoms fill most of the illness.",
+   "Section 12.17b"
+  ],
+  [
+   "Amotivational syndrome",
+   "An anergic state linked to chronic cannabis use that resembles depression.",
+   "Section 12.17b"
+  ],
+  [
+   "Formication",
+   "A tactile hallucination of insects crawling beneath the skin, more common in cocaine-induced psychosis.",
+   "Section 12.17b"
+  ],
+  [
+   "Hallucinogen-persisting perception disorder",
+   "Flashbacks that return long after prolonged hallucinogen use stops, with reality testing intact.",
+   "Section 12.17b"
+  ],
+  [
+   "Catatonia",
+   "A psychomotor disturbance with at least 3 of 12 signs dominating the picture, ranging from stupor to marked agitation.",
+   "Section 12.17b"
+  ],
+  [
+   "Catalepsy",
+   "Keeping a position that the examiner put the patient in.",
+   "Section 12.17b"
+  ],
+  [
+   "Posturing",
+   "Actively taking up a position, often an awkward one, without the examiner's help.",
+   "Section 12.17b"
+  ],
+  [
+   "Waxy flexibility",
+   "Slight resistance felt while the examiner moves a limb into place.",
+   "Section 12.17b"
+  ],
+  [
+   "Periodic catatonia",
+   "A rare form of catatonia that remits and relapses.",
+   "Section 12.17b"
+  ],
+  [
+   "Attenuated psychosis syndrome",
+   "Psychotic-like symptoms below the level of full psychosis that still cause distress or impairment.",
+   "Section 12.17b"
+  ],
+  [
+   "Folie à deux",
+   "A delusion shared by two people in a close and usually long-standing relationship, in which one person became ill first.",
+   "Section 12.17b"
+  ]
+ ],
+ "lookalike": {
+  "id": "timeline-1217b",
+  "title": "Delusions and mood: four disorders, one timeline",
+  "summary": "Compare how psychosis and mood episodes line up over time.",
+  "items": [
+   "Delusional disorder",
+   "Schizophrenia",
+   "Schizoaffective disorder",
+   "Mood disorder with psychotic features"
+  ],
+  "rows": [
+   [
+    "Psychotic picture",
+    "Delusions, without the hallucinations or disorganization typical of schizophrenia",
+    "Often hallucinations or disorganization, with negative symptoms",
+    "Criterion A of schizophrenia together with a mood episode",
+    "Delusions or hallucinations during a full mood syndrome"
+   ],
+   [
+    "Psychosis without a mood episode",
+    "Yes, for most of the illness",
+    "Yes; depression may be added on top",
+    "Yes, for at least 2 weeks",
+    "No, only during mood episodes"
+   ],
+   [
+    "Share of time in a mood episode",
+    "Brief beside the delusions",
+    "Too little to fill most of the illness",
+    "Most of the active and residual illness",
+    "The mood episode frames the psychosis"
+   ],
+   [
+    "Functioning",
+    "Mostly preserved; harm comes from acting on the belief",
+    "Falls from the earlier level",
+    "Deficits may be greater than in bipolar disorder",
+    "In bipolar disorder, deficits may be smaller than in schizoaffective disorder"
+   ],
+   [
+    "Not fully remitted over 2 years (Suffolk County)",
+    "Not among the groups compared",
+    "87%",
+    "75%",
+    "22% for bipolar disorder, 40% for major depression"
+   ]
+  ],
+  "keys": [
+   "Ask what happened **between mood episodes**. Psychosis that stops when mood recovers points to a **mood disorder with psychotic features**.",
+   "Count the time. **2 or more weeks** of psychosis alone plus mood symptoms for the **majority** of the illness points to **schizoaffective disorder**.",
+   "Hallucinations, disorganization or prominent negative symptoms argue **against delusional disorder**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-17b",
+    "sec": "s1217b-a5",
+    "label": "Delusional Disorder Versus Other Psychiatric Disorders"
+   },
+   {
+    "ch": "ch12-17b",
+    "sec": "s1217b-a8",
+    "label": "Schizoaffective Disorder: Criteria, Types and Specifiers"
+   },
+   {
+    "ch": "ch12-17b",
+    "sec": "s1217b-b1",
+    "label": "Schizoaffective Disorder: Differential Diagnosis and Course"
+   }
+  ]
+ },
+ "pretest": [
+  "c1217b-aa10",
+  "c1217b-aa22",
+  "c1217b-aa26",
+  "c1217b-bb06",
+  "c1217b-bb23",
+  "c1217b-cc05",
+  "c1217b-cc09",
+  "c1217b-cc20"
+ ],
+ "visual": {
+  "sec": "s1217b-c2",
+  "block": {
+   "type": "heatmap",
+   "title": "Catatonia or neuroleptic malignant syndrome?",
+   "cols": [
+    "Catatonia",
+    "NMS"
+   ],
+   "rows": [
+    {
+     "label": "Rigidity",
+     "v": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Creatine kinase rise",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Fever and autonomic instability",
+     "v": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Recent antipsychotic exposure as a clue",
+     "v": [
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not a defining feature",
+    "Slight, if present",
+    "Can occur",
+    "Typical, or usually more severe"
+   ],
+   "note": "Fever alone does not settle it. Generalized rigidity and a marked creatine kinase rise point toward NMS."
+  }
+ }
+}

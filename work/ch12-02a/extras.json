@@ -1,0 +1,219 @@
+{
+ "intro": "Schizophrenia is diagnosed from clinical features alone, and the way those features are defined has changed greatly since Kraepelin and Bleuler. Broad, unreliable concepts gave way to explicit criteria, and subtypes gave way to symptom dimensions. Hallucinations and delusions are the most visible symptoms, yet neither proves the diagnosis, and both occur in other disorders and in people without illness.",
+ "objectives": [
+  "Compare the concepts of Kraepelin, Bleuler and Schneider and their effect on diagnosis",
+  "Trace the path from DSM-II to DSM-III and explain why explicit criteria were needed",
+  "Apply the DSM-5-TR rules on symptoms, duration, functioning and exclusions to a patient",
+  "Explain why subtypes were dropped and how symptom dimensions are rated",
+  "Recognize hallucinations in each sense and state what they do and do not prove",
+  "Assess command hallucinations and the beliefs that make a patient more likely to comply",
+  "Describe the themes, formation and reasoning errors of delusions in schizophrenia"
+ ],
+ "summary": "How schizophrenia came to be defined, the current diagnostic criteria, why subtypes gave way to dimensions, and how to recognize and assess hallucinations and delusions.",
+ "short": "Criteria and Psychotic Symptoms",
+ "glossary": [
+  [
+   "Dementia praecox",
+   "Kraepelin's name for the deteriorating psychosis of the young, in which intellect, emotion and volition lose their inner unity.",
+   "Section 12.2a"
+  ],
+  [
+   "Four As",
+   "Bleuler's primary symptoms: abnormal associations, autism, abnormal affect and ambivalence.",
+   "Section 12.2a"
+  ],
+  [
+   "First-rank symptoms",
+   "Kurt Schneider's list of the symptoms he saw as most characteristic of schizophrenia, such as conversing voices and thought insertion.",
+   "Section 12.2a"
+  ],
+  [
+   "Delusional perception",
+   "A perception that takes on a private, peculiar meaning and at once becomes a delusion.",
+   "Section 12.2a"
+  ],
+  [
+   "Somatic passivity",
+   "Touch or visceral hallucinations felt as forced on the body by an outside agent.",
+   "Section 12.2a"
+  ],
+  [
+   "Thought broadcasting",
+   "The belief that private thoughts are heard by others or reach them by telepathy.",
+   "Section 12.2a"
+  ],
+  [
+   "Thought insertion",
+   "The belief that some thoughts are not one's own and were put into the mind from outside.",
+   "Section 12.2a"
+  ],
+  [
+   "Residual symptoms",
+   "Weakened psychotic or disorganized symptoms, or negative symptoms, that remain after psychosis settles.",
+   "Section 12.2a"
+  ],
+  [
+   "Schizophreniform disorder",
+   "The DSM-5-TR diagnosis when all criteria for schizophrenia are met except the 6-month duration.",
+   "Section 12.2a"
+  ],
+  [
+   "Present State Examination (PSE)",
+   "A long interview by John Wing and colleagues that covers 140 signs and symptoms and was used in the IPSS.",
+   "Section 12.2a"
+  ],
+  [
+   "Brief Psychiatric Rating Scale (BPRS)",
+   "A short scale by Overall and Gorham (1962) that became the standard measure of treatment response in psychosis.",
+   "Section 12.2a"
+  ],
+  [
+   "Five-factor model",
+   "Grouping of symptoms into psychotic, negative, disorganization, agitation, and depression with anxiety.",
+   "Section 12.2a"
+  ],
+  [
+   "Command hallucination",
+   "A voice that tells the patient to do something.",
+   "Section 12.2a"
+  ],
+  [
+   "Cenesthetic hallucination",
+   "A hallucination of the viscera or deep tissues, such as a burning brain.",
+   "Section 12.2a"
+  ],
+  [
+   "Lilliputian hallucination",
+   "A vision of small people, often busy with a task, generally taken as a sign of encephalopathy.",
+   "Section 12.2a"
+  ],
+  [
+   "Formication",
+   "The feeling that bugs crawl over or beneath the skin.",
+   "Section 12.2a"
+  ],
+  [
+   "Illusion",
+   "A distortion of an object that is really there.",
+   "Section 12.2a"
+  ],
+  [
+   "Delusion of reference",
+   "A delusion that neutral events, objects or people carry a special personal meaning.",
+   "Section 12.2a"
+  ],
+  [
+   "Bizarre delusion",
+   "A delusion that people of the patient's own culture find implausible.",
+   "Section 12.2a"
+  ],
+  [
+   "Rush to judgment",
+   "A lasting tendency to decide on too little information with high confidence, which persists after delusions remit.",
+   "Section 12.2a"
+  ]
+ ],
+ "lookalike": {
+  "id": "ownership-1202a",
+  "title": "Whose thoughts, whose actions?",
+  "summary": "Five first-rank symptoms in which the patient loses ownership or privacy of mental life.",
+  "items": [
+   "Thought withdrawal",
+   "Thought insertion",
+   "Thought broadcasting",
+   "Made impulse",
+   "Made volitional act"
+  ],
+  "rows": [
+   [
+    "What is affected",
+    "Thoughts",
+    "Thoughts",
+    "Thoughts",
+    "Urges",
+    "Actions"
+   ],
+   [
+    "What happens",
+    "Taken out of the mind",
+    "Put into the mind",
+    "Shared with other people",
+    "An urge to act is imposed",
+    "The act itself is imposed and controlled"
+   ],
+   [
+    "Role of others",
+    "Thoughts are actively removed",
+    "An outside agent places the thought",
+    "Others hear it or receive it by telepathy",
+    "An outside agent creates the urge",
+    "An outside agent runs the movement"
+   ],
+   [
+    "Patient might say",
+    "\"The idea was pulled out of my head.\"",
+    "\"That thought is not mine.\"",
+    "\"Everyone knows what I am thinking.\"",
+    "\"They made me want to do it.\"",
+    "\"They moved my arm; I only watched.\""
+   ]
+  ],
+  "keys": [
+   "For thoughts, ask about **direction**: **out** is withdrawal, **in** is insertion, **shared** is broadcasting.",
+   "For made experiences, ask what was imposed: an **urge** or the **act itself**. A made feeling imposes only an **emotion**.",
+   "None of these is enough alone. Since **DSM-5** they carry **no special diagnostic weight**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-02a",
+    "sec": "s1202a-a2",
+    "label": "Kurt Schneider's First-Rank Symptoms"
+   },
+   {
+    "ch": "ch12-02a",
+    "sec": "s1202a-b7",
+    "label": "Delusion Content, Formation and Reasoning"
+   }
+  ]
+ },
+ "pretest": [
+  "c1202a-aa02",
+  "c1202a-aa07",
+  "c1202a-aa15",
+  "c1202a-aa20",
+  "c1202a-aa26",
+  "c1202a-bb04",
+  "c1202a-bb19",
+  "c1202a-bb24"
+ ],
+ "visual": {
+  "sec": "s1202a-a3",
+  "block": {
+   "type": "chronology",
+   "title": "From broad concept to explicit criteria",
+   "events": [
+    {
+     "year": 1962,
+     "label": "Overall and Gorham publish the Brief Psychiatric Rating Scale (BPRS)"
+    },
+    {
+     "year": 1972,
+     "label": "Feighner criteria from Washington University in St. Louis; active symptoms for 1 month"
+    },
+    {
+     "year": 1978,
+     "label": "Research Diagnostic Criteria (RDC); active phase cut to 2 weeks"
+    },
+    {
+     "year": 1980,
+     "label": "DSM-III gives the first narrow DSM definition, with a 6-month minimum"
+    },
+    {
+     "year": 2013,
+     "label": "DSM-5 ends the special weight of first-rank symptoms and drops the subtypes"
+    }
+   ],
+   "note": "DSM-5-TR kept the 2013 schizophrenia criteria unchanged."
+  }
+ }
+}

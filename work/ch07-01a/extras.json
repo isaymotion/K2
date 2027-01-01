@@ -1,0 +1,70 @@
+{
+ "intro": "The first psychiatric interview has two aims: to gather a biopsychosocial database and to form a positive alliance. This entry moves from preparation, safety and confidentiality through question style and the full psychiatric history to the mental status examination. It ends with risk, insight, judgment, cognition, physical assessment and a well-timed close.",
+ "objectives": [
+  "Prepare for a first interview by clarifying the referral, staging a safe and private setting and explaining the limits of confidentiality",
+  "Distinguish empathy from sympathy, and transference from countertransference",
+  "Combine open-ended and closed-ended questions in an interview that is both person-centered and disorder-based",
+  "Take a complete psychiatric history, including past treatment trials, substance use, medical, family, developmental and social history",
+  "Describe appearance, eye contact, motor activity, mood, affect and speech in a mental status examination",
+  "Differentiate the main disorders of thought form, types of delusion and perceptual abnormalities",
+  "Assess suicide and violence risk from ideation to action, and rate insight, judgment and cognition with examples"
+ ],
+ "summary": "How to prepare for, open, conduct and close a first psychiatric interview, take the full history, and record the mental status examination with risk, insight, judgment and cognition.",
+ "short": "Interview, History and MSE",
+ "glossary": [
+  ["Rapport", "Harmonious responsiveness between physician and patient, running in both directions.", "Section 7.1a"],
+  ["Empathy", "Understanding a patient's experience at an emotional level while keeping your objectivity.", "Section 7.1a"],
+  ["Transference", "The patient's unconscious displacement of old feelings and behavior patterns from important early figures onto people in current life.", "Section 7.1a"],
+  ["Countertransference", "The physician's own unconscious, reciprocal displacement onto the patient.", "Section 7.1a"],
+  ["Life-chart", "Adolf Meyer's graphic layout of a patient's life history, central to his psychobiological understanding of illness.", "Section 7.1a"],
+  ["History of present illness (HPI)", "A chronologic account of how the symptoms of the current episode developed.", "Section 7.1a"],
+  ["Mental status examination (MSE)", "Systematic observations and reported experiences that give a picture of the patient's mental state now.", "Section 7.1a"],
+  ["AIMS", "Abnormal Involuntary Movement Scale, used to look for tardive dyskinesia at baseline and during antipsychotic treatment.", "Section 7.1a"],
+  ["Mood", "The patient's internal, sustained emotional state, noted just as the patient words it.", "Section 7.1a"],
+  ["Affect", "The outward display of mood that other people can see.", "Section 7.1a"],
+  ["Circumstantial speech", "A roundabout, overdetailed reply that finally reaches the answer.", "Section 7.1a"],
+  ["Tangential speech", "A reply that veers away from the question and does not answer it, though the link may still be inferred.", "Section 7.1a"],
+  ["Flight of ideas", "Derailment together with rapid speech.", "Section 7.1a"],
+  ["Neologism", "A made-up word whose meaning is private to the speaker.", "Section 7.1a"],
+  ["Delusion", "A firmly held false belief that contrary evidence does not shift and that culture or subculture does not explain.", "Section 7.1a"],
+  ["Hallucination", "A perception that seems completely real but has no external stimulus.", "Section 7.1a"],
+  ["Illusion", "A misperception of something that is really there.", "Section 7.1a"],
+  ["Depersonalization", "Feeling outside the self, like a detached observer.", "Section 7.1a"],
+  ["Derealization", "Feeling that the surroundings are distant, distorted, altered or unreal.", "Section 7.1a"],
+  ["Demonstrable judgment", "What a person actually does when faced with real decisions.", "Section 7.1a"]
+ ],
+ "lookalike": {
+  "id": "thoughtform-0701a",
+  "title": "Circumstantial, tangential, derailment or flight of ideas?",
+  "summary": "Four disorders of thought form that all wander. Separate them by the answer, the link and the speed.",
+  "items": ["Circumstantial", "Tangential", "Derailment", "Flight of ideas"],
+  "rows": [
+   ["Path of the reply", "A long detour full of excess detail", "Veers away from what was asked", "Jumps between ideas with tangled, random links", "The same jumps as derailment"],
+   ["Is the question answered?", "Yes, eventually", "No", "No", "No"],
+   ["Can you follow the link?", "Yes", "Often still seen or inferred", "No, the listener is lost", "No"],
+   ["Rapid speech", "Not part of the definition", "Not part of the definition", "Not part of the definition", "Required"],
+   ["Other name", "None", "None", "Loose associations", "None"]
+  ],
+  "keys": [
+   "If the patient finally **reaches the answer**, it is circumstantial.",
+   "If the answer never comes but you can still **infer the link**, it is tangential.",
+   "If the links are lost, listen to the **speed**: rapid speech makes it flight of ideas; otherwise it is derailment."
+  ],
+  "links": [{ "ch": "ch07-01a", "sec": "s0701a-d1", "label": "Thought Process and Form" }]
+ },
+ "pretest": ["c0701a-aa07", "c0701a-aa14", "c0701a-bb01", "c0701a-bb05", "c0701a-cc10", "c0701a-cc25", "c0701a-dd11", "c0701a-dd17"],
+ "visual": {
+  "sec": "s0701a-a4",
+  "block": {
+   "type": "chronology",
+   "title": "Ideas about the healing relationship",
+   "events": [
+    { "year": 1927, "label": "Francis Peabody teaches that good patient care rests on caring about the patient" },
+    { "year": 1974, "label": "Jerome Frank studies therapeutic relationships from an anthropologic viewpoint" },
+    { "year": 1978, "label": "James Groves writes \"Taking Care of the Hateful Patient\"" },
+    { "year": 2006, "label": "Rael Strous and colleagues update the Groves paper" }
+   ],
+   "note": "All four are in the list of people to know in this section."
+  }
+ }
+}

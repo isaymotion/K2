@@ -1,0 +1,7 @@
+[
+ {"sec":"s1202a-a4","old_fact":"DSM-IV-TR accepted one core symptom; the DSM-5-TR rule is stated without the requirement for a core positive symptom","new_fact":"DSM-IV: one symptom sufficed only for bizarre delusions, running commentary or conversing voices; DSM-5 (2013) onward: always two Criterion A symptoms, at least one being delusions, hallucinations or disorganized speech","cards_must_change":true},
+ {"sec":"s1202a-a5","old_fact":"subtypes dropped in DSM-5-TR; catatonia became a separate category","new_fact":"subtypes were removed in DSM-5 (2013); catatonia is mainly a specifier usable across disorders","cards_must_change":true},
+ {"sec":"s1202a-a3","old_fact":"the Research Diagnostic Criteria kept a 6-month total duration; DSM-III removed the age-45 onset limit; the name 'Adolph Mayer'","new_fact":"UNVERIFIED and doubtful: keep the guide text as the source has it, but remove every card, high-yield item and exam callout that tests these three details (replace with other facts from the section)","cards_must_change":true},
+ {"sec":"s1202a-a2","old_fact":"ICD-11 eliminated first-rank symptoms; ICD-11 category for illness under one month","new_fact":"UNVERIFIED: do not test ICD-11 details in cards; keep the guide text as the source has it","cards_must_change":true},
+ {"sec":"s1202a-b3","old_fact":"extracampine hallucination defined only by an example","new_fact":"UNVERIFIED definition: no card may have the extracampine definition as its answer","cards_must_change":true}
+]

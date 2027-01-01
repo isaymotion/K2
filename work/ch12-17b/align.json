@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s1217b-a5",
+  "old_fact": "OCD with delusional conviction gets an added delusional disorder diagnosis (printed as DSM-5)",
+  "new_fact": "in DSM-5 and DSM-5-TR, OCD (and body dysmorphic disorder) with absent insight or delusional beliefs is diagnosed as that disorder with the insight specifier, not as delusional disorder; keep the drafter's short correcting note and make cards follow it",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1217b-a1",
+  "old_fact": "UNVERIFIED: 'bromosis' spelling, delusional disorder onset age differing from part a, DSM-III-R credited with the catatonia specifier for mood disorders, coding of dementia with delusions, ICD-11 catatonia list, attenuated psychosis criteria, Falret first name",
+  "new_fact": "keep as source; do not test",
+  "cards_must_change": true
+ }
+]

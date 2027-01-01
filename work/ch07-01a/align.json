@@ -1,0 +1,9 @@
+[
+ {"sec":"s0701a-d2","old_fact":"thought broadcasting defined like thought insertion (thoughts placed into the mind)","new_fact":"thought broadcasting: belief that one's own thoughts escape and can be heard or known by others; thought insertion: thoughts put in from outside; thought withdrawal: thoughts taken out","cards_must_change":true},
+ {"sec":"s0701a-d3","old_fact":"hypnagogic or hypnopompic hallucinations point to a sleep disorder","new_fact":"they are common in healthy people (37 percent and 12.5 percent in a 1996 UK community survey) and do not by themselves indicate a sleep disorder; hypnopompic hallucinations with excessive daytime sleepiness are the better clue to narcolepsy","cards_must_change":true},
+ {"sec":"s0701a-a4","old_fact":"Sean Shea","new_fact":"Shawn Christopher Shea (the book prints Sean Shea)","cards_must_change":true},
+ {"sec":"s0701a-d4","old_fact":"chronologic assessment of suicidal events","new_fact":"Chronological Assessment of Suicide Events (CASE Approach)","cards_must_change":true},
+ {"sec":"s0701a-d6","old_fact":"the MoCA is open source","new_fact":"the MoCA publisher requires training and certification for certain users of the paper test; do not call it open source or free without conditions","cards_must_change":true},
+ {"sec":"s0701a-d6","old_fact":"the IQCODE and the Saint Louis University exam were developed because of MMSE copyright","new_fact":"unverified claim: do not state a reason for their development in any card; simply name them as alternatives","cards_must_change":true},
+ {"sec":"s0701a-b3","old_fact":"DSM-5 is the current manual","new_fact":"DSM-5-TR (March 2022) is the current edition","cards_must_change":false}
+]

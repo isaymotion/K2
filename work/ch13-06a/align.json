@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s1306a-b3",
+  "old_fact": "cariprazine is under investigation as an add-on for MDD",
+  "new_fact": "cariprazine approved as MDD add-on December 2022 (start 1.5 mg); lumateperone approved as MDD add-on November 2025 (42 mg)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306a-b6",
+  "old_fact": "esketamine is given only with an oral antidepressant",
+  "new_fact": "esketamine monotherapy approved January 2025 for TRD (inadequate response to at least 2 oral antidepressants); still supervised dosing",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306a-b9",
+  "old_fact": "baseline tests for valproate and carbamazepine with no pregnancy restriction or HLA test",
+  "new_fact": "valproate: boxed fetal-risk warning, avoid in women who could become pregnant unless alternatives failed, with effective contraception; carbamazepine: test HLA-B*1502 first in patients with Asian ancestry. Any case with a woman of childbearing age on valproate must mention this in its explanation.",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306a-b5",
+  "old_fact": "MAOIs inhibit monoamine reuptake (printed)",
+  "new_fact": "MAOIs block the breakdown of monoamines by monoamine oxidase; keep the in-section correction, never test the printed wording",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1306a-a5",
+  "old_fact": "UNVERIFIED: printed dose ranges (mianserin 60 to 120, quetiapine 150 to 400, vilazodone 20 to 40 vs 10 to 40, mirtazapine to 60, levomilnacipran 20 to 80), TCA line (2 vs 3), STAR*D remission figures, psilocybin 2016 dose, kappa antagonists, ziprasidone class effect",
+  "new_fact": "keep as source in the guide; do not test any of these as a card or case answer",
+  "cards_must_change": true
+ }
+]

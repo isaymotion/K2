@@ -1,0 +1,310 @@
+{
+ "intro": "Treatment of major depressive disorder starts with the right diagnosis, a check of safety and comorbidity, and a clear goal of remission. This entry covers the choice of a first antidepressant, side effects, measurement-based follow-up, and the steps that follow a failed trial, from a higher dose to add-on drugs, ECT and newer treatments. It ends with the first principles of bipolar care: early recognition, safety monitoring, prevention of recurrence, and attention to adherence and suicide risk.",
+ "objectives": [
+  "Distinguish MDD with mixed features from bipolar disorder in a depressed patient",
+  "Define response, remission and treatment-resistant depression, and use rating scales to track them",
+  "Select a first antidepressant from the symptom profile, receptor actions and side effects",
+  "Recognize serious antidepressant risks, including hyponatremia, bleeding, serotonin syndrome and mood elevation",
+  "Plan the next step after a failed trial: optimize, switch or add",
+  "Compare the V-method and the X-method, and sort the MAO inhibitors by enzyme and reversibility",
+  "Apply baseline tests, safety checks and follow-up when starting a drug for bipolar disorder"
+ ],
+ "summary": "Drug treatment of major depression, from first choice and measurement-based care to switching, add-ons, ECT, ketamine and maintenance, then the first principles of bipolar care: recognition, monitoring, adherence and suicide risk.",
+ "short": "Depression: Drug Treatment",
+ "glossary": [
+  [
+   "Response",
+   "A fall of 50 percent or more in the HAM-D or MADRS score.",
+   "Section 13.6a"
+  ],
+  [
+   "Remission",
+   "A nearly symptom-free state, usually a HAM-D score of 7 or less or a MADRS score of 10 or less.",
+   "Section 13.6a"
+  ],
+  [
+   "Treatment-resistant depression (TRD)",
+   "No response to at least two antidepressant trials, each adequate in dose and duration.",
+   "Section 13.6a"
+  ],
+  [
+   "Persistent depressive disorder (PDD)",
+   "Low mood plus at least two other depressive symptoms for 2 years or longer in adults, or 1 year in children and adolescents.",
+   "Section 13.6a"
+  ],
+  [
+   "Mixed features specifier",
+   "A DSM-5 label that can be added to a depressive, manic or hypomanic episode; a depressed patient with some manic symptoms but no past mania or hypomania still has MDD.",
+   "Section 13.6a"
+  ],
+  [
+   "Measurement-based care",
+   "Using standard rating scales routinely to follow symptoms and function through an episode.",
+   "Section 13.6a"
+  ],
+  [
+   "LEAPS",
+   "A short scale by Lam that measures function at work, including absence and productivity.",
+   "Section 13.6a"
+  ],
+  [
+   "STAR*D",
+   "The largest effectiveness trial of successive single-drug and add-on treatments for depression; everyone began with citalopram.",
+   "Section 13.6a"
+  ],
+  [
+   "Atypical features",
+   "Depression with preserved mood reactivity, oversleeping, overeating, weight gain and marked sensitivity to rejection.",
+   "Section 13.6a"
+  ],
+  [
+   "V-method",
+   "A switch in which the first drug is tapered completely before the second one starts.",
+   "Section 13.6a"
+  ],
+  [
+   "X-method",
+   "A cross-taper in which the first drug comes down while the second goes up.",
+   "Section 13.6a"
+  ],
+  [
+   "Dopamine and serotonin modulators",
+   "Another name for second-generation antipsychotics.",
+   "Section 13.6a"
+  ],
+  [
+   "Hypertensive crisis",
+   "A dangerous surge in blood pressure that can follow tyramine-rich food in a patient taking an irreversible MAO inhibitor.",
+   "Section 13.6a"
+  ],
+  [
+   "Esketamine",
+   "An enantiomer of ketamine that blocks NMDA receptors and is given into the nose.",
+   "Section 13.6a"
+  ],
+  [
+   "Fast-fail approach",
+   "A trial design that drops ineffective compounds early, before large and costly studies.",
+   "Section 13.6a"
+  ],
+  [
+   "CBASP",
+   "Cognitive-behavioral analysis system of psychotherapy, typically recommended for persistent depressive disorder.",
+   "Section 13.6a"
+  ],
+  [
+   "Probabilistic approach",
+   "Judging how likely bipolar disorder is from clinical and illness features, then matching treatment to that likelihood.",
+   "Section 13.6a"
+  ],
+  [
+   "Subsyndromal symptoms",
+   "Mild mood symptoms below the threshold for an episode, which make a full episode more likely.",
+   "Section 13.6a"
+  ],
+  [
+   "Standardized mortality ratio",
+   "For suicide in bipolar disorder, how many times likelier death is than in the general population: 10 to 30.",
+   "Section 13.6a"
+  ],
+  [
+   "IPSRT",
+   "Interpersonal and social rhythm therapy, an option for subsyndromal depressive symptoms in bipolar disorder.",
+   "Section 13.6a"
+  ]
+ ],
+ "lookalike": {
+  "id": "nonssri-1306a",
+  "title": "Four antidepressants that are easy to mix up",
+  "summary": "Bupropion, mirtazapine, vilazodone and vortioxetine are often grouped as newer agents. Their receptor actions and side effects point to different patients.",
+  "items": [
+   "Bupropion",
+   "Mirtazapine",
+   "Vilazodone",
+   "Vortioxetine"
+  ],
+  "rows": [
+   [
+    "Main action",
+    "Mostly noradrenergic and dopaminergic",
+    "Blocks alpha-2 receptors, releasing serotonin and norepinephrine",
+    "SSRI plus 5HT1A partial agonist",
+    "Serotonin transporter blocker that also acts on several serotonin receptors"
+   ],
+   [
+    "Effect in more than 30%",
+    "Headaches",
+    "Somnolence",
+    "None",
+    "None"
+   ],
+   [
+    "Effects in 10% to 30%",
+    "Insomnia, dry mouth, nausea",
+    "Weight gain, increased appetite, constipation, dry mouth",
+    "Diarrhea, nausea, headaches",
+    "Nausea"
+   ],
+   [
+    "Clinical feel",
+    "Activating",
+    "Sedating",
+    "Few sexual effects and little weight gain",
+    "Better cognition scores in trials"
+   ],
+   [
+    "Patient who may fit",
+    "Depressed smoker who wants to quit",
+    "Severe insomnia",
+    "Worry about sexual effects or weight",
+    "Troubling cognitive symptoms"
+   ],
+   [
+    "Main caution",
+    "Lowers the seizure threshold",
+    "Weight gain and daytime sleepiness",
+    "Gut upset and headaches",
+    "Nausea"
+   ]
+  ],
+  "keys": [
+   "**Bupropion wakes, mirtazapine sedates**: one is activating and the other causes somnolence in more than 30% of patients.",
+   "**Vilazodone** acts like an SSRI combined with **buspirone**.",
+   "**Vortioxetine** is the one with trial gains in **cognition**."
+  ],
+  "links": [
+   {
+    "ch": "ch13-06a",
+    "sec": "s1306a-a8",
+    "label": "Matching First-Line and Novel Drugs to the Patient"
+   },
+   {
+    "ch": "ch13-06a",
+    "sec": "s1306a-b1",
+    "label": "Antidepressant Doses and Side-Effect Frequency"
+   }
+  ]
+ },
+ "pretest": [
+  "c1306a-aa01",
+  "c1306a-aa08",
+  "c1306a-aa14",
+  "c1306a-aa27",
+  "c1306a-bb07",
+  "c1306a-bb13",
+  "c1306a-bb25",
+  "c1306a-bb34"
+ ],
+ "visual": {
+  "sec": "s1306a-b9",
+  "block": {
+   "type": "heatmap",
+   "title": "What to recheck on each bipolar drug",
+   "cols": [
+    "Lithium",
+    "Valproate",
+    "Carbamazepine",
+    "Atypical antipsychotics"
+   ],
+   "rows": [
+    {
+     "label": "Weight",
+     "v": [
+      2,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Blood count or white cells",
+     "v": [
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Liver function",
+     "v": [
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Urea and electrolytes",
+     "v": [
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "TSH and calcium",
+     "v": [
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Menstrual history",
+     "v": [
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Blood pressure, glucose, lipids",
+     "v": [
+      0,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Bone density",
+     "v": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "label": "ECG and prolactin",
+     "v": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Serum level after the first two",
+     "v": [
+      2,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not listed beyond the basic set",
+    "Only if at risk or clinically needed",
+    "On a schedule, less often than monthly",
+    "Monthly for the first 3 months"
+   ],
+   "note": "Shading shows how often follow-up is scheduled, not how important a test is. Drawn from the drug-specific monitoring table (Figure 13.6-1). Clozapine is an exception. Carbamazepine also needs watching for rash."
+  }
+ }
+}

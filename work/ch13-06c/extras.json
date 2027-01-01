@@ -1,0 +1,230 @@
+{
+ "intro": "Preventing the next episode is the main long-term task in bipolar disorder. Lithium protects against both poles, while many other drugs protect mainly against one. Bipolar II disorder is mostly a depressive illness with fewer trials to guide treatment. Anxiety, PTSD, OCD, substance use and ADHD often coexist and must be treated without destabilizing mood.",
+ "objectives": [
+  "Explain why prophylaxis in bipolar I disorder begins after the first manic episode",
+  "Compare lithium, anticonvulsants and atypical antipsychotics by the pole each one prevents",
+  "Monitor lithium, valproate, carbamazepine and lamotrigine for their main hazards",
+  "Choose a maintenance drug from the course, polarity, past response and comorbidity",
+  "Plan the next step when a first-line maintenance drug fails",
+  "Select treatment for hypomania, bipolar II depression and bipolar II maintenance",
+  "Treat comorbid anxiety, PTSD, OCD, substance use and ADHD without destabilizing mood"
+ ],
+ "summary": "Long-term prevention in bipolar I disorder, treatment of bipolar II disorder, and safe management of comorbid anxiety, PTSD, OCD, substance use and ADHD.",
+ "short": "Bipolar maintenance and BP II",
+ "glossary": [
+  [
+   "Enriched sample",
+   "A trial sample made up of patients who already responded to the study drug in the acute episode.",
+   "Section 13.6c"
+  ],
+  [
+   "Autoinduction",
+   "A drug's induction of the liver enzymes that break it down; carbamazepine does this, so its level falls unless the dose is adjusted.",
+   "Section 13.6c"
+  ],
+  [
+   "Nonclassical bipolar disorder",
+   "Bipolar II or bipolar NOS, or illness with mood-incongruent delusions, mixed states, or comorbid anxiety or substance use disorders.",
+   "Section 13.6c"
+  ],
+  [
+   "Failed trial",
+   "A trial such as the large valproate maintenance study, in which the established drug (lithium) also did not beat placebo.",
+   "Section 13.6c"
+  ],
+  [
+   "Subsyndromal symptoms",
+   "Mood symptoms short of a full episode; they raise the risk of a full episode and are a treatment target.",
+   "Section 13.6c"
+  ],
+  [
+   "Predominant polarity",
+   "The pole, manic or depressive, that dominates a patient's course and helps guide drug choice.",
+   "Section 13.6c"
+  ],
+  [
+   "CANMAT/ISBD 2018 guidelines",
+   "Guidelines from the Canadian mood and anxiety treatment network and the International Society for Bipolar Disorders that rank maintenance drugs by line.",
+   "Section 13.6c"
+  ],
+  [
+   "STEP-BD",
+   "A bipolar treatment program whose trials tested continued antidepressants and add-on intensive psychotherapies.",
+   "Section 13.6c"
+  ],
+  [
+   "Psychoeducation",
+   "Group or individual teaching about the illness, adverse effects, warning signs, triggers and coping; it cuts relapse by 25 to 30 percent.",
+   "Section 13.6c"
+  ],
+  [
+   "IPSRT",
+   "Interpersonal and social rhythm therapy, an effective add-on psychological treatment in bipolar disorder.",
+   "Section 13.6c"
+  ],
+  [
+   "Family-focused therapy (FFT)",
+   "An effective add-on psychological treatment in bipolar disorder.",
+   "Section 13.6c"
+  ],
+  [
+   "Stratified approach",
+   "Dividing a diagnosis into subgroups so that treatment can be personalized.",
+   "Section 13.6c"
+  ],
+  [
+   "Clinical phenotype",
+   "The observable picture of an illness, which so far has failed to guide drug selection.",
+   "Section 13.6c"
+  ],
+  [
+   "Primary outcome",
+   "The main result a trial is designed to measure.",
+   "Section 13.6c"
+  ]
+ ],
+ "lookalike": {
+  "id": "maint-poles-1306c",
+  "title": "Which pole does the maintenance drug protect?",
+  "summary": "Four first-line maintenance drugs that differ in the pole they prevent and in their main limits.",
+  "items": [
+   "Lithium",
+   "Lamotrigine",
+   "Quetiapine",
+   "Aripiprazole"
+  ],
+  "rows": [
+   [
+    "Prevents mania",
+    "Yes",
+    "Only marginally",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Prevents depression",
+    "Yes, perhaps slightly less than mania",
+    "Yes, robustly",
+    "Yes, equally to mania",
+    "No"
+   ],
+   [
+    "Who benefits in trials",
+    "Patients well on any acute drug",
+    "Mainly acute responders to it",
+    "Acute responders to it",
+    "Mainly acute responders to it"
+   ],
+   [
+    "Point to remember",
+    "Toxicity is an emergency; taper when stopping",
+    "Titrate slowly because of rash; more risk with valproate",
+    "Also works added to lithium or divalproex",
+    "Oral or monthly injection; also an add-on"
+   ]
+  ],
+  "keys": [
+   "Mostly **depressive** course: think lamotrigine, lithium or quetiapine, not aripiprazole alone.",
+   "Mostly **manic** course or past severe mania: **lamotrigine alone** is not enough.",
+   "**Lithium** is the one first-line drug that prevents relapse whether or not it treated the acute episode."
+  ],
+  "links": [
+   {
+    "ch": "ch13-06c",
+    "sec": "s1306c-a3",
+    "label": "Antipsychotics for maintenance"
+   },
+   {
+    "ch": "ch13-06c",
+    "sec": "s1306c-a5",
+    "label": "Choosing a maintenance drug: lines of treatment"
+   }
+  ]
+ },
+ "pretest": [
+  "c1306c-aa01",
+  "c1306c-aa10",
+  "c1306c-aa14",
+  "c1306c-aa18",
+  "c1306c-aa22",
+  "c1306c-bb03",
+  "c1306c-bb17",
+  "c1306c-bb22"
+ ],
+ "visual": {
+  "sec": "s1306c-a3",
+  "block": {
+   "type": "heatmap",
+   "title": "Atypical antipsychotics: which pole is prevented?",
+   "cols": [
+    "Mania",
+    "Depression"
+   ],
+   "rows": [
+    {
+     "label": "Quetiapine",
+     "v": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Olanzapine",
+     "v": [
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Asenapine",
+     "v": [
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Aripiprazole",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Risperidone long-acting injection",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Paliperidone ER",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Ziprasidone (add-on)",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Ziprasidone alone",
+     "v": [
+      0,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "No maintenance data",
+    "Does not prevent",
+    "Prevents, smaller benefit",
+    "Prevents"
+   ],
+   "note": "Shades show the direction of the findings, not a head-to-head comparison of effect size."
+  }
+ }
+}

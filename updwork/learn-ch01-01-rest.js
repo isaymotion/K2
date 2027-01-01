@@ -37,7 +37,7 @@
    "sec": "s0101-case",
    "block": {
     "type": "heatmap",
-    "title": "How much support the section gives each add-on drug",
+    "title": "Support for each add-on drug in clozapine-resistant schizophrenia",
     "cols": [
      "Lamotrigine",
      "Valproate"
@@ -71,23 +71,23 @@
      "Some",
      "Strong"
     ],
-    "note": "Drawn from the table of the two add-on drugs in this section. The scores show the author's account, not a new review of the evidence."
+    "note": "A summary of the comparison table, not a new review of the evidence."
    }
   }
  ],
  "checks": {
   "s0101-intro": [
    {
-    "q": "Which new technologies does the chapter credit with changing how we understand the brain and behavior, and which two fields does it describe as having matured?",
+    "q": "Which three technologies changed how we understand the brain and behavior, and which two fields have matured into practical tools?",
     "a": "The technologies are **optogenetics, DREADDs and CRISPR**. The matured fields are **cognitive neuroimaging and psychiatric genetics**."
    },
    {
-    "q": "The section dates the previous edition to 2009. What is the correction?",
-    "a": "The previous edition, the **10th**, appeared in **May 2017**. The 2009 edition was the **9th**."
+    "q": "How might finding a rare gene variant lead to a new treatment, and which disorder is the model?",
+    "a": "Researchers learn **where, in which cells and when** the gene acts, then how development goes off course. Knowing the molecular cause may allow **disease-modifying** treatment such as gene therapy, as in **spinal muscular atrophy**."
    },
    {
-    "q": "What are the current US status and uses of the two antidepressants the author counts as having novel mechanisms?",
-    "a": "**Esketamine** is approved for treatment-resistant depression (since January 2025 also as **monotherapy**) and for depressive symptoms with acute suicidal ideation or behavior. **Brexanolone**, for postpartum depression, is **no longer marketed** and its approval was withdrawn effective April 14, 2025."
+    "q": "Which two drugs were the first antidepressants with new mechanisms in over 50 years, and what is each for?",
+    "a": "**Esketamine**, for treatment-resistant depression and for depression when suicide risk is raised. **Brexanolone**, for postpartum depression."
    }
   ],
   "s0101-case": [
@@ -101,7 +101,7 @@
    },
    {
     "q": "Of lamotrigine and valproate, which had a rationale as an add-on to clozapine for this patient, and why?",
-    "a": "**Lamotrigine**: it lessens some effects of NMDA receptor antagonists and might protect against seizures, although it was later found **not generally effective** except in highly resistant cases. **Valproate** had no mechanistic support offered and no compelling efficacy data."
+    "a": "**Lamotrigine**: it lessens some effects of NMDA receptor antagonists and might protect against seizures, although it is **not generally effective** except in highly resistant cases. **Valproate** had no similar rationale and lacks compelling efficacy data."
    }
   ],
   "s0101-review": [
@@ -114,21 +114,21 @@
     "a": "The genome is the source of **genetic variation**, the transcriptome shows **how strongly genes are expressed**, and the proteome shows **how much of each protein** is present."
    },
    {
-    "q": "By the contents list, which section numbers cover neurotrophic factors and intraneuronal signaling?",
-    "a": "Neurotrophic factors are **Section 1.10** and intraneuronal signaling is **Section 1.11**."
+    "q": "What can animal models do that makes them critical to translational neuroscience?",
+    "a": "They let researchers test **causal** hypotheses about brain **structure, chemistry and function**."
    }
   ],
   "s0101-concl": [
    {
-    "q": "What are the two closing messages of the essay?",
-    "a": "Psychiatric neuroscience is **moving very fast**, yet psychiatrists must stay **humble** about what is known of the biology and treatment of mental illness."
+    "q": "Why do rapid progress and humility belong together in psychiatric neuroscience?",
+    "a": "The field is **moving very fast**, yet basic parts of the **pathophysiology** of neuropsychiatric disorders are still not understood."
    },
    {
-    "q": "According to the figures taken from Section 1.3, about how many neurons and synapses does the brain have?",
+    "q": "About how many neurons and synapses does the brain have?",
     "a": "About **86 billion** neurons, and from **several hundred trillion** to well above **one quadrillion** synapses."
    },
    {
-    "q": "What three kinds of duty does the author give for continuing the work?",
+    "q": "What three kinds of duty call psychiatrists to keep advancing neurobiology?",
     "a": "**Clinical** (new knowledge should improve practice), **scientific** (neurobiological knowledge must keep growing) and **humanistic**."
    }
   ]

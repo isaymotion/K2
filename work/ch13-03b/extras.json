@@ -1,0 +1,319 @@
+{
+ "intro": "Three diagnostic systems (**DSM-5-TR** plus the **ICD-10** and **ICD-11**) describe the same mood disorders but count symptoms, name conditions and grade severity differently. Side-by-side tables cover major depression, persistent depression, bipolar I and II disorders, and cyclothymia. The clinical sections then show how these illnesses look at the bedside: chronic depression and dysthymia, mania and its causes, mixed states, hypomania, rapid cycling and atypical depression.",
+ "objectives": [
+  "Compare how DSM-5-TR differs from ICD-10 and ICD-11 in the criteria for major depression, persistent depression, bipolar I, bipolar II and cyclothymic disorders",
+  "Distinguish mania from hypomania by duration, impact, and the required change in mood together with activity or energy",
+  "Separate bipolar from unipolar depression using past highs, age at onset, sleep, movement and family history",
+  "Recognize chronic depression, dysthymia, double depression and depression outside the main categories",
+  "Identify acute, secondary, chronic and mixed mania and the risks that come with each",
+  "Take a history of hypomania by asking about energized behavior first and by using collateral information",
+  "Describe rapid cycling, atypical depression and hysteroid dysphoria and their links to bipolar II disorder"
+ ],
+ "summary": "Mood disorder criteria from DSM-5-TR and both ICD editions side by side, then the bedside picture of chronic depression, dysthymia, mania, mixed states, hypomania, cyclothymia, rapid cycling and atypical depression.",
+ "short": "Depressive & bipolar features",
+ "glossary": [
+  [
+   "Persistent depressive disorder",
+   "The DSM-5-TR name for depression that lasts at least 2 years in adults or 1 year in children; ICD-10 calls it dysthymia.",
+   "Section 13.3b"
+  ],
+  [
+   "Double depression",
+   "Dysthymia that comes first, with major depressive episodes added on top and a return to dysthymia between them.",
+   "Section 13.3b"
+  ],
+  [
+   "Melancholic features",
+   "A depressive specifier with lost pleasure or reactivity plus signs such as morning worsening, early waking, psychomotor change and guilt.",
+   "Section 13.3b"
+  ],
+  [
+   "Atypical features",
+   "A depressive specifier in which mood still reacts, with signs such as increased appetite, oversleeping, leaden paralysis and rejection sensitivity.",
+   "Section 13.3b"
+  ],
+  [
+   "Mixed features",
+   "The DSM-5 specifier for symptoms of the opposite pole that appear during a mood episode without reaching the full syndrome.",
+   "Section 13.3b"
+  ],
+  [
+   "Somatic syndrome",
+   "An ICD-10 addition to a depressive episode that needs at least 4 of 8 features, such as early waking, morning worsening and weight loss.",
+   "Section 13.3b"
+  ],
+  [
+   "Bipolar affective disorder",
+   "The single ICD-10 heading that covers the patterns DSM-5-TR and ICD-11 name separately as bipolar I and bipolar II.",
+   "Section 13.3b"
+  ],
+  [
+   "Hypomania",
+   "A distinct period of mildly raised mood with more energy and activity, without the marked impairment of mania.",
+   "Section 13.3b"
+  ],
+  [
+   "Hyperthymic temperament",
+   "A habitually raised baseline of mood, activity and cognition, as opposed to an episode.",
+   "Section 13.3b"
+  ],
+  [
+   "Cyclothymic disorder",
+   "A long course of frequent short swings between hypomanic and subsyndromal depressive symptoms, usually starting before age 21.",
+   "Section 13.3b"
+  ],
+  [
+   "Endoreactive",
+   "A term for cyclothymic mood changes, in which an internal overreactivity seems to drive sudden shifts.",
+   "Section 13.3b"
+  ],
+  [
+   "Recurrent brief depressive disorder",
+   "Short depressions that usually return about once a month and are not linked to menses.",
+   "Section 13.3b"
+  ],
+  [
+   "Neurasthenia",
+   "George Beard's term for a chronic stage of anxious and depressive symptoms dominated by fatigue, above all mental fatigue.",
+   "Section 13.3b"
+  ],
+  [
+   "Postpsychotic depression",
+   "A depressive episode in the residual phase of schizophrenia, usually after the active phase.",
+   "Section 13.3b"
+  ],
+  [
+   "Life chart",
+   "A graph of mood episodes over time, with life events, stressors and treatments marked on the time axis.",
+   "Section 13.3b"
+  ],
+  [
+   "Secondary mania",
+   "Mania in a person without earlier bipolar illness that arises with a bodily disease such as thyrotoxicosis or head trauma.",
+   "Section 13.3b"
+  ],
+  [
+   "Rapid cycling",
+   "Four or more mood episodes in 1 year.",
+   "Section 13.3b"
+  ],
+  [
+   "Ultrarapid cycling",
+   "Hypomanic or manic and depressive episodes that alternate over a few days with marked impairment.",
+   "Section 13.3b"
+  ],
+  [
+   "Depressive mixed state",
+   "A bipolar depression that contains features such as flight of ideas, stronger drives and impulsivity.",
+   "Section 13.3b"
+  ],
+  [
+   "Hysteroid dysphoria",
+   "Reverse vegetative signs with intense reactions to romance, impaired anticipatory pleasure and a craving for chocolate and sweets.",
+   "Section 13.3b"
+  ]
+ ],
+ "lookalike": {
+  "id": "bipolar-spectrum-1303b",
+  "title": "Bipolar I, bipolar II, cyclothymia or major depression?",
+  "summary": "Four mood disorders that can all present with low mood. The highest high ever reached sorts them.",
+  "items": [
+   "Bipolar I disorder",
+   "Bipolar II disorder",
+   "Cyclothymia",
+   "Major depressive disorder"
+  ],
+  "rows": [
+   [
+    "Highs",
+    "At least one **manic** episode",
+    "**Hypomanic** episode, never manic",
+    "Hypomanic **symptoms**, never mania",
+    "**None** as independent episodes"
+   ],
+   [
+    "Minimum time for the high (DSM-5-TR)",
+    "**1 week**",
+    "**4 days**",
+    "Symptoms at least half the time over **2 years**",
+    "Not applicable"
+   ],
+   [
+    "Depression",
+    "Common, but not required",
+    "**Major depressive** episode required",
+    "Depressive symptoms **below** a full episode",
+    "**5 or more** symptoms for 2 weeks"
+   ],
+   [
+    "Effect of the highs",
+    "Impaired functioning or **hospital** care",
+    "**No marked** impairment",
+    "Life disrupted by repeated **swings**",
+    "Not applicable"
+   ],
+   [
+    "ICD-10 name",
+    "Bipolar affective disorder",
+    "Bipolar affective disorder",
+    "Cyclothymia",
+    "Major depressive episode"
+   ]
+  ],
+  "keys": [
+   "Ask about the **highest high ever**. One manic episode makes it **bipolar I**, whatever came before or after.",
+   "Mania and hypomania both need a mood change **plus raised activity or energy** (see the update).",
+   "A **full depressive episode** with past hypomania and no mania points to **bipolar II**. Swings that never reach a full episode point to **cyclothymia**.",
+   "Patients seldom volunteer hypomania. Ask about **energized behavior** and speak to **family** before settling on major depression."
+  ],
+  "links": [
+   {
+    "ch": "ch13-03b",
+    "sec": "s1303b-a4",
+    "label": "Bipolar I disorder: episodes and core criteria"
+   },
+   {
+    "ch": "ch13-03b",
+    "sec": "s1303b-a6",
+    "label": "Bipolar II disorder: core criteria"
+   },
+   {
+    "ch": "ch13-03b",
+    "sec": "s1303b-b1",
+    "label": "Cyclothymic Disorder: Three Systems Compared"
+   },
+   {
+    "ch": "ch13-03b",
+    "sec": "s1303b-b2",
+    "label": "Bipolar or Unipolar Depression?"
+   }
+  ]
+ },
+ "pretest": [
+  "c1303b-aa01",
+  "c1303b-aa13",
+  "c1303b-aa21",
+  "c1303b-bb04",
+  "c1303b-bb11",
+  "c1303b-cc07",
+  "c1303b-cc16",
+  "c1303b-dd05"
+ ],
+ "visual": {
+  "sec": "s1303b-a1",
+  "block": {
+   "type": "heatmap",
+   "title": "Depressive symptoms listed by each system",
+   "cols": [
+    "DSM-5-TR list",
+    "ICD-10",
+    "ICD-11"
+   ],
+   "rows": [
+    {
+     "label": "Depressed mood",
+     "v": [
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Loss of interest or pleasure",
+     "v": [
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Low energy or fatigue",
+     "v": [
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Sleep change",
+     "v": [
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Appetite or weight change",
+     "v": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Agitation or retardation",
+     "v": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Poor concentration",
+     "v": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Guilt or low self-worth",
+     "v": [
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Hopelessness",
+     "v": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Thoughts of death or suicide",
+     "v": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Morning worsening",
+     "v": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Loss of libido",
+     "v": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not in the main list",
+    "Listed",
+    "Listed with extra detail",
+    "Lead symptom"
+   ],
+   "note": "Drawn from the symptom lists in Table 13.3-3 and the ICD-10 lead symptoms in Table 13.3-5. In ICD-10, suicidal ideas or acts appear under severe episodes, and early waking and low self-confidence are the extra details. DSM-5-TR uses morning worsening only in its melancholic specifier."
+  }
+ }
+}

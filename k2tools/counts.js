@@ -1,0 +1,3 @@
+const fs=require('fs');global.window=global;global.KS={chapters:{},add(i,k,v){(this.chapters[i]=this.chapters[i]||{})[k]=v;}};
+const id=process.argv[2];for(const f of ['guide','highyield','cards-diagnosis','cards-cases','cards-pharm','cards-foundations'])eval(fs.readFileSync('/home/claude/k2/data/'+id+'/'+f+'.js','utf8'));
+const c=KS.chapters[id];console.log(JSON.stringify({sections:c.guide.parts.reduce((a,p)=>a+p.sections.length,0),hy:c.highYield.reduce((a,t)=>a+t.items.length,0),cards:c.diagnosis.length+c.cases.length+c.pharm.length+c.foundations.length,cases:c.cases.length,updates:c.guide.parts.reduce((a,p)=>a+p.sections.reduce((x,s)=>x+s.blocks.filter(b=>b.type==='update').length,0),0)}));

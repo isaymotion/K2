@@ -1,0 +1,6 @@
+[
+ {"sec":"s0701b-a1","old_fact":"DSM-5 and ICD-11 coding frameworks crosswalk; DSM-5 is the current manual","new_fact":"DSM-5-TR (2022) is current and uses ICD-10-CM codes; ICD-11 is in effect at WHO since January 1, 2022 but is not used for US coding","cards_must_change":true},
+ {"sec":"s0701b-b4","old_fact":"the sick role is primary gain and a motive for intentional deception, with malingering not separated from factitious disorder","new_fact":"malingering: external incentive, not a mental disorder; factitious disorder: deception without obvious external rewards, seeking the patient role (primary gain in older terms); external benefit is secondary gain","cards_must_change":true},
+ {"sec":"s0701b-b6","old_fact":"culturally bound syndromes","new_fact":"DSM-5 and DSM-5-TR use cultural concepts of distress, with the 16-question Cultural Formulation Interview","cards_must_change":false},
+ {"sec":"s0701b-a2","old_fact":"drafter's notes from memory on the names of NAMI and Mental Health America","new_fact":"unverified: delete the notes and do not spell out either organisation's full name anywhere; write 'advocacy and family support organisations such as NAMI' and drop card f0701b-aa04's name detail (replace that card with another fact from the same section)","cards_must_change":true}
+]

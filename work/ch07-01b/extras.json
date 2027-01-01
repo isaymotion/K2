@@ -1,0 +1,260 @@
+{
+ "intro": "A psychiatric interview ends in a formulation: a working hypothesis about diagnosis, risk and treatment that is then shared with the patient. Small choices in technique keep the story going, widen it or shut it down. Psychosis, depression, suicide risk, agitation and deception each call for changes in approach, as do interpreters, recording, legal settings and video.",
+ "objectives": [
+  "Write a case formulation that covers findings, context, differential diagnosis, risk and level of care",
+  "Share treatment recommendations in a way that fits the patient's capacity and supports informed consent",
+  "Use facilitating and expanding interventions, and choose between similar ones such as reflection, clarifying and probing",
+  "Recognize obstructive interventions and replace them with better choices",
+  "Adapt the interview for patients with psychosis, severe depression, suicide risk or agitation",
+  "Identify signs of deception and discuss them with empathy and confidence",
+  "Apply consent, confidentiality and technique rules to interpreted, recorded, forensic and video interviews"
+ ],
+ "summary": "How to write a formulation, share recommendations, use helpful interview techniques, avoid obstructive ones, and handle psychosis, suicide and violence risk, deception, interpreters, recording, forensic work and video visits.",
+ "short": "Formulation and Hard Interviews",
+ "glossary": [
+  [
+   "Case formulation",
+   "A short synthesis of biopsychosocial data that gives a working hypothesis about diagnosis and treatment.",
+   "Section 7.1b"
+  ],
+  [
+   "Working diagnosis",
+   "The diagnosis that fits best so far and stays open to revision.",
+   "Section 7.1b"
+  ],
+  [
+   "Facilitating intervention",
+   "A technique that helps the patient keep telling the story and builds a positive patient–doctor relationship.",
+   "Section 7.1b"
+  ],
+  [
+   "Reinforcement",
+   "A brief phrase, such as \"Go on\", that shows interest in hearing more.",
+   "Section 7.1b"
+  ],
+  [
+   "Reflection",
+   "Giving back the patient's own words as a statement of fact, not a question.",
+   "Section 7.1b"
+  ],
+  [
+   "Expanding intervention",
+   "A technique that widens the focus of the interview once a topic has been explored enough for now.",
+   "Section 7.1b"
+  ],
+  [
+   "Clarifying",
+   "Asking what the patient's words mean, which may uncover hidden psychopathology.",
+   "Section 7.1b"
+  ],
+  [
+   "Probing",
+   "Gently pursuing a conflict that the patient plays down or denies.",
+   "Section 7.1b"
+  ],
+  [
+   "Bridge statement",
+   "A remark that closes one interview area and opens the next.",
+   "Section 7.1b"
+  ],
+  [
+   "Redirecting",
+   "Bringing the patient back to a vital area or moving on from an unproductive or well-covered one.",
+   "Section 7.1b"
+  ],
+  [
+   "Obstructive intervention",
+   "A clinician behavior that helps neither information gathering nor the patient–doctor relationship.",
+   "Section 7.1b"
+  ],
+  [
+   "Compound question",
+   "A question that seeks more than one answer at once.",
+   "Section 7.1b"
+  ],
+  [
+   "Normalizing statement",
+   "A remark that many people share an experience, made before a direct question about a sensitive symptom.",
+   "Section 7.1b"
+  ],
+  [
+   "Delusion",
+   "A fixed false belief.",
+   "Section 7.1b"
+  ],
+  [
+   "Secondary gain",
+   "A practical benefit of illness, such as time off work, disability status or a wanted medication.",
+   "Section 7.1b"
+  ],
+  [
+   "Validity scales",
+   "Scales built into tests such as the MMPI that measure response style and flag likely exaggeration or suppression of symptoms.",
+   "Section 7.1b"
+  ],
+  [
+   "Contemporaneous documentation",
+   "Writing some or all of the note during the visit with the patient taking part.",
+   "Section 7.1b"
+  ],
+  [
+   "Forensic interview",
+   "An interview in a legal context whose purpose is not clinical treatment.",
+   "Section 7.1b"
+  ],
+  [
+   "Agency",
+   "The duty of the psychiatrist, which in forensic work is usually owed to a third party.",
+   "Section 7.1b"
+  ],
+  [
+   "Independent medical examination",
+   "A forensic evaluation, such as one an insurance company requests in a contested disability claim.",
+   "Section 7.1b"
+  ]
+ ],
+ "lookalike": {
+  "id": "moves-0701b",
+  "title": "Look-alike interview moves",
+  "summary": "Five helpful techniques that sound alike but do different jobs.",
+  "items": [
+   "Reinforcement",
+   "Reflection",
+   "Summarizing",
+   "Clarifying",
+   "Probing"
+  ],
+  "rows": [
+   [
+    "Family",
+    "Facilitating",
+    "Facilitating",
+    "Facilitating",
+    "Expanding",
+    "Expanding"
+   ],
+   [
+    "What you do",
+    "Offer a brief phrase",
+    "Give back the patient's own words",
+    "Sum up one topic",
+    "Ask what the words mean",
+    "Gently pursue a conflict"
+   ],
+   [
+    "Form",
+    "Short prompt",
+    "Plain statement",
+    "Short review",
+    "Question",
+    "Question or invitation"
+   ],
+   [
+    "Best moment",
+    "Throughout, when it fits the flow",
+    "When the patient should feel heard",
+    "Periodically, on one topic",
+    "When a phrase could mean more than one thing",
+    "When the patient minimizes or denies difficulty"
+   ],
+   [
+    "What it gives",
+    "Interest in hearing more",
+    "Proof that the patient was heard",
+    "A chance to correct or add",
+    "Hidden issues or psychopathology",
+    "More about the conflict"
+   ],
+   [
+    "Example",
+    "\"Go on.\"",
+    "\"Starting to bug you.\"",
+    "\"So this began when the new boss came.\"",
+    "\"What does 'empty' mean to you?\"",
+    "\"In what way have weekends changed?\""
+   ]
+  ],
+  "keys": [
+   "**Tone** separates reflection from clarification: a flat statement reflects, and a **slight upward inflection** asks for clarification.",
+   "Clarifying asks about **meaning**. Probing goes after a **conflict** that the patient plays down.",
+   "Reinforcement adds **no content**, reflection repeats the **patient's words**, and summarizing covers a **whole topic**."
+  ],
+  "links": [
+   {
+    "ch": "ch07-01b",
+    "sec": "s0701b-a3",
+    "label": "Facilitating Interventions: Keeping the Story Going"
+   },
+   {
+    "ch": "ch07-01b",
+    "sec": "s0701b-a5",
+    "label": "Expanding Interventions"
+   }
+  ]
+ },
+ "pretest": [
+  "c0701b-aa02",
+  "c0701b-aa09",
+  "c0701b-aa17",
+  "c0701b-aa22",
+  "c0701b-bb01",
+  "c0701b-bb10",
+  "c0701b-bb25",
+  "c0701b-bb34"
+ ],
+ "visual": {
+  "sec": "s0701b-b7",
+  "block": {
+   "type": "heatmap",
+   "title": "General and forensic interviews: what each one demands",
+   "cols": [
+    "General interview",
+    "Forensic interview"
+   ],
+   "rows": [
+    {
+     "label": "Patient–doctor relationship",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Level of detail",
+     "v": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Clarification and confrontation",
+     "v": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Collateral sources",
+     "v": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Recording",
+     "v": [
+      1,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "not technically present",
+    "less often",
+    "used or needed",
+    "central or much more likely"
+   ],
+   "note": "Shading is a study aid, not a measurement. A psychiatrist who gives clinical care in a forensic setting does form a patient–doctor relationship."
+  }
+ }
+}

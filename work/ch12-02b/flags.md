@@ -1,0 +1,10 @@
+# Flags for research, entry ch12-02b (most important first)
+- s1202b-b2: catalepsy and waxy flexibility definitions omit key words. Confirm DSM-5-TR catatonia definitions: catalepsy (passive induction of a posture held against gravity), waxy flexibility (slight, even resistance to positioning by the examiner), and that catatonia needs 3 or more of 12 signs.
+- s1202b-b3: 'up to 35 percent in inpatient settings' credited to DSM-5. Check what DSM-5 or DSM-5-TR says about how often catatonia occurs in schizophrenia and in inpatient settings.
+- s1202b-c6: lifetime suicide risk in schizophrenia printed as 5 percent (older 10 percent rejected). Confirm with Palmer 2005 (4.9 percent) or Hor and Taylor 2010, and give the figure with its source.
+- s1202b-c5: violence odds ratios 'almost 9 with substance abuse and 2 without' from an unnamed meta-analysis. Identify it (Fazel et al., PLoS Medicine 2009) and confirm the figures and the homicide finding.
+- s1202b-a6: persistent negative symptoms with a 12-month duration. Check Buchanan 2007 (persistent negative symptoms: at least 6 months) and the deficit syndrome criteria (Carpenter 1988: 12 months, primary and enduring).
+- s1202b-a1: the DSM history skips DSM-IV. Confirm the negative symptoms named in DSM-IV Criterion A (affective flattening, alogia, avolition) and in DSM-5 (diminished emotional expression or avolition).
+- s1202b-a5, s1202b-a6: drug treatment of negative symptoms. Add a box only if solidly sourced: cariprazine versus risperidone for predominant negative symptoms (Nemeth et al., Lancet 2017), and that no drug has US approval specifically for negative symptoms.
+- s1202b-b6: 'National Comorbidity Study' is the National Comorbidity Survey (small correction, optional).
+- The drafters added term notes from memory: DSM-5 no longer has schizophrenia subtypes (s1202b-b1); social phobia is social anxiety disorder in DSM-5 (s1202b-b6); substance use disorder, alcohol use disorder, autism spectrum disorder (s1202b-c1, c5, c9). Confirm these in one box if needed, or list them as confirmed in your report.

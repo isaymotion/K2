@@ -1,0 +1,236 @@
+{
+ "intro": "Drugs for psychosis ease hallucinations, delusions and agitation in most people with schizophrenia, and they make relapse less likely. They do much less for negative symptoms and cognition. Good treatment means matching the drug and dose to the phase of illness, watching for movement, metabolic and clozapine-specific side effects, and keeping the patient engaged over the long term.",
+ "objectives": [
+  "Describe the acute, stabilization and maintenance phases and the aim of each",
+  "Complete the baseline assessment and name the blood count needed before clozapine",
+  "Compare first- and second-generation drugs by mechanism, side effects and efficacy",
+  "Choose between oral, short-acting intramuscular and long-acting injectable treatment",
+  "Recognize and treat akathisia, dystonia, drug-induced parkinsonism and tardive dyskinesia",
+  "Monitor for metabolic effects, raised prolactin and the serious risks of clozapine",
+  "Plan the next step after a poor response and explain the value of maintenance treatment"
+ ],
+ "summary": "How to choose, start, dose and monitor drugs for psychosis in schizophrenia, manage movement and metabolic side effects, use clozapine for resistant illness, and prevent relapse.",
+ "short": "Schizophrenia: Drug Treatment",
+ "glossary": [
+  [
+   "Stabilization phase",
+   "The period of up to 6 months after an acute episode, when symptoms are controlled but stopping treatment carries a high relapse risk.",
+   "Section 12.12"
+  ],
+  [
+   "Coordinated specialty care",
+   "A multidisciplinary program for early illness that keeps patients engaged, prevents relapse, protects physical health and aims for functional recovery.",
+   "Section 12.12"
+  ],
+  [
+   "First-generation antipsychotic (FGA)",
+   "A drug for psychosis that acts mainly as a dopamine D2 receptor antagonist.",
+   "Section 12.12"
+  ],
+  [
+   "Second-generation antipsychotic (SGA)",
+   "A drug for psychosis that combines serotonin 2A antagonism with either D2 antagonism or partial D2 agonism.",
+   "Section 12.12"
+  ],
+  [
+   "Long-acting injectable (LAI)",
+   "An injected form of a drug for psychosis that is released slowly over several weeks.",
+   "Section 12.12"
+  ],
+  [
+   "Pseudo-resistance",
+   "Apparent treatment resistance that is really due to poor adherence or ultra-rapid metabolism.",
+   "Section 12.12"
+  ],
+  [
+   "Extrapyramidal side effects (EPS)",
+   "Movement side effects of dopamine-blocking drugs: akathisia, dystonia and drug-induced parkinsonism.",
+   "Section 12.12"
+  ],
+  [
+   "Akathisia",
+   "A subjective restlessness, with or without visible movement, usually felt in the legs or feet.",
+   "Section 12.12"
+  ],
+  [
+   "Dystonia",
+   "Intermittent or sustained muscle spasm with abnormal posture, mainly of the head and neck.",
+   "Section 12.12"
+  ],
+  [
+   "Oculogyric crisis",
+   "A form of dystonia in which the eyes deviate from their normal position.",
+   "Section 12.12"
+  ],
+  [
+   "Akinesia",
+   "A loss of spontaneous speech, drive and gesture caused by EPS, which can imitate negative symptoms.",
+   "Section 12.12"
+  ],
+  [
+   "Tardive dyskinesia (TD)",
+   "A syndrome of abnormal involuntary movements of the face, trunk or limbs linked to dopamine receptor blockers.",
+   "Section 12.12"
+  ],
+  [
+   "VMAT-2 inhibitor",
+   "A drug such as valbenazine or deutetrabenazine that is used to treat tardive dyskinesia.",
+   "Section 12.12"
+  ],
+  [
+   "Neuroleptic malignant syndrome (NMS)",
+   "A severe reaction to dopamine receptor blockers that is rare, at about 2 per 10,000 patient-years.",
+   "Section 12.12"
+  ],
+  [
+   "Agranulocytosis",
+   "The most serious side effect of clozapine, which can be fatal and is the reason for scheduled blood monitoring.",
+   "Section 12.12"
+  ],
+  [
+   "Secondary negative symptoms",
+   "Negative symptoms that come from a treatable cause such as depression, sedation, EPS or suspiciousness.",
+   "Section 12.12"
+  ],
+  [
+   "Mirror image study",
+   "A study design in which each patient acts as his or her own control.",
+   "Section 12.12"
+  ]
+ ],
+ "lookalike": {
+  "id": "eps-1212",
+  "title": "Movement side effects of drugs for psychosis",
+  "summary": "Four movement problems linked to dopamine-blocking drugs. They differ in timing, in what you see, and in what helps.",
+  "items": [
+   "Akathisia",
+   "Acute dystonia",
+   "Drug-induced parkinsonism",
+   "Tardive dyskinesia"
+  ],
+  "rows": [
+   [
+    "Core finding",
+    "Inner restlessness, with or without movement",
+    "Muscle spasm and abnormal posture",
+    "Tremor, rigidity, less spontaneous movement",
+    "Involuntary mouth, face, limb or trunk movements"
+   ],
+   [
+    "Main site",
+    "Legs or feet",
+    "Head and neck; at times trunk and legs",
+    "Early signs in arm swing and face",
+    "Mouth and face in about three-fourths"
+   ],
+   [
+    "Typical timing",
+    "Early in treatment",
+    "First few days",
+    "No fixed window; risk rises with age and dose",
+    "After long exposure, or after the drug is withdrawn"
+   ],
+   [
+    "Who is at risk",
+    "Patients on high-potency FGAs",
+    "Younger patients, above all young males",
+    "Older patients, higher doses, past parkinsonism",
+    "Older adults, early EPS, chronic FGA use"
+   ],
+   [
+    "What helps",
+    "Dose change, propranolol, a benzodiazepine",
+    "Anticholinergic, antihistamine or benzodiazepine",
+    "Lower dose, an anticholinergic, or an SGA",
+    "Lower dose, a change of drug, or a VMAT-2 inhibitor"
+   ]
+  ],
+  "keys": [
+   "Ask about the **inner feeling**. Restlessness that the patient feels points to **akathisia**.",
+   "Spasm of the neck or eyes in the **first few days** points to **dystonia**.",
+   "Look at **arm swing** and **facial expression** before you call it a negative symptom.",
+   "Movements that are **absent in sleep** and grow when an unaffected part moves point to **tardive dyskinesia**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-12",
+    "sec": "s1212-b4",
+    "label": "Side Effects, EPS, and Akathisia"
+   },
+   {
+    "ch": "ch12-12",
+    "sec": "s1212-b5",
+    "label": "Dystonia and Drug-Induced Parkinsonism"
+   },
+   {
+    "ch": "ch12-12",
+    "sec": "s1212-b6",
+    "label": "Tardive Dyskinesia"
+   }
+  ]
+ },
+ "pretest": [
+  "c1212-aa04",
+  "c1212-aa11",
+  "c1212-aa16",
+  "c1212-bb10",
+  "c1212-bb20",
+  "c1212-bb25",
+  "c1212-cc01",
+  "c1212-cc18"
+ ],
+ "visual": {
+  "sec": "s1212-a1",
+  "block": {
+   "type": "chronology",
+   "title": "Selected drugs for psychosis: US introduction",
+   "events": [
+    {
+     "year": 1990,
+     "label": "Clozapine"
+    },
+    {
+     "year": 1994,
+     "label": "Risperidone"
+    },
+    {
+     "year": 1996,
+     "label": "Olanzapine"
+    },
+    {
+     "year": 1997,
+     "label": "Quetiapine"
+    },
+    {
+     "year": 2001,
+     "label": "Ziprasidone"
+    },
+    {
+     "year": 2002,
+     "label": "Aripiprazole"
+    },
+    {
+     "year": 2009,
+     "label": "Asenapine and iloperidone"
+    },
+    {
+     "year": 2010,
+     "label": "Lurasidone"
+    },
+    {
+     "year": 2015,
+     "label": "Brexpiprazole and cariprazine"
+    },
+    {
+     "year": 2019,
+     "label": "Lumateperone"
+    },
+    {
+     "year": 2021,
+     "label": "Olanzapine-samidorphan"
+    }
+   ],
+   "note": "Clozapine was discovered in 1958, but a risk of agranulocytosis delayed its release."
+  }
+ }
+}

@@ -1,0 +1,317 @@
+({
+"c0701b-aa01": [
+"Hypothesis testing carries on until the final opinion, and announcing that it has stopped is not a required component. What this write-up lacks is any judgment of danger and of where care should happen.",
+"A differential is already listed and belongs beside a working diagnosis, which stays open to revision. Forcing a definitive label does not fill the gap, which is risk and level of care.",
+"",
+"An exhaustive drug catalogue tells nothing about this man. A formulation is a short synthesis, and this one still needs suicide and violence risk plus a level-of-care opinion.",
+"A verbatim transcript is the opposite of a brief summary of relevant findings. The missing piece is the risk summary with a recommended setting of care."
+],
+"c0701b-aa02": [
+"A list of symptoms with no opinion abandons the purpose of a formulation, which is to offer a working hypothesis about diagnosis and treatment. The uncertainty can be shown with a differential.",
+"",
+"Dropping the doubt makes the note look more certain than the findings are. Overlapping syndromes call for the alternatives to be named alongside the best fit.",
+"Naming the diagnosis is the clinician's task, reached from history and examination. Handing the choice to the patient does not resolve overlap between syndromes.",
+"Waiting for every symptom to resolve would leave treatment without a hypothesis to guide it. A working diagnosis can be recorded now and revised later."
+],
+"c0701b-aa03": [
+"Nothing about one discordant detail calls for stopping and restarting. Ideas are tested as the interview unfolds, so the resident can adjust during this same evaluation.",
+"First impressions are only early hypotheses meant to be checked. Holding to one against new data stops that checking.",
+"Omitting inconvenient data gives a tidy but misleading summary. A detail that does not fit may support an alternative diagnosis and should be weighed.",
+"",
+"Labeling the account inconsistent is a judgmental move that may make the patient defensive. The mismatch is with the resident's early theory, so the theory is what needs reworking."
+],
+"c0701b-aa04": [
+"The clinician decides what bears on the formulation. Waiting for the patient to ask would leave out factors that shape both the diagnosis and the plan.",
+"Medical illness is only one of the contributors here. Job loss and her cultural beliefs also shape the picture and need comment.",
+"A formulation is more than a check of diagnostic criteria. Medical, social and cultural influences are among the expected contents even when no criterion mentions them.",
+"The psychiatric formulation itself is meant to integrate social stress and culture with the medical findings. Deferring them to another professional's note leaves it incomplete.",
+""
+],
+"c0701b-aa05": [
+"Naming a peer support group is an optional part of recommending treatment. It is not a requirement of a disability determination.",
+"Who started the visit is not the only issue, since consultations requested by other professionals usually end with advice too. The exceptions are mainly evaluations such as disability, competency and other forensic ones.",
+"Level of risk is not what determines whether advice is omitted here. The purpose of the evaluation does, and this one was requested only to determine disability.",
+"This overstates the rule. Most consultations end with recommendations, but disability and other forensic assessments are recognized exceptions.",
+""
+],
+"c0701b-aa06": [
+"Deciding without him bypasses his right to hear what bears on informed consent. Slowed thinking calls for adapting the discussion and getting support, not skipping it.",
+"",
+"A single explanation at normal speed ignores that he is already struggling to follow. The amount and pace should fit what he can take in.",
+"Risks are central to informed consent and cannot be postponed while treatment is being offered. They should be explained in manageable steps now.",
+"A signature without understanding is not informed consent. He needs the explanation first, with his daughter's help if needed."
+],
+"c0701b-aa07": [
+"She has accepted the treatment, so recording a refusal would be inaccurate. Her worries are about shame and staying on it, which can be discussed.",
+"",
+"Avoiding the subject leaves both barriers in place and makes stopping treatment more likely. Bringing them into the open is part of psychoeducation.",
+"Doubts about shame and adherence are no reason to withdraw an accepted recommendation. They are a reason to educate and problem-solve.",
+"Dismissing shame ignores stigma, which psychoeducation is meant to address. It may also discourage her from voicing further concerns."
+],
+"c0701b-aa08": [
+"",
+"A referral is part of coordinating care and belongs in the medical record. Omitting it leaves the documentation incomplete.",
+"Recording only a diagnosis drops the counseling and coordination that should be documented. Privacy does not call for removing them.",
+"Significant others are often helpful to include, especially when support is needed. Telling him to hide the plan cuts off that support.",
+"Closing the evaluation includes arranging whom to contact in a crisis. Telling him no contact is needed does the reverse."
+],
+"c0701b-aa09": [
+"Probing gently pursues a conflict that a patient plays down or denies. Here the interviewer only hands his phrase back and asks for nothing new in particular.",
+"Summarizing pulls together what has been said about a topic. Echoing one short phrase is not a recap.",
+"",
+"Reassurance gives accurate information to lower anxiety. The reply offers no information or comfort, only his own words.",
+"Redirecting moves the patient back to a topic or on to another. This reply stays exactly with what he just said."
+],
+"c0701b-aa10": [
+"A 'why' question sidesteps what she asked and may sound challenging. She needs an honest answer about the uncertainty and a sign of continued support.",
+"This promises an outcome that cannot be predicted. If summer arrives without recovery, her trust will suffer.",
+"This minimizes her concern and offers reassurance with no accurate information behind it. Her illness is still poorly understood.",
+"",
+"Rebuking her shuts down a natural and important question. It damages the alliance and gives no support."
+],
+"c0701b-aa11": [
+"This turns away the very material he is hesitating to share. Education should tell him that his troubles are welcome here.",
+"",
+"A 'why' question asks him to justify the hesitation before he knows the rules of the interview. Exploring hesitancy suits a later session, when the patient usually speaks freely.",
+"Restricting him to answers stifles the story and gives a wrong idea of how the interview works. He learns nothing about what is useful to raise.",
+"This is a premature interpretation with no basis yet. It explains nothing about the interview process and may make him defensive."
+],
+"c0701b-aa12": [
+"Nothing shows that any memory was false. She agreed with the account and then added to it.",
+"A summary of work stress does not make a diagnosis unnecessary. It is a technique for checking and extending the history.",
+"The topic did not close, since fresh information about her sleep emerged. A summary can be followed by further exploration.",
+"",
+"No advice was given. The psychiatrist only gathered her account together, which left room for her to add to it."
+],
+"c0701b-aa13": [
+"His grief is evident and the reason is already known. A 'why' question may seem to ask him to justify the tears.",
+"",
+"Remarking on visible tears states the obvious and does not reach the feeling. This fits poorly when he is already sobbing openly.",
+"Early advice to stay busy moves past the grief before it has been heard. It can leave him feeling that the emotion is unwelcome.",
+"Changing to his job is an abrupt transition away from an important feeling. The emotion should be acknowledged first."
+],
+"c0701b-aa14": [
+"",
+"Saying that time is being wasted treats useful reflection as a fault. She appears to be working on the link she just made.",
+"Switching to an easier topic mainly relieves the resident's tension. It may cut off her insight or expression of feeling.",
+"An interpretation offered to fill a pause is poorly timed and interrupts her own thinking. She should have room to reach it herself.",
+"Turning to the computer signals disinterest. A productive silence calls for quiet attention."
+],
+"c0701b-aa15": [
+"",
+"Open-ended waiting suits a patient who seems to be thinking about the topic. His watch and wandering gaze suggest otherwise, and a contest of outwaiting can deaden the interview.",
+"A burst of closed questions breaks the flow and encourages clipped answers. It also ignores that his attention is elsewhere.",
+"Calling him disrespectful is a judgment that threatens the alliance. The cues can be noted neutrally.",
+"Interpreting a glance at a watch is premature and speculative. A plain observation that he seems preoccupied is enough."
+],
+"c0701b-aa16": [
+"",
+"An interpretation puts into words a proposed meaning behind the patient's experience. Nodding offers no such explanation.",
+"Minimizing treats a concern as trivial. Her complaint is that the trainee responded the same way to everything, not that a worry was brushed aside.",
+"A bridge statement is spoken to move from one topic to another. Repeated nodding changes no topic.",
+"Silence concerns pauses in speech and how they are handled. The problem she describes is indiscriminate nodding."
+],
+"c0701b-aa17": [
+"Advising a club assumes the meaning is already understood and comes too early. The head shaking shows that grief is not what he means.",
+"Reassurance about grief builds on the reading he keeps rejecting. It minimizes whatever he is trying to say.",
+"Repeating an interpretation more forcefully is likely to make him feel misunderstood. His disagreement is a signal to stop and ask.",
+"",
+"Moving on leaves an unexplained and striking phrase that could hide a delusion. It should be clarified first."
+],
+"c0701b-aa18": [
+"",
+"Avoidance means steering away from a subject. She is doing the opposite and insisting on an experience.",
+"Secondary process thinking would use missing organs as a figure of speech for loss. She holds it as literally true, which is primary process.",
+"Nonverbal communication covers gestures, posture and facial expression. This is a belief stated in words.",
+"A metaphor would mean that she feels empty, as if something were gone. Insisting that stomach and lungs have physically vanished goes beyond metaphor."
+],
+"c0701b-aa19": [
+"Humor uses shared joking to ease tension. Nothing in the question is meant to be funny.",
+"Reassurance offers accurate information to lower anxiety. The psychiatrist gives none and instead asks him to say more.",
+"",
+"Education explains how the interview or an illness works. This question seeks information from him instead.",
+"Premature advice tells the patient what to do before enough is known. No course of action is suggested here."
+],
+"c0701b-aa20": [
+"Letting the knee story run on would leave risk unassessed with only ten minutes left. Essential areas must be covered.",
+"A 'why' question about her talking sounds critical and is likely to hurt the relationship. It also does not move the interview to risk.",
+"Dismissing the pain minimizes her concern. The topic can be acknowledged as important and set aside for later.",
+"",
+"Turning to the computer signals disinterest and explains nothing. She needs to hear openly that time is short and other areas remain."
+],
+"c0701b-aa21": [
+"",
+"Calling the worry minor minimizes what he has just shared. It is a poor way to open a new area.",
+"This 'why' question sounds like blame for an omission. It does not connect the two topics.",
+"This is an interpretation, and nothing has established it. It does not lead into the medical history.",
+"The shift is abrupt and dismissive, with no bridge. The closed question about operations adds to the jolt."
+],
+"c0701b-aa22": [
+"A compound question asks for more than one answer at once. The resident asked nothing at all.",
+"",
+"The resident filled the space at once with reassurance. No silence occurred.",
+"An interpretation proposes a hidden meaning for the patient's experience. Telling him not to think about it offers no meaning.",
+"Reflection hands back the patient's own words. This reply replaces his concern with the resident's opinion."
+],
+"c0701b-aa23": [
+"Moving to family history abandons the event without curing the problem. Her uncertainty likely reflects three questions arriving together.",
+"Labeling her as avoidant is judgmental when the confusion came from the way she was asked.",
+"Supplying the answers puts the resident's account in place of hers. Information gathering depends on her own words.",
+"Speeding up the same cluster would make it even harder to follow. Each question needs its own turn.",
+""
+],
+"c0701b-aa24": [
+"Reflection would have returned his own words about rage as a statement. Bringing in his father added a meaning he had not offered.",
+"",
+"No string of closed questions is described. The reaction followed a single interpretive statement.",
+"His denial does not settle whether the link is right. An accurate interpretation delivered too early can provoke the same response.",
+"The resident spoke at once, so there was no long pause. The problem is haste, not too much time."
+],
+"c0701b-aa25": [
+"This is quick advice aimed at the crockery, given before anything is understood. It does not help her examine the behavior.",
+"Saying that everyone does it minimizes the event. It gives her no reason to think it over.",
+"",
+"Calling it childish is a judgment that discourages further disclosure. She is likely to become defensive.",
+"A 'why' question early on is often unproductive and can sound accusing. Asking about the outcome is easier to answer."
+],
+"c0701b-aa26": [
+"A judgmental statement passes a verdict on the patient or the behavior. Asking about work expresses no verdict.",
+"A compound question packs more than one query into one turn. This asks only about her job.",
+"",
+"Ambiguous nonverbal communication involves signals such as watch checking or yawning. The error here is in what was said.",
+"Premature advice recommends an action too soon. No advice was given."
+],
+"c0701b-bb01": [
+"Direct confrontation rarely helps, especially at a first examination. Offering proof against the belief is likely to lose her cooperation.",
+"Agreeing endorses a belief that appears delusional. Her distress can be acknowledged without confirming the content.",
+"Changing to sleep dodges her direct question and leaves the belief unexplored. She may take it as dismissal.",
+"Attributing it to illness is a direct challenge made before an opinion has been formed. It may increase guardedness.",
+""
+],
+"c0701b-bb02": [
+"Agreeing endorses a false belief and may reinforce it. Trust is better served by respectful distance.",
+"",
+"Long eye contact is one of the things that can feel intrusive to a very suspicious patient. Persisting is likely to heighten his unease.",
+"Direct confrontation rarely helps and may place the resident among those he distrusts.",
+"Moving closer and adding reassurance intensifies the closeness that already makes him stiffen."
+],
+"c0701b-bb03": [
+"",
+"Sitting out of sight behind a paranoid patient is not what Sullivan advised. He favored being beside the patient, looking in the same direction.",
+"Standing over a seated patient is not the advice and may seem dominating or threatening to a suspicious man.",
+"This is the confronting position Sullivan advised against, made worse by the very close contact.",
+"A desk adds distance but keeps the two face to face. Sullivan's point was to avoid that direct confrontation of gazes."
+],
+"c0701b-bb04": [
+"Telling him the behavior is abnormal is judgmental and yields no information about why he did it.",
+"Passing over it loses a possible cue to psychosis. A neutral question need not embarrass him.",
+"",
+"Nothing described is threatening, so ending the interview and calling security is out of proportion.",
+"Family information may be useful later, but he is the one who can explain the act now, while it is fresh."
+],
+"c0701b-bb05": [
+"",
+"Psychomotor slowing is a reduction in movement and response seen in depression. A deliberate spin to carry out a phrase is something else.",
+"An auditory hallucination is hearing what others do not. He reports no voice or sound.",
+"Nothing points to an external incentive or an exaggerated symptom list. An odd act with a literal explanation is not evidence of faking.",
+"An idiom of distress is a culturally shared way of expressing suffering. No cultural usage is suggested, and he acted the words out literally."
+],
+"c0701b-bb06": [
+"A flat denial challenges the delusion directly and is unlikely to persuade her. She may read it as further evidence of the plot.",
+"Ignoring the change lets the suspicion grow and shuts down the interview. The cue should be addressed.",
+"",
+"This sounds judgmental and treats her idea as strange. She is likely to become more guarded.",
+"Moving closer can feel intrusive or threatening to a suspicious patient. Keeping some distance is safer."
+],
+"c0701b-bb07": [
+"",
+"Waiting indefinitely on open questions has produced very little in 20 minutes. Severe symptoms may require a more directive format.",
+"Slow, brief replies are expected with severe depression. Nothing suggests feigning.",
+"This reads a symptom as a refusal. He is answering, only slowly and sparingly.",
+"Urging more effort ignores the slowing and low motivation that come with the illness and may deepen his sense of failure."
+],
+"c0701b-bb08": [
+"This blames her for the hopelessness and warns of failure. It is likely to make her feel worse.",
+"",
+"Ending the session treats a symptom as unwillingness. Hopelessness should be met now, and its presence also raises concern about suicide.",
+"Comparing her with others minimizes her suffering and offers no help.",
+"Pointing to reasons for gratitude brushes aside the feeling and may add guilt."
+],
+"c0701b-bb09": [
+"Estimating from age would put invented data in the record. Missing facts should be sought from someone who knows them.",
+"Giving up is premature while other people may be able to supply the dates and treatments.",
+"He already needed direct questions because of severe depression. Going back to a wholly open format is likely to yield even less.",
+"",
+"More pressure with the same questions is unlikely to recover information after more than an hour and may tire and discourage him."
+],
+"c0701b-bb10": [
+"Low mood is not a precondition for assessing risk. Waiting for a later report may miss thoughts present today.",
+"A composed appearance does not rule out suicidal thinking. Many people with such thoughts show few or no signs.",
+"The assessment is part of this psychiatric interview and should not be handed to another doctor.",
+"",
+"She may never volunteer it. The clinician needs to raise the subject."
+],
+"c0701b-bb11": [
+"This leading negative invites him to say no. It does not tell him that such thoughts are understandable.",
+"Asking for a promise requests reassurance for the interviewer and does not find out what he is thinking.",
+"Presenting the question as paperwork signals little interest in the answer and does not normalize the experience.",
+"Stressing harm to his family and presuming the answer adds guilt and discourages disclosure.",
+""
+],
+"c0701b-bb12": [
+"Acute intoxication raises suicide risk. It is not protective.",
+"",
+"A recent arrest is listed among the problems that heighten risk.",
+"Insomnia seems to add to current suicide risk, and he sleeps only three hours.",
+"Living alone counts on the risk side. His friends' daily help is the protective element."
+],
+"c0701b-bb13": [
+"Protective factors never end the inquiry. A prior attempt, severe anxiety and major depression all require a full assessment.",
+"They are relevant findings and belong in the record, weighed against the risks.",
+"Nothing makes their value depend on family confirmation. Her own pregnancy and beliefs can be noted, with their limits.",
+"Protective factors do not erase a history of attempts, which remains an important risk factor.",
+""
+],
+"c0701b-bb14": [
+"Nothing in the history points to cognitive decline. A homicidal threat and recent arrest call for asking about self-harm.",
+"",
+"No elevated mood or overactivity is reported. The pressing concern that travels with homicidal thinking and arrest is suicide.",
+"No confusion or fluctuating awareness is described, so delirium is not the risk these facts raise.",
+"No motor or behavioral signs of catatonia are mentioned. His threat and arrest point to suicide risk."
+],
+"c0701b-bb15": [
+"Bargaining for good behavior with a promise of discharge may not be possible to keep, and a broken promise can fuel aggression.",
+"",
+"Firm sustained eye contact can be taken as a challenge. Stimulation and perceived threat should be kept low.",
+"He needs evaluation. Safety planning makes it possible to go ahead without cancelling.",
+"Seeing a shouting, agitated man alone puts safety second to privacy. An attendant should be arranged."
+],
+"c0701b-bb16": [
+"Saying admission will not happen is misleading when it looks likely. Learning the truth later may set off aggression.",
+"",
+"Withholding conversation until he is polite is a display of dominance that may raise tension.",
+"This is a threat. It is likely to increase agitation and it damages any cooperation.",
+"This is a bargain that probably cannot be honored. Agitation is likely to escalate when he is admitted anyway."
+],
+"c0701b-bb17": [
+"Raising the voice adds stimulation and invites a contest of control, which can speed escalation.",
+"",
+"Carrying on to finish the questions takes a needless risk when limits have already failed. The history can wait.",
+"Dismissing the threats provokes him and ignores a warning sign that should be taken seriously.",
+"Blocking the door places the resident at risk and is a confrontational show of control. Help should be summoned."
+],
+"c0701b-bb18": [
+"He is tense but not threatening, and simple measures have not been tried. Discharge without an evaluation does not address his needs or any risk.",
+"Asserting authority is a show of dominance that tends to raise tension.",
+"Pushing on a topic that visibly tightens him up is likely to increase agitation. It can be revisited later.",
+"",
+"Making a cigarette or its substitute conditional on answers is a bargain and a use of control. His needs should be met to lower tension."
+],
+"c0701b-bb19": [
+"Public officials are not the usual targets when an acutely ill patient turns violent, and no threat against any is reported.",
+"People from his childhood are not mentioned as current contacts or targets. Those he lives with come first.",
+"Strangers are less often the victims than people close to the patient.",
+"Nothing in the history mentions celebrities. The likely victims are those in daily contact with him.",
+""
+]
+})

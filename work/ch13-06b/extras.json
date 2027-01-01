@@ -1,0 +1,285 @@
+{
+ "intro": "Acute mania has many effective treatments; acute bipolar depression has few. This entry starts with what is linked to attempts and to deaths by suicide in bipolar disorder. It then covers drug choice, emergency care and ECT in acute mania, and the separate evidence and treatment lines for acute bipolar depression.",
+ "objectives": [
+  "Separate, in bipolar disorder, what is linked to suicide attempts from what is linked to death by suicide",
+  "Compare lithium, valproate, carbamazepine and the antipsychotics in acute mania, including the use of serum levels",
+  "Manage agitation in mania by choosing the setting, the route and the drug",
+  "Match a first-line antimanic treatment to the patient, and know when to switch, combine or use ECT",
+  "Identify which drugs treat bipolar depression and which treat only mania",
+  "Weigh the benefit of an add-on antidepressant against the risk of mood switch",
+  "Apply the CANMAT/ISBD treatment lines when a first-line treatment for bipolar depression fails"
+ ],
+ "summary": "Suicide risk in bipolar disorder, treatment of acute mania from the emergency room to ECT, and first-line to third-line treatment of acute bipolar depression.",
+ "short": "Mania and Bipolar Depression",
+ "glossary": [
+  [
+   "Standardized mortality ratio (SMR)",
+   "The mortality measure used in suicide studies; in bipolar disorder the SMR for suicide is higher in women than in men.",
+   "Section 13.6b"
+  ],
+  [
+   "Divalproex",
+   "Valproic acid paired with sodium valproate in equal (1:1) molar amounts.",
+   "Section 13.6b"
+  ],
+  [
+   "Oral loading (divalproex)",
+   "Giving 20 or 30 mg/kg/day for the first 2 days and then 20 mg/kg/day, which may bring antimanic benefit by day 5 or earlier.",
+   "Section 13.6b"
+  ],
+  [
+   "Mixed features specifier",
+   "The DSM-5 label for symptoms of the opposite pole during a manic or depressive episode; it replaced the mixed episode.",
+   "Section 13.6b"
+  ],
+  [
+   "Combination therapy",
+   "Treatment in which both drugs start at the same time.",
+   "Section 13.6b"
+  ],
+  [
+   "Add-on therapy",
+   "Treatment in which one drug starts first and a second is added later.",
+   "Section 13.6b"
+  ],
+  [
+   "Enzyme induction",
+   "The action by which carbamazepine speeds its own breakdown and that of other drugs, so that antipsychotic levels fall.",
+   "Section 13.6b"
+  ],
+  [
+   "Protein kinase C (PKC)",
+   "An enzyme inhibited by tamoxifen; lithium and valproate also act on its signaling pathway.",
+   "Section 13.6b"
+  ],
+  [
+   "Endoxifen",
+   "The active metabolite of tamoxifen, as effective as valproate for acute mania in two randomized trials.",
+   "Section 13.6b"
+  ],
+  [
+   "Inhaled loxapine (ADASUVE)",
+   "A fast-acting inhaled antipsychotic for agitation in mania; it can cause bronchospasm and is contraindicated in asthma and COPD.",
+   "Section 13.6b"
+  ],
+  [
+   "Delirious mania",
+   "A form of mania needing a rapid response, in which ECT may be a first-line treatment.",
+   "Section 13.6b"
+  ],
+  [
+   "Manic switch",
+   "A change into mania or hypomania that antidepressants may trigger in bipolar disorder.",
+   "Section 13.6b"
+  ],
+  [
+   "CANMAT/ISBD guidelines",
+   "The 2018 recommendations that rank treatments for mania and bipolar depression as first-line, second-line, third-line or not recommended.",
+   "Section 13.6b"
+  ],
+  [
+   "Breakthrough depression",
+   "A depressive episode during maintenance treatment, often due to a low dose, nonadherence or an ineffective drug.",
+   "Section 13.6b"
+  ],
+  [
+   "Ketamine",
+   "A noncompetitive NMDA antagonist that can rapidly improve depressive symptoms at a subanesthetic infused dose.",
+   "Section 13.6b"
+  ],
+  [
+   "Magnetic seizure therapy (MST)",
+   "A fairly new method that brings on a seizure with magnetic stimulation of the brain; it is gentler on cognition but less effective than ECT.",
+   "Section 13.6b"
+  ],
+  [
+   "Transcranial direct current stimulation (tDCS)",
+   "A treatment that passes a low-amplitude direct current through electrodes on the scalp.",
+   "Section 13.6b"
+  ]
+ ],
+ "lookalike": {
+  "id": "moodstabilizers-1306b",
+  "title": "Four mood stabilizers, two poles",
+  "summary": "Lithium, valproate, carbamazepine and lamotrigine are often grouped together, but they differ by pole, by the use of levels and by their main safety check.",
+  "items": [
+   "Lithium",
+   "Valproate",
+   "Carbamazepine",
+   "Lamotrigine"
+  ],
+  "rows": [
+   [
+    "Acute mania (single drug)",
+    "First-line",
+    "First-line",
+    "Second-line",
+    "Not recommended"
+   ],
+   [
+    "Acute bipolar depression (single drug)",
+    "First-line",
+    "Second-line",
+    "Third-line",
+    "First-line"
+   ],
+   [
+    "Patient it suits",
+    "Classic euphoric mania; mania, depression, euthymia pattern; family history",
+    "Irritable or mixed mania, substance use, brain trauma, many past episodes",
+    "Later-line use when weight gain is a concern",
+    "Frequent depressions with infrequent, mild manias"
+   ],
+   [
+    "Serum level in mania",
+    "0.8 to 1.2 mEq/L likely needed",
+    "Linear: aim for at least 94 µg/mL",
+    "No link to effect",
+    "Not used: ineffective in mania"
+   ],
+   [
+    "Speed",
+    "Separates from placebo by day 7 in mania",
+    "Day 7 in mania; day 5 or earlier with loading",
+    "About 1 week to 10 days in mania",
+    "Weeks, because of slow titration"
+   ],
+   [
+    "Main safety check",
+    "Kidney function and toxicity signs",
+    "Pregnancy risk and contraception",
+    "HLA-B*1502 and drug interactions",
+    "Slow titration because of Stevens-Johnson syndrome"
+   ]
+  ],
+  "keys": [
+   "**Lamotrigine** is a drug for the depressive pole: first-line in bipolar depression, ineffective in acute mania.",
+   "**Lithium** fits euphoric mania with few past episodes; **valproate** fits irritable or mixed mania with many, but not a woman who could become pregnant.",
+   "Levels guide **lithium** and **valproate** in mania. Dose **carbamazepine** by clinical effect."
+  ],
+  "links": [
+   {
+    "ch": "ch13-06b",
+    "sec": "s1306b-a3",
+    "label": "Divalproex and Other Anticonvulsants in Acute Mania"
+   },
+   {
+    "ch": "ch13-06b",
+    "sec": "s1306b-a8",
+    "label": "Choosing a First-Line Treatment for Acute Mania"
+   },
+   {
+    "ch": "ch13-06b",
+    "sec": "s1306b-b5",
+    "label": "Choosing First-Line Treatment"
+   }
+  ]
+ },
+ "pretest": [
+  "c1306b-aa04",
+  "c1306b-aa09",
+  "c1306b-aa20",
+  "c1306b-aa27",
+  "c1306b-aa30",
+  "c1306b-bb06",
+  "c1306b-bb09",
+  "c1306b-bb21"
+ ],
+ "visual": {
+  "sec": "s1306b-b6",
+  "block": {
+   "type": "heatmap",
+   "title": "Same drug, two poles: treatment line as a single agent",
+   "cols": [
+    "Acute mania",
+    "Acute bipolar I depression"
+   ],
+   "rows": [
+    {
+     "label": "Lithium",
+     "v": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Quetiapine",
+     "v": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Cariprazine",
+     "v": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Divalproex",
+     "v": [
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Aripiprazole",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "ECT",
+     "v": [
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Olanzapine",
+     "v": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Carbamazepine",
+     "v": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Ziprasidone",
+     "v": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Lamotrigine",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Gabapentin",
+     "v": [
+      0,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not recommended",
+    "Third-line",
+    "Second-line",
+    "First-line"
+   ],
+   "note": "Drawn from the two treatment-line tables (Tables 13.6-6 and 13.6-7). Single-agent use only; some drugs rank differently as add-ons."
+  }
+ }
+}

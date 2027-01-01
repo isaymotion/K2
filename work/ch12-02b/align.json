@@ -1,0 +1,6 @@
+[
+ {"sec":"s1202b-b2","old_fact":"definitions of catalepsy and waxy flexibility; excitement as the commonest catatonia; maternal age and catatonia","new_fact":"UNVERIFIED and doubtful: keep the guide text as the source has it, but no card may test the exact wording of catalepsy versus waxy flexibility, the 'most common form' claim or the maternal-age claim","cards_must_change":true},
+ {"sec":"s1202b-b3","old_fact":"catatonia in up to 35 percent of inpatients (attributed to DSM-5)","new_fact":"UNVERIFIED attribution: keep the figure as the source has it but do not test it in cards","cards_must_change":true},
+ {"sec":"s1202b-a6","old_fact":"persistent negative symptoms require 12 months","new_fact":"UNVERIFIED and doubtful: do not test the duration in cards","cards_must_change":true},
+ {"sec":"s1202b-b1","old_fact":"drafters' current-term notes written from memory (social anxiety disorder, substance use disorder, alcohol use disorder, autism spectrum disorder)","new_fact":"these DSM-5 names are standard and may stay as brief bracketed terms, for example 'social phobia (social anxiety disorder in DSM-5)'; remove any longer commentary","cards_must_change":false}
+]

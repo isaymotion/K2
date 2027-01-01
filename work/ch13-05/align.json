@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1305-b8",
+  "old_fact": "pregnancy and the postpartum period are protective",
+  "new_fact": "suicide is a leading cause of perinatal death (about 20% of postpartum deaths); the protective effect was probably overstated. No card or case may have 'postpartum' or 'pregnancy' as a protective factor answer; rewrite such cards to ask what the clinician should still do.",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1305-b10",
+  "old_fact": "boxed warning covers children and adolescents",
+  "new_fact": "current labels cover children, adolescents and young adults",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1305-b12",
+  "old_fact": "lithium's antisuicidal effect is strong and well documented; esketamine only with an oral antidepressant",
+  "new_fact": "VA trial 2022 stopped for futility, evidence mainly observational; esketamine label: MDD with acute suicidal ideation or behavior (with oral antidepressant) and TRD (monotherapy allowed since January 2025); not shown to prevent suicide. Cards may say lithium is associated with lower suicide risk in observational studies, not that it is proven.",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1305-a1",
+  "old_fact": "UNVERIFIED: 800,000 suicide deaths a year worldwide, suicide 'predictable in most cases', percentages from psychological autopsy studies, 35% more attempts in women, primary-care recognition figures, 70 to 80% risk reduction with lithium, antiepileptic protective effect (FDA 2008 class warning not mentioned), Gotland study effect",
+  "new_fact": "keep as source; do not test as card or case answers. Drafters' own sample questions and the composite vignette may stay if labelled as teaching aids and consistent with the source.",
+  "cards_must_change": true
+ }
+]
