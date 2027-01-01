@@ -1,0 +1,22 @@
+/* What's new. Newest entry FIRST. version = semver string (also the key for the unseen badge),
+   date = ISO YYYY-MM-DD, title, items: [{ type, text }].
+   Item types: "chapter", "feature", "correction", "update", "content".
+   Optional per item: `ch` (chapter id: tags that chapter "Updated" on the home page while the entry is unseen),
+   `href` (link into the app, e.g. "#/c/ch01-01/guide/s-brief") and `link` (link text, defaults to "Open").
+   For every release: add an entry at the top, then bump APP_META.version (data/app-meta.js), VERSION in sw.js,
+   and "Latest version <Month YYYY>" in the footer (index.html), data/app-meta.js and README.md.
+
+   Example correction:
+     { type: "correction", ch: "ch01-01", text: "Fixed the duration of brief psychotic disorder in the timeline.",
+       href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
+window.APP_CHANGELOG = [
+  {
+    version: '1.0.0',
+    date: '2027-01-01',
+    title: 'Kaplan Comprehensive begins',
+    items: [
+      { type: 'chapter', text: 'Section 1.1, The Neuroscience of Psychiatry: the opening essay of the Neural Sciences chapter. Study guide with 4 sections, 42 high-yield facts, 76 cards including 21 clinical cases with explanations, a pre-test, section checks and 4 updates since the book.', ch: 'ch01-01', href: '#/c/ch01-01/guide', link: 'Open Section 1.1' },
+      { type: 'feature', text: 'The app for Kaplan & Sadock’s Comprehensive Textbook of Psychiatry, 11th edition, has started on the same framework as Kaplan Study. Chapters arrive section by section.' }
+    ]
+  }
+];

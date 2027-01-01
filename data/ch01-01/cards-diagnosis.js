@@ -1,0 +1,25 @@
+/* Section 1.1, The Neuroscience of Psychiatry: diagnosis cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch01-01", "diagnosis", [
+  {"id":"d0101-in01","tag":"Neuroscience and psychiatry","q":"For which two uses in depression was esketamine approved, according to the chapter?","a":"**Treatment-resistant** depression, and depression when **suicide risk** is raised."},
+  {"id":"d0101-in02","tag":"Neuroscience and psychiatry","q":"Which of the two newly approved antidepressants is for depression after childbirth?","a":"**Brexanolone** (intravenous; approved 2019). It is no longer marketed in the United States; **zuranolone**, an oral drug of the same class, was approved for postpartum depression in 2023 (see the update)."},
+  {"id":"d0101-in03","tag":"Neuroscience and psychiatry","q":"For which group of disorders are neurostimulation treatments growing in number?","a":"**Mood disorders**."},
+  {"id":"d0101-in04","tag":"Neuroscience and psychiatry","q":"For which two disorders has genome sequencing found growing numbers of rare risk variants?","a":"**Autism** and **schizophrenia**."},
+  {"id":"d0101-in05","tag":"Neuroscience and psychiatry","q":"How is psychiatry changing its view of the individual patient?","a":"It is moving away from seeing the patient only as an example of a **static diagnostic category**."},
+  {"id":"d0101-in06","tag":"Neuroscience and psychiatry","q":"What does the author predict if clinicians build neurobiology into their formulations?","a":"A **richer understanding** of the patient and **new chances to improve treatment**."},
+  {"id":"d0101-cs01","tag":"Case study","q":"Which cognitive problems did the patient in the case study have?","a":"Problems with **sustained attention** and **memory**, although many intellectual abilities were **preserved**."},
+  {"id":"d0101-cs02","tag":"Case study","q":"Which features of the case suggested autism spectrum disorder?","a":"Strong childhood attention to **nonsocial details**, **perseveration** and mild **irritability** when he was challenged."},
+  {"id":"d0101-cs03","tag":"Case study","q":"How marked was the patient's affective blunting, and how was his functioning?","a":"Blunting was **low**, but many **social and functional** areas were impaired."},
+  {"id":"d0101-cs04","tag":"Case study","q":"Which disorders ran in the patient's family?","a":"**Schizophrenia** and **bipolar disorder**."},
+  {"id":"d0101-cs05","tag":"Case study","q":"How strong is the evidence for drug treatment of clozapine-resistant schizophrenia symptoms?","a":"The evidence base is **small**."},
+  {"id":"d0101-cs06","tag":"Case study","q":"In which patients might lamotrigine help as an add-on to antipsychotic treatment?","a":"Those whose symptoms have been **highly resistant** to treatment, **including clozapine**. It was not found effective in general."},
+  {"id":"d0101-cs07","tag":"Case study","q":"Was there a rationale for valproate in the case study?","a":"**No**. It is often coprescribed with antipsychotics, but **compelling efficacy data are lacking**."},
+  {"id":"d0101-cs08","tag":"Case study","q":"Which parts of the author's assessment did his neuroscience background shape?","a":"The **questions** he asked, his **hypotheses** about the patient and his thoughts on the **treatment plan**."},
+  {"id":"d0101-cs09","tag":"Case study","q":"Could the author use the genetics of schizophrenia to direct this patient's treatment?","a":"**Not yet**. He thought that advances in neuroscience might make it possible **someday**."},
+  {"id":"d0101-rv01","tag":"Neuroscience sections overview","q":"Which six topics make up the homeostatic and appetitive group?","a":"**Psychoneuroendocrinology**, **immune-brain interactions**, **chronobiology**, **sleep and insomnia**, **pain** and **appetite**."},
+  {"id":"d0101-rv02","tag":"Neuroscience sections overview","q":"Which exposures are named as able to change gene expression through epigenomic modification?","a":"**Stress**, **abused substances** and **rewarding stimuli**."},
+  {"id":"d0101-rv03","tag":"Neuroscience sections overview","q":"Why is epigenomics attracting interest for clinical use?","a":"It may help in developing psychiatric **biomarkers**."},
+  {"id":"d0101-rv04","tag":"Neuroscience sections overview","q":"What two treatment outcomes does pharmacogenomics try to predict?","a":"**Safety** and **effectiveness**."},
+  {"id":"d0101-rv05","tag":"Neuroscience sections overview","q":"Which methods are listed under nuclear magnetic resonance?","a":"**sMRI**, **fMRI**, **MRS** and **dwMRI/DTI**."},
+  {"id":"d0101-co01","tag":"Neuroscience and psychiatry","q":"What attitude should psychiatrists take toward current knowledge of psychiatric biology and treatment?","a":"**Humility**. Fundamental parts of the **pathophysiology** are still not understood."},
+  {"id":"d0101-co02","tag":"Neuroscience and psychiatry","q":"Which four aspects of neuropsychiatric disorders does the author say are harder to work out than psychiatry tends to admit?","a":"**Etiology**, **pathophysiology**, **treatment** and **prevention**."}
+]);
