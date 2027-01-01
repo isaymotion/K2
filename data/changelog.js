@@ -11,6 +11,17 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '2.2.0',
+    date: '2027-01-02',
+    title: 'Sections 12.17 and 13.5: other psychotic disorders, and suicidal behavior in mood disorders',
+    items: [
+      { type: 'chapter', text: 'Section 12.17a, Other Psychotic Disorders I: Brief Psychotic, Schizophreniform and Delusional Disorders. 17 guide sections, 206 high-yield facts, 189 cards including 70 clinical cases with explanations, a pre-test and section checks.', ch: 'ch12-17a', href: '#/c/ch12-17a/guide', link: 'Open Section 12.17a' },
+      { type: 'chapter', text: 'Section 12.17b, Other Psychotic Disorders II: Delusional Types, Schizoaffective, Substance-Induced and Medical Psychoses. 22 guide sections, 266 high-yield facts, 250 cards including 84 clinical cases with explanations, a pre-test and section checks.', ch: 'ch12-17b', href: '#/c/ch12-17b/guide', link: 'Open Section 12.17b' },
+      { type: 'chapter', text: 'Section 13.5, Mood Disorders: Suicidal Behavior. 23 guide sections, 250 high-yield facts, 203 cards including 77 clinical cases with explanations, a pre-test and section checks, and 3 updates since the book.', ch: 'ch13-05', href: '#/c/ch13-05/guide', link: 'Open Section 13.5' },
+      { type: 'update', text: 'Update boxes in 13.5 cover suicide risk in pregnancy and after birth, the antidepressant boxed warning for young adults, the randomized lithium trial, and the current esketamine label.' }
+    ]
+  },
+  {
     version: '2.1.0',
     date: '2027-01-02',
     title: 'Section 13.6: drug treatment of depression and bipolar disorder',

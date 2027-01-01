@@ -46,6 +46,16 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch12-17a', number: '12.17a', title: 'Other Psychotic Disorders I: Brief Psychotic, Schizophreniform and Delusional Disorders', short: 'Brief and Delusional Psychoses',
+    summary: 'Brief psychotic disorder, its ICD-11 acute and transient counterpart, schizophreniform disorder, and the history, causes and criteria of delusional disorder, with the durations and findings that separate them.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-17b', number: '12.17b', title: 'Other Psychotic Disorders II: Delusional Types, Schizoaffective, Substance-Induced and Medical Psychoses', short: 'Other Psychotic Disorders II',
+    summary: 'Types, differential and course of delusional disorder; schizoaffective disorder; psychosis caused by substances, medications or medical illness; catatonia; and the other specified and unspecified categories, with attenuated psychosis and shared delusions.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch13-03a', number: '13.3a', title: 'Mood Disorders, Clinical Features I: Moods, Depressive and Manic Syndromes', short: 'Mood: Depressive & Manic Signs',
     summary: 'From normal mood and temperament to the depressive and manic syndromes: core signs, psychosis, suicide risk, sleep and body changes, hypomania, and how mood disorders are classified.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
@@ -58,6 +68,11 @@ KS.manifest = [
   {
     id: 'ch13-03c', number: '13.3c', title: 'Mood Disorders, Clinical Features III: Differential Diagnosis', short: 'Mood Differential Diagnosis',
     summary: 'How to tell mood disorders from grief, anxiety, personality problems, substance use, physical illness, dementia, schizophrenia and schizoaffective disorder.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-05', number: '13.5', title: 'Mood Disorders: Suicidal Behavior', short: 'Suicidal Behavior',
+    summary: 'How to assess and formulate suicide risk in mood disorders, talk with a person in crisis, manage acute danger, respond to suicidality on antidepressants and plan long-term prevention.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {

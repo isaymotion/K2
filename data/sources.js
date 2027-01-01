@@ -4,6 +4,8 @@
 (function () {
   var DM = function (q) { return 'https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=' + encodeURIComponent(q); };
   KS.sourceLinks = [
+    /* ch13-05 */
+    {"m": "Chin 2022, Suicide and Maternal Mortality", "label": "Chin K et al., Suicide and maternal mortality, Curr Psychiatry Rep 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8976222"},
     /* ch13-06b */
     {"m": "Psychiatric News 2022, Caplyta approved for bipolar depression", "label": "Psychiatric News, 2022: Caplyta now approved for bipolar depression", "url": "https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2022.2.31"},
     {"m": "Katz 2022, Lithium Treatment in the Prevention of Repeat Suicide-Related Outcomes", "label": "Katz IR et al., Lithium treatment in the prevention of repeat suicide-related outcomes in veterans, JAMA Psychiatry 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600458"},

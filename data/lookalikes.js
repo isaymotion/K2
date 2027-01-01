@@ -799,5 +799,206 @@ KS.lookalikes = [
       "label": "Choosing a maintenance drug: lines of treatment"
     }
   ]
+},
+{
+  "id": "riskformulation-1305",
+  "title": "Status, state, resources or foreseeable change?",
+  "summary": "The four judgments of a suicide risk formulation sound alike. Each answers a different question and belongs to a different step of the plan.",
+  "items": [
+    "Risk status",
+    "Risk state",
+    "Available resources",
+    "Foreseeable changes"
+  ],
+  "rows": [
+    [
+      "Question",
+      "How does the risk compare with that of a stated group?",
+      "Is the risk higher or lower than at baseline or another chosen time?",
+      "What strengths can support safety in the crisis?",
+      "What could soon raise the risk quickly?"
+    ],
+    [
+      "Compared with",
+      "Other people",
+      "The patient's own past",
+      "No comparison",
+      "No comparison"
+    ],
+    [
+      "Sample note",
+      "\"Higher risk than most patients on this ward.\"",
+      "\"Lower risk than at last month's visit.\"",
+      "\"His sister can stay with him tonight.\"",
+      "\"A bad result at next week's hearing could raise the risk quickly.\""
+    ],
+    [
+      "Bedside step",
+      "Compare with a named group",
+      "Compare with the patient's baseline",
+      "Look for support",
+      "Look ahead to what would call for a fresh look at the plan"
+    ]
+  ],
+  "keys": [
+    "**Status** looks sideways at other people. **State** looks back at the same patient.",
+    "**Resources** are strengths available in the crisis. **Foreseeable changes** are events that have not happened yet.",
+    "A list of risk factors is **not** a formulation: record the judgment and the response that follows."
+  ],
+  "links": [
+    {
+      "ch": "ch13-05",
+      "sec": "s1305-a2",
+      "label": "From risk assessment to risk formulation"
+    }
+  ]
+},
+{
+  "id": "nonschizophrenia-psychoses-1217a",
+  "title": "Four psychoses that are not schizophrenia",
+  "summary": "These four diagnoses differ mainly in how long they last, which symptoms are needed and what happens to functioning.",
+  "items": [
+    "Brief psychotic disorder",
+    "Acute and transient psychotic disorder (ICD-11)",
+    "Schizophreniform disorder",
+    "Delusional disorder"
+  ],
+  "rows": [
+    [
+      "Duration",
+      "At least 1 day, under 1 month",
+      "Usually days to 1 month; 3 months at most",
+      "At least 1 month, under 6 months",
+      "At least 1 month (ICD-11: 3 months)"
+    ],
+    [
+      "Symptoms needed",
+      "One or more, including a delusion, hallucination or disorganized speech",
+      "Psychotic symptoms that change quickly, often with perplexity",
+      "Two of the five criterion A symptoms, one from the first three",
+      "One or more delusions; criterion A for schizophrenia never met"
+    ],
+    [
+      "Onset",
+      "Onset of psychosis; no time to peak is set",
+      "Acute, no prodrome, peak within 2 weeks",
+      "Similar to schizophrenia; onset within 4 weeks is a good sign",
+      "Builds slowly in Kraepelin's account"
+    ],
+    [
+      "Functioning",
+      "Returns to the premorbid level",
+      "Full recovery is usual, even between episodes",
+      "May drop in the episode, then returns to baseline within 6 months",
+      "Largely spared outside the delusion"
+    ],
+    [
+      "Sex ratio",
+      "More women",
+      "More women",
+      "Five times higher in men in a Finnish study",
+      "About equal; jealous type seems more common in men"
+    ],
+    [
+      "Course",
+      "Relapse is common, and the label often changes",
+      "39% to 47% recur over 3 to 4 years",
+      "45% to 75% change to schizophrenia or schizoaffective disorder in most studies",
+      "Usually chronic"
+    ]
+  ],
+  "keys": [
+    "Ask **how long** first: under 1 month is brief, and 1 month to under 6 months with two criterion A symptoms is schizophreniform.",
+    "A psychosis of 6 weeks that clears fully can fit the **ICD-11** acute and transient category but not DSM-5-TR brief psychotic disorder.",
+    "A delusion that stands **almost alone**, with functioning spared, points to delusional disorder.",
+    "If the patient has not recovered, write **provisional** and review the diagnosis."
+  ],
+  "links": [
+    {
+      "ch": "ch12-17a",
+      "sec": "s1217a-a3",
+      "label": "ICD-11 and DSM-5-TR Compared"
+    },
+    {
+      "ch": "ch12-17a",
+      "sec": "s1217a-b2",
+      "label": "Schizophreniform Disorder: History and Nosology"
+    },
+    {
+      "ch": "ch12-17a",
+      "sec": "s1217a-b8",
+      "label": "Delusional Disorder: Diagnostic Criteria"
+    }
+  ]
+},
+{
+  "id": "timeline-1217b",
+  "title": "Delusions and mood: four disorders, one timeline",
+  "summary": "Compare how psychosis and mood episodes line up over time.",
+  "items": [
+    "Delusional disorder",
+    "Schizophrenia",
+    "Schizoaffective disorder",
+    "Mood disorder with psychotic features"
+  ],
+  "rows": [
+    [
+      "Psychotic picture",
+      "Delusions, without the hallucinations or disorganization typical of schizophrenia",
+      "Often hallucinations or disorganization, with negative symptoms",
+      "Criterion A of schizophrenia together with a mood episode",
+      "Delusions or hallucinations during a full mood syndrome"
+    ],
+    [
+      "Psychosis without a mood episode",
+      "Yes, for most of the illness",
+      "Yes; depression may be added on top",
+      "Yes, for at least 2 weeks",
+      "No, only during mood episodes"
+    ],
+    [
+      "Share of time in a mood episode",
+      "Brief beside the delusions",
+      "Too little to fill most of the illness",
+      "Most of the active and residual illness",
+      "The mood episode frames the psychosis"
+    ],
+    [
+      "Functioning",
+      "Mostly preserved; harm comes from acting on the belief",
+      "Falls from the earlier level",
+      "Deficits may be greater than in bipolar disorder",
+      "In bipolar disorder, deficits may be smaller than in schizoaffective disorder"
+    ],
+    [
+      "Not fully remitted over 2 years (Suffolk County)",
+      "Not among the groups compared",
+      "87%",
+      "75%",
+      "22% for bipolar disorder, 40% for major depression"
+    ]
+  ],
+  "keys": [
+    "Ask what happened **between mood episodes**. Psychosis that stops when mood recovers points to a **mood disorder with psychotic features**.",
+    "Count the time. **2 or more weeks** of psychosis alone plus mood symptoms for the **majority** of the illness points to **schizoaffective disorder**.",
+    "Hallucinations, disorganization or prominent negative symptoms argue **against delusional disorder**."
+  ],
+  "links": [
+    {
+      "ch": "ch12-17b",
+      "sec": "s1217b-a5",
+      "label": "Delusional Disorder Versus Other Psychiatric Disorders"
+    },
+    {
+      "ch": "ch12-17b",
+      "sec": "s1217b-a8",
+      "label": "Schizoaffective Disorder: Criteria, Types and Specifiers"
+    },
+    {
+      "ch": "ch12-17b",
+      "sec": "s1217b-b1",
+      "label": "Schizoaffective Disorder: Differential Diagnosis and Course"
+    }
+  ]
 }
 ];
