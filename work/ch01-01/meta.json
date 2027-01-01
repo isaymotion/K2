@@ -1,0 +1,12 @@
+{
+ "intro": "Section 1.1 opens the textbook's first chapter, Neural Sciences. It is a short essay by John H. Krystal on why brain science belongs in everyday psychiatry. It lists what has changed since the last edition, works through a case conference in which genetics and pharmacology shaped the formulation, maps the 30 neuroscience sections that follow, and ends with a call for both ambition and humility.",
+ "objectives": [
+  "Explain why the author says neuroscience belongs in the psychiatric formulation, and name the technologies and fields he credits for recent progress.",
+  "Describe the path he hopes for from rare gene variants to disease-modifying treatment, and the example he uses.",
+  "Use the case study to explain how shared genetic risk blurs the lines between schizophrenia, autism spectrum disorder and bipolar disorder.",
+  "Compare the rationale the author gives for adding lamotrigine and for adding valproate to clozapine.",
+  "Place each group of neuroscience sections by theme, and define genome, transcriptome, proteome, epigenomics and pharmacogenomics as the section uses them.",
+  "State the author's closing points on the limits of current knowledge and the reasons to keep going."
+ ],
+ "seed": "b"
+}
