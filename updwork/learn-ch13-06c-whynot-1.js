@@ -161,7 +161,7 @@
 "Olanzapine does have preventive effect against both poles, including as an add-on."
 ],
 "c1306c-aa24": [
-"Third-line is a ranking, not a ban. A drug that ended her mania and is well tolerated may be continued.",
+"Missing maintenance data are not a ban. A drug that ended her mania and is well tolerated may be continued.",
 "An antidepressant alone gives no antimanic protection and is not recommended for maintenance.",
 "",
 "Gabapentin is not recommended for maintenance, so this swaps a working drug for an ineffective one.",

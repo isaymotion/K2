@@ -22,7 +22,7 @@
    },
    {
     "q": "How do attempts compare in number with suicide deaths worldwide, and how should ideation be detected?",
-    "a": "Attempts exceed the roughly **800,000** yearly deaths by **a factor of 10 or more**. Thoughts and plans are more common still and hard to measure, so **ask about them directly**."
+    "a": "Attempts exceed the yearly deaths (about 800,000 in older estimates; **727,000** in 2021 by the WHO figure in the update) by **a factor of 10 or more**. Thoughts and plans are more common still and hard to measure, so **ask about them directly**."
    }
   ],
   "s1305-a2": [

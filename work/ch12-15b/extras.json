@@ -1,0 +1,247 @@
+{
+ "intro": "Recovery-oriented services put the person's own goals at the center and add housing, work, peer support and shared decisions to medication. Medical and recovery models answer the same challenges with very different programs, and long-term studies show that outcomes vary widely. Evidence-based practices sit beside promising but less proven ones, such as Open Dialogue, the Hearing Voices Network and Soteria. Trauma-informed care, collaborative prescribing and peer support specialists complete the picture.",
+ "objectives": [
+  "Compare medical-model and recovery-model services at each stage of care",
+  "Summarize long-term outcome studies and the predictors of outcome",
+  "Describe person-centered prescribing and shared decisions about medication",
+  "Identify who benefits from assertive community treatment, supported employment, Housing First, WRAP and motivational interviewing",
+  "Describe Open Dialogue, the Hearing Voices Network and Soteria, with the limits of their evidence",
+  "Apply the four tasks and six principles of a trauma-informed approach",
+  "Explain what peer support specialists do and what the evidence shows"
+ ],
+ "summary": "Recovery-model services, long-term outcomes, evidence-based and exemplary practices, trauma-informed care, the psychiatrist's role in collaborative prescribing, and peer support specialists.",
+ "short": "Recovery II: Services and Roles",
+ "glossary": [
+  [
+   "Recovery equity",
+   "A commitment to fair chances of recovery in BIPOC communities.",
+   "Section 12.15b"
+  ],
+  [
+   "Structural formulation",
+   "A way of understanding a person's health that counts place and social determinants of health, including racism, among its causes.",
+   "Section 12.15b"
+  ],
+  [
+   "Emotional CPR",
+   "A public health program that teaches empathic listening and empowering relationships, so that people grow their own response to an emotional crisis.",
+   "Section 12.15b"
+  ],
+  [
+   "Full-Service Partnership",
+   "A multidisciplinary community team with specialists that works collaboratively on quality of life goals and growing self-responsibility.",
+   "Section 12.15b"
+  ],
+  [
+   "PACE Clinic",
+   "The Personal Assessment and Crisis Evaluation Clinic, opened in 1994 to delay or prevent psychosis in young people.",
+   "Section 12.15b"
+  ],
+  [
+   "Assertive community treatment (ACT)",
+   "A team approach that brings integrated care into the community for people whose impairments keep them from managing in less intensive services.",
+   "Section 12.15b"
+  ],
+  [
+   "Assertive outreach",
+   "Continued offers of help by an ACT team to people who are not engaging.",
+   "Section 12.15b"
+  ],
+  [
+   "Supported employment (SE)",
+   "A program that helps any interested client with psychosis to find a competitive job quickly, guided by the client's preferences.",
+   "Section 12.15b"
+  ],
+  [
+   "Housing First (HF)",
+   "A model that treats permanent housing as a human right and does not make it a step to be earned.",
+   "Section 12.15b"
+  ],
+  [
+   "Housing readiness",
+   "Conditions in the Continuum of Care model, such as sobriety or taking prescribed medication, that must be met before moving toward permanent housing.",
+   "Section 12.15b"
+  ],
+  [
+   "Wellness Recovery Action Planning (WRAP)",
+   "A peer-led self-management program that people can use without being in formal mental health care.",
+   "Section 12.15b"
+  ],
+  [
+   "Exemplary practice",
+   "A practice with early data that suggest benefit but too little research to be called evidence-based.",
+   "Section 12.15b"
+  ],
+  [
+   "Crisis Intervention Team (CIT)",
+   "A model that joins police and mental health systems to steer people with serious mental illness toward services when appropriate.",
+   "Section 12.15b"
+  ],
+  [
+   "Criminalization hypothesis",
+   "The idea that mental illness causes criminal behavior.",
+   "Section 12.15b"
+  ],
+  [
+   "Hearing voices group",
+   "A self-help group in which people who hear voices are the experts and every view of what voices are is treated as valid.",
+   "Section 12.15b"
+  ],
+  [
+   "Affect-logic theory",
+   "The theory that a sharp rise in affective tension triggers psychosis in vulnerable people and that sustained calm brings remission.",
+   "Section 12.15b"
+  ],
+  [
+   "Being with and doing with",
+   "The Soteria principles of forming an empathetic relationship (being with) and sharing meaningful everyday activities (doing with).",
+   "Section 12.15b"
+  ],
+  [
+   "Self-efficacy",
+   "Believing, and having seen, that one's own actions make a difference.",
+   "Section 12.15b"
+  ],
+  [
+   "Peer support specialist (PSS)",
+   "Someone active in their own recovery, who may hold a certificate, and who gives support based on openly shared lived experience.",
+   "Section 12.15b"
+  ]
+ ],
+ "lookalike": {
+  "id": "rec-programs-1215b",
+  "title": "Four recovery approaches that are easy to mix up",
+  "summary": "Open Dialogue, the Hearing Voices Network, Soteria and WRAP all give weight to the person's own view, but they differ in setting, leaders and aim.",
+  "items": [
+   "Open Dialogue",
+   "Hearing Voices Network",
+   "Soteria",
+   "WRAP"
+  ],
+  "rows": [
+   [
+    "What it is",
+    "Treatment meetings with the person, family and network",
+    "A network that supports self-help groups",
+    "A small home-like house in the community",
+    "A self-management program"
+   ],
+   [
+    "Who leads",
+    "Two or more therapists",
+    "Members, who are the experts",
+    "Staff, a large share of them lay people",
+    "Peers"
+   ],
+   [
+    "Main focus",
+    "Dialogue with equal space for different viewpoints",
+    "Accepting voices and making sense of them",
+    "A calm therapeutic milieu: being with and doing with",
+    "Wellness, strengths and social support"
+   ],
+   [
+    "Place of medication",
+    "Not stated",
+    "One of the pathways a member may choose",
+    "Low dose or none, by choice",
+    "Not tied to formal mental health care"
+   ],
+   [
+    "Evidence",
+    "Graded by critics as very low quality",
+    "Exemplary practice; members report better coping",
+    "Limited data: comparable symptom reduction at lower doses",
+    "Linked to fewer symptoms and more hope"
+   ]
+  ],
+  "keys": [
+   "**Family and network in the meeting** points to Open Dialogue.",
+   "**Success without loss of voices** points to the Hearing Voices Network.",
+   "**A house with lay staff and acute psychosis** points to Soteria.",
+   "**Peer-led planning without formal care** points to WRAP."
+  ],
+  "links": [
+   {
+    "ch": "ch12-15b",
+    "sec": "s1215b-a9",
+    "label": "Hearing Voices Network and Open Dialogue"
+   },
+   {
+    "ch": "ch12-15b",
+    "sec": "s1215b-b1",
+    "label": "Soteria: A Home-Like Alternative to Hospital"
+   },
+   {
+    "ch": "ch12-15b",
+    "sec": "s1215b-a7",
+    "label": "CBT for psychosis, WRAP and motivational interviewing"
+   }
+  ]
+ },
+ "pretest": [
+  "c1215b-aa06",
+  "c1215b-aa14",
+  "c1215b-aa17",
+  "c1215b-aa21",
+  "c1215b-aa33",
+  "c1215b-bb03",
+  "c1215b-bb07",
+  "c1215b-bb26"
+ ],
+ "visual": {
+  "sec": "s1215b-a6",
+  "block": {
+   "type": "heatmap",
+   "title": "Housing First compared with Continuum of Care",
+   "cols": [
+    "Housing First",
+    "Continuum of Care"
+   ],
+   "rows": [
+    {
+     "label": "Early housing",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Days housed",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Avoiding emergency visits and admissions",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Less time in hospital",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Effect on substance use",
+     "v": [
+      2,
+      2
+     ]
+    }
+   ],
+   "legend": [
+    "Not reported",
+    "Less favorable",
+    "No difference",
+    "More favorable"
+   ],
+   "note": "Shading shows the direction of each comparison, not the size of the effect."
+  }
+ }
+}

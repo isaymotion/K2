@@ -67,12 +67,12 @@ hy: [
     "Transition risk in 23 cohort studies was **11 percent** at 6 months.",
     "Transition risk in the same studies was **15 percent** at 12 months and **20 percent** at 24 months.",
     "Transition risk in the same studies was **23 percent** at 36 months.",
-    "One long-term study found transition in as many as **65 to 79 percent**.",
+    "A 2021 meta-analysis of 130 studies put transition at **25 percent** by 3 years and **35 percent** by 10 years; one older long-term study reported 65 to 79 percent, which is not typical (see the update).",
     "For self-limited symptoms, **monitoring** may be better than an antipsychotic."
   ] },
   { id: "hy1217b-c6", topic: "Shared delusions", items: [
     "The first description, in 1860, was by **Jules Baillarger**.",
-    "The name folie à deux came from **Lasègue and Falret** in 1877.",
+    "The name folie à deux came from **Lasègue and Jules Falret** in 1877 (not his father Jean-Pierre Falret; see the correction).",
     "DSM-III called the condition **shared paranoid disorder**.",
     "DSM-III-R widened the content to **all types** of delusion.",
     "DSM-5-TR places shared delusions under **other specified** psychotic disorder.",
@@ -105,7 +105,7 @@ dx: [
   { id: "d1217b-cc18", tag: "Attenuated psychosis", q: "How do attenuated symptoms differ from full psychosis?", a: "They are **less severe**, **more transient**, and come with relatively **intact insight**." },
   { id: "d1217b-cc19", tag: "Attenuated psychosis", q: "What problems commonly accompany attenuated psychosis syndrome?", a: "**Depressive disorder**, **suicidality** and **functional impairment**." },
   { id: "d1217b-cc20", tag: "Attenuated psychosis", q: "What were the transition risks in the meta-analysis of 23 cohort studies?", a: "At 6 months **11%**, at 12 months **15%**, at 24 months **20%**, and at 36 months **23%**." },
-  { id: "d1217b-cc21", tag: "Attenuated psychosis", q: "What happens to transition risk after 3 years?", a: "It **stays raised**. One long-term study found a risk as high as **65% to 79%**." },
+  { id: "d1217b-cc21", tag: "Attenuated psychosis", q: "What happens to transition risk after 3 years?", a: "It **keeps accumulating**: about **25%** at 3 years and **35%** at 10 years in a 2021 meta-analysis. One older long-term study reported 65% to 79%, which is not typical (see the update)." },
   { id: "d1217b-cc22", tag: "Attenuated psychosis", q: "What was the prevalence of attenuated psychosis syndrome in the Swiss study?", a: "About **0.3%** of adolescents and young adults." },
   { id: "d1217b-cc23", tag: "Shared delusions", q: "Who is most likely to take on a partner's delusion?", a: "The **submissive** partner, who may be **impressionable** because of personality or **intellectual limitations**." },
   { id: "d1217b-cc24", tag: "Shared delusions", q: "Which delusional themes occur in shared delusions?", a: "**Persecutory** most often (about 70% in one study); also **religious, grandiose** and **somatic**." },

@@ -1,0 +1,268 @@
+{
+ "intro": "People with schizophrenia die many years earlier than the general population, mostly from physical illness and above all from cardiovascular disease. This entry sets out the size of the gap, its medical causes and mechanisms, and the risk factors that can be changed: smoking, weight, blood pressure, lipids and glucose. It then covers prevention, metabolic monitoring on antipsychotics and the psychiatrist's part in coordinated medical care.",
+ "objectives": [
+  "State how large the mortality gap is and how it is measured",
+  "Name the medical causes of excess death, led by cardiovascular disease",
+  "Explain the mechanisms: illness, lifestyle, medication and gaps in care",
+  "Identify modifiable risk factors and how common each is in schizophrenia",
+  "Define metabolic syndrome and apply its criteria",
+  "Plan metabolic monitoring for a patient on an antipsychotic",
+  "Choose interventions for smoking, weight, glucose and lipids, and describe integrated care"
+ ],
+ "summary": "How much earlier people with schizophrenia die, the medical illnesses and modifiable risk factors behind it, and how to prevent, monitor and treat them on antipsychotics.",
+ "short": "Medical Health in Schizophrenia",
+ "glossary": [
+  [
+   "Standardized mortality ratio (SMR)",
+   "Observed deaths divided by the deaths expected from general population rates; a measure of relative risk.",
+   "Section 12.14"
+  ],
+  [
+   "Years of life lost (YLL)",
+   "Deaths from a cause multiplied by a loss function based on the age at death.",
+   "Section 12.14"
+  ],
+  [
+   "Multimorbidity",
+   "Having more than one physical disease at the same time.",
+   "Section 12.14"
+  ],
+  [
+   "Acute coronary syndrome (ACS)",
+   "Sudden rupture of an atherosclerotic plaque with thrombus formation, which can lead to infarction, heart failure and arrhythmias.",
+   "Section 12.14"
+  ],
+  [
+   "Metabolic syndrome",
+   "A cluster of adiposity, insulin resistance, hypertension, high triglycerides and low HDL that raises the risk of type 2 diabetes and cardiovascular disease.",
+   "Section 12.14"
+  ],
+  [
+   "ATP III",
+   "The Third Adult Treatment Panel of the National Cholesterol Education Program, source of the most widely accepted definition of metabolic syndrome.",
+   "Section 12.14"
+  ],
+  [
+   "ATP III-A",
+   "The adapted ATP III definition proposed by the American Heart Association, with a lower fasting glucose cutoff.",
+   "Section 12.14"
+  ],
+  [
+   "IDF",
+   "International Diabetes Federation, whose definition of metabolic syndrome uses a lower waist cutoff.",
+   "Section 12.14"
+  ],
+  [
+   "Body mass index (BMI)",
+   "Weight in kilograms divided by the square of height in meters.",
+   "Section 12.14"
+  ],
+  [
+   "Dyslipidemia",
+   "Abnormal blood lipids, such as high total or LDL cholesterol or low HDL cholesterol.",
+   "Section 12.14"
+  ],
+  [
+   "Diathesis-stress model",
+   "The view that brain vulnerability and environmental stress interact and lead to both schizophrenia and substance use.",
+   "Section 12.14"
+  ],
+  [
+   "Self-medication hypothesis",
+   "The view that patients use substances to treat their own symptoms; it has little support as the primary explanation.",
+   "Section 12.14"
+  ],
+  [
+   "Primary prevention",
+   "Acting on risk factors before a first event.",
+   "Section 12.14"
+  ],
+  [
+   "Secondary prevention",
+   "Acting after an event, such as a myocardial infarction, to stop another event or death.",
+   "Section 12.14"
+  ],
+  [
+   "Therapeutic nihilism",
+   "The belief that treatment is not worth pursuing, which can creep into the care of people with mental illness.",
+   "Section 12.14"
+  ],
+  [
+   "Integrated clinic",
+   "A clinic where medical clinicians work on-site alongside psychiatrists and the rest of the team.",
+   "Section 12.14"
+  ],
+  [
+   "Medical home",
+   "A model of care with five attributes: comprehensive, patient-centered, coordinated, accessible, and committed to quality and safety.",
+   "Section 12.14"
+  ],
+  [
+   "Carve-out",
+   "Payment for mental health care that is kept separate from the rest of health care.",
+   "Section 12.14"
+  ]
+ ],
+ "lookalike": {
+  "id": "metabolic-definitions-1214",
+  "title": "Three definitions of metabolic syndrome",
+  "summary": "The three definitions share most cutoffs. They differ in the waist cutoff and in the fasting glucose cutoff.",
+  "items": [
+   "ATP III",
+   "ATP III-A",
+   "IDF"
+  ],
+  "rows": [
+   [
+    "Proposed by",
+    "National Cholesterol Education Program",
+    "American Heart Association, as an adapted version",
+    "International Diabetes Federation"
+   ],
+   [
+    "What sets it apart",
+    "The original version",
+    "Lower fasting glucose cutoff: 100 instead of 110 mg/dL",
+    "Lower waist cutoff, to stress central obesity"
+   ],
+   [
+    "Waist, men",
+    "Above 102 cm",
+    "Above 102 cm",
+    "Above 94 cm"
+   ],
+   [
+    "Waist, women",
+    "Above 88 cm",
+    "Above 88 cm",
+    "Above 80 cm"
+   ],
+   [
+    "Triglycerides",
+    "150 mg/dL or more",
+    "150 mg/dL or more",
+    "150 mg/dL or more"
+   ],
+   [
+    "Low HDL",
+    "Below 40 (men) or 50 (women) mg/dL",
+    "Below 40 (men) or 50 (women) mg/dL",
+    "Below 40 (men) or 50 (women) mg/dL"
+   ],
+   [
+    "Blood pressure",
+    "130/85 mm Hg",
+    "130/85 mm Hg",
+    "130/85 mm Hg"
+   ]
+  ],
+  "keys": [
+   "A lower **waist** cutoff points to the **IDF** definition.",
+   "A fasting glucose of 100 to 109 mg/dL meets **ATP III-A** but not the original **ATP III**.",
+   "Triglycerides, HDL and blood pressure do **not** separate the three."
+  ],
+  "links": [
+   {
+    "ch": "ch12-14",
+    "sec": "s1214-a8",
+    "label": "Metabolic syndrome"
+   },
+   {
+    "ch": "ch12-14",
+    "sec": "s1214-a10",
+    "label": "Dyslipidemia, insulin resistance and hyperglycemia"
+   },
+   {
+    "ch": "ch12-14",
+    "sec": "s1214-b3",
+    "label": "Metabolic monitoring on antipsychotics"
+   }
+  ]
+ },
+ "pretest": [
+  "c1214-aa05",
+  "c1214-aa14",
+  "c1214-aa17",
+  "c1214-aa26",
+  "c1214-aa33",
+  "c1214-bb11",
+  "c1214-bb14",
+  "c1214-bb27"
+ ],
+ "visual": {
+  "sec": "s1214-a10",
+  "block": {
+   "type": "heatmap",
+   "title": "Antipsychotics: weight gain and lipid risk",
+   "cols": [
+    "Weight gain",
+    "Raised lipids"
+   ],
+   "rows": [
+    {
+     "label": "Clozapine",
+     "v": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Olanzapine",
+     "v": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Quetiapine",
+     "v": [
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Risperidone",
+     "v": [
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Ziprasidone",
+     "v": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Aripiprazole",
+     "v": [
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Lurasidone",
+     "v": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Haloperidol",
+     "v": [
+      1,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not ranked in this entry",
+    "Lowest risk",
+    "Moderate risk",
+    "Highest risk"
+   ],
+   "note": "For lipids, low-potency conventional drugs as a class are in the highest group and high-potency ones in the lowest. A pale cell means no ranking is given, not that there is no risk."
+  }
+ }
+}

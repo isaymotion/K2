@@ -1,0 +1,223 @@
+{
+ "intro": "Recovery in schizophrenia means more than the absence of symptoms. It is a personal process of regaining hope, control, responsibility and a valued place in the community. Learn why the recovery movement arose, how recovery is defined, what lived experience teaches, and how the recovery model differs from the medical model. The four stages of recovery and the Psychosis Triangle turn these ideas into bedside tools.",
+ "objectives": [
+  "Explain why the recovery movement arose and which programs fed it",
+  "Define recovery as a journey and as quality of life, and name the four SAMHSA domains",
+  "Distinguish the course of the illness from the person's own journey",
+  "Describe the four stages of recovery and what helps or stalls each one",
+  "Compare the medical model with the recovery model and name the three shifts in service delivery",
+  "Apply the three dimensions of the Psychosis Triangle to a patient",
+  "Discuss relapse and warning signs without predicting certain decline"
+ ],
+ "summary": "How recovery in schizophrenia is defined, why the recovery movement arose, the four stages of the journey, the medical and recovery models compared, and the Psychosis Triangle.",
+ "short": "Recovery I: Definitions, Journey",
+ "glossary": [
+  [
+   "Recovery Movement",
+   "The national force formed by the mid-1990s when self-help, rehabilitation, housing, dual diagnosis, trauma-informed and client choice approaches joined together.",
+   "Section 12.15a"
+  ],
+  [
+   "Housing first",
+   "An approach in which people get a home and learn by doing, without first completing treatment meant to prepare them.",
+   "Section 12.15a"
+  ],
+  [
+   "Clubhouse",
+   "A program, such as Fountain House in New York, that answers the loss of usefulness and productive roles.",
+   "Section 12.15a"
+  ],
+  [
+   "Trauma-informed care",
+   "Care that aims to avoid retraumatizing people and has sharply cut seclusion and restraint on inpatient units.",
+   "Section 12.15a"
+  ],
+  [
+   "Integrated dual diagnosis care",
+   "Combined care for people who have both a mental illness and a substance use problem.",
+   "Section 12.15a"
+  ],
+  [
+   "SAMHSA domains of recovery",
+   "Health, Home, Purpose and Community, the four supports for a life in recovery.",
+   "Section 12.15a"
+  ],
+  [
+   "Person-centered care",
+   "Care in which service needs depend on how the illness affects the person and how the person relates to it, more than on diagnosis or stage.",
+   "Section 12.15a"
+  ],
+  [
+   "Common Ground",
+   "Patricia Deegan's program, which helps patients and psychiatrists use shared decision-making and personal medicine.",
+   "Section 12.15a"
+  ],
+  [
+   "OnTrack",
+   "New York State's Coordinated Specialty Care program for first-episode psychosis, in which clients lead and staff support.",
+   "Section 12.15a"
+  ],
+  [
+   "Empowerment",
+   "The second stage of recovery, in which the person senses their own capability and moves the focus from losses to strengths.",
+   "Section 12.15a"
+  ],
+  [
+   "Self-responsibility",
+   "The third stage of recovery, in which the person takes charge, sets goals, takes risks and learns their own lessons.",
+   "Section 12.15a"
+  ],
+  [
+   "Psychosis Triangle",
+   "A model in which psychosis results only when experiencing reality, self-identity and relationships are all seriously impaired.",
+   "Section 12.15a"
+  ],
+  [
+   "Primary process thinking",
+   "An irrational style of thinking that the Psychosis Triangle counts as a change in how reality is processed.",
+   "Section 12.15a"
+  ],
+  [
+   "Anhedonia",
+   "Being unable to feel joy or pleasure.",
+   "Section 12.15a"
+  ],
+  [
+   "Consumer/survivor/ex-patient groups",
+   "Advocacy groups run by former patients.",
+   "Section 12.15a"
+  ]
+ ],
+ "lookalike": {
+  "id": "recovery-stages-1215a",
+  "title": "Which stage of recovery is this?",
+  "summary": "The four stages overlap in real life. Look at what the person is doing with the picture of a better life.",
+  "items": [
+   "Hope",
+   "Empowerment",
+   "Self-responsibility",
+   "Meaningful roles"
+  ],
+  "rows": [
+   [
+    "Main step",
+    "Pictures a better life",
+    "Senses own capability",
+    "Takes charge of recovery",
+    "Gains a role apart from schizophrenia"
+   ],
+   [
+    "What you notice",
+    "A concrete, personal goal",
+    "Talk moves from losses to strengths",
+    "Sets goals, takes own risks",
+    "Belongs in many settings"
+   ],
+   [
+    "What helps",
+    "A personal image used as a goal",
+    "Someone who believes first, and a real success",
+    "Support while the person chooses",
+    "Acceptance in many settings"
+   ],
+   [
+    "What stalls it",
+    "Hope kept as a vague ideal",
+    "Waiting for readiness",
+    "Caretaking and protecting",
+    "Belonging only among patients, family or helpers"
+   ]
+  ],
+  "keys": [
+   "A picture of a better life with no action yet is **hope**.",
+   "**I can do this** points to **empowerment**. **No one else can do this for me** points to **self-responsibility**.",
+   "Belonging beyond patients, family and helpers marks **meaningful roles**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-15a",
+    "sec": "s1215a-a4",
+    "label": "Four Stages of Recovery and the Role of Community"
+   }
+  ]
+ },
+ "pretest": [
+  "c1215a-aa01",
+  "c1215a-aa05",
+  "c1215a-aa09",
+  "c1215a-aa15",
+  "c1215a-aa18",
+  "c1215a-aa21",
+  "c1215a-aa26",
+  "c1215a-aa30"
+ ],
+ "visual": {
+  "sec": "s1215a-a5",
+  "block": {
+   "type": "heatmap",
+   "title": "What each model puts first",
+   "cols": [
+    "Medical model",
+    "Recovery model"
+   ],
+   "rows": [
+    {
+     "label": "Symptoms and their severity",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Biologic or brain factors",
+     "v": [
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Social, emotional and traumatic influences",
+     "v": [
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Response to treatment",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Personal reaction and coping",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Building skills and supports",
+     "v": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Inner strength and resilience",
+     "v": [
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not part of the model's summary",
+    "Later or given less weight",
+    "One of several influences",
+    "Central"
+   ],
+   "note": "Shading ranks the emphasis in the comparison table. It is not a measurement. The summaries are the recovery movement's own."
+  }
+ }
+}

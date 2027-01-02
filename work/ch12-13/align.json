@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1213-b2",
+  "old_fact": "HORYZONS lowered depression (pilot)",
+  "new_fact": "the 2021 randomized trial found no difference on its primary outcome, social functioning; better vocational or educational attainment and fewer emergency visits. Cards on HORYZONS must teach the trial result",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1213-a5",
+  "old_fact": "Housing First is federal policy",
+  "new_fact": "US federal support was reversed by executive order in July 2025 and is in dispute; cards may test the model and its trial evidence, not its policy status",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1213-a2",
+  "old_fact": "UNVERIFIED: ACT dated to the early 1980s; Fountain House and Thresholds placed in the deinstitutionalization years; the federal definition of supported employment; rapid job search within 30 days; nearly 40 trials versus 28; undated statistics (5% disabled, under 15% employed, 50% to 75% wanting work); Coping with Voices benefit; FOCUS results and 'first smartphone intervention'; ACT plus texting; access figures; the phone versus toilet claim; pandemic-era forecasts",
+  "new_fact": "keep as source; none may be the answer of a card, case or exam callout. Write pandemic material in the past tense",
+  "cards_must_change": true
+ }
+]

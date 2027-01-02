@@ -1,0 +1,38 @@
+{
+"intro":"Psychiatric rehabilitation helps people disabled by mental illness to function, recover and live in settings of their own choice. It opens opportunities, gives supports and builds skills, and nearly every program combines the three. Three models show how this works in schizophrenia: Housing First for homelessness, Individual Placement and Support (IPS) for employment, and the smartphone program FOCUS for self-management.",
+"objectives":["Explain why antipsychotics alone rarely restore function in schizophrenia","Trace the traditions that shaped psychiatric rehabilitation, from moral treatment to the recovery movement","Describe the three basic techniques: opportunities, supports and skills","Compare traditional housing, supported housing, assertive community treatment and Housing First","State what Housing First has and has not been shown to improve","Apply the eight principles of Individual Placement and Support to a patient who wants to work","Match web, smartphone, texting and virtual reality tools to a patient's needs"],
+"summary":"Principles and history of psychiatric rehabilitation in schizophrenia, with Housing First, Individual Placement and Support, and technology tools such as FOCUS, SOAR and HORYZONS.",
+"short":"Psychiatric Rehabilitation",
+"glossary":[
+["Psychiatric rehabilitation","Interventions that help people disabled by mental illness function, recover and live well by building opportunities, skills and supports.","Section 12.13"],
+["Moral treatment","A 19th-century reform that placed people with mental illness in kind surroundings and normal roles, usually inside institutions.","Section 12.13"],
+["Recovery (consumer movement)","An ideology of hope, self-management, personal goals, meaning in life and full participation in the community; it does not mean cure.","Section 12.13"],
+["Community integration","Living, working, studying and socializing in ordinary places instead of segregated settings.","Section 12.13"],
+["Environmental modification","Changing the setting, not the person, for example by working with families, landlords and employers to remove barriers.","Section 12.13"],
+["Assertive community treatment (ACT)","A multidisciplinary team that gives a full range of services in the community around the clock, 7 days a week.","Section 12.13"],
+["Supported housing","Normal, permanent housing in an integrated neighborhood, chosen by the person, with flexible support and separation of housing from mental health services.","Section 12.13"],
+["Housing First","Rapid access to affordable housing of the person's choice, with voluntary supportive services and no requirement to take part in treatment.","Section 12.13"],
+["Train-and-place","Older vocational programs that put assessment, counseling and practice work before the job search.","Section 12.13"],
+["Supported employment","A place-and-train approach that helps anyone who wants to work find a competitive job and then gives ongoing support.","Section 12.13"],
+["Individual Placement and Support (IPS)","Evidence-based supported employment for people with severe mental illness, built on work preferences, rapid job search and individual support.","Section 12.13"],
+["Zero exclusion","The IPS principle that anyone who wants to work is eligible, whatever the symptoms, work history or substance use.","Section 12.13"],
+["Competitive employment","A regular job in the open labor market; in IPS it pays at least minimum wage, belongs to the employee and is supervised by the employer.","Section 12.13"],
+["Mobile Health (mHealth)","The interdisciplinary field that uses mobile devices to support health care.","Section 12.13"],
+["Ecologic Momentary Assessment (EMA)","A research method in which people report on themselves through a mobile device during daily life.","Section 12.13"],
+["FOCUS","A smartphone intervention for schizophrenia with prompts several times a day and an on-demand toolkit.","Section 12.13"],
+["Mobile Interventionist","A worker who checks in with patients and gives support by daily texting.","Section 12.13"]
+],
+"lookalike":{"id":"rehabtools1213","title":"Digital tools for schizophrenia","summary":"Five digital programs that are easy to mix up: who each is for, how it is delivered and who replies.","items":["Coping with Voices","SOAR","HORYZONS","FOCUS","MATS"],
+"rows":[
+["Best fit","Distress from auditory hallucinations","Patients together with their supports","First-episode psychosis, long-term recovery","Self-management of schizophrenia in daily life","Medication adherence, social functioning and voices"],
+["Platform","Web","Web","Web","Smartphone app","Text messages"],
+["Core format","10 interactive lessons at the user's own pace","Multifamily program with three therapy forums","Tailored modules plus peer networking","Prompts several times a day plus an on-demand toolkit","Brief back-and-forth questions and suggestions"],
+["Human input","Self-directed","Trained clinicians answer within 24 to 48 hours","Moderated peer space","Authorized staff can view a dashboard","Automated, algorithm-driven"],
+["Main approach","Cognitive behavioral intervention","Engagement, education and coping strategies","Psychosocial modules on relapse risk, mood and stress","In-the-moment skills and generalizable techniques","Suggestions from cognitive behavioral treatments for psychosis"]],
+"keys":["Look at **who uses it**: patient plus family points to SOAR, and a first episode of psychosis points to HORYZONS.","Look at the **device**: FOCUS is a smartphone app, MATS works by text message, and the other three are on the web.","Look at **who replies**: nobody in Coping with Voices, clinicians in SOAR, and an algorithm in MATS."],
+"links":[{"ch":"ch12-13","sec":"s1213-b2","label":"Web-Based Interventions"},{"ch":"ch12-13","sec":"s1213-b3","label":"Mobile Health and FOCUS"},{"ch":"ch12-13","sec":"s1213-b4","label":"Texting and Virtual Reality"}]},
+"pretest":["c1213-aa01","c1213-aa09","c1213-aa14","c1213-aa18","c1213-aa26","c1213-aa34","c1213-bb06","c1213-bb13"],
+"visual":{"sec":"s1213-a6","block":{"type":"heatmap","title":"Where each vocational approach puts its effort","cols":["Train-and-place","Place-and-train"],"rows":[
+{"label":"Readiness assessment before the job","v":[3,0]},{"label":"Intermediate work (workshops, transitional jobs)","v":[3,0]},{"label":"Active help in getting a real job","v":[1,3]},{"label":"Ongoing support after hiring","v":[1,3]}],
+"legend":["Not used","Small part","Moderate part","Central part"],"note":"Shading summarizes the comparison table above. It is not a measured score."}}
+}

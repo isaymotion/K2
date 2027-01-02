@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s1215a-a1",
+  "old_fact": "about two-thirds of people with schizophrenia recover",
+  "new_fact": "true only when marked improvement is counted; strict clinical and social recovery has a median of 13.5% (Jääskeläinen 2013). Cards must not teach two-thirds as a recovery rate without this qualification; point to the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1215a-a1",
+  "old_fact": "UNVERIFIED: founding years of the early patient groups (1970, 1972); SAMHSA 2006 and 2011 dates; the title of Deegan's voices material; Saks's post; the Aldridge 'first' claim; the Kübler-Ross stages as established; antistigma education less effective than storytelling",
+  "new_fact": "keep as source (with the drafter's spelling notes for Rollnick, Kübler-Ross and Geel); none may be a card answer or case key",
+  "cards_must_change": true
+ }
+]

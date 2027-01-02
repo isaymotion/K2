@@ -2,7 +2,7 @@
 "s1305-a1": [
 {"q": "A patient has major depression. Does that diagnosis alone make suicidal behavior likely, and which feature sharpens your estimate?", "a": "No, **most patients with a mood disorder never become suicidal**. **Hopelessness** is a better predictor than the diagnosis of depression by itself."},
 {"q": "In the neurodevelopmental view, how do distal and proximal risk factors differ?", "a": "**Distal** factors, such as early adversity or suicide in the family, show how vulnerable the person already was. **Proximal** factors, such as recent life events or current ideation, show why danger is present now."},
-{"q": "How do attempts compare in number with suicide deaths worldwide, and how should ideation be detected?", "a": "Attempts exceed the roughly **800,000** yearly deaths by **a factor of 10 or more**. Thoughts and plans are more common still and hard to measure, so **ask about them directly**."}
+{"q": "How do attempts compare in number with suicide deaths worldwide, and how should ideation be detected?", "a": "Attempts exceed the yearly deaths (about 800,000 in older estimates; **727,000** in 2021 by the WHO figure in the update) by **a factor of 10 or more**. Thoughts and plans are more common still and hard to measure, so **ask about them directly**."}
 ],
 "s1305-a2": [
 {"q": "A note reads: lower risk than at last month's visit. Is this risk status or risk state?", "a": "It is **risk state**, which measures the patient against the **patient's own baseline** or another chosen time. **Risk status** compares the patient with a stated group of other people."},

@@ -1,0 +1,230 @@
+{
+ "intro": "The psychiatric report turns an interview into a record that others can act on. It adds a summary, an interpretation, a DSM diagnosis, a prognosis and a treatment plan to the history and mental status. This entry shows what belongs in each part, how to ask for it, and how to write it in clear, precise words.",
+ "objectives": [
+  "List the parts of a full psychiatric report and state what each one adds",
+  "Record the chief complaint, present illness, past history and family history precisely",
+  "Take a personal history from birth to adulthood, including sexual history, without judgment",
+  "Describe appearance, speech, mood and affect, and tell mood from affect",
+  "Record thought form, thought content and perception, and recognize findings that call for a medical search",
+  "Test orientation, concentration, memory, abstraction, insight and judgment fairly",
+  "Build a formulation, prognosis and treatment plan that puts safety first"
+ ],
+ "summary": "How to write the psychiatric report: history from birth to adulthood, mental status examination, further studies, summary, diagnosis, prognosis, formulation and treatment plan.",
+ "short": "Psychiatric report and outline",
+ "glossary": [
+  [
+   "Anamnesis",
+   "Another name for the psychiatric history, from a Greek word about remembering.",
+   "Section 7.2"
+  ],
+  [
+   "Psychiatric report",
+   "The history and mental status plus a summary, an interpretation, a diagnosis, a prognosis and a treatment plan.",
+   "Section 7.2"
+  ],
+  [
+   "Free-floating anxiety",
+   "Anxiety that is general and nonspecific, not tied to one situation, activity or object.",
+   "Section 7.2"
+  ],
+  [
+   "Secondary gain",
+   "An additional purpose that an illness serves for the patient.",
+   "Section 7.2"
+  ],
+  [
+   "Mood",
+   "A sustained, pervasive emotion that colors how the person sees the world, as the patient reports it.",
+   "Section 7.2"
+  ],
+  [
+   "Affect",
+   "The outward show of inner experience, as the examiner judges it.",
+   "Section 7.2"
+  ],
+  [
+   "Witzelsucht",
+   "Punning seen in frontal lobe syndromes.",
+   "Section 7.2"
+  ],
+  [
+   "La belle indifference",
+   "Apathy about one's own deficit; it is not specific and does not establish a diagnosis.",
+   "Section 7.2"
+  ],
+  [
+   "Mood-congruent delusion",
+   "A delusion whose content fits the mood, such as grandiose beliefs in an elated patient.",
+   "Section 7.2"
+  ],
+  [
+   "Hypnagogic experience",
+   "An experience that occurs while falling asleep.",
+   "Section 7.2"
+  ],
+  [
+   "Hypnopompic experience",
+   "An experience that occurs on waking.",
+   "Section 7.2"
+  ],
+  [
+   "Depersonalization",
+   "Extreme detachment from oneself.",
+   "Section 7.2"
+  ],
+  [
+   "Derealization",
+   "Extreme detachment from one's surroundings.",
+   "Section 7.2"
+  ],
+  [
+   "Confabulation",
+   "Filling gaps in memory with made-up detail.",
+   "Section 7.2"
+  ],
+  [
+   "Pseudodementia",
+   "Depression that looks like dementia.",
+   "Section 7.2"
+  ],
+  [
+   "Intellectual insight",
+   "Admitting the illness and its emotional cause without applying that knowledge to the future.",
+   "Section 7.2"
+  ],
+  [
+   "True emotional insight",
+   "Felt awareness of the motives and meaning behind symptoms, which may change personality and behavior.",
+   "Section 7.2"
+  ],
+  [
+   "Social judgment",
+   "Judgment shown in actual behavior: whether the patient foresees the likely result of their acts and is guided by it.",
+   "Section 7.2"
+  ],
+  [
+   "Psychodynamic formulation",
+   "An account of why this person became ill in this way, including life influences, gains and the main defense mechanism.",
+   "Section 7.2"
+  ]
+ ],
+ "lookalike": {
+  "id": "mood-affect-0702",
+  "title": "Mood and affect",
+  "summary": "Two parts of the mental status that are easily swapped in a report.",
+  "items": [
+   "Mood",
+   "Affect"
+  ],
+  "rows": [
+   [
+    "What it is",
+    "A sustained emotion that colors how the person sees the world",
+    "The outward show of inner experience"
+   ],
+   [
+    "Who supplies it",
+    "The patient reports it",
+    "The examiner judges it"
+   ],
+   [
+    "What to describe",
+    "Strength, depth, how long it lasts and whether it fluctuates",
+    "Range, amount, trouble starting, holding or ending a response, and appropriateness"
+   ],
+   [
+    "Typical words",
+    "Depressed, irritable, anxious, euphoric, empty, guilty, anhedonic",
+    "Labile, flat, blunted, restricted, shallow, broad"
+   ],
+   [
+    "Also record here",
+    "Suicidal ideas, plans, ruminations and previous attempts",
+    "An example whenever the emotion does not fit the topic"
+   ]
+  ],
+  "keys": [
+   "If the **patient says it**, it is mood. If **you see it**, it is affect.",
+   "Judge affect against the **thought content**, the **culture** and the **setting**.",
+   "Rule out a **medication adverse effect** before writing flat affect."
+  ],
+  "links": [
+   {
+    "ch": "ch07-02",
+    "sec": "s0702-a5",
+    "label": "Mental status: appearance, speech, mood and affect"
+   }
+  ]
+ },
+ "pretest": [
+  "c0702-aa02",
+  "c0702-aa07",
+  "c0702-aa17",
+  "c0702-aa24",
+  "c0702-aa27",
+  "c0702-aa35",
+  "c0702-aa41",
+  "c0702-aa47"
+ ],
+ "visual": {
+  "sec": "s0702-a8",
+  "block": {
+   "type": "heatmap",
+   "title": "What is present at each level of insight",
+   "cols": [
+    "Accepts being ill",
+    "Sees own feelings as the cause",
+    "Uses this in future behavior"
+   ],
+   "rows": [
+    {
+     "label": "Complete denial",
+     "v": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Slight awareness",
+     "v": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Blame placed elsewhere",
+     "v": [
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Intellectual insight",
+     "v": [
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "True emotional insight",
+     "v": [
+      2,
+      3,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Absent",
+    "Partial or possible",
+    "Present",
+    "Present and felt"
+   ],
+   "note": "Insight deepens from top to bottom. Only true emotional insight may change future behavior."
+  }
+ }
+}

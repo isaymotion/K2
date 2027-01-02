@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1215b-b1",
+  "old_fact": "Soteria-California dated 1969 to 1971",
+  "new_fact": "1971 to 1983 (opened April 1971; Emanon 1974); cards must use the corrected years with '(printed as 1969 to 1971)'",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1215b-b3",
+  "old_fact": "UNVERIFIED and clinically doubtful: medication said to offset the disorganizing effect of seizures; antipsychotics 'rebranded as mood stabilizers'; explaining medication in terms of demons or spiritual waters",
+  "new_fact": "keep only as one author's suggested formulations, clearly attributed to recovery-oriented practice; add a caution that antipsychotics can lower the seizure threshold is NOT to be added from memory; no card on these",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1215b-a4",
+  "old_fact": "UNVERIFIED: the international remission figures and their WHO attribution; CBT for psychosis trial counts; low-frequency rTMS for voices called valid; Open Dialogue halving chronicity; RAISE description; preemptive antipsychotics for high risk; violence 'a debunked myth'; equal rates in all ethnic groups and fourfold overdiagnosis; Kraepelin's percentages; PACE criteria joined by 'and'; jail figures; 'over 30,000' peer specialists; the 89.7% trauma survey; SAMHSA passage on peer support",
+  "new_fact": "keep as source with hedges; none may be a card answer, case key or exam callout. Practice issues in the long vignette (money lent, medication carried to a home visit) are not to be presented as recommended practice",
+  "cards_must_change": true
+ }
+]

@@ -18,7 +18,7 @@
    },
    {
     "q": "What serum lithium range is the prophylactic target for most adults, and what level gives weaker protection?",
-    "a": "Aim for **0.8 to 1.2 mEq/L**. Protection is poorer at **0.6 mEq/L or lower**."
+    "a": "The printed target is 0.8 to 1.2 mEq/L, with poorer protection at **0.6 mEq/L or lower**. Current consensus (see the update) sets the standard level at **0.60 to 0.80 mmol/L**, raised to 0.80 to 1.00 only when response is insufficient and tolerance good."
    },
    {
     "q": "Why should lithium be tapered over weeks rather than stopped quickly when levels have been therapeutic?",

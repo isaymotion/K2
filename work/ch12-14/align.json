@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s1214-b3",
+  "old_fact": "lipid panel every 5 years and annual glucose (2004 consensus)",
+  "new_fact": "APA 2020: glucose or HbA1c and lipids at baseline, 4 months after a new antipsychotic, then at least yearly. Cards and cases on follow-up intervals must teach the 2020 schedule and point to the update; the 2004 table stays in the guide",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1214-b2",
+  "old_fact": "evidence for cessation drugs in schizophrenia is limited; neuropsychiatric risk",
+  "new_fact": "EAGLES 2016 and removal of the boxed warning (December 16, 2016); cards must not teach that varenicline or bupropion carry a boxed neuropsychiatric warning",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1214-b5",
+  "old_fact": "GLP-1 agonists preliminary, 7 trials",
+  "new_fact": "2024 to 2025 guideline: metformin co-started with olanzapine or clozapine; GLP-1 agonist for obesity; cards may teach this with a pointer to the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1214-a3",
+  "old_fact": "odds ratio printed as 51.53 with interval 1.27 to 1.83",
+  "new_fact": "a misprint for 1.53; keep the short note, never test the printed number",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1214-a8",
+  "old_fact": "UNVERIFIED: IDF fasting glucose cut-off printed as 110; number of criteria needed for metabolic syndrome not given; general-population hypertension about 15%; the 38% cholesterol figure; cervical cancer claim; heart disease deaths more than twice in one ethnic group; NCEP risk-equivalent and NHLBI follow-up intervals; monitoring rates; beta-blocker after every infarction; names Vancamport, Odegard, Albert Abraham",
+  "new_fact": "keep as source; none may be a card answer, case key or exam callout",
+  "cards_must_change": true
+ }
+]

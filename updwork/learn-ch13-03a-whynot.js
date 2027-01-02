@@ -129,8 +129,8 @@
   "Cyclothymic temperament swings between cheerful and sad. He has been steadily gloomy.",
   "Hyperthymic temperament is cheerful, confident and outgoing, the opposite of his lifelong gloom and self-criticism.",
   "",
-  "The irritable type is marked by irritability and outbursts, which are not reported in this quiet, devoted man.",
-  "Explosive traits belong with the irritable-explosive type, marked by outbursts. He shows quiet self-criticism instead."
+  "The irritable-explosive type is marked by irritability and outbursts, which are not reported in this quiet, devoted man.",
+  "The worrying type is an anxious temperament tied to generalized anxiety disorder. His lifelong pattern is gloom and self-criticism, not worry."
  ],
  "c1303a-aa20": [
   "Maniacal grief follows a bereavement. No death or loss is reported.",
@@ -141,7 +141,7 @@
  ],
  "c1303a-aa21": [
   "The worrying type is an anxious temperament tied to generalized anxiety disorder, not alternating cheerful and sad moods.",
-  "Placid is not one of the basic temperament types, and untriggered swings between cheer and sadness are far from a steady disposition.",
+  "The irritable-explosive type shows marked irritability and outbursts, not swings between cheerful and sad moods.",
   "",
   "Depressive temperament tends toward sad, weary moods without the cheerful phases.",
   "Hyperthymic temperament is usually cheerful and does not swing back and forth into sadness."

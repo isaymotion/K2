@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1307-a5",
+  "old_fact": "psychoeducation groups of 30 to 50 participants",
+  "new_fact": "groups of 8 to 12 (Colom 2003); cards and high-yield items must teach 8 to 12 with a pointer to the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1307-b5",
+  "old_fact": "UNVERIFIED: manic-side sleep sign printed as more than 7 hours in Table 13.7-3; the table is one patient's list, not cut-offs",
+  "new_fact": "keep as printed with the drafter's table note; no card tests the hour values",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1307-a2",
+  "old_fact": "UNVERIFIED: IPT dated to the 1980s and called the first non-CBT therapy compared with antidepressants; ACT designed for chronic depression; FFT mainly for adolescents; DBT effects on ideation; TDCRP severity finding; combined treatment only modestly better; psychotherapy alone in bipolar II unstudied; acute psychoeducation in bipolar depression never studied; preventive effect similar to divalproex or lamotrigine",
+  "new_fact": "keep as source; do not make any of these the answer of a card, case or exam callout",
+  "cards_must_change": true
+ }
+]

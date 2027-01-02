@@ -1,7 +1,7 @@
 ({
 "s1306c-a1": [
  {"q": "A patient recovered from mania on a drug other than lithium. Is lithium still a reasonable choice to prevent relapse?", "a": "Yes. Its preventive effect holds **whichever drug treated the acute episode**, and it guards against both poles, possibly somewhat less against depression."},
- {"q": "What serum lithium range is the prophylactic target for most adults, and what level gives weaker protection?", "a": "Aim for **0.8 to 1.2 mEq/L**. Protection is poorer at **0.6 mEq/L or lower**."},
+ {"q": "What serum lithium range is the prophylactic target for most adults, and what level gives weaker protection?", "a": "The printed target is 0.8 to 1.2 mEq/L, with poorer protection at **0.6 mEq/L or lower**. Current consensus (see the update) sets the standard level at **0.60 to 0.80 mmol/L**, raised to 0.80 to 1.00 only when response is insufficient and tolerance good."},
  {"q": "Why should lithium be tapered over weeks rather than stopped quickly when levels have been therapeutic?", "a": "Abrupt withdrawal brings the next episode sooner: **time to relapse in half of patients is four times shorter** than with gradual withdrawal."}
 ],
 "s1306c-a2": [

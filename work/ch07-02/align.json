@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s0702-a6",
+  "old_fact": "visual hallucinations listed as suggesting schizophrenia",
+  "new_fact": "auditory hallucinations are the usual type in schizophrenia; visual hallucinations should prompt a search for a medical, neurologic or substance cause. Keep a short in-section correcting note; cards must teach this",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0702-a7",
+  "old_fact": "dementia grouped with delirium as showing a clouded sensorium",
+  "new_fact": "clouding of consciousness points to delirium; in dementia alertness is usually preserved until late. Keep a short in-section correcting note; cards must teach this",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0702-a7",
+  "old_fact": "six digits forward and backward both normal",
+  "new_fact": "backward span is normally shorter than forward span; do not test '6 backward' as the norm",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0702-a5",
+  "old_fact": "la belle indifférence tied to conversion disorder",
+  "new_fact": "not specific; the current name is functional neurological symptom disorder (conversion disorder). Do not make it a diagnostic key in any case",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0702-a3",
+  "old_fact": "UNVERIFIED: suicidal ideas in 25% of depression; mood-incongruent delusions and thought insertion as pointing to schizophrenia; enuresis and fire setting; schizophrenia begins in late adolescence; parental age cut-offs; separation anxiety and adult depression; dexamethasone suppression test; vaccination list; eye contact norms; memory time spans that conflict; hypermnesia in paranoid personality; memories before age 3",
+  "new_fact": "keep as source; none may be a card answer, case key or exam callout",
+  "cards_must_change": true
+ }
+]

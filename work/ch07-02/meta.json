@@ -1,0 +1,13 @@
+{
+ "intro": "The psychiatric report turns an interview into a record that others can act on. It adds a summary, an interpretation, a DSM diagnosis, a prognosis and a treatment plan to the history and mental status. This entry shows what belongs in each part, how to ask for it, and how to write it in clear, precise words.",
+ "objectives": [
+  "List the parts of a full psychiatric report and state what each one adds",
+  "Record the chief complaint, present illness, past history and family history precisely",
+  "Take a personal history from birth to adulthood, including sexual history, without judgment",
+  "Describe appearance, speech, mood and affect, and tell mood from affect",
+  "Record thought form, thought content and perception, and recognize findings that call for a medical search",
+  "Test orientation, concentration, memory, abstraction, insight and judgment fairly",
+  "Build a formulation, prognosis and treatment plan that puts safety first"
+ ],
+ "seed": "a"
+}

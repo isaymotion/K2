@@ -1,0 +1,239 @@
+{
+ "intro": "Several psychotherapies work for major depression, and in bipolar disorder psychotherapy is a useful addition to medication. Trace how the main therapies developed, what trials show for each, and how to choose among them. Then follow cognitive behavioral therapy for depression from the first session to the last, and see how therapy supports adherence, routine and early warning signs in bipolar disorder.",
+ "objectives": [
+  "Describe how psychotherapy for depression moved from psychoanalysis to specified, tested treatments",
+  "Compare cognitive behavioral, interpersonal, mindfulness-based and family therapies by target and method",
+  "Summarize the evidence for individual, group, couples and combined treatment in major depression",
+  "Explain what adjunctive psychotherapy adds in bipolar disorder and which models have been tested",
+  "Build a CBT case formulation from automatic thoughts, intermediate beliefs and schemas",
+  "Use thought records, behavioral experiments and alternative core beliefs in a course of CBT",
+  "Adapt therapy for bipolar disorder: adherence, stable routines, a support person and personal warning signs"
+ ],
+ "summary": "How psychotherapy for depression developed, what the trials show, how to run CBT for major depression step by step, and how to add therapy to medication in bipolar disorder.",
+ "short": "Mood Disorders: Psychotherapy",
+ "glossary": [
+  [
+   "Collaborative empiricism",
+   "Therapist and patient working as a team to test ideas.",
+   "Section 13.7"
+  ],
+  [
+   "Socratic questioning",
+   "Guided questions that help the patient learn to test and correct negative beliefs.",
+   "Section 13.7"
+  ],
+  [
+   "Automatic thought",
+   "The conscious response to a stimulus and the most accessible level of cognition.",
+   "Section 13.7"
+  ],
+  [
+   "Intermediate belief",
+   "An assumption about self, world or future that gives rise to automatic thoughts.",
+   "Section 13.7"
+  ],
+  [
+   "Schema",
+   "A cognitive structure that organizes memory, guides awareness and primes action; it is inferred, not observed.",
+   "Section 13.7"
+  ],
+  [
+   "Stress-diathesis model",
+   "In cognitive therapy, the idea that life events matching the theme of a schema switch it on.",
+   "Section 13.7"
+  ],
+  [
+   "Interpersonal inventory",
+   "The review of important relationships that helps to choose the focus of interpersonal psychotherapy.",
+   "Section 13.7"
+  ],
+  [
+   "Interpersonal and social rhythm therapy (IPSRT)",
+   "Interpersonal psychotherapy plus tracking and steadying of daily routines, used for recurrent mood illness including bipolar disorder.",
+   "Section 13.7"
+  ],
+  [
+   "Social zeitgebers",
+   "Social time givers: regular cues that keep the day stable.",
+   "Section 13.7"
+  ],
+  [
+   "Mindfulness-based cognitive therapy (MBCT)",
+   "Mindfulness joined with cognitive therapy to prevent relapse in recurrent depression.",
+   "Section 13.7"
+  ],
+  [
+   "Acceptance and commitment therapy (ACT)",
+   "A therapy that identifies core values and commits the patient to acting on them rather than avoiding suffering.",
+   "Section 13.7"
+  ],
+  [
+   "Family-focused therapy (FFT)",
+   "A therapy for bipolar disorder that educates patient and family, plans against relapse and trains communication.",
+   "Section 13.7"
+  ],
+  [
+   "Behavioral marital therapy (BMT)",
+   "Couples treatment for depression with marital discord, using assertive communication, active listening and problem solving.",
+   "Section 13.7"
+  ],
+  [
+   "Case formulation",
+   "A working hypothesis about the patient's beliefs and schema that guides treatment and is revised throughout.",
+   "Section 13.7"
+  ],
+  [
+   "Thought record",
+   "A written log of a situation, emotion, automatic thought, rational response and new emotion, with ratings.",
+   "Section 13.7"
+  ],
+  [
+   "Emotional reasoning",
+   "Treating a feeling as proof that a thought is true.",
+   "Section 13.7"
+  ],
+  [
+   "Behavioral experiment",
+   "A planned action in which the patient tests a belief in real life.",
+   "Section 13.7"
+  ],
+  [
+   "Mediational model of change",
+   "The idea that a target symptom changes when therapy works on something easier to reach, such as a belief or an activity.",
+   "Section 13.7"
+  ]
+ ],
+ "lookalike": {
+  "id": "cognition-1307",
+  "title": "Automatic thought, intermediate belief or schema?",
+  "summary": "CBT sorts cognition into three levels. They share the same theme in one patient, so the level has to be read from how the thought works.",
+  "items": [
+   "Automatic thought",
+   "Intermediate belief",
+   "Cognitive schema"
+  ],
+  "rows": [
+   [
+    "What it is",
+    "The conscious response to a stimulus",
+    "An assumption about self, world or future",
+    "The content and organization of beliefs"
+   ],
+   [
+    "What it does",
+    "Goes with the low mood in the moment",
+    "Produces the automatic thought",
+    "Decides what is noticed, stored, linked and recalled"
+   ],
+   [
+    "How you find it",
+    "The most accessible level: ask what went through the patient's mind",
+    "Ask what the patient assumes about self, others and the future",
+    "Infer it from themes across many thoughts"
+   ],
+   [
+    "In Ms. L",
+    "She will never understand the work",
+    "She is not competent, others attack her, the future is failure",
+    "Not good enough"
+   ],
+   [
+    "Typical tool",
+    "Thought record",
+    "Evidence and behavioral experiments",
+    "An alternative core belief, with thoughts and behaviors that fit it"
+   ]
+  ],
+  "keys": [
+   "Tied to **one moment**: an **automatic thought**.",
+   "A general assumption about **self, world or future**: an **intermediate belief**.",
+   "A lasting **filter** on attention and memory: a **schema**. It is silent, so it is always **inferred**."
+  ],
+  "links": [
+   {
+    "ch": "ch13-07",
+    "sec": "s1307-a6",
+    "label": "Applying the Evidence: the CBT Case Formulation"
+   }
+  ]
+ },
+ "pretest": [
+  "c1307-aa05",
+  "c1307-aa08",
+  "c1307-aa13",
+  "c1307-aa19",
+  "c1307-aa24",
+  "c1307-bb07",
+  "c1307-bb15",
+  "c1307-bb22"
+ ],
+ "visual": {
+  "sec": "s1307-b4",
+  "block": {
+   "type": "heatmap",
+   "title": "Where CBT, IPSRT and FFT put their weight in bipolar disorder",
+   "cols": [
+    "CBT",
+    "IPSRT",
+    "FFT"
+   ],
+   "rows": [
+    {
+     "label": "Teaching about the illness",
+     "v": [
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Tracking symptoms and warning signs",
+     "v": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Medication adherence",
+     "v": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Changing thoughts and beliefs",
+     "v": [
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Stable daily routines",
+     "v": [
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Involving the family",
+     "v": [
+      1,
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not a named emphasis",
+    "Can be added or used as one option",
+    "Shared aim",
+    "Special emphasis"
+   ],
+   "note": "All three are added to medication. The levels show emphasis, not effectiveness, and techniques can be combined."
+  }
+ }
+}
