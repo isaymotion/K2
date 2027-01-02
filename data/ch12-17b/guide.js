@@ -2333,6 +2333,13 @@ KS.add("ch12-17b", "guide", {
               "kind": "caution",
               "title": "A moving patient can still be catatonic",
               "text": "Catatonia is not only stillness. **Agitation** is one of the 12 signs, and a patient may swing between extremes. Watch for **injury to self or others** when activity rises."
+            },
+            {
+              "type": "update",
+              "year": 2025,
+              "title": "Catatonia in ICD-11: four diagnoses and a counting rule",
+              "text": "ICD-11 has **four** catatonia diagnoses: associated with **another mental disorder**, **induced by substances or medications**, **secondary** to a medical condition, and **unspecified**. Like DSM-5-TR it needs **at least three features**. They may come from decreased, increased or abnormal psychomotor activity, but only **one** feature of **increased** activity counts. Three signs of excitement alone are therefore not enough.",
+              "source": "Rogers 2025, Catatonia in ICD-11 (BMC Psychiatry)"
             }
           ]
         },

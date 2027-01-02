@@ -1,0 +1,25 @@
+/* Entry 31.2: foundations cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch31-02", "foundations", [
+  {"id":"f3102-aa01","tag":"Standard of care","q":"How has the concept of suicidality changed over time?","a":"From a **symptom** of another disorder to a **target of treatment** in itself."},
+  {"id":"f3102-aa02","tag":"Asking about suicide","q":"What are Shea's three components of real suicidal intent?","a":"**Stated**, **reflected** and **withheld** intent."},
+  {"id":"f3102-aa03","tag":"Asking about suicide","q":"What does CASE stand for, and who created it?","a":"**Chronological Assessment of Suicide Events**, by **Shawn Shea**."},
+  {"id":"f3102-aa04","tag":"Asking about suicide","q":"Name the four CASE interviewing techniques.","a":"**Denial of the specific**, **symptom amplification**, **gentle assumption** and **behavioral incident**."},
+  {"id":"f3102-aa05","tag":"Weighing risk","q":"What did Franklin and colleagues conclude in 2017?","a":"Across **50 years** of studies, no one risk factor did much better than **chance** at prediction."},
+  {"id":"f3102-aa06","tag":"Weighing risk","q":"Match these measures to their first authors: SITBI, C-SSRS, ASQ, SBQ-R.","a":"SITBI: **Nock**. C-SSRS: **Posner**. ASQ: **Horowitz**. SBQ-R: **Osman**."},
+  {"id":"f3102-aa07","tag":"Safety planning","q":"Who published the safety plan, and when?","a":"**Stanley and Brown**, in **2012**."},
+  {"id":"f3102-aa08","tag":"Safety planning","q":"What is CALM and where can it be found?","a":"**Counseling on Access to Lethal Means**, through the **Suicide Prevention Resource Center**."},
+  {"id":"f3102-aa09","tag":"Psychotherapies","q":"What is experiential avoidance, and who linked it to suicidal behavior?","a":"The tendency to **escape unwanted inner experiences**, discussed by **Luoma and Villatte (2012)**."},
+  {"id":"f3102-aa10","tag":"Psychotherapies","q":"Who set out the cognitive therapy for suicidal patients in 2009, and how is it organized?","a":"**Wenzel, Brown and Beck**. About **10 sessions** in early, intermediate and late stages."},
+  {"id":"f3102-aa11","tag":"Psychotherapies","q":"Who developed CAMS, and what guides it?","a":"**David Jobes**. Its principle is that the **patient is the expert** on their suicidal experience."},
+  {"id":"f3102-aa12","tag":"Psychotherapies","q":"What was the message of the series edited by Ellis and Goldston?","a":"Work with a suicidal client is **not business as usual**. Suicide needs **direct** attention, not only treatment of the disorder."},
+  {"id":"f3102-aa13","tag":"Role of hospital","q":"What is PACT adapted from?","a":"**Cognitive therapy** for preventing suicide attempts, by **Brown and colleagues (2005)**."},
+  {"id":"f3102-aa14","tag":"After an attempt","q":"What did Chung and colleagues (2017) study?","a":"A meta-analysis of **100 studies** of suicide rates **after discharge** from mental health facilities."},
+  {"id":"f3102-aa15","tag":"After a suicide","q":"What does postvention mean?","a":"**Support after a suicide** for those affected, such as families, schools and clinicians."},
+  {"id":"f3102-aa16","tag":"After a suicide","q":"What did Ruskin and colleagues (2004) report?","a":"About **20 percent** of psychologists and **50 percent** of psychiatrists had lost a patient to suicide."},
+  {"id":"f3102-aa17","tag":"After a suicide","q":"What do Ellis, Schwartz and Rufino (2018) advise for teaching trainees?","a":"**Open communication** about loss. Mentors should show that seeking help is **not weakness**."},
+  {"id":"f3102-aa18","tag":"After a suicide","q":"For which settings does AFSP offer toolkits?","a":"**Schools**, **medical schools**, **residency programs** and **veterinary** schools and clinics."},
+  {"id":"f3102-aa19","tag":"Special populations","q":"What is the MSRC, and who leads it?","a":"The **Military Suicide Research Consortium**, led by **Thomas Joiner** and **Peter Gutierrez**."},
+  {"id":"f3102-aa20","tag":"Special populations","q":"What are Conwell's four drivers of late-life suicide prevention?","a":"**Early detection**, **health promotion**, **evidence-based mental health care** and **social connectedness**."},
+  {"id":"f3102-aa21","tag":"Special populations","q":"How over-represented were older adults among suicide deaths in 2019?","a":"They were **16.5%** of the population but **19.3%** of suicide deaths."},
+  {"id":"f3102-aa22","tag":"Special populations","q":"How strong is the evidence for suicide after public shaming?","a":"It is **anecdotal**. Rates are said to be very high in the **year** after exposure."}
+]);

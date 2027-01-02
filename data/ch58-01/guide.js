@@ -1693,6 +1693,13 @@ KS.add("ch58-01", "guide", {
               "title": "Later rulings on intellectual disability and dementia",
               "text": "**Hall v. Florida (2014)** struck down a rigid **IQ cut-off**: a score is a range, not a point. **Moore v. Texas (2017)** rejected a state test that ignored current **medical standards** for intellectual disability. **Madison v. Alabama (2019)** applied the competence-for-execution rule to **dementia**: forgetting the crime is not enough by itself, and the question is whether the person can reach a **rational understanding** of why the state wants to carry out the sentence, whatever the diagnosis.",
               "source": "Cornell LII, limits on the death penalty: cognitively disabled; Madison v. Alabama (2019), Justia summary"
+            },
+            {
+              "type": "update",
+              "year": 1960,
+              "title": "Dusky: the two words people forget, present and rational",
+              "text": "The Court asked about the defendant's **present** ability, at the time of trial, not at the time of the act. The ability to work with the lawyer must include a **reasonable degree of rational understanding**, and the grasp of the proceedings must be **rational as well as factual**. Being oriented and recalling some events is **not enough**. So a defendant who can recite the charge but builds the defense on a delusion may fail the test.",
+              "source": "Dusky v. United States, 362 U.S. 402 (1960)"
             }
           ]
         },

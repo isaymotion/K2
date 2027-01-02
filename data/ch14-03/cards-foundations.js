@@ -1,0 +1,25 @@
+/* Entry 14.3: foundations cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch14-03", "foundations", [
+  {"id":"f1403-aa01","tag":"Epidemiology methods","q":"What is epidemiology?","a":"The study of how disease is **distributed** in human populations and what **determines** that distribution."},
+  {"id":"f1403-aa02","tag":"Epidemiology methods","q":"How do descriptive and analytic epidemiology differ?","a":"**Descriptive** work measures rates by person, place and time. **Analytic** work tests the **causes** of disease in chosen groups."},
+  {"id":"f1403-aa03","tag":"Epidemiology methods","q":"How do case-control and cohort studies differ in their starting point?","a":"**Case-control** studies start from **disease status**. **Cohort** studies start from **exposure**."},
+  {"id":"f1403-aa04","tag":"Epidemiology methods","q":"What three things has epidemiology traditionally contributed to psychiatry?","a":"**Structured and semistructured interviews**, estimates of **prevalence and correlates**, and identification of **risk factors**."},
+  {"id":"f1403-aa05","tag":"Epidemiology methods","q":"Which survey supported the spectrum concept of bipolar disorder?","a":"The **NCS-R** (National Comorbidity Survey-Replication)."},
+  {"id":"f1403-aa06","tag":"Epidemiology methods","q":"What is a case registry used for?","a":"It supplies **probands** (index cases) for analytic studies."},
+  {"id":"f1403-aa07","tag":"Adult prevalence","q":"What is the WMH2000?","a":"The **WHO World Mental Health 2000** Initiative: surveys in **over 25 countries** with more than **130,000** people."},
+  {"id":"f1403-aa08","tag":"Adult prevalence","q":"What are the current names for social phobia and simple phobia?","a":"**Social anxiety disorder** and **specific phobia**."},
+  {"id":"f1403-aa09","tag":"Child and adolescent","q":"What did the Polanczyk meta-analysis report?","a":"A pooled worldwide rate of **6.5 percent** for any anxiety disorder in the young, from **41 studies in 27 countries**."},
+  {"id":"f1403-aa10","tag":"Child and adolescent","q":"What is the NCS-A?","a":"The **adolescent supplement** to the NCS-R. It used the same diagnostic method and covered the **full range** of anxiety disorders."},
+  {"id":"f1403-aa11","tag":"Child and adolescent","q":"What was the design of the Zurich Cohort Study, and what did it show about milder symptoms?","a":"Adults aged **19 to 20** were followed for **30 years**. Many people **below the diagnostic threshold** still had distress or impairment."},
+  {"id":"f1403-aa12","tag":"Child and adolescent","q":"What is the EDSP, and what did it show about onset?","a":"A **10-year** study of youth aged **14 to 24**. Projected later rates were almost **double** those at the first interview, which puts peak onset in **late adolescence and early adulthood**."},
+  {"id":"f1403-aa13","tag":"Child and adolescent","q":"What was the design of the Great Smoky Mountain Study?","a":"**1,420** youth in the southeastern United States, aged **9 to 26** during the study and assessed up to **11 times**."},
+  {"id":"f1403-aa14","tag":"Sex, age, class","q":"What did the GSMS show about anxiety prevalence by age?","a":"A **U-shaped curve**: a sharp fall in **mid-childhood**, then a rise from early adolescence to young adulthood."},
+  {"id":"f1403-aa15","tag":"Sex, age, class","q":"What did NEMESIS find about occupation and anxiety?","a":"Higher rates in **homemakers** and in people who were **unemployed** or had a **disability**."},
+  {"id":"f1403-aa16","tag":"Comorbidity and genetics","q":"What may be inherited in the somatic part of anxiety?","a":"Physiologic responses such as **pulse, breathing rate and galvanic skin response**."},
+  {"id":"f1403-aa17","tag":"Comorbidity and genetics","q":"Which anxiety conditions aggregate in families independently of each other?","a":"**Panic and phobias**."},
+  {"id":"f1403-aa18","tag":"Temperament, illness, events","q":"How do behavioral inhibition and anxiety sensitivity differ?","a":"**Behavioral inhibition** is reactivity or withdrawal in the face of **novelty**. **Anxiety sensitivity** is the belief that **anxiety sensations are harmful**."},
+  {"id":"f1403-aa19","tag":"Temperament, illness, events","q":"How might fear extinction relate to phobias?","a":"Being able to **extinguish** evolved fears may **protect** against clinically significant phobias."},
+  {"id":"f1403-aa20","tag":"Course and burden","q":"What do DALY, YLD and YLL mean?","a":"**DALY:** disability-adjusted life years. **YLD:** years lived with disability. **YLL:** years of life lost. The DALY covers both **mortality and disability**."},
+  {"id":"f1403-aa21","tag":"Course and burden","q":"Why did early global burden estimates understate anxiety disorders?","a":"They counted only a few conditions, mainly **OCD and PTSD**, which are no longer classed as anxiety disorders."},
+  {"id":"f1403-aa22","tag":"Course and burden","q":"Which newer data sources are partly replacing population surveys?","a":"**Biobanks, treatment registries**, and **drug and insurance databases**."}
+]);

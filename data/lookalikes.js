@@ -4298,5 +4298,799 @@ KS.lookalikes = [
       "label": "Exceptions to the D2 Window and Newer D2/D3 Drugs"
     }
   ]
+},
+{
+  "id": "suicide-therapies-3102",
+  "title": "Suicide-focused therapies side by side",
+  "summary": "Four therapies that are easy to mix up, separated by who they were made for, format and signature clue.",
+  "items": [
+    "DBT",
+    "Cognitive therapy",
+    "CAMS",
+    "PACT"
+  ],
+  "rows": [
+    [
+      "Made for",
+      "Borderline personality disorder",
+      "Suicidal patients",
+      "Suicidal patients, whatever the therapist's orientation",
+      "Inpatients"
+    ],
+    [
+      "Core idea",
+      "May also lower suicidal behavior in other disorders",
+      "Change the thoughts and behaviors behind suicidal acts",
+      "The patient is the expert on the suicidal experience",
+      "Cognitive therapy for preventing attempts, adapted for the ward"
+    ],
+    [
+      "Format",
+      "Structured therapy",
+      "About 10 sessions in three stages",
+      "A framework; the first session both assesses and treats",
+      "Six sessions of 60 to 90 minutes"
+    ],
+    [
+      "Evidence to recall",
+      "Gold standard for borderline personality disorder",
+      "50% fewer repeat attempts than usual care (2005)",
+      "Less ideation; not yet clearly fewer attempts or deaths",
+      "Studied as an addition to enhanced usual care"
+    ],
+    [
+      "Signature clue",
+      "Borderline personality disorder",
+      "Early, intermediate and late stages",
+      "Suicide Status Form",
+      "Given during admission"
+    ]
+  ],
+  "keys": [
+    "**Suicide Status Form** or **patient as expert** points to **CAMS**.",
+    "**Six** sessions during an admission is **PACT**; about **10** sessions in three stages is the **cognitive therapy** it grew from.",
+    "Fewer **repeat attempts** goes with **cognitive therapy**; less **ideation** goes with **CAMS**."
+  ],
+  "links": [
+    {
+      "ch": "ch31-02",
+      "sec": "s3102-a6",
+      "label": "Psychotherapies That Target Suicide"
+    },
+    {
+      "ch": "ch31-02",
+      "sec": "s3102-a7",
+      "label": "Role of the Hospital"
+    }
+  ]
+},
+{
+  "id": "fear-anxiety-panic-1401",
+  "title": "Fear, anxiety and panic",
+  "summary": "All three are responses to danger. Ask how close the threat is, whether it is present now and how dangerous it is.",
+  "items": [
+    "Fear",
+    "Anxiety",
+    "Panic"
+  ],
+  "rows": [
+    [
+      "Threat",
+      "Overt and present now",
+      "Signaled, not yet present",
+      "Present now and especially dangerous"
+    ],
+    [
+      "Distance",
+      "Proximal",
+      "Distal",
+      "Proximal"
+    ],
+    [
+      "Timing",
+      "Acute and immediate",
+      "Sustained and insidious",
+      "Acute"
+    ],
+    [
+      "Example",
+      "A predator appears directly ahead",
+      "A lonely place where a predator could be hiding",
+      "An immediate, close and extremely dangerous threat"
+    ]
+  ],
+  "keys": [
+    "If the danger is **here now**, think of **fear**. If it **might come**, think of **anxiety**.",
+    "Fear and panic share a **close, sudden** threat. **Panic** may be the better word when the danger is **extreme**.",
+    "In the rodent model, the response to the **cue** is fear and the response to the **cage** is anxiety."
+  ],
+  "links": [
+    {
+      "ch": "ch14-01",
+      "sec": "s1401-a3",
+      "label": "Fear versus anxiety"
+    }
+  ]
+},
+{
+  "id": "anxiety-drug-choice-1407",
+  "title": "Five anxiety disorders and their treatment",
+  "summary": "Ask what the patient fears. The answer points to the disorder, and the disorder changes the treatment.",
+  "items": [
+    "Generalized anxiety disorder",
+    "Panic disorder",
+    "Agoraphobia",
+    "Social anxiety disorder",
+    "Specific phobia"
+  ],
+  "rows": [
+    [
+      "Core fear",
+      "Worry about many areas of life",
+      "The next unexpected panic attack",
+      "Being where escape or help is hard",
+      "Embarrassment or negative judgment",
+      "One object or situation"
+    ],
+    [
+      "How it presents",
+      "Fatigue, muscle tension and poor sleep in primary care",
+      "Attacks, with few symptoms between them",
+      "Often with panic; without it, often housebound",
+      "Avoidance of social settings",
+      "Usually for comorbid depression or anxiety"
+    ],
+    [
+      "Start with",
+      "SSRI, venlafaxine or duloxetine",
+      "SSRI (usually preferred) or venlafaxine",
+      "Treat panic if present; otherwise CBT with exposure",
+      "SSRI, venlafaxine, duloxetine, pregabalin or clonazepam",
+      "Exposure-based therapy"
+    ],
+    [
+      "Later options",
+      "Pregabalin, imipramine, quetiapine",
+      "Clomipramine, imipramine, phenelzine, tranylcypromine",
+      "Treat comorbid depression or anxiety",
+      "Phenelzine, moclobemide, mirtazapine",
+      "Escitalopram or paroxetine (very limited evidence)"
+    ],
+    [
+      "Negative findings",
+      "Propranolol, tiagabine, ziprasidone",
+      "Propranolol, tiagabine, carbamazepine",
+      "Early studies of alprazolam, diazepam, imipramine and phenelzine (without panic)",
+      "TCAs and quetiapine",
+      "A benzodiazepine may weaken exposure"
+    ]
+  ],
+  "keys": [
+    "Fear of **the next attack** is panic disorder. Fear of **being trapped or without help** is agoraphobia. Fear of **being judged** is social anxiety disorder.",
+    "**Worry across many areas** with tired, tense muscles points to **generalized anxiety disorder**. Fear of **one thing** points to **specific phobia**.",
+    "**Imipramine** has a place in generalized anxiety and panic disorder, but **TCAs are not recommended in social anxiety disorder**.",
+    "**Specific phobia** and **agoraphobia without panic** are treated mainly with **exposure**, not drugs."
+  ],
+  "links": [
+    {
+      "ch": "ch14-07",
+      "sec": "s1407-b3",
+      "label": "Generalized Anxiety Disorder"
+    },
+    {
+      "ch": "ch14-07",
+      "sec": "s1407-b4",
+      "label": "Panic Disorder and Agoraphobia"
+    },
+    {
+      "ch": "ch14-07",
+      "sec": "s1407-b5",
+      "label": "Social Anxiety Disorder and Specific Phobia"
+    }
+  ]
+},
+{
+  "id": "anxtraits1403",
+  "title": "Behavioral inhibition or anxiety sensitivity?",
+  "summary": "Two traits that mark vulnerability to anxiety. One is a reaction to what is new; the other is a belief about the sensations of anxiety.",
+  "items": [
+    "Behavioral inhibition",
+    "Anxiety sensitivity"
+  ],
+  "rows": [
+    [
+      "Core feature",
+      "Withdrawal or heightened bodily reactivity",
+      "Belief that anxiety sensations are harmful"
+    ],
+    [
+      "Trigger",
+      "New stimuli or challenging situations",
+      "Bodily sensations of anxiety"
+    ],
+    [
+      "Typical example",
+      "A child freezes in a new setting",
+      "A racing heart is taken as a coming heart attack"
+    ],
+    [
+      "Timing",
+      "One of the earliest signs of vulnerability",
+      "Comes before anxiety symptoms and disorders"
+    ],
+    [
+      "What it suggests",
+      "A possible biological predisposition",
+      "Later anxiety rather than depression"
+    ]
+  ],
+  "keys": [
+    "Ask what sets off the reaction: **novelty** points to behavioral inhibition.",
+    "Fear of the **sensations themselves** points to anxiety sensitivity.",
+    "Anxiety sensitivity is the trait with **specificity** for anxiety over depression."
+  ],
+  "links": [
+    {
+      "ch": "ch14-03",
+      "sec": "s1403-a6",
+      "label": "Temperament, Medical Illness and Life Experience"
+    }
+  ]
+},
+{
+  "id": "intox-3103b",
+  "title": "Four intoxications at the bedside",
+  "summary": "Stimulants, sedatives, opioids and PCP can all bring a confused or unsafe patient. The eyes and one body clue usually separate them.",
+  "items": [
+    "Stimulant",
+    "Sedative or hypnotic",
+    "Opioid",
+    "PCP"
+  ],
+  "rows": [
+    [
+      "Mental state",
+      "Alert, talkative, grandiose, paranoid",
+      "Disinhibited, talkative, dreamlike",
+      "Drowsy, may become comatose",
+      "Calm to violent; paranoid, disoriented"
+    ],
+    [
+      "Eye sign",
+      "Dilated pupils",
+      "Lateral nystagmus",
+      "Pinpoint pupils, with exceptions",
+      "Vertical and horizontal nystagmus"
+    ],
+    [
+      "Body clue",
+      "Formication, teeth grinding, high temperature",
+      "Absent reflexes, low tone, low temperature",
+      "Slow breathing, blue lips",
+      "Loss of pain response, ataxia"
+    ],
+    [
+      "Main danger",
+      "Arrhythmia, seizures, coma",
+      "Loss of the airway; barbiturate overdose above all",
+      "Respiratory depression (see the update)",
+      "Respiratory failure, arrhythmia, muscle breakdown"
+    ],
+    [
+      "Key treatment",
+      "Quiet room, then a benzodiazepine",
+      "Airway support and expert care",
+      "Airway support and naloxone",
+      "Low stimulation; a benzodiazepine for sedation"
+    ]
+  ],
+  "keys": [
+    "**Check the pupils and the breathing first**: pinpoint pupils with slow breathing mean an opioid until shown otherwise.",
+    "**Nystagmus** helps: lateral points to a sedative, and **vertical** points to PCP.",
+    "**Temperature and reflexes** split two talkative patients: high and brisk in a stimulant, low and absent in a sedative."
+  ],
+  "links": [
+    {
+      "ch": "ch31-03b",
+      "sec": "s3103b-a2",
+      "label": "Stimulant Intoxication"
+    },
+    {
+      "ch": "ch31-03b",
+      "sec": "s3103b-a5",
+      "label": "Sedative and Opioid Intoxication"
+    },
+    {
+      "ch": "ch31-03b",
+      "sec": "s3103b-b1",
+      "label": "Phencyclidine Intoxication"
+    }
+  ]
+},
+{
+  "id": "anximg-1405b",
+  "title": "Four anxiety disorders on brain imaging",
+  "summary": "The amygdala is implicated in all four disorders, so it does not separate them. Look at what sets it off and at the findings around it.",
+  "items": [
+    "Panic disorder",
+    "Specific phobia",
+    "Social anxiety disorder",
+    "Generalized anxiety disorder"
+  ],
+  "rows": [
+    [
+      "What sets off the amygdala",
+      "Disorder-specific and general threat",
+      "Phobic stimuli only",
+      "Social stimuli, such as faces and self-directed criticism",
+      "Nonspecific when present; results inconsistent"
+    ],
+    [
+      "Anterior insula",
+      "Increased",
+      "Increased",
+      "Increased",
+      "Increased"
+    ],
+    [
+      "Hippocampus",
+      "Abnormalities implicated",
+      "Less compelling evidence",
+      "Less compelling evidence",
+      "Less compelling evidence"
+    ],
+    [
+      "Prefrontal finding",
+      "Deficient pgACC recruitment",
+      "pgACC cortex appears thicker",
+      "Mixed pgACC findings",
+      "Less vmPFC recruitment with overgeneralized fear"
+    ],
+    [
+      "BNST",
+      "No finding listed",
+      "Raised during sustained fear in one spider phobia study",
+      "No finding listed",
+      "More consistently implicated than the amygdala"
+    ],
+    [
+      "Treatment finding",
+      "Less inferior frontal gyrus activation after CBT",
+      "Amygdala still quieter 6 months after one exposure session",
+      "Stronger negative dmPFC-amygdala connectivity after CBT",
+      "Less amygdala and sgACC activation to angry and fearful faces after CBT"
+    ]
+  ],
+  "keys": [
+    "A **narrow trigger** points to specific phobia or social anxiety disorder; **general threat as well** points to panic disorder.",
+    "**Inconsistent amygdala** findings with **BNST** activity fit generalized anxiety disorder.",
+    "**Anterior insula** activity is raised in all four, so it does not tell them apart.",
+    "These are **group differences**. Diagnose from the history, not the scan."
+  ],
+  "links": [
+    {
+      "ch": "ch14-05b",
+      "sec": "s1405b-b6",
+      "label": "Shared and Distinct Findings Across Anxiety Disorders"
+    },
+    {
+      "ch": "ch14-05b",
+      "sec": "s1405b-a6",
+      "label": "Panic disorder: imaging findings"
+    },
+    {
+      "ch": "ch14-05b",
+      "sec": "s1405b-a7",
+      "label": "Specific phobias: functional imaging"
+    },
+    {
+      "ch": "ch14-05b",
+      "sec": "s1405b-b3",
+      "label": "Generalized Anxiety Disorder: Amygdala and BNST"
+    }
+  ]
+},
+{
+  "id": "prevention-levels-3101",
+  "title": "Universal, selective, indicated, or postvention?",
+  "summary": "Four kinds of suicide prevention work, told apart by who they reach and when.",
+  "items": [
+    "Universal",
+    "Selective",
+    "Indicated",
+    "Postvention"
+  ],
+  "rows": [
+    [
+      "Who it reaches",
+      "The whole population",
+      "A subgroup with risk factors",
+      "An identified person with a psychiatric disorder and severe ideation or an attempt",
+      "People bereaved by or exposed to a suicide"
+    ],
+    [
+      "Which arm uses it",
+      "Public health",
+      "Public health and health care",
+      "Health care",
+      "Doctors, support groups and schools"
+    ],
+    [
+      "Is a risk already known?",
+      "No",
+      "Yes, for the group",
+      "Yes, for this person",
+      "A suicide has already occurred"
+    ],
+    [
+      "Typical action",
+      "Limit access to lethal means; awareness campaigns",
+      "Find risk groups and offer them extra help",
+      "Assessment, treatment, safety plan and follow-up",
+      "Grief counseling, support groups and outreach"
+    ],
+    [
+      "Main aim",
+      "Lower risk for everyone",
+      "Reduce risk in the group",
+      "Protect and treat the person",
+      "Ease grief, and assess the survivor's own risk"
+    ]
+  ],
+  "keys": [
+    "Ask **who is targeted**: everyone is universal, a risk group is selective, one identified patient is indicated.",
+    "Ask **when it happens**: postvention comes **after** a suicide; the others come before.",
+    "A patient seen after an attempt needs **indicated** care, not selective."
+  ],
+  "links": [
+    {
+      "ch": "ch31-01",
+      "sec": "s3101-a1",
+      "label": "The suicidal process and the stress-vulnerability model"
+    },
+    {
+      "ch": "ch31-01",
+      "sec": "s3101-b7",
+      "label": "Loss survivors and postvention"
+    },
+    {
+      "ch": "ch31-01",
+      "sec": "s3101-b8",
+      "label": "Public health: lethal means and alcohol"
+    }
+  ]
+},
+{
+  "id": "avoidance1402",
+  "title": "Why does the patient avoid it?",
+  "summary": "Five disorders can keep a patient away from the same place. The reason given and the breadth of avoidance separate them.",
+  "items": [
+    "Agoraphobia",
+    "Specific phobia",
+    "Social anxiety disorder",
+    "Separation anxiety disorder",
+    "Panic disorder"
+  ],
+  "rows": [
+    [
+      "Core fear",
+      "No escape or no help if symptoms strike",
+      "The object or situation itself",
+      "Being judged or shamed",
+      "Harm during separation from an attachment figure",
+      "More attacks, or what they might cause"
+    ],
+    [
+      "Breadth",
+      "At least 2 public situations",
+      "One stimulus for each phobia",
+      "One or more social situations",
+      "Activities without the attachment figure",
+      "Some attacks have no trigger at all"
+    ],
+    [
+      "Panic attacks",
+      "Not required",
+      "Only with the stimulus, if they occur",
+      "Only with social situations, if they occur",
+      "Arise from separation, if they occur",
+      "Required: recurrent and unexpected"
+    ],
+    [
+      "Duration",
+      "At least 6 months",
+      "Typically 6 months or more",
+      "6 months or more",
+      "4 weeks in children, longer in adults",
+      "1 month of worry or behavior change after an attack"
+    ],
+    [
+      "Typical onset",
+      "Late teens to early 20s",
+      "Most prevalent in the teenage years",
+      "Early teenage years",
+      "Childhood, or after age 18 in 43 percent",
+      "Late teens and early 20s"
+    ],
+    [
+      "Therapy with support",
+      "Behavioral treatment",
+      "Exposure-based behavioral therapy",
+      "CBT, ahead of IPT",
+      "CBT in childhood onset; usually tried first in adults",
+      "CBT"
+    ]
+  ],
+  "keys": [
+    "Ask **what the patient fears would happen there**. The place alone does not give the diagnosis.",
+    "Panic attacks can occur in all five. Only **panic disorder** needs attacks that are **unexpected**.",
+    "On a bridge, fear of the **height** suggests specific phobia; fear of having **few exits** suggests agoraphobia.",
+    "Fear for **oneself** suggests agoraphobia; fear for the **attachment figure** suggests separation anxiety disorder."
+  ],
+  "links": [
+    {
+      "ch": "ch14-02",
+      "sec": "s1402-a4",
+      "label": "Agoraphobia"
+    },
+    {
+      "ch": "ch14-02",
+      "sec": "s1402-a6",
+      "label": "Social anxiety disorder: differential, risk and treatment"
+    },
+    {
+      "ch": "ch14-02",
+      "sec": "s1402-b5",
+      "label": "Separation Anxiety Disorder: Differential, Causes and Treatment"
+    }
+  ]
+},
+{
+  "id": "exposure-1406",
+  "title": "Forms of exposure therapy",
+  "summary": "Four exposure methods that differ in what the patient faces and in whether relaxation is added.",
+  "items": [
+    "In vivo exposure",
+    "Imaginal exposure",
+    "Interoceptive exposure",
+    "Systematic desensitization"
+  ],
+  "rows": [
+    [
+      "What is faced",
+      "Real objects, activities and situations",
+      "Feared thoughts, images and memories",
+      "Feared bodily sensations",
+      "Feared cues, by graded imaginal and in vivo steps"
+    ],
+    [
+      "Typical use",
+      "Phobias, agoraphobia, and social situations in social anxiety disorder",
+      "Trauma memories, feared thoughts, or when real contact is unsafe or not feasible",
+      "Panic disorder and certain phobias, such as fear of vomiting",
+      "Phobias and fear of public speaking in early trials"
+    ],
+    [
+      "Example",
+      "Looking at a caged spider, then touching it with gloves",
+      "Retelling a car accident, or imaginal flooding with the worst scenario",
+      "Hyperventilation, straw breathing or spinning in a chair",
+      "Pairing snake images from a hierarchy with relaxation"
+    ],
+    [
+      "Relaxation",
+      "Not needed",
+      "Not needed",
+      "Not needed",
+      "Part of the method"
+    ],
+    [
+      "Current standing",
+      "Generally more effective than imaginal exposure for phobias",
+      "Essential in most CBT programs for unwanted thoughts",
+      "The newest form; appears to add significantly in panic disorder",
+      "The first to be studied scientifically; now little used"
+    ]
+  ],
+  "keys": [
+    "Ask **what the patient fears**: a thing or place, a thought or memory, or a body sensation.",
+    "**Relaxation paired with a hierarchy** points to systematic desensitization.",
+    "**Spinning or hyperventilating on purpose** is interoceptive exposure; doing it on a bus that was once avoided combines it with in vivo exposure."
+  ],
+  "links": [
+    {
+      "ch": "ch14-06",
+      "sec": "s1406-a8",
+      "label": "Exposure therapy: from desensitization to in vivo exposure"
+    },
+    {
+      "ch": "ch14-06",
+      "sec": "s1406-a9",
+      "label": "Imaginal exposure and imagery rescripting"
+    },
+    {
+      "ch": "ch14-06",
+      "sec": "s1406-a10",
+      "label": "Interoceptive exposure"
+    }
+  ]
+},
+{
+  "id": "agitation-cause-3103a",
+  "title": "Agitation: match the drug to the cause",
+  "summary": "Four agitated patients can look alike at the door. The likely cause decides whether a benzodiazepine leads, helps or must be avoided.",
+  "items": [
+    "Primary psychiatric illness",
+    "Stimulant intoxication",
+    "Alcohol withdrawal",
+    "Alcohol intoxication"
+  ],
+  "rows": [
+    [
+      "First line",
+      "Oral risperidone or olanzapine",
+      "A benzodiazepine",
+      "A benzodiazepine",
+      "Haloperidol"
+    ],
+    [
+      "Place of benzodiazepines",
+      "Oral add-on before more antipsychotic",
+      "First line",
+      "First line",
+      "Avoid"
+    ],
+    [
+      "Alternative",
+      "IM ziprasidone when severe and oral is impossible, after a QT check (see the update)",
+      "None specified",
+      "None specified",
+      "A second-generation antipsychotic"
+    ],
+    [
+      "Route",
+      "Oral first when possible",
+      "Oral before IM or IV when possible",
+      "Oral before IM or IV when possible",
+      "Alternative may be PO or IM"
+    ],
+    [
+      "Main warning",
+      "No injected benzodiazepine with IM olanzapine (see the update)",
+      "Do not assume that agitation means psychosis",
+      "Delirium tremens is also a cause of violence",
+      "Benzodiazepines can depress breathing"
+    ]
+  ],
+  "keys": [
+    "Ask about **timing**: recent heavy drinking points to **intoxication**, while stopping points to **withdrawal**.",
+    "Alcohol **withdrawal** calls for a **benzodiazepine**; alcohol **intoxication** calls for **haloperidol**.",
+    "**Stimulant intoxication** follows the same first-line rule as **alcohol withdrawal**."
+  ],
+  "links": [
+    {
+      "ch": "ch31-03a",
+      "sec": "s3103a-b2",
+      "label": "Choosing a Drug by the Cause of Agitation"
+    }
+  ]
+},
+{
+  "id": "bio1404",
+  "title": "Biology of panic disorder, GAD and social anxiety disorder",
+  "summary": "Three disorders share many systems but differ in their hormone, challenge and marker findings.",
+  "items": [
+    "Panic disorder",
+    "Generalized anxiety disorder",
+    "Social anxiety disorder"
+  ],
+  "rows": [
+    [
+      "Resting cortisol",
+      "Mixed results",
+      "Unclear: normal, high or low",
+      "Mostly normal in adults on urinary measures"
+    ],
+    [
+      "Dexamethasone suppression test",
+      "Normal in most studies",
+      "Less sensitive negative feedback",
+      "No different from controls"
+    ],
+    [
+      "Platelet serotonin measures",
+      "Reuptake sites unchanged in most studies",
+      "Reuptake sites appear decreased",
+      "5-HT2 density like controls, but related to severity"
+    ],
+    [
+      "Inflammatory markers",
+      "Cytokine results conflict",
+      "C-reactive protein higher in a few studies",
+      "C-reactive protein appears lower, especially in females"
+    ],
+    [
+      "Finding to remember",
+      "Yohimbine and flumazenil provoke attacks",
+      "Hair cortisol 50 to 60 percent lower",
+      "Lower density of D2 receptors and dopamine transporter (preliminary)"
+    ]
+  ],
+  "keys": [
+    "An attack after **yohimbine** points to **panic disorder**; the response in GAD is generally normal.",
+    "**Low hair cortisol** and weaker feedback on dexamethasone testing go with **GAD**.",
+    "**C-reactive protein** has been found higher in **GAD** and lower in **social anxiety disorder**.",
+    "None of these is a **diagnostic test**; the diagnosis is clinical."
+  ],
+  "links": [
+    {
+      "ch": "ch14-04",
+      "sec": "s1404-a3",
+      "label": "Noradrenergic findings and drugs in anxiety disorders"
+    },
+    {
+      "ch": "ch14-04",
+      "sec": "s1404-a6",
+      "label": "The HPA axis in GAD, social anxiety and specific phobia"
+    },
+    {
+      "ch": "ch14-04",
+      "sec": "s1404-c6",
+      "label": "Inflammation and immune factors"
+    }
+  ]
+},
+{
+  "id": "plil-1405a",
+  "title": "Prelimbic or infralimbic cortex?",
+  "summary": "Two neighboring parts of the rat medial prefrontal cortex act on the amygdala in opposite directions.",
+  "items": [
+    "Prelimbic cortex (PL)",
+    "Infralimbic cortex (IL)"
+  ],
+  "rows": [
+    [
+      "Likely human match",
+      "Dorsal ACC",
+      "Ventromedial PFC"
+    ],
+    [
+      "Main role",
+      "Fear expression",
+      "Extinction memory"
+    ],
+    [
+      "Target in the amygdala",
+      "Excites the lateral nucleus",
+      "Excites the intercalated cells"
+    ],
+    [
+      "State of the central nucleus",
+      "Activated by LA and BA",
+      "Suppressed"
+    ],
+    [
+      "Key evidence",
+      "Its projections to the amygdala increase conditioned fear",
+      "Lesions impair extinction recall after long delays"
+    ],
+    [
+      "Outcome",
+      "Physiologic fear response",
+      "Fear is held back"
+    ]
+  ],
+  "keys": [
+    "**Prelimbic** drives fear; **infralimbic** helps hold it back.",
+    "A lesion that leaves extinction learning in place but spoils its **recall after a long delay** points to the **infralimbic** cortex.",
+    "The **intercalated cells** belong to the extinction route: they are GABAergic and quiet the **central nucleus**."
+  ],
+  "links": [
+    {
+      "ch": "ch14-05a",
+      "sec": "s1405a-a5",
+      "label": "Prefrontal control of fear"
+    }
+  ]
 }
 ];

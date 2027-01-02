@@ -336,6 +336,66 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch14-01', number: '14.1', title: 'Anxiety Disorders: Introduction and Overview', short: 'Anxiety Disorders: Overview',
+    summary: 'Burden of the anxiety disorders, fear versus anxiety, normal versus abnormal anxiety, the DSM-5 changes, assessment tools for adults and children, and an outline of mechanisms and treatment.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch14-02', number: '14.2', title: 'Clinical Features of the Anxiety Disorders', short: 'Anxiety disorders: clinical',
+    summary: 'How to diagnose panic disorder, agoraphobia, social anxiety, specific phobia, GAD, selective mutism, separation anxiety and secondary anxiety, with the numbers, look-alikes, course and treatment of each.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch14-03', number: '14.3', title: 'Epidemiology of Anxiety Disorders', short: 'Epidemiology of Anxiety',
+    summary: 'How common anxiety disorders are in adults and youth, who is at risk, when each subtype begins, how they run over time, and what burden they carry.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch14-04', number: '14.4', title: 'Anxiety Disorders: Neurobiology and Neuroscience', short: 'Anxiety: Neurobiology',
+    summary: 'Norepinephrine, cortisol, CRH, dopamine, serotonin, GABA, glutamate, neurosteroids, peptides, endocannabinoids and inflammation in fear and anxiety, with the challenge tests and drug trials tied to each.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch14-05a', number: '14.5a', title: 'Neuroimaging and Neurocircuits in Anxiety Disorders I: The Fear Circuits', short: 'Fear circuits in anxiety',
+    summary: 'How the amygdala, prefrontal cortex and hippocampus learn, express and hold back fear, why extinguished fear returns, and how hormones and autonomic signs follow.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch14-05b', number: '14.5b', title: 'Neuroimaging and Neurocircuits in Anxiety Disorders II: Imaging Studies', short: 'Anxiety: Imaging Studies',
+    summary: 'Imaging methods, fear learning in people, and brain findings in panic disorder, specific phobias, social anxiety and generalized anxiety, with treatment effects, development and markers of risk.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch14-06', number: '14.6', title: 'Anxiety Disorders: Cognitive-Behavioral Therapy', short: 'Anxiety Disorders: CBT',
+    summary: 'How CBT treats anxiety disorders: core fears, emotional processing theory, the three forms of exposure, cognitive and coping techniques, and the evidence in phobias, panic, social anxiety and GAD.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch14-07', number: '14.7', title: 'Somatic Therapies for Anxiety Disorders', short: 'Somatic Therapies for Anxiety',
+    summary: 'Assessment and drug choice in anxiety disorders: SSRIs and SNRIs first, then benzodiazepines, pregabalin, older and newer agents, graded by disorder, with resistant illness, novel treatments and care of anxious youth.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch31-01', number: '31.1', title: 'Suicide: Overview of Epidemiology, Risk and Protective Factors, Treatment, and Prevention', short: 'Suicide: risk, care, prevention',
+    summary: 'Who is at risk of suicide, how to assess and care for a person in crisis, which treatments help, and how prevention and postvention work.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch31-02', number: '31.2', title: 'Suicide Treatment', short: 'Suicide Treatment',
+    summary: 'Asking about suicide, weighing risk, safety planning and means safety, biologic and suicide-focused therapies, the role of the hospital, care after an attempt, support after a death, records and special populations.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch31-03a', number: '31.3a', title: 'Other Psychiatric Emergencies I: Evaluation, Agitation and Medication', short: 'Emergency Evaluation & Agitation',
+    summary: 'Emergency psychiatry step by step: safety, medical causes and full evaluation, the main differentials, interviewing paranoid and difficult patients, consent in emergencies, medication for agitation by cause, deescalation and restraint.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch31-03b', number: '31.3b', title: 'Other Psychiatric Emergencies II: Intoxication, Withdrawal, Abuse and Legal Issues', short: 'Substances, Abuse and Law',
+    summary: 'Substance intoxication and withdrawal in the emergency service, abuse and sexual assault, homelessness and high utilizers, and the legal duties that shape emergency care.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch58-01', number: '58.1', title: 'Clinical-Legal Issues in Psychiatry', short: 'Clinical-Legal Issues',
     summary: 'Informed consent, capacity and competence, commitment, confidentiality and privilege, malpractice, expert testimony, wills, criminal competencies, the insanity defense, juvenile justice, custody and child abuse, under United States law.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']

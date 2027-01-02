@@ -11,6 +11,31 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '9.0.0',
+    date: '2027-01-02',
+    title: 'Suicide, psychiatric emergencies and the anxiety disorders',
+    items: [
+      { type: 'chapter', text: 'Section 31.1: who is at risk of suicide, how to ask, how to plan for safety, and what prevention and postvention do, with the WHO 2021 and US 2024 figures.', ch: 'ch31-01' },
+      { type: 'chapter', text: 'Section 31.2: treatment of the suicidal person, from assessment and safety planning to therapies, medicines, hospital care and liability.', ch: 'ch31-02' },
+      { type: 'chapter', text: 'Section 31.3a: the emergency psychiatric interview, medical causes, and the calm and safe handling of agitation.', ch: 'ch31-03a' },
+      { type: 'chapter', text: 'Section 31.3b: intoxication, withdrawal, abuse, sexual assault and legal duties in the emergency service, with Philippine reporting laws beside the US rules.', ch: 'ch31-03b' },
+      { type: 'chapter', text: 'Section 14.1: fear, anxiety and disorder, and how the anxiety disorders changed in DSM-5.', ch: 'ch14-01' },
+      { type: 'chapter', text: 'Section 14.2: how each anxiety disorder presents, and how to tell them apart.', ch: 'ch14-02' },
+      { type: 'chapter', text: 'Section 14.3: how common the anxiety disorders are and who gets them, with the Global Burden of Disease 2023 update.', ch: 'ch14-03' },
+      { type: 'chapter', text: 'Section 14.4: transmitters, hormones, neuropeptides, genes and inflammation in anxiety.', ch: 'ch14-04' },
+      { type: 'chapter', text: 'Section 14.5a: the fear circuits, from the amygdala to the prefrontal cortex.', ch: 'ch14-05a' },
+      { type: 'chapter', text: 'Section 14.5b: what brain scans show in each anxiety disorder, and why they do not diagnose one.', ch: 'ch14-05b' },
+      { type: 'chapter', text: 'Section 14.6: cognitive behavioral therapy and exposure, explained step by step.', ch: 'ch14-06' },
+      { type: 'chapter', text: 'Section 14.7: medicines and other physical treatments for anxiety. Correction: glaucoma is not a contraindication to beta-blockers.', ch: 'ch14-07' },
+      { type: 'correction', text: 'Section 7.7a: what the EEG-based concussion measure is cleared for. It is an aid and not a stand-alone test.', ch: 'ch07-07a' },
+      { type: 'correction', text: 'Section 8.1a: PANS and PANDAS, with the 2025 report of the American Academy of Pediatrics.', ch: 'ch08-01a' },
+      { type: 'correction', text: 'Section 58.2: when it is acceptable to search for a patient online.', ch: 'ch58-02' },
+      { type: 'correction', text: 'Section 58.1: the Dusky standard asks about present ability and rational understanding.', ch: 'ch58-01' },
+      { type: 'correction', text: 'Section 7.9a: the first use of television in psychiatry was in 1959.', ch: 'ch07-09a' },
+      { type: 'correction', text: 'Section 12.17b: how ICD-11 classifies catatonia.', ch: 'ch12-17b' }
+    ]
+  },
+  {
     version: '8.0.0',
     date: '2027-01-02',
     title: 'Sections 7.7, 7.9 to 7.11, 12.1 and 12.3 to 12.9',

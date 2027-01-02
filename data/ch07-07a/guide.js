@@ -1380,6 +1380,13 @@ KS.add("ch07-07a", "guide", {
               "title": "What professional bodies say about qEEG in psychiatry",
               "text": "Professional bodies have not accepted qEEG for psychiatric diagnosis. The **American Academy of Neurology and the American Clinical Neurophysiology Society (1997)** called it investigational for psychiatric disorders; qEEG groups disputed that report. In **2013** the FDA cleared a device that measures the **theta/beta ratio** only as an **aid** beside a full clinical evaluation at ages 6 to 17. In **2016** the AAN advised against using the ratio to confirm ADHD outside research, because early group differences did not replicate. ADHD stays a **clinical diagnosis**. Use a standard EEG when you suspect seizures, delirium or another medical cause.",
               "source": "Nuwer M, Assessment of digital EEG, quantitative EEG, and EEG brain mapping (AAN and ACNS), Neurology 1997; Nuwer MR, Buchhalter J, Shepard KM, Quantitative EEG in attention-deficit/hyperactivity disorder: a companion payment policy review, Neurol Clin Pract 2016"
+            },
+            {
+              "type": "update",
+              "year": 2019,
+              "title": "What the concussion measure is cleared for",
+              "text": "The US FDA cleared the **Concussion Index** in **September 2019** as an **aid**, beside a standard neurological assessment, for people aged **13 to 25** with a **Glasgow Coma Scale score of 15** within **3 days** of a head injury. It is not EEG alone: the score combines **EEG features, cognitive test results and selected symptoms**. No cleared device is a stand-alone test for traumatic brain injury. Concussion remains a **clinical diagnosis**.",
+              "source": "FDA 510(k) K190815, BrainScope TBI (September 2019); Department of Defense, medical devices for assessment of TBI (2025)"
             }
           ]
         },

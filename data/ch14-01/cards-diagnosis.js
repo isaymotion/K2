@@ -1,0 +1,28 @@
+/* Entry 14.1: diagnosis cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch14-01", "diagnosis", [
+  {"id":"d1401-aa01","tag":"Burden","q":"Which class of mental disorders is the most prevalent in community surveys?","a":"The **anxiety disorders**, in the United States and across the world."},
+  {"id":"d1401-aa02","tag":"Burden","q":"How do anxiety disorders harm the people who have them?","a":"They cause intense **subjective distress** and **social impairment**."},
+  {"id":"d1401-aa03","tag":"Burden","q":"How do anxiety disorders rank among mental disorders for burden in the Global Burden of Disease 2023 study?","a":"**First**. They ranked **11th** of 304 causes for DALYs, ahead of **major depressive disorder** at 15th (see the update)."},
+  {"id":"d1401-aa04","tag":"Burden","q":"What is the treatment gap in anxiety disorders?","a":"Impairing anxiety is **common**, but mental health **treatment rates are low**, although behavioral and pharmacologic treatments work."},
+  {"id":"d1401-aa05","tag":"Burden","q":"Why does the early onset of anxiety disorders matter?","a":"Onset in **childhood or adolescence** can interfere with **social, educational and occupational** functioning."},
+  {"id":"d1401-aa06","tag":"Normal or abnormal","q":"What two markers make anxiety abnormal in human definitions?","a":"**Impairment** (disrupted functioning) or **clinically significant distress**."},
+  {"id":"d1401-aa07","tag":"Normal or abnormal","q":"How can two people with the same neural response to danger receive different clinical labels?","a":"Their **environments** and resources differ, so one is **impaired** or distressed and the other is not."},
+  {"id":"d1401-aa08","tag":"DSM-5 changes","q":"Which two disorders left the anxiety disorders in DSM-5, and where did they go?","a":"**OCD** went to obsessive-compulsive and related disorders. **PTSD** went to trauma- and stressor-related disorders."},
+  {"id":"d1401-aa09","tag":"DSM-5 changes","q":"Which two disorders joined the anxiety disorders in DSM-5?","a":"**Separation anxiety disorder** and **selective mutism** (see the update). DSM-IV kept separation anxiety with disorders that usually start in infancy, childhood or adolescence."},
+  {"id":"d1401-aa10","tag":"DSM-5 changes","q":"How did DSM-5 change the link between panic disorder and agoraphobia?","a":"They are now **separate diagnoses**, each coded on its own. **Both are given** when both are present (see the update)."},
+  {"id":"d1401-aa11","tag":"DSM-5 changes","q":"What is the DSM-5 name for social phobia?","a":"**Social anxiety disorder (SAD)**."},
+  {"id":"d1401-aa12","tag":"DSM-5 changes","q":"Name the main DSM-5 anxiety disorders.","a":"**Panic disorder, agoraphobia, specific phobia, social anxiety disorder, GAD, separation anxiety disorder** and **selective mutism** (see the update)."},
+  {"id":"d1401-aa13","tag":"DSM-5 changes","q":"What was the aim of the small wording changes to the DSM-5 anxiety criteria?","a":"To make them **clearer**, more **objective** and more **consistent** from one disorder to the next."},
+  {"id":"d1401-aa14","tag":"Assessing anxiety","q":"What are the two levels at which anxiety can be assessed?","a":"The **symptom** level (checklists) and the **disorder** level (diagnostic interviews)."},
+  {"id":"d1401-aa15","tag":"Assessing anxiety","q":"Which adult diagnostic interviews can lay interviewers give?","a":"The **CIDI** and the **DIS-IV**."},
+  {"id":"d1401-aa16","tag":"Assessing anxiety","q":"Which adult diagnostic interviews are designed for experienced clinicians?","a":"The **SCID** and the **ADIS-R**."},
+  {"id":"d1401-aa17","tag":"Assessing anxiety","q":"What do adult symptom checklists for anxiety cover, and who completes them?","a":"Avoidance, phobias and fears, as well as **state and trait** anxiety. They may be **self-report** or **clinician-administered**."},
+  {"id":"d1401-aa18","tag":"Assessing anxiety","q":"Who should give information when a child is assessed for anxiety?","a":"The **child**, and routinely also **caregivers and/or teachers** who see the child in several settings."},
+  {"id":"d1401-aa19","tag":"Assessing anxiety","q":"Name four diagnostic interviews for anxiety in young people.","a":"The **KSADS-PL**, the **NIMH-DISC-IV**, the **ADIS-IV-C and P** and the **adolescent CIDI**."},
+  {"id":"d1401-aa20","tag":"Mechanisms and treatment","q":"What does cognitive discussion add to exposure?","a":"It helps the patient attend to **corrective information**: the expected bad outcome **did not happen**."},
+  {"id":"d1401-aa21","tag":"Mechanisms and treatment","q":"Which two forms of exposure are essential to most CBT programs for anxiety?","a":"**In vivo** exposure to feared but safe stimuli, and **imaginal** exposure to upsetting thoughts."},
+  {"id":"d1401-aa22","tag":"Mechanisms and treatment","q":"Which exposure technique appears to add a significant benefit in panic disorder?","a":"**Interoceptive exposure**, which brings on feared body sensations."},
+  {"id":"d1401-aa23","tag":"Mechanisms and treatment","q":"Which psychological treatments are effective in GAD?","a":"**Anxiety management training** and **cognitive therapy**."},
+  {"id":"d1401-aa24","tag":"Mechanisms and treatment","q":"What should the evaluation include before treatment is chosen for an anxiety disorder?","a":"Careful **diagnosis**, **comorbidity**, **physical examination**, **laboratory tests** and **life circumstances**."},
+  {"id":"d1401-aa25","tag":"Mechanisms and treatment","q":"For which disorders is cognitive therapy with behavioral experiments effective?","a":"**Panic disorder** and **social anxiety disorder**. The experiments include in vivo exposure."}
+]);

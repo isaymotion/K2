@@ -1,6 +1,6 @@
 # Kaplan Comprehensive (K2)
 
-Version 8.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
+Version 9.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
 
 Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters.js`). The drug reference, glossary and clinical tools are carried over from Kaplan Study and cite their own sources (the drug reference and glossary: Synopsis of Psychiatry, 12th edition).
 
@@ -74,6 +74,18 @@ Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters
 | 12.8 Functional Brain Imaging in Schizophrenia | 15 | 163 | 153 |
 | 12.9a Molecular Brain Imaging in Schizophrenia I: Methods and Dopamine | 15 | 166 | 149 |
 | 12.9b Molecular Brain Imaging in Schizophrenia II: Other Transmitters, Drug Occupancy and Clinical Use | 16 | 177 | 171 |
+| 31.1 Suicide: Overview of Epidemiology, Risk and Protective Factors, Treatment, and Prevention | 21 | 271 | 207 |
+| 31.2 Suicide Treatment | 11 | 127 | 106 |
+| 31.3a Other Psychiatric Emergencies I: Evaluation, Agitation and Medication | 13 | 184 | 165 |
+| 31.3b Other Psychiatric Emergencies II: Intoxication, Withdrawal, Abuse and Legal Issues | 23 | 317 | 236 |
+| 14.1 Anxiety Disorders: Introduction and Overview | 7 | 83 | 76 |
+| 14.2 Clinical Features of the Anxiety Disorders | 14 | 195 | 182 |
+| 14.3 Epidemiology of Anxiety Disorders | 7 | 95 | 92 |
+| 14.4 Anxiety Disorders: Neurobiology and Neuroscience | 25 | 312 | 279 |
+| 14.5a Neuroimaging and Neurocircuits in Anxiety Disorders I: The Fear Circuits | 9 | 107 | 115 |
+| 14.5b Neuroimaging and Neurocircuits in Anxiety Disorders II: Imaging Studies | 18 | 214 | 177 |
+| 14.6 Anxiety Disorders: Cognitive-Behavioral Therapy | 18 | 213 | 188 |
+| 14.7 Somatic Therapies for Anxiety Disorders | 14 | 194 | 206 |
 
 App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com
 
