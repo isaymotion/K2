@@ -11,6 +11,21 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '3.0.0',
+    date: '2027-01-02',
+    title: 'Six new entries: 13.7, 12.13, 12.14, 12.15a, 12.15b and 7.2',
+    items: [
+      { type: 'chapter', ch: 'ch13-07', text: 'New: 13.7 Mood Disorders: Psychotherapy. Models and evidence, CBT for depression step by step, and therapy added to medication in bipolar disorder.', href: '#/c/ch13-07/guide', link: 'Open 13.7' },
+      { type: 'chapter', ch: 'ch12-13', text: 'New: 12.13 Psychiatric Rehabilitation. Housing First, Individual Placement and Support, and digital tools.', href: '#/c/ch12-13/guide', link: 'Open 12.13' },
+      { type: 'chapter', ch: 'ch12-14', text: 'New: 12.14 Medical Health in Schizophrenia. The mortality gap, risk factors, metabolic monitoring and integrated care.', href: '#/c/ch12-14/guide', link: 'Open 12.14' },
+      { type: 'chapter', ch: 'ch12-15a', text: 'New: 12.15a Recovery in Schizophrenia I. Definitions and the journey of recovery.', href: '#/c/ch12-15a/guide', link: 'Open 12.15a' },
+      { type: 'chapter', ch: 'ch12-15b', text: 'New: 12.15b Recovery in Schizophrenia II. Services, evidence, the psychiatrist\'s role and peer support.', href: '#/c/ch12-15b/guide', link: 'Open 12.15b' },
+      { type: 'chapter', ch: 'ch07-02', text: 'New: 7.2 The Psychiatric Report. What goes in each part of the written report.', href: '#/c/ch07-02/guide', link: 'Open 7.2' },
+      { type: 'update', text: '14 update boxes in the new sections, among them: metabolic monitoring at 4 months and then yearly (APA 2020), metformin started with olanzapine or clozapine, the varenicline boxed warning removed in 2016, recovery rates by definition (13.5% strict), and consent rules under the Philippine Mental Health Act.' },
+      { type: 'correction', text: 'Corrections in the new sections: group psychoeducation used groups of 8 to 12 (not 30 to 50); Soteria ran from 1971 to 1983; visual hallucinations call for a medical work-up; clouding of consciousness points to delirium, not dementia.' }
+    ]
+  },
+  {
     version: '2.2.1',
     date: '2027-01-02',
     title: 'Quality pass: 13.6, 13.5 and 12.17 checked against current sources',

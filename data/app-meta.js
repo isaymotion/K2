@@ -3,7 +3,7 @@ window.APP_META = {
   name: 'Kaplan Comprehensive',
   short: 'K2',
   tagline: 'Comprehensive Textbook of Psychiatry companion',
-  version: '2.2.1',
+  version: '3.0.0',
   repo: 'K2',
   attribution: 'App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com'
 };

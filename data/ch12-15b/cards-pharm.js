@@ -1,0 +1,15 @@
+/* Section 12.15b, Recovery in Schizophrenia II: Services, Evidence and the Psychiatrist's Role: pharmacology cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch12-15b", "pharm", [
+  {"id":"p1215b-aa01","tag":"Medication and prescribing","q":"Which antipsychotic options had the least rehospitalization and treatment failure in the cohort of nearly 30,000 people?","a":"**Clozapine** and **long-acting injectable** antipsychotics."},
+  {"id":"p1215b-aa02","tag":"Medication and prescribing","q":"How do antipsychotics improve function in schizophrenia?","a":"Indirectly, by reducing **positive symptoms**. They do little for negative symptoms and cognitive impairment, the **main causes** of disability."},
+  {"id":"p1215b-aa03","tag":"Medication and prescribing","q":"What did CATIE show about staying on an antipsychotic?","a":"**74 percent** stopped before **18 months**, for reasons such as poor effect or side effects they could not tolerate."},
+  {"id":"p1215b-aa04","tag":"Medication and prescribing","q":"Do second-generation antipsychotics improve cognition?","a":"Only **minimally**, and the gains are **not** linked to better function."},
+  {"id":"p1215b-aa05","tag":"Recovery outcomes","q":"Which antipsychotic had failed to help the Vermont study cohort before rehabilitation?","a":"**Chlorpromazine** (Thorazine)."},
+  {"id":"p1215b-aa06","tag":"Medication and prescribing","q":"In the large cohort, how common were rehospitalization and treatment failure over about 7 years?","a":"**43.7 percent** were rehospitalized, and **71.7 percent** had treatment failure."},
+  {"id":"p1215b-bb01","tag":"Soteria","q":"How are antipsychotics used in the Soteria model?","a":"At **low dose or not at all**, taken by the client's **choice** and **without coercion**."},
+  {"id":"p1215b-bb02","tag":"Soteria","q":"What two reasons does Soteria give for limiting antipsychotics?","a":"They are **not a cure-all** for psychosis, and it avoids **unnecessary side effects**."},
+  {"id":"p1215b-bb03","tag":"Psychiatrist's role","q":"What were antipsychotics first called, and what was the aim of treatment then?","a":"**Major tranquilizers**. The aim was to **sedate** people in institutions."},
+  {"id":"p1215b-bb04","tag":"Psychiatrist's role","q":"Why do recovery-oriented clinicians distrust drug class names?","a":"The names follow **FDA approval and marketing** in an illness-centered model. In this view, biochemical action does **not map clearly** onto psychological effect."},
+  {"id":"p1215b-bb05","tag":"Psychiatrist's role","q":"How strong is the evidence for the psychological descriptions of how medication works?","a":"They are **hypotheses** that **have not been studied**. Share them as possible explanations only."},
+  {"id":"p1215b-bb06","tag":"Trust and control","q":"What made Ms. M ready to ask for medication, and how was the choice made?","a":"She had come to **trust** her psychiatrist and saw that other clients were **not oversedated**. They **decided together**."}
+]);

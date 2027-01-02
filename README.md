@@ -1,6 +1,6 @@
 # Kaplan Comprehensive (K2)
 
-Version 2.2.1 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
+Version 3.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
 
 Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters.js`). The drug reference, glossary and clinical tools are carried over from Kaplan Study and cite their own sources (the drug reference and glossary: Synopsis of Psychiatry, 12th edition).
 
@@ -23,6 +23,12 @@ Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters
 | 12.17a Other Psychotic Disorders I: Brief Psychotic, Schizophreniform and Delusional Disorders | 17 | 206 | 189 |
 | 12.17b Other Psychotic Disorders II: Delusional Types, Schizoaffective, Substance-Induced and Medical Psychoses | 22 | 266 | 250 |
 | 13.5 Mood Disorders: Suicidal Behavior | 23 | 250 | 203 |
+| 7.2 The Psychiatric Report and Outline for a Psychiatric Examination | 9 | 143 | 132 |
+| 12.13 Psychiatric Rehabilitation | 13 | 159 | 150 |
+| 12.14 Medical Health in Schizophrenia | 17 | 213 | 170 |
+| 12.15a Recovery in Schizophrenia I: Definitions and the Journey of Recovery | 7 | 80 | 92 |
+| 12.15b Recovery in Schizophrenia II: Services, Evidence and the Psychiatrist's Role | 17 | 201 | 181 |
+| 13.7 Mood Disorders: Psychotherapy | 12 | 148 | 159 |
 
 App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com
 

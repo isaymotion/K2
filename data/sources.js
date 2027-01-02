@@ -4,6 +4,27 @@
 (function () {
   var DM = function (q) { return 'https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=' + encodeURIComponent(q); };
   KS.sourceLinks = [
+    /* ch12-15b */
+    {"m": "Mosher 1992, Treatment at Soteria: final NIMH report", "label": "Mosher LR et al., Treatment at Soteria House: a manual (final NIMH report, 1992)", "url": "https://www.psychiatrized.org/Soteria-Alaska/Docs/1992SoteriaManualReformatted.pdf"},
+    {"m": "Bola and Mosher, Two-year Soteria outcomes", "label": "Bola JR, Mosher LR, The treatment of acute psychosis without antipsychotics: two-year Soteria outcomes (SSWR 2006)", "url": "https://sswr.confex.com/sswr/2006/techprogram/P3973.HTM"},
+    {"m": "Jääskeläinen 2013, Systematic review and meta-analysis of recovery", "label": "Jääskeläinen E et al., A systematic review and meta-analysis of recovery in schizophrenia, Schizophr Bull 2013", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3796077"},
+    /* ch12-15a */
+    {"m": "Jääskeläinen 2013, Systematic review and meta-analysis of recovery", "label": "Jääskeläinen E et al., A systematic review and meta-analysis of recovery in schizophrenia, Schizophr Bull 2013", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3796077"},
+    {"m": "Hansen 2023, Clinical recovery in first-episode schizophrenia", "label": "Hansen HG et al., Clinical recovery among individuals with a first-episode schizophrenia, Schizophr Bull 2023", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10016416"},
+    /* ch12-14 */
+    {"m": "Hjorthøj 2017, Years of potential life lost", "label": "Hjorthøj C et al., Years of potential life lost and life expectancy in schizophrenia, Lancet Psychiatry 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/28237639/"},
+    {"m": "Correll 2022, Mortality in people with schizophrenia", "label": "Correll CU et al., Mortality in people with schizophrenia, World Psychiatry 2022", "url": "https://www.pubmed.gov/35524619/"},
+    {"m": "FDA 2016, Drug Safety Communication on Chantix and Zyban", "label": "FDA Drug Safety Communication, December 16, 2016", "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-revises-description-mental-health-side-effects-stop-smoking"},
+    {"m": "Anthenelli 2016, EAGLES trial", "label": "Anthenelli RM et al., EAGLES, Lancet 2016", "url": "https://www.lung.org/getmedia/83ebc0f3-a762-463a-9c7d-e5502c02e5aa/EAGLES2016.pdf"},
+    {"m": "APA 2020, Practice guideline for schizophrenia: assessment table", "label": "Fochtmann LJ et al., Practice assessment tool for the APA schizophrenia guideline, Focus 2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"},
+    {"m": "Carolan 2025, Metformin for the prevention of antipsychotic-induced weight gain", "label": "Carolan A et al., Metformin for the prevention of antipsychotic-induced weight gain: guideline, Schizophr Bull 2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"},
+    /* ch12-13 */
+    {"m": "Executive Order 14321 (July 24, 2025), summarized by Penn LDI", "label": "Penn LDI, analysis of Executive Order 14321 on homelessness", "url": "https://ldi.upenn.edu/our-work/research-updates/trump-order-to-criminalize-homelessness-sparks-alarm/"},
+    {"m": "California DHCS, Housing First resources", "label": "California DHCS, Housing First resources and federal updates", "url": "https://www.dhcs.ca.gov/services/MH/Documents/CBHPC-Housing-and-Homelessness/HHC-Housing-First-Resources.pdf"},
+    {"m": "Alvarez-Jimenez 2021, The Horyzons project", "label": "Alvarez-Jimenez M et al., The Horyzons project, World Psychiatry 2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/34002511"},
+    /* ch13-07 */
+    {"m": "Colom 2003, Group psychoeducation", "label": "Colom F et al., Group psychoeducation in the prophylaxis of recurrences in bipolar patients, Arch Gen Psychiatry 2003", "url": "https://pubmed.ncbi.nlm.nih.gov/12695318/"},
+    {"m": "Colom 2009, Group psychoeducation 5-year outcome", "label": "Colom F et al., Group psychoeducation for stabilised bipolar disorders: 5-year outcome, Br J Psychiatry 2009", "url": "https://bjp.rcpsych.org/content/194/3/260.long"},
     /* quality pass 2.2.1 */
     {"m": "CANMAT 2016 depression guidelines, Section 3", "label": "Kennedy SH et al., CANMAT 2016 guidelines for MDD, Section 3: pharmacological treatments, Can J Psychiatry 2016", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4994790"},
     {"m": "Pigott 2023, STAR*D reanalysis", "label": "Pigott HE et al., reanalysis of STAR*D, BMJ Open 2023", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373710/"},

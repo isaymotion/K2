@@ -31,6 +31,11 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch07-02', number: '7.2', title: 'The Psychiatric Report and Outline for a Psychiatric Examination', short: 'Psychiatric report and outline',
+    summary: 'How to write the psychiatric report: history from birth to adulthood, mental status examination, further studies, summary, diagnosis, prognosis, formulation and treatment plan.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch12-02a', number: '12.2a', title: 'Phenomenology of Schizophrenia I: Diagnostic Criteria and Psychotic Symptoms', short: 'Criteria and Psychotic Symptoms',
     summary: 'How schizophrenia came to be defined, the current diagnostic criteria, why subtypes gave way to dimensions, and how to recognize and assess hallucinations and delusions.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
@@ -43,6 +48,26 @@ KS.manifest = [
   {
     id: 'ch12-12', number: '12.12', title: 'Schizophrenia: Pharmacologic Treatment', short: 'Schizophrenia: Drug Treatment',
     summary: 'How to choose, start, dose and monitor drugs for psychosis in schizophrenia, manage movement and metabolic side effects, use clozapine for resistant illness, and prevent relapse.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-13', number: '12.13', title: 'Psychiatric Rehabilitation', short: 'Psychiatric Rehabilitation',
+    summary: 'Principles and history of psychiatric rehabilitation in schizophrenia, with Housing First, Individual Placement and Support, and technology tools such as FOCUS, SOAR and HORYZONS.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-14', number: '12.14', title: 'Medical Health in Schizophrenia', short: 'Medical Health in Schizophrenia',
+    summary: 'How much earlier people with schizophrenia die, the medical illnesses and modifiable risk factors behind it, and how to prevent, monitor and treat them on antipsychotics.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-15a', number: '12.15a', title: 'Recovery in Schizophrenia I: Definitions and the Journey of Recovery', short: 'Recovery I: Definitions, Journey',
+    summary: 'How recovery in schizophrenia is defined, why the recovery movement arose, the four stages of the journey, the medical and recovery models compared, and the Psychosis Triangle.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-15b', number: '12.15b', title: 'Recovery in Schizophrenia II: Services, Evidence and the Psychiatrist\'s Role', short: 'Recovery II: Services and Roles',
+    summary: 'Recovery-model services, long-term outcomes, evidence-based and exemplary practices, trauma-informed care, the psychiatrist\'s role in collaborative prescribing, and peer support specialists.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
@@ -88,6 +113,11 @@ KS.manifest = [
   {
     id: 'ch13-06c', number: '13.6c', title: 'Mood Disorders, Pharmacologic Treatment III: Maintenance, Bipolar II and Comorbidity', short: 'Bipolar maintenance and BP II',
     summary: 'Long-term prevention in bipolar I disorder, treatment of bipolar II disorder, and safe management of comorbid anxiety, PTSD, OCD, substance use and ADHD.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-07', number: '13.7', title: 'Mood Disorders: Psychotherapy', short: 'Mood Disorders: Psychotherapy',
+    summary: 'How psychotherapy for depression developed, what the trials show, how to run CBT for major depression step by step, and how to add therapy to medication in bipolar disorder.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   }
 ];

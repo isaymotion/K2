@@ -1,0 +1,28 @@
+/* Section 12.15a, Recovery in Schizophrenia I: Definitions and the Journey of Recovery: foundations cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch12-15a", "foundations", [
+  {"id":"f1215a-aa01","tag":"Recovery movement","q":"Which early ex-patient group began in Portland, Oregon?","a":"The **Insane Liberation Front**."},
+  {"id":"f1215a-aa02","tag":"Recovery movement","q":"Which two early ex-patient groups began in New York City and Boston?","a":"**Mental Patients Liberation Project** (New York City) and **Mental Patients Liberation Front** (Boston)."},
+  {"id":"f1215a-aa03","tag":"Recovery movement","q":"Which early ex-patient group began in San Francisco?","a":"The **Network Against Psychiatric Assault**."},
+  {"id":"f1215a-aa04","tag":"Recovery movement","q":"Who championed psychiatric rehabilitation, and where?","a":"**R.P. Liberman** at the University of California at Los Angeles and **Bill Anthony** at Boston University."},
+  {"id":"f1215a-aa05","tag":"Recovery movement","q":"Who is linked to integrated systems of care for dual diagnosis?","a":"**Ken Minkoff**. **Fred Osher** led early efforts at NIMH."},
+  {"id":"f1215a-aa06","tag":"Recovery movement","q":"What was blamed for the failures of community mental health care, first and later?","a":"First, too little **funding and political will**. Later, the **medical model** itself came under suspicion."},
+  {"id":"f1215a-aa07","tag":"Recovery movement","q":"By when had separate approaches merged into a national Recovery Movement?","a":"By the **mid-1990s**."},
+  {"id":"f1215a-aa08","tag":"Recovery movement","q":"Which NIMH program opened its conferences to self-help groups in the late 1970s?","a":"The **Community Support Program**."},
+  {"id":"f1215a-aa09","tag":"Defining recovery","q":"How was the word recovery mainly used in psychiatry before the Recovery Movement?","a":"For recovery from **substance abuse**."},
+  {"id":"f1215a-aa10","tag":"Defining recovery","q":"Why is recovery hard to define?","a":"It carries **many traditions**: 12-step, physical illness, trauma and spiritual recovery. This breadth makes the movement **unwieldy**."},
+  {"id":"f1215a-aa11","tag":"Defining recovery","q":"Compare SAMHSA's two consensus approaches to recovery.","a":"The first is an individual **journey** of healing. The later working definition is a process of change toward **quality of life**, with **four domains**."},
+  {"id":"f1215a-aa12","tag":"Lived experience","q":"Who wrote the Rose Garden novel (title opens with I Never Promised You), and who was the psychiatrist behind it?","a":"**Joanne Greenberg**. Her psychiatrist was **Frieda Fromm-Reichmann** at Chestnut Lodge."},
+  {"id":"f1215a-aa13","tag":"Lived experience","q":"Who wrote The Center Cannot Hold?","a":"**Elyn Saks**, who became a **law professor** while still struggling with psychosis."},
+  {"id":"f1215a-aa14","tag":"Lived experience","q":"What did Patricia Deegan contribute to recovery practice?","a":"The **conspiracy of hope** and the **Common Ground** program, built on her own experience and on **taped interviews** with others."},
+  {"id":"f1215a-aa15","tag":"Stages of recovery","q":"How do stages of recovery differ from stages of illness?","a":"They describe what the **person** goes through, not what the **disease** does."},
+  {"id":"f1215a-aa16","tag":"Stages of recovery","q":"Who described four stages of recovery, and in which book?","a":"**Mark Ragins**, in **A Road to Recovery**."},
+  {"id":"f1215a-aa17","tag":"Stages of recovery","q":"Why is Gheel, Belgium, important?","a":"Since the **Middle Ages** it has included people with severe mental illness in its **families and community**."},
+  {"id":"f1215a-aa18","tag":"Two models","q":"What is the core problem in the medical model and in the recovery model?","a":"Medical: **symptoms**. Recovery: a complex **personal reaction** to many influences."},
+  {"id":"f1215a-aa19","tag":"Two models","q":"Name the three shifts in service delivery in the recovery model.","a":"To **person-centered**, to **client-driven** and to **strength-based** care."},
+  {"id":"f1215a-aa20","tag":"Psychosis Triangle","q":"Name the three dimensions of the Psychosis Triangle.","a":"**Experiencing Reality, Self-Identity and Relationships**."},
+  {"id":"f1215a-aa21","tag":"Psychosis Triangle","q":"Where does primary process thinking fit in the Psychosis Triangle?","a":"In **Experiencing Reality**, as a change in how reality is **processed**."},
+  {"id":"f1215a-aa22","tag":"Sense-making","q":"Who was Lionel Aldridge?","a":"A **Green Bay Packers** Super Bowl champion who became an **advocate** after a diagnosis of paranoid schizophrenia."},
+  {"id":"f1215a-aa23","tag":"Sense-making","q":"What was NAMI called in 1990?","a":"**National Alliance for the Mentally Ill**."},
+  {"id":"f1215a-aa24","tag":"Sense-making","q":"What does consumer/survivor/ex-patient refer to?","a":"Advocacy groups **controlled by former patients**."},
+  {"id":"f1215a-aa25","tag":"Sense-making","q":"How can repeated episodes be read as growth?","a":"As catalysts for change and **revolutions of growth**. Each is a **different experience**, though it may look the same from outside."}
+]);

@@ -1000,5 +1000,383 @@ KS.lookalikes = [
       "label": "Schizoaffective Disorder: Differential Diagnosis and Course"
     }
   ]
+},
+{
+  "id": "cognition-1307",
+  "title": "Automatic thought, intermediate belief or schema?",
+  "summary": "CBT sorts cognition into three levels. They share the same theme in one patient, so the level has to be read from how the thought works.",
+  "items": [
+    "Automatic thought",
+    "Intermediate belief",
+    "Cognitive schema"
+  ],
+  "rows": [
+    [
+      "What it is",
+      "The conscious response to a stimulus",
+      "An assumption about self, world or future",
+      "The content and organization of beliefs"
+    ],
+    [
+      "What it does",
+      "Goes with the low mood in the moment",
+      "Produces the automatic thought",
+      "Decides what is noticed, stored, linked and recalled"
+    ],
+    [
+      "How you find it",
+      "The most accessible level: ask what went through the patient's mind",
+      "Ask what the patient assumes about self, others and the future",
+      "Infer it from themes across many thoughts"
+    ],
+    [
+      "In Ms. L",
+      "She will never understand the work",
+      "She is not competent, others attack her, the future is failure",
+      "Not good enough"
+    ],
+    [
+      "Typical tool",
+      "Thought record",
+      "Evidence and behavioral experiments",
+      "An alternative core belief, with thoughts and behaviors that fit it"
+    ]
+  ],
+  "keys": [
+    "Tied to **one moment**: an **automatic thought**.",
+    "A general assumption about **self, world or future**: an **intermediate belief**.",
+    "A lasting **filter** on attention and memory: a **schema**. It is silent, so it is always **inferred**."
+  ],
+  "links": [
+    {
+      "ch": "ch13-07",
+      "sec": "s1307-a6",
+      "label": "Applying the Evidence: the CBT Case Formulation"
+    }
+  ]
+},
+{
+  "id": "rehabtools1213",
+  "title": "Digital tools for schizophrenia",
+  "summary": "Five digital programs that are easy to mix up: who each is for, how it is delivered and who replies.",
+  "items": [
+    "Coping with Voices",
+    "SOAR",
+    "HORYZONS",
+    "FOCUS",
+    "MATS"
+  ],
+  "rows": [
+    [
+      "Best fit",
+      "Distress from auditory hallucinations",
+      "Patients together with their supports",
+      "First-episode psychosis, long-term recovery",
+      "Self-management of schizophrenia in daily life",
+      "Medication adherence, social functioning and voices"
+    ],
+    [
+      "Platform",
+      "Web",
+      "Web",
+      "Web",
+      "Smartphone app",
+      "Text messages"
+    ],
+    [
+      "Core format",
+      "10 interactive lessons at the user's own pace",
+      "Multifamily program with three therapy forums",
+      "Tailored modules plus peer networking",
+      "Prompts several times a day plus an on-demand toolkit",
+      "Brief back-and-forth questions and suggestions"
+    ],
+    [
+      "Human input",
+      "Self-directed",
+      "Trained clinicians answer within 24 to 48 hours",
+      "Moderated peer space",
+      "Authorized staff can view a dashboard",
+      "Automated, algorithm-driven"
+    ],
+    [
+      "Main approach",
+      "Cognitive behavioral intervention",
+      "Engagement, education and coping strategies",
+      "Psychosocial modules on relapse risk, mood and stress",
+      "In-the-moment skills and generalizable techniques",
+      "Suggestions from cognitive behavioral treatments for psychosis"
+    ]
+  ],
+  "keys": [
+    "Look at **who uses it**: patient plus family points to SOAR, and a first episode of psychosis points to HORYZONS.",
+    "Look at the **device**: FOCUS is a smartphone app, MATS works by text message, and the other three are on the web.",
+    "Look at **who replies**: nobody in Coping with Voices, clinicians in SOAR, and an algorithm in MATS."
+  ],
+  "links": [
+    {
+      "ch": "ch12-13",
+      "sec": "s1213-b2",
+      "label": "Web-Based Interventions"
+    },
+    {
+      "ch": "ch12-13",
+      "sec": "s1213-b3",
+      "label": "Mobile Health and FOCUS"
+    },
+    {
+      "ch": "ch12-13",
+      "sec": "s1213-b4",
+      "label": "Texting and Virtual Reality"
+    }
+  ]
+},
+{
+  "id": "metabolic-definitions-1214",
+  "title": "Three definitions of metabolic syndrome",
+  "summary": "The three definitions share most cutoffs. They differ in the waist cutoff and in the fasting glucose cutoff.",
+  "items": [
+    "ATP III",
+    "ATP III-A",
+    "IDF"
+  ],
+  "rows": [
+    [
+      "Proposed by",
+      "National Cholesterol Education Program",
+      "American Heart Association, as an adapted version",
+      "International Diabetes Federation"
+    ],
+    [
+      "What sets it apart",
+      "The original version",
+      "Lower fasting glucose cutoff: 100 instead of 110 mg/dL",
+      "Lower waist cutoff, to stress central obesity"
+    ],
+    [
+      "Waist, men",
+      "Above 102 cm",
+      "Above 102 cm",
+      "Above 94 cm"
+    ],
+    [
+      "Waist, women",
+      "Above 88 cm",
+      "Above 88 cm",
+      "Above 80 cm"
+    ],
+    [
+      "Triglycerides",
+      "150 mg/dL or more",
+      "150 mg/dL or more",
+      "150 mg/dL or more"
+    ],
+    [
+      "Low HDL",
+      "Below 40 (men) or 50 (women) mg/dL",
+      "Below 40 (men) or 50 (women) mg/dL",
+      "Below 40 (men) or 50 (women) mg/dL"
+    ],
+    [
+      "Blood pressure",
+      "130/85 mm Hg",
+      "130/85 mm Hg",
+      "130/85 mm Hg"
+    ]
+  ],
+  "keys": [
+    "A lower **waist** cutoff points to the **IDF** definition.",
+    "A fasting glucose of 100 to 109 mg/dL meets **ATP III-A** but not the original **ATP III**.",
+    "Triglycerides, HDL and blood pressure do **not** separate the three."
+  ],
+  "links": [
+    {
+      "ch": "ch12-14",
+      "sec": "s1214-a8",
+      "label": "Metabolic syndrome"
+    },
+    {
+      "ch": "ch12-14",
+      "sec": "s1214-a10",
+      "label": "Dyslipidemia, insulin resistance and hyperglycemia"
+    },
+    {
+      "ch": "ch12-14",
+      "sec": "s1214-b3",
+      "label": "Metabolic monitoring on antipsychotics"
+    }
+  ]
+},
+{
+  "id": "recovery-stages-1215a",
+  "title": "Which stage of recovery is this?",
+  "summary": "The four stages overlap in real life. Look at what the person is doing with the picture of a better life.",
+  "items": [
+    "Hope",
+    "Empowerment",
+    "Self-responsibility",
+    "Meaningful roles"
+  ],
+  "rows": [
+    [
+      "Main step",
+      "Pictures a better life",
+      "Senses own capability",
+      "Takes charge of recovery",
+      "Gains a role apart from schizophrenia"
+    ],
+    [
+      "What you notice",
+      "A concrete, personal goal",
+      "Talk moves from losses to strengths",
+      "Sets goals, takes own risks",
+      "Belongs in many settings"
+    ],
+    [
+      "What helps",
+      "A personal image used as a goal",
+      "Someone who believes first, and a real success",
+      "Support while the person chooses",
+      "Acceptance in many settings"
+    ],
+    [
+      "What stalls it",
+      "Hope kept as a vague ideal",
+      "Waiting for readiness",
+      "Caretaking and protecting",
+      "Belonging only among patients, family or helpers"
+    ]
+  ],
+  "keys": [
+    "A picture of a better life with no action yet is **hope**.",
+    "**I can do this** points to **empowerment**. **No one else can do this for me** points to **self-responsibility**.",
+    "Belonging beyond patients, family and helpers marks **meaningful roles**."
+  ],
+  "links": [
+    {
+      "ch": "ch12-15a",
+      "sec": "s1215a-a4",
+      "label": "Four Stages of Recovery and the Role of Community"
+    }
+  ]
+},
+{
+  "id": "rec-programs-1215b",
+  "title": "Four recovery approaches that are easy to mix up",
+  "summary": "Open Dialogue, the Hearing Voices Network, Soteria and WRAP all give weight to the person's own view, but they differ in setting, leaders and aim.",
+  "items": [
+    "Open Dialogue",
+    "Hearing Voices Network",
+    "Soteria",
+    "WRAP"
+  ],
+  "rows": [
+    [
+      "What it is",
+      "Treatment meetings with the person, family and network",
+      "A network that supports self-help groups",
+      "A small home-like house in the community",
+      "A self-management program"
+    ],
+    [
+      "Who leads",
+      "Two or more therapists",
+      "Members, who are the experts",
+      "Staff, a large share of them lay people",
+      "Peers"
+    ],
+    [
+      "Main focus",
+      "Dialogue with equal space for different viewpoints",
+      "Accepting voices and making sense of them",
+      "A calm therapeutic milieu: being with and doing with",
+      "Wellness, strengths and social support"
+    ],
+    [
+      "Place of medication",
+      "Not stated",
+      "One of the pathways a member may choose",
+      "Low dose or none, by choice",
+      "Not tied to formal mental health care"
+    ],
+    [
+      "Evidence",
+      "Graded by critics as very low quality",
+      "Exemplary practice; members report better coping",
+      "Limited data: comparable symptom reduction at lower doses",
+      "Linked to fewer symptoms and more hope"
+    ]
+  ],
+  "keys": [
+    "**Family and network in the meeting** points to Open Dialogue.",
+    "**Success without loss of voices** points to the Hearing Voices Network.",
+    "**A house with lay staff and acute psychosis** points to Soteria.",
+    "**Peer-led planning without formal care** points to WRAP."
+  ],
+  "links": [
+    {
+      "ch": "ch12-15b",
+      "sec": "s1215b-a9",
+      "label": "Hearing Voices Network and Open Dialogue"
+    },
+    {
+      "ch": "ch12-15b",
+      "sec": "s1215b-b1",
+      "label": "Soteria: A Home-Like Alternative to Hospital"
+    },
+    {
+      "ch": "ch12-15b",
+      "sec": "s1215b-a7",
+      "label": "CBT for psychosis, WRAP and motivational interviewing"
+    }
+  ]
+},
+{
+  "id": "mood-affect-0702",
+  "title": "Mood and affect",
+  "summary": "Two parts of the mental status that are easily swapped in a report.",
+  "items": [
+    "Mood",
+    "Affect"
+  ],
+  "rows": [
+    [
+      "What it is",
+      "A sustained emotion that colors how the person sees the world",
+      "The outward show of inner experience"
+    ],
+    [
+      "Who supplies it",
+      "The patient reports it",
+      "The examiner judges it"
+    ],
+    [
+      "What to describe",
+      "Strength, depth, how long it lasts and whether it fluctuates",
+      "Range, amount, trouble starting, holding or ending a response, and appropriateness"
+    ],
+    [
+      "Typical words",
+      "Depressed, irritable, anxious, euphoric, empty, guilty, anhedonic",
+      "Labile, flat, blunted, restricted, shallow, broad"
+    ],
+    [
+      "Also record here",
+      "Suicidal ideas, plans, ruminations and previous attempts",
+      "An example whenever the emotion does not fit the topic"
+    ]
+  ],
+  "keys": [
+    "If the **patient says it**, it is mood. If **you see it**, it is affect.",
+    "Judge affect against the **thought content**, the **culture** and the **setting**.",
+    "Rule out a **medication adverse effect** before writing flat affect."
+  ],
+  "links": [
+    {
+      "ch": "ch07-02",
+      "sec": "s0702-a5",
+      "label": "Mental status: appearance, speech, mood and affect"
+    }
+  ]
 }
 ];
