@@ -11,6 +11,26 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '7.0.0',
+    date: '2027-01-02',
+    title: 'Chapters 8 and 9: signs and symptoms of psychiatric disorders, DSM-5 and ICD-11; fourth quality pass',
+    items: [
+      { type: 'chapter', text: 'Chapter 8a: why signs and symptoms need a wide clinical view, what shapes them, and disturbances in the flow and form of thought. Two corrections: the serotonin transporter gene, and how few treated patients met Axis II criteria.', ch: 'ch08-01a' },
+      { type: 'chapter', text: 'Chapter 8b: delusions, judgment, insight, hallucinations, body image, consciousness and dissociation. Corrections on transient global amnesia and akinetic mutism; current facts on body dysmorphic disorder and cosmetic treatment.', ch: 'ch08-01b' },
+      { type: 'chapter', text: 'Chapter 8c: disturbances of the self, memory, language, will, mood and anxiety, with all the named phobias. Updates on prolonged grief disorder, panic attack rates, ECT and memory, and current gender terms.', ch: 'ch08-01c' },
+      { type: 'chapter', text: 'Chapter 8d: sleep, appetite, energy, appearance, aggression, illness behavior, motor signs and drug-induced movement disorders. Safety updates: NMS and serotonin syndrome, functional seizures, sleep drugs and complex sleep behaviors.', ch: 'ch08-01d' },
+      { type: 'chapter', text: 'Section 9.1a: how psychiatric classification grew, and how DSM-5 was built, tested and changed.', ch: 'ch09-01a' },
+      { type: 'chapter', text: 'Section 9.1b: the debates on DSM-5, RDoC and dimensional diagnosis, with the 2026 roadmap for the next DSM.', ch: 'ch09-01b' },
+      { type: 'chapter', text: 'Section 9.2a: what the ICD is for, its history and how it compares with DSM. Two corrections: which editions were compared in 2009, and which system psychiatrists use most.', ch: 'ch09-02a' },
+      { type: 'chapter', text: 'Section 9.2b: the ICD-11 mental disorders chapter, disorder by disorder, with the released rules for schizophrenia, grief and personality disorder.', ch: 'ch09-02b' },
+      { type: 'correction', text: 'Correction: in the first hours of an ischemic stroke, diffusion MRI detects far more than CT; CT still comes first to rule out bleeding.', ch: 'ch07-06b' },
+      { type: 'correction', text: 'Correction: the BASIS-24 has six subscales, self-harm among them. Also, how an AIMS total is scored in trials.', ch: 'ch07-08a' },
+      { type: 'update', text: 'Updates: HIPAA covers paper and spoken information too; later Supreme Court rulings on intellectual disability, dementia and juvenile life sentences.', ch: 'ch58-01' },
+      { type: 'update', text: 'Update: the fourth topic of the Jonsen model is called contextual features.', ch: 'ch58-02' },
+      { type: 'update', text: 'Update: why one source says 90 percent and another 46 percent of people who die by suicide had a mental disorder.', ch: 'ch13-05' }
+    ]
+  },
+  {
     version: '6.0.0',
     date: '2027-01-02',
     title: 'Sections 7.3 to 7.5, 12.10, 12.11, 13.1, 13.2 and 13.8; third quality pass',

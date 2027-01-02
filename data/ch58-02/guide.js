@@ -1241,6 +1241,13 @@ KS.add("ch58-02", "guide", {
               "kind": "caution",
               "title": "Your picture of a good life",
               "text": "Do not put your own view of a life worth living in place of the patient's. A wrong guess about **quality of life** can justify a harmful decision."
+            },
+            {
+              "type": "update",
+              "year": 2010,
+              "title": "The fourth topic is called contextual features",
+              "text": "In the authors' own textbook, *Clinical Ethics*, the model is the **four topics** method: **medical indications, patient preferences, quality of life and contextual features**. The last topic is wider than money: it takes in family, law, religion, conflicts of interest and fair use of resources. Each topic has its principle: **beneficence and nonmaleficence** for the first, **autonomy** for the second, all three for quality of life, and **justice and fairness** for the last.",
+              "source": "University of Washington bioethics tools, four topics"
             }
           ]
         },

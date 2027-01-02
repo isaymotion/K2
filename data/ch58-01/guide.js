@@ -621,6 +621,13 @@ KS.add("ch58-01", "guide", {
               "title": "Tarasoff was two decisions: warn (1974), then protect (1976)",
               "text": "The California Supreme Court ruled twice. The first decision, in **1974**, set out a **duty to warn**. The court reheard the case and on **July 1, 1976** issued the second decision, the **duty to protect**, which replaced the first: the therapist must take reasonable steps to protect the intended victim, and warning is only one way to do that. For examinations, remember **Tarasoff I, 1974, warn** and **Tarasoff II, 1976, protect**. It is California law; other US states have adopted, limited or declined the duty, so the rule is not uniform.",
               "source": "Tarasoff v. Regents of Univ. of California, 17 Cal.3d 425 (California Supreme Court, July 1, 1976)"
+            },
+            {
+              "type": "update",
+              "year": 2024,
+              "title": "HIPAA covers more than electronic records",
+              "text": "The Privacy Rule protects identifiable health information held by a covered provider, plan or clearinghouse in **any form: electronic, paper or spoken**. What makes a provider covered is sending standard transactions, such as claims, electronically. **Psychotherapy notes** kept apart from the chart get extra protection: their use or release generally needs the patient's **written authorization**, and patients have no right of access to them under this rule. This is US law; in the Philippines the Data Privacy Act applies.",
+              "source": "HHS, Summary of the HIPAA Privacy Rule"
             }
           ]
         },
@@ -1679,6 +1686,13 @@ KS.add("ch58-01", "guide", {
               "title": "Correction: the case is Colorado v. Connelly",
               "text": "The name is printed in reverse. In **Colorado v. Connelly (1986)** a man with schizophrenia approached a police officer and confessed to a murder, and later argued that his psychosis made the confession involuntary. The US Supreme Court held that **coercive police activity is a necessary condition** for finding a confession involuntary under the Due Process Clause. Mental illness alone, without police coercion of any kind, does not make a confession involuntary.",
               "source": "Colorado v. Connelly, 479 U.S. 157 (US Supreme Court, December 10, 1986)"
+            },
+            {
+              "type": "update",
+              "year": 2019,
+              "title": "Later rulings on intellectual disability and dementia",
+              "text": "**Hall v. Florida (2014)** struck down a rigid **IQ cut-off**: a score is a range, not a point. **Moore v. Texas (2017)** rejected a state test that ignored current **medical standards** for intellectual disability. **Madison v. Alabama (2019)** applied the competence-for-execution rule to **dementia**: forgetting the crime is not enough by itself, and the question is whether the person can reach a **rational understanding** of why the state wants to carry out the sentence, whatever the diagnosis.",
+              "source": "Cornell LII, limits on the death penalty: cognitively disabled; Madison v. Alabama (2019), Justia summary"
             }
           ]
         },
@@ -1978,6 +1992,13 @@ KS.add("ch58-01", "guide", {
               "title": "The two juvenile due-process cases by name",
               "text": "The 1967 ruling that gave juveniles basic due-process rights is **In re Gault**. The ruling three years later is **In re Winship**, decided **March 31, 1970**: when a juvenile is charged with an act that would be a crime for an adult, guilt must be proved **beyond a reasonable doubt**, not by a preponderance of the evidence.",
               "source": "In re Winship, 397 U.S. 358 (US Supreme Court, March 31, 1970)"
+            },
+            {
+              "type": "update",
+              "year": 2021,
+              "title": "After Miller: Montgomery and Jones",
+              "text": "**Montgomery v. Louisiana (2016)** made Miller **retroactive**. **Jones v. Mississippi (2021)** held that a judge who has discretion may sentence a person under 18 convicted of homicide to life without parole **without a separate finding of permanent incorrigibility**. A **mandatory** sentence of that kind is still barred.",
+              "source": "Jones v. Mississippi (2021), Cornell LII"
             }
           ]
         },

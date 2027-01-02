@@ -2763,5 +2763,494 @@ KS.lookalikes = [
       "label": "HPA Axis Activity"
     }
   ]
+},
+{
+  "id": "thought-control-0801a",
+  "title": "Blocked, taken, inserted or obsessional?",
+  "summary": "Four thought symptoms that are told apart by the patient's own account.",
+  "items": [
+    "Thought blocking",
+    "Thought withdrawal",
+    "Thought insertion",
+    "Obsession"
+  ],
+  "rows": [
+    [
+      "What is disturbed",
+      "The train of thought, which breaks",
+      "The control of thought",
+      "The control of thought",
+      "The control of thought, which is only partial"
+    ],
+    [
+      "Patient's account",
+      "The thought just stopped",
+      "An alien force took it on purpose",
+      "It was put in from outside",
+      "It is my own, and it keeps coming back"
+    ],
+    [
+      "Source",
+      "No outside force",
+      "Outside force",
+      "Outside force",
+      "Own mind"
+    ],
+    [
+      "Clue for the observer",
+      "Sudden silence in midsentence",
+      "May look identical to blocking",
+      "A delusion of control may explain it",
+      "Linked rituals such as cleaning or checking"
+    ],
+    [
+      "Typical link",
+      "Seen in schizophrenia",
+      "More likely in schizophrenia, not pathognomonic",
+      "More likely in schizophrenia, not pathognomonic",
+      "OCD themes such as contamination or symmetry"
+    ]
+  ],
+  "keys": [
+    "After a sudden silence, **ask what just happened**. Only the patient's explanation separates blocking from withdrawal.",
+    "Ask **whose thought it is**. An obsession is the patient's own; an inserted thought comes from outside.",
+    "Passivity symptoms are **nonspecific**. They raise the likelihood of schizophrenia but do not prove it."
+  ],
+  "links": [
+    {
+      "ch": "ch08-01a",
+      "sec": "s0801a-b6",
+      "label": "Flow and form: rate of thought"
+    },
+    {
+      "ch": "ch08-01a",
+      "sec": "s0801a-b8",
+      "label": "Control of thought: passivity and obsessions"
+    }
+  ]
+},
+{
+  "id": "perception-0801b",
+  "title": "Illusion, hallucination and their neighbors",
+  "summary": "Five perceptual signs, told apart by what the real stimulus is doing and where the experience seems to come from.",
+  "items": [
+    "Illusion",
+    "Hallucination",
+    "Functional hallucination",
+    "Negative hallucination",
+    "Pseudohallucination"
+  ],
+  "rows": [
+    [
+      "Real stimulus",
+      "Present and misread",
+      "No matching stimulus",
+      "Present, but only a trigger",
+      "Present, but not perceived",
+      "No matching stimulus"
+    ],
+    [
+      "What goes wrong",
+      "The stimulus is turned into something else",
+      "Something is added",
+      "Something is added only alongside that stimulus",
+      "Something is left out",
+      "A voice or image is felt to be inside the mind, or its reality is doubted"
+    ],
+    [
+      "Example",
+      "A shadow is taken for a monster",
+      "A voice is heard in a silent room",
+      "A voice is heard only while a tap runs",
+      "A chair in plain view is not seen under hypnosis",
+      "Loud, alien voices that the patient places inside the mind"
+    ],
+    [
+      "Setting to think of",
+      "Fatigue, high arousal, drug intoxication",
+      "Psychosis, mood and substance use disorders, delirium, grief, sensory loss",
+      "Rare; one specific sound, color or place",
+      "Hypnosis",
+      "Ask where the voice is and whether it is doubted"
+    ]
+  ],
+  "keys": [
+    "Ask first whether a **real stimulus** was there. Misread means **illusion**; none means **hallucination**.",
+    "In a **functional** hallucination the real sound is still heard as itself. In an **illusion** it is changed into something else.",
+    "A **negative** hallucination takes away something that is present.",
+    "When the patient only doubts that the experience is real, **partial hallucination** is the better name."
+  ],
+  "links": [
+    {
+      "ch": "ch08-01b",
+      "sec": "s0801b-b2",
+      "label": "Illusions"
+    },
+    {
+      "ch": "ch08-01b",
+      "sec": "s0801b-b6",
+      "label": "Touch, smell, taste and special types of hallucination"
+    }
+  ]
+},
+{
+  "id": "falsestory-0801c",
+  "title": "Confabulation, pseudologia fantastica, impostor syndrome or déjà vu?",
+  "summary": "In all four, something untrue is told, acted or felt. Separate them by what is false and why.",
+  "items": [
+    "Confabulation",
+    "Pseudologia fantastica",
+    "Impostor syndrome",
+    "Déjà vu"
+  ],
+  "rows": [
+    [
+      "What is false",
+      "The answers given to fill memory gaps",
+      "The stories told about oneself",
+      "The identity itself",
+      "The feeling of having been here before"
+    ],
+    [
+      "What the person does",
+      "Answers with inaccurate information",
+      "Lies compulsively, in ways that look grand",
+      "Acts out the fantasy as another person",
+      "Reports sudden familiarity with something new"
+    ],
+    [
+      "Likely basis",
+      "Frontal lobe dysfunction and poor self-monitoring",
+      "A strong effort to convince oneself",
+      "A wish for the fantasy to be real, with shame about the true self",
+      "A false impression that the present was already stored in memory"
+    ],
+    [
+      "Where it is met",
+      "Wernicke-Korsakoff syndrome; disease of the frontal lobes, thalamus or mammillary bodies",
+      "An extreme inconsistency in the sense of self",
+      "An extreme inconsistency in the sense of self",
+      "Everyday life; may increase with fatigue, intoxication or seizures"
+    ]
+  ],
+  "keys": [
+    "If the false answer **fills a memory gap**, think of **confabulation**.",
+    "If the tale is **self-aggrandizing and compulsive**, think of **pseudologia fantastica**.",
+    "If the person **takes on another identity**, think of **impostor syndrome**.",
+    "If a **new** experience simply **feels familiar**, it is **déjà vu**."
+  ],
+  "links": [
+    {
+      "ch": "ch08-01c",
+      "sec": "s0801c-a6",
+      "label": "Vivid, false and misplaced memories"
+    },
+    {
+      "ch": "ch08-01c",
+      "sec": "s0801c-a2",
+      "label": "Disorders of the sense of self"
+    }
+  ]
+},
+{
+  "id": "eps-0801d",
+  "title": "Drug-induced movement disorders side by side",
+  "summary": "Four antipsychotic-related movement disorders that are easily confused, sorted by setting, body part and inner experience.",
+  "items": [
+    "Acute dystonia",
+    "Akathisia",
+    "Tardive dyskinesia",
+    "Rabbit syndrome"
+  ],
+  "rows": [
+    [
+      "What you see",
+      "Muscle spasm: twisted neck, eyes forced upward",
+      "Pacing, rocking from foot to foot, crossing and uncrossing the legs",
+      "Tongue thrusting, lip smacking, chewing, writhing fingers",
+      "Rapid, regular chewing"
+    ],
+    [
+      "Typical setting",
+      "Young male, soon after a conventional antipsychotic is started or raised",
+      "Antipsychotic or some antidepressants",
+      "Usually years of antipsychotic use",
+      "An uncommon extrapyramidal drug effect"
+    ],
+    [
+      "Main body part",
+      "Head or neck",
+      "Legs and whole body",
+      "Face, especially mouth and lips",
+      "Mouth, with the tongue spared"
+    ],
+    [
+      "Rhythm",
+      "Intermittent or sustained spasm",
+      "Restless and hard to stop",
+      "Slower and less regular than rabbit syndrome",
+      "Faster and more regular"
+    ],
+    [
+      "Easily mistaken for",
+      "A neurologic cause of dystonia",
+      "Anxiety from the primary illness",
+      "Rabbit syndrome",
+      "Tardive dyskinesia"
+    ]
+  ],
+  "keys": [
+    "**Timing** comes first: soon after a start or dose increase suggests dystonia, and years of use suggests tardive dyskinesia.",
+    "**Ask about inner restlessness**: present in akathisia, denied in pseudoakathisia.",
+    "**Look at the tongue**: still in rabbit syndrome, often thrusting in tardive dyskinesia."
+  ],
+  "links": [
+    {
+      "ch": "ch08-01d",
+      "sec": "s0801d-c3",
+      "label": "Dystonia, akathisia, tardive dyskinesia and rabbit syndrome"
+    }
+  ]
+},
+{
+  "id": "rel-val-0901a",
+  "title": "Inter-rater reliability, test-retest reliability and validity",
+  "summary": "Three properties of a diagnosis that are often run together. The first two are about agreement; only the third is about whether the entity is real.",
+  "items": [
+    "Inter-rater reliability",
+    "Test-retest reliability",
+    "Validity"
+  ],
+  "rows": [
+    [
+      "Question",
+      "Do different observers agree?",
+      "Is the result stable?",
+      "Is the entity real?"
+    ],
+    [
+      "How it is shown",
+      "At least two independent observers reach the same conclusion",
+      "The same patient gets the same diagnosis when examined again",
+      "The diagnosis maps onto etiology and pathophysiology"
+    ],
+    [
+      "What changes",
+      "The observer",
+      "The occasion",
+      "Neither: the test is cause and mechanism"
+    ],
+    [
+      "Tested in the DSM-5 field trials",
+      "Yes, with two independent clinicians",
+      "Yes, on two separate occasions",
+      "No"
+    ]
+  ],
+  "keys": [
+    "If the question is about **two clinicians**, think **inter-rater**. If it is about **two occasions**, think **test-retest**.",
+    "If the question is about **cause or mechanism**, think **validity**.",
+    "A high **kappa** shows agreement. It **never** proves that the category is real."
+  ],
+  "links": [
+    {
+      "ch": "ch09-01a",
+      "sec": "s0901a-a2",
+      "label": "Key terms and the DSM-5 definition of mental disorder"
+    },
+    {
+      "ch": "ch09-01a",
+      "sec": "s0901a-b3",
+      "label": "Approving Changes and the DSM-5 Field Trials"
+    }
+  ]
+},
+{
+  "id": "systems-0901b",
+  "title": "DSM-5, RDoC and ICD-11: which system does what?",
+  "summary": "Three systems that all mention dimensions but differ in purpose and in where the dimensions sit.",
+  "items": [
+    "DSM-5",
+    "RDoC",
+    "ICD-11"
+  ],
+  "rows": [
+    [
+      "Main use",
+      "Clinical practice",
+      "Research design",
+      "Published classification, in effect since January 1, 2022 (see the update)"
+    ],
+    [
+      "Basic structure",
+      "Mainly categories, with some dimensions",
+      "Dimensions from normal to abnormal",
+      "Moving toward dimensions"
+    ],
+    [
+      "What is rated on dimensions",
+      "Personality pathology, in the alternative model",
+      "Functions such as acute threat, across units of analysis",
+      "Symptoms in psychotic disorders; personality disorder"
+    ],
+    [
+      "Where the dimensional part sits",
+      "Section III, outside the main body",
+      "The whole framework",
+      "Within the classification itself"
+    ],
+    [
+      "Used to diagnose patients now?",
+      "Yes",
+      "No",
+      "Yes"
+    ]
+  ],
+  "keys": [
+    "If the question is about **functions, circuits or constructs**, think of **RDoC**, which is for research.",
+    "**ICD-11** replaces the ICD-10 schizophrenia **subtypes** with symptom ratings.",
+    "The dimensional personality model is in **Section III** of DSM-5 but inside ICD-11's own classification."
+  ],
+  "links": [
+    {
+      "ch": "ch09-01b",
+      "sec": "s0901b-a6",
+      "label": "RDoC: origins, purpose and domains"
+    },
+    {
+      "ch": "ch09-01b",
+      "sec": "s0901b-a10",
+      "label": "ICD-11 and dimensional classification"
+    }
+  ]
+},
+{
+  "id": "icd-dsm-0902a",
+  "title": "ICD or DSM?",
+  "summary": "Both classify mental disorders, and a code may link them, but they were built by different bodies for different aims.",
+  "items": [
+    "ICD",
+    "DSM"
+  ],
+  "rows": [
+    [
+      "Owner",
+      "World Health Organization",
+      "American Psychiatric Association"
+    ],
+    [
+      "Status",
+      "Official world classification",
+      "National classification of the United States"
+    ],
+    [
+      "How disorders are defined",
+      "Clinical descriptions",
+      "Operational criteria"
+    ],
+    [
+      "Intended users",
+      "All kinds of health professionals",
+      "Mainly psychiatrists and psychologists"
+    ],
+    [
+      "Main advantage",
+      "Clinical use",
+      "Research"
+    ],
+    [
+      "Cost",
+      "Free, with open access",
+      "Property of the APA"
+    ],
+    [
+      "Mixed anxiety and depressive symptoms",
+      "Has a category",
+      "Has not accepted the category"
+    ]
+  ],
+  "keys": [
+    "A **short narrative** of the main features points to **ICD**. A **counted list** points to **DSM**.",
+    "Use for reporting illness is **mandatory** in countries that agreed to use **ICD**. **DSM** answers to the **APA**.",
+    "A shared code is a **link for coding**, not proof that the definitions match."
+  ],
+  "links": [
+    {
+      "ch": "ch09-02a",
+      "sec": "s0902a-b1",
+      "label": "Two Systems Built for Two Purposes"
+    },
+    {
+      "ch": "ch09-02a",
+      "sec": "s0902a-b2",
+      "label": "ICD versus DSM, Head to Head"
+    }
+  ]
+},
+{
+  "id": "icd11-psychoses-0902b",
+  "title": "Four ICD-11 psychotic disorders",
+  "summary": "Schizophrenia, schizoaffective disorder, schizotypal disorder and ATPD share features but differ in picture, mood and time.",
+  "items": [
+    "Schizophrenia",
+    "Schizoaffective disorder",
+    "Schizotypal disorder",
+    "Acute and transient psychotic disorder"
+  ],
+  "rows": [
+    [
+      "Code",
+      "6A20",
+      "6A21",
+      "6A22",
+      "6A23"
+    ],
+    [
+      "Core picture",
+      "At least two symptoms, one of them core",
+      "Full schizophrenia and a mood disorder together",
+      "Eccentricity with distorted thinking and perception",
+      "Changing, polymorphic psychosis"
+    ],
+    [
+      "Time",
+      "One month or more",
+      "Both components present together",
+      "At least 2 years",
+      "Up to 3 months"
+    ],
+    [
+      "Mood disorder",
+      "Not part of the definition",
+      "Required, at least moderate to severe",
+      "Not part of the definition",
+      "Not part of the definition"
+    ],
+    [
+      "Symptoms of schizophrenia",
+      "Full picture",
+      "Full picture",
+      "Below the threshold",
+      "Absent"
+    ]
+  ],
+  "keys": [
+    "Full schizophrenia together with a moderate or severe **mood disorder** points to **schizoaffective disorder**.",
+    "Sudden onset and a **polymorphic** picture without schizophrenic symptoms point to **ATPD**.",
+    "Long-standing **eccentricity** for 2 years or more that never reaches schizophrenia points to **schizotypal disorder**.",
+    "Loss of function is **not required** for schizophrenia in ICD-11."
+  ],
+  "links": [
+    {
+      "ch": "ch09-02b",
+      "sec": "s0902b-a6",
+      "label": "Schizophrenia in ICD-11"
+    },
+    {
+      "ch": "ch09-02b",
+      "sec": "s0902b-a7",
+      "label": "Schizoaffective, Schizotypal and Acute Transient Psychoses"
+    }
+  ]
 }
 ];

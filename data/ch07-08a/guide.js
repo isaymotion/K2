@@ -1254,6 +1254,13 @@ KS.add("ch07-08a", "guide", {
               "kind": "pearl",
               "title": "Mind the direction",
               "text": "On the WHODAS 2.0, a **high score is bad news**: 100 means maximum disability. Check the direction of any scale before you report that a patient has improved."
+            },
+            {
+              "type": "update",
+              "year": 2004,
+              "title": "Correction: the BASIS-24 has six subscales",
+              "text": "The five areas listed belong to the older **BASIS-32**. The **BASIS-24** (Eisen and colleagues, 2004) has **24 items in six domains**: **depression and functioning, relationships, self-harm, emotional lability, psychosis, and substance abuse**. Look at the **self-harm** score first when you read a result.",
+              "source": "Eisen 2004, BASIS-24 reliability and validity; Center for Deployment Psychology, BASIS metrics sheet"
             }
           ]
         }
@@ -1775,6 +1782,13 @@ KS.add("ch07-08a", "guide", {
               "kind": "caution",
               "title": "Long-term antipsychotics need an AIMS",
               "text": "The AIMS is **standard practice** in many clinics for patients on long-term antipsychotics. A single examination is not enough: **repeat** it to find new dyskinesia and track change."
+            },
+            {
+              "type": "update",
+              "year": 2019,
+              "title": "When an AIMS total is reported",
+              "text": "Clinics usually follow each body area and the global severity item. Drug trials do report a total: the sum of **items 1 to 7** (face and mouth, limbs, trunk), from **0 to 28**. Items 8 to 10 are global judgments and items 11 and 12 concern the teeth; they are **not** added.",
+              "source": "AIMS and Simpson-Angus scoring, trial analysis plan NCT02970929"
             }
           ]
         },

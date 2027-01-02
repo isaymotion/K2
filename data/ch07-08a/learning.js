@@ -627,8 +627,8 @@ KS.add("ch07-08a", "learning", {
     "a": "It offers an alternative to the **GAF**. The APA recommends the **average score for each domain**, which maps back to the five levels from none to extreme."
    },
    {
-    "q": "What are the BASIS-24 time frame and five subscales, and below what age is it unsuitable?",
-    "a": "It covers the **past week**: **depression and anxiety, psychosis, impulsive and addictive behavior, relationships, and role functioning and daily living**. It is not suitable under age **14**."
+    "q": "What are the BASIS-24 time frame and six domains, and below what age is it unsuitable?",
+    "a": "It covers the **past week**. The domains are **depression and functioning, relationships, self-harm, emotional lability, psychosis, and substance abuse** (the five older ones belong to the BASIS-32; see the update). It is not suitable under age **14**."
    }
   ],
   "s0708a-b1": [

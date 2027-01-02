@@ -81,6 +81,46 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch08-01a', number: '8a', title: 'Clinical Manifestations of Psychiatric Disorders I: Approach, Causes and Disturbances of Thinking', short: 'Approach, Causes and Thinking',
+    summary: 'Why signs and symptoms need a broad clinical view: reliability, ambiguity, biologic and life-event influences, culture, and how to name disturbances in the flow, form and control of thought.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch08-01b', number: '8b', title: 'Clinical Manifestations of Psychiatric Disorders II: Thought Content, Judgment, Perception and Consciousness', short: 'Delusions, Perception, Awareness',
+    summary: 'Delusions and other abnormal beliefs, judgment and insight, illusions and hallucinations, body image, levels and altered states of consciousness, and dissociation.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch08-01c', number: '8c', title: 'Clinical Manifestations of Psychiatric Disorders III: Self, Memory, Language, Will, Mood and Anxiety', short: 'Self, Memory, Mood and Anxiety',
+    summary: 'How to recognize and name disturbances of the self, memory, language and will, and how to tell normal sadness, elation and anxiety from depression, mania, panic attacks and phobias.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch08-01d', number: '8d', title: 'Clinical Manifestations of Psychiatric Disorders IV: Somatic, Behavioral, Interpersonal and Motor Disturbances', short: 'Somatic, Behavior, Motor Signs',
+    summary: 'Sleep, appetite, energy, sexual and appearance changes; aggression and self-injury; affect, personality, family and illness behavior; catatonia, tics, drug-induced movement disorders and compulsions.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch09-01a', number: '9.1a', title: 'Classification Systems for Mental Disorders I: History and the Making of DSM-5', short: 'Classification I: Toward DSM-5',
+    summary: 'Key terms, the DSM-5 definition of mental disorder, the history of the DSM and ICD, and how DSM-5 was built, tested in field trials and changed.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch09-01b', number: '9.1b', title: 'Classification Systems for Mental Disorders II: Debates, RDoC and the Future', short: 'DSM-5 Debates and RDoC',
+    summary: 'Criticism of DSM-5, conflicts of interest, brain circuits and RDoC, dimensional diagnosis in ICD-11 and the AMPD, updates up to DSM-5-TR, and lessons from the history of diagnosis.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch09-02a', number: '9.2a', title: 'ICD-11 and Mental Disorders I: History, Purpose and Comparison with DSM', short: 'ICD-11: History and DSM',
+    summary: 'The WHO classification family, ICD history from causes of death to ICD-11, ICD-10 codes and versions, how ICD and DSM differ, and how clinical utility, culture and a new definition shaped the ICD-11 mental disorders chapter.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch09-02b', number: '9.2b', title: 'ICD-11 and Mental Disorders II: The Chapter, Its Disorders and Harmonization', short: 'ICD-11 Disorders and Harmonizing',
+    summary: 'How ICD-11 organizes and describes mental disorders, what changed for psychotic, mood, stress, eating, addictive and personality disorders, and how far ICD and DSM can be brought together.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch12-02a', number: '12.2a', title: 'Phenomenology of Schizophrenia I: Diagnostic Criteria and Psychotic Symptoms', short: 'Criteria and Psychotic Symptoms',
     summary: 'How schizophrenia came to be defined, the current diagnostic criteria, why subtypes gave way to dimensions, and how to recognize and assess hallucinations and delusions.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']

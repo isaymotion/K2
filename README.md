@@ -1,6 +1,6 @@
 # Kaplan Comprehensive (K2)
 
-Version 6.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
+Version 7.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
 
 Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters.js`). The drug reference, glossary and clinical tools are carried over from Kaplan Study and cite their own sources (the drug reference and glossary: Synopsis of Psychiatry, 12th edition).
 
@@ -49,6 +49,14 @@ Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters
 | 13.2 Mood Disorders: Epidemiology | 10 | 129 | 106 |
 | 13.8a Mood Disorders: Neurobiology I: Circuits, Stress and Neurotransmitters | 21 | 290 | 268 |
 | 13.8b Mood Disorders: Neurobiology II: Plasticity, Hormones, Sleep, Imaging and Inflammation | 18 | 221 | 182 |
+| 8a Clinical Manifestations of Psychiatric Disorders I: Approach, Causes and Disturbances of Thinking | 18 | 204 | 169 |
+| 8b Clinical Manifestations of Psychiatric Disorders II: Thought Content, Judgment, Perception and Consciousness | 25 | 293 | 301 |
+| 8c Clinical Manifestations of Psychiatric Disorders III: Self, Memory, Language, Will, Mood and Anxiety | 17 | 223 | 212 |
+| 8d Clinical Manifestations of Psychiatric Disorders IV: Somatic, Behavioral, Interpersonal and Motor Disturbances | 21 | 285 | 251 |
+| 9.1a Classification Systems for Mental Disorders I: History and the Making of DSM-5 | 15 | 205 | 184 |
+| 9.1b Classification Systems for Mental Disorders II: Debates, RDoC and the Future | 14 | 163 | 134 |
+| 9.2a ICD-11 and Mental Disorders I: History, Purpose and Comparison with DSM | 11 | 141 | 142 |
+| 9.2b ICD-11 and Mental Disorders II: The Chapter, Its Disorders and Harmonization | 18 | 208 | 165 |
 
 App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com
 

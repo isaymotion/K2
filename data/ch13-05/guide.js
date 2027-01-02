@@ -467,6 +467,13 @@ KS.add("ch13-05", "guide", {
               "kind": "caution",
               "title": "No past attempt is not reassurance",
               "text": "Many people die on their **first attempt**. Plan prevention **before** any suicidal act has happened."
+            },
+            {
+              "type": "update",
+              "year": 2018,
+              "title": "Why two figures for mental illness in suicide",
+              "text": "Psychological autopsies find a mental disorder in about **90 percent** of people who die by suicide. A US report on **27 states in 2015** found that **54 percent** had **no known** mental health condition. Both can be true. The first method interviews relatives in depth; the second counts what death and police records noted, so **undiagnosed** illness is missed. For practice: many people at risk have **never been diagnosed**, and losses, conflict and other crises matter too. Ask about suicide in general medical care, not only in psychiatry.",
+              "source": "CDC MMWR, June 2018 (suicide, 27 states); AFSP, Does mental illness play a role in suicide?"
             }
           ]
         },
