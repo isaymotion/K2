@@ -1,6 +1,6 @@
 # Kaplan Comprehensive (K2)
 
-Version 3.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
+Version 4.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
 
 Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters.js`). The drug reference, glossary and clinical tools are carried over from Kaplan Study and cite their own sources (the drug reference and glossary: Synopsis of Psychiatry, 12th edition).
 
@@ -29,6 +29,12 @@ Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters
 | 12.15a Recovery in Schizophrenia I: Definitions and the Journey of Recovery | 7 | 80 | 92 |
 | 12.15b Recovery in Schizophrenia II: Services, Evidence and the Psychiatrist's Role | 17 | 201 | 181 |
 | 13.7 Mood Disorders: Psychotherapy | 12 | 148 | 159 |
+| 7.6a Medical Assessment and Laboratory Testing I: Diagnostic Work-up | 22 | 262 | 218 |
+| 7.6b Medical Assessment and Laboratory Testing II: Drug Testing, Imaging and Treatment Monitoring | 18 | 230 | 186 |
+| 7.8a Psychiatric Rating Scales I: Principles and General Scales | 16 | 201 | 190 |
+| 7.8b Psychiatric Rating Scales II: Disorder-Specific Scales | 17 | 208 | 206 |
+| 12.16 Psychosis as a Defining Dimension in Schizophrenia | 25 | 281 | 266 |
+| 13.4 Mood Disorders: Intrapsychic and Interpersonal Aspects | 16 | 181 | 165 |
 
 App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com
 

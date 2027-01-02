@@ -11,6 +11,22 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '4.0.0',
+    date: '2027-01-02',
+    title: 'Sections 7.6a-b, 7.8a-b, 12.16 and 13.4, and a second quality pass',
+    items: [
+      { type: 'chapter', ch: 'ch07-06a', text: 'New: 7.6a Medical Assessment and Laboratory Testing I. History and examination clues, and the laboratory work-up by system when a medical cause of psychiatric symptoms is suspected.', href: '#/c/ch07-06a/guide', link: 'Open 7.6a' },
+      { type: 'chapter', ch: 'ch07-06b', text: 'New: 7.6b Medical Assessment and Laboratory Testing II. Drug screens and overdose labs, brain imaging and EEG, ECT clearance, the ECG, metabolic monitoring and drug levels.', href: '#/c/ch07-06b/guide', link: 'Open 7.6b' },
+      { type: 'chapter', ch: 'ch07-08a', text: 'New: 7.8a Psychiatric Rating Scales I. What scales can and cannot do, reliability and validity, and the general, side-effect, diagnostic and broadband measures.', href: '#/c/ch07-08a/guide', link: 'Open 7.8a' },
+      { type: 'chapter', ch: 'ch07-08b', text: 'New: 7.8b Psychiatric Rating Scales II. The scales for psychosis, depression, mania, anxiety, trauma, OCD, substance use, eating, cognition, personality and childhood disorders.', href: '#/c/ch07-08b/guide', link: 'Open 7.8b' },
+      { type: 'chapter', ch: 'ch12-16', text: 'New: 12.16 Psychosis as a Defining Dimension in Schizophrenia. Categories and dimensions, family and genetic studies, biomarkers, the psychosis continuum and psychosis in personality disorders.', href: '#/c/ch12-16/guide', link: 'Open 12.16' },
+      { type: 'chapter', ch: 'ch13-04', text: 'New: 13.4 Mood Disorders: Intrapsychic and Interpersonal Aspects. Psychodynamic, cognitive and interpersonal theories of depression and mania.', href: '#/c/ch13-04/guide', link: 'Open 13.4' },
+      { type: 'update', text: '18 update boxes in the new sections, among them: the current HIV testing sequence (no Western blot), routine opiate screens miss fentanyl, how to read an acetaminophen level, clozapine monitoring by ANC alone, HLA testing before carbamazepine and oxcarbazepine, tighter valproate rules, CAPS-5 and PCL-5, and the real transition rates from high-risk states.' },
+      { type: 'correction', text: 'Corrections in the new sections: organophosphate and carbamate insecticides cause cholinergic (not anticholinergic) toxicity; the BDI tops out at 63; Criterion A of schizophrenia needs one core psychotic symptom; ambulatory schizophrenia was Zilboorg\'s term; the self psychologist is Heinz Kohut.' },
+      { type: 'update', text: 'Second quality pass on 13.5, 13.6 and 12.17: 10 more update boxes. Lithium is dangerous in overdose, so plan the supply (13.5); what the Gotland study did and did not show; the 2016 psilocybin study gave two doses; kappa-opioid antagonists failed in phase 3; the tDCS and add-on antipsychotic trials in detail; pregabalin and gabapentin warnings; vortioxetine in GAD; current PTSD guidance; and paraphrenia dates from Kraepelin\'s eighth edition.' }
+    ]
+  },
+  {
     version: '3.0.0',
     date: '2027-01-02',
     title: 'Six new entries: 13.7, 12.13, 12.14, 12.15a, 12.15b and 7.2',

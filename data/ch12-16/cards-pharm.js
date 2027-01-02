@@ -1,0 +1,14 @@
+/* Section 12.16, Psychosis as a Dimension: pharmacology cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch12-16", "pharm", [
+  {"id":"p1216-aa01","tag":"Dimensions and treatment","q":"Which symptom dimension of schizophrenia responds best to first- and second-generation antipsychotics?","a":"**Psychosis** (delusions and hallucinations). Control may be satisfactory, but **treatment-refractory cases** are not rare."},
+  {"id":"p1216-aa02","tag":"Dimensions and treatment","q":"Which drugs usually ease affective symptoms in schizophrenia?","a":"**Antidepressants**, **mood stabilizers** and **some antipsychotics**."},
+  {"id":"p1216-aa03","tag":"Dimensions and treatment","q":"Which transmitter systems are proposed drug targets for cognitive dysfunction in schizophrenia?","a":"The **glutamatergic**, **cholinergic** and **serotonergic** systems. **Neuromodulation** is the nondrug option under study."},
+  {"id":"p1216-aa04","tag":"Dimensions and treatment","q":"Does psychosis respond to medication differently in schizophrenia, bipolar disorder and psychotic depression?","a":"**No, the response is similar.** Clinical experience and controlled trials suggest this also holds for substance-induced and organic psychoses."},
+  {"id":"p1216-aa05","tag":"Dimensions and treatment","q":"What does it mean that symptom dimensions are partly pharmacologically independent?","a":"A drug can improve **one dimension and leave another unchanged**. For example, psychosis may clear while **cognitive deficits and negative symptoms** persist."},
+  {"id":"p1216-bb01","tag":"Tissue, drugs, symptoms","q":"What brain volume change is linked to long-term first-generation antipsychotics alone?","a":"**Increased basal ganglia** gray matter."},
+  {"id":"p1216-bb02","tag":"Tissue, drugs, symptoms","q":"What volume change is associated with both generations of antipsychotics?","a":"**Decreased gray and white matter** in **frontotemporal** regions."},
+  {"id":"p1216-bb03","tag":"Tissue, drugs, symptoms","q":"Which drug is linked to greater neocortical gray matter and a larger amygdala?","a":"**Lithium**."},
+  {"id":"p1216-bb04","tag":"Tissue, drugs, symptoms","q":"How might medication confound a brain volume comparison of schizophrenia and bipolar disorder?","a":"**Antipsychotics** may add to the loss in schizophrenia, while **lithium** may preserve or mask volume in bipolar disorder."},
+  {"id":"p1216-bb05","tag":"Tissue, drugs, symptoms","q":"What kind of study is needed to separate drug effects from disease effects on brain structure?","a":"Carefully designed **longitudinal** studies."},
+  {"id":"p1216-cc01","tag":"Borderline disorder","q":"What is the role of antipsychotic medication in borderline personality disorder?","a":"An **adjunct** for a defined target, such as **severe psychotic symptoms**, reviewed at least every 6 months. It does **not** treat the disorder itself (see the update)."}
+]);

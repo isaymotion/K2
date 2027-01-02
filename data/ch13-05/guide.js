@@ -2430,6 +2430,13 @@ KS.add("ch13-05", "guide", {
               "title": "Antiepileptic drugs carry a suicidality warning",
               "text": "Observational studies link long-term mood stabilizer treatment with fewer suicide deaths. Randomized data point the other way for the class as a whole: in **2008** the US FDA pooled **199 placebo-controlled trials of 11 antiepileptic drugs** and found suicidal thoughts or behavior in **0.43%** of treated patients against **0.24%** on placebo, about one extra case per 530 patients treated, appearing as early as the first week. Every antiepileptic label, including **valproate, carbamazepine and lamotrigine**, now carries the warning. It is a reason to **monitor** mood and suicidal thoughts after starting or changing these drugs, not a reason to withhold a mood stabilizer from a patient with bipolar disorder.",
               "source": "FDA 2008, Suicidal behavior and ideation and antiepileptic drugs; Psychiatric News 2009, FDA orders suicide risk warning on epilepsy drug labels"
+            },
+            {
+              "type": "update",
+              "year": 2024,
+              "title": "Lithium is dangerous in overdose: plan the supply",
+              "text": "Lithium has a **narrow therapeutic range** and can be **lethal in overdose**, a point that is missing beside the advice to keep lithium in a patient at risk. The **VA/DoD suicide risk guideline** found **insufficient evidence to recommend for or against** lithium as a way to reduce suicide or attempts in mood disorders, and it tells prescribers to attend to the overdose risk and **limit the amount dispensed** when indicated. Its options are **smaller quantities per prescription**, **safe storage**, and **a caregiver or family member holding the supply**. Toxicity can also build up without any extra tablets, because dehydration, interacting medicines and other conditions change how the body handles lithium, so serum levels and kidney function need regular checks. Make the supply plan part of the safety plan, and weigh lithium against the alternatives together with the patient.",
+              "source": "VA/DoD Clinical Practice Guideline on suicide risk, lithium recommendation; MedlinePlus, Lithium toxicity"
             }
           ]
         },
@@ -2661,6 +2668,13 @@ KS.add("ch13-05", "guide", {
               "kind": "caution",
               "title": "One course is not a program",
               "text": "Do not expect lasting benefit from a single round of GP teaching. Without **continuing, multilevel** work, there is no significant long-term effect on suicide deaths."
+            },
+            {
+              "type": "update",
+              "year": 1989,
+              "title": "Gotland: the fall in suicides faded and was seen mainly in women",
+              "text": "The course ran in **1983 and 1984** for the island's general practitioners. The suicide rate on Gotland fell in **1985**, below both the island's long-term trend and the national rate, and antidepressant prescribing rose while sedative prescribing fell. Two limits matter. The **effect faded** within a few years, which is why repeated training is advised. And a review of every suicide on the island in the 1980s found the fall was **mainly among women** with recognized depression who were in contact with their GP; **male suicides were almost unchanged**. A repeat program in the 1990s again lowered suicides mostly in women. The numbers come from one small island, so they suggest an effect and do not prove it. A county program in Jämtland, Sweden, reported a similar trend in 2006.",
+              "source": "Rutz 1989 and later Gotland Study reports (Acta Psychiatr Scand)"
             }
           ]
         }

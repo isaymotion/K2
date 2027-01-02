@@ -1378,5 +1378,443 @@ KS.lookalikes = [
       "label": "Mental status: appearance, speech, mood and affect"
     }
   ]
+},
+{
+  "id": "water-0706a",
+  "title": "Too much urine or too little sodium",
+  "summary": "Four water-balance problems seen in psychiatric patients, told apart by sodium, urine concentration and the response to vasopressin.",
+  "items": [
+    "Central DI",
+    "Nephrogenic DI",
+    "SIADH",
+    "Polydipsia"
+  ],
+  "rows": [
+    [
+      "Main problem",
+      "Too little AVP",
+      "Kidney tubules respond poorly to AVP",
+      "Too much AVP",
+      "Excessive water drinking"
+    ],
+    [
+      "Typical setting",
+      "Head trauma affecting the pituitary or hypothalamus",
+      "Long-term lithium; inherited X-linked form",
+      "Brain injury; SSRIs, carbamazepine, oxcarbazepine",
+      "Dry mouth from psychiatric drugs; psychogenic polydipsia"
+    ],
+    [
+      "Sodium",
+      "High if intake falls short",
+      "High if intake falls short",
+      "Low",
+      "Low in psychogenic polydipsia"
+    ],
+    [
+      "Urine",
+      "Dilute, large volume",
+      "Dilute, large volume",
+      "Concentrated",
+      "May have low specific gravity"
+    ],
+    [
+      "Key clue",
+      "Urine output falls when vasopressin is given",
+      "Poor urine-concentrating ability on lithium",
+      "Low serum with high urine osmolality",
+      "Heavy drinking, often with a dry mouth"
+    ]
+  ],
+  "keys": [
+    "Low sodium with **concentrated** urine points to **SIADH**; low sodium with **dilute** urine points to **excess water intake**.",
+    "A fall in urine output after **vasopressin** marks **central DI**.",
+    "On **lithium**, polyuria may be **nephrogenic DI** or **primary polydipsia**; consider both."
+  ],
+  "links": [
+    {
+      "ch": "ch07-06a",
+      "sec": "s0706a-b2",
+      "label": "Vasopressin, Lithium and Sodium"
+    },
+    {
+      "ch": "ch07-06a",
+      "sec": "s0706a-a7",
+      "label": "Renal Function and Urinalysis"
+    }
+  ]
+},
+{
+  "id": "moodstab-0706b",
+  "title": "Confused on a mood stabilizer: which drug, which test?",
+  "summary": "Four mood stabilizers can all leave a patient drowsy or confused. The drug tells you which blood test to send.",
+  "items": [
+    "Lithium",
+    "Valproate",
+    "Carbamazepine",
+    "Oxcarbazepine"
+  ],
+  "rows": [
+    [
+      "Key test for new confusion",
+      "Lithium level, drawn without waiting for the usual time",
+      "Ammonia, even if LFTs are normal",
+      "Serum sodium and carbamazepine level",
+      "Serum sodium"
+    ],
+    [
+      "Serum target",
+      "In mEq/L: acute mania 0.8 to 1.2, maintenance 0.6 to 0.8",
+      "85 to 125 mcg/mL in acute mania",
+      "4 to 12 μg/mL, set in seizure disorders",
+      "None established"
+    ],
+    [
+      "Main organs at risk",
+      "Thyroid and parathyroid",
+      "Liver; rarely pancreas",
+      "Blood, skin and liver, all rare; low sodium is common",
+      "Low sodium, more often than with carbamazepine"
+    ],
+    [
+      "White cells",
+      "Mild leukocytosis is common",
+      "Mild leukopenia may occur",
+      "Counts may change; agranulocytosis is rare",
+      "CBC is not part of the baseline set"
+    ],
+    [
+      "Allele to test first",
+      "None",
+      "None",
+      "HLA-B∗1502",
+      "The same allele (see the update)"
+    ],
+    [
+      "Pregnancy",
+      "Weigh risk and benefit in the first trimester",
+      "Avoid if pregnancy is possible",
+      "Neural tube defects; hormonal contraception may be weaker",
+      "Pregnancy test first; hormonal contraception may be weaker"
+    ]
+  ],
+  "keys": [
+    "Confused on **valproate** with normal liver tests: send an **ammonia**.",
+    "Confused on **carbamazepine or oxcarbazepine**: send a **sodium**.",
+    "**Tremor**, sedation and confusion on **lithium** can be toxicity even **below 1.2 mEq/L** in an older patient."
+  ],
+  "links": [
+    {
+      "ch": "ch07-06b",
+      "sec": "s0706b-b6",
+      "label": "Lithium: Levels, Toxicity and Follow-Up"
+    },
+    {
+      "ch": "ch07-06b",
+      "sec": "s0706b-b7",
+      "label": "Valproate: Levels, Liver, Blood and Pregnancy"
+    },
+    {
+      "ch": "ch07-06b",
+      "sec": "s0706b-b5",
+      "label": "Carbamazepine, Oxcarbazepine and Lamotrigine"
+    }
+  ]
+},
+{
+  "id": "movement-scales-0708a",
+  "title": "AIMS, Simpson-Angus and SAFTEE-GI",
+  "summary": "Three tools for medication side effects that answer different questions.",
+  "items": [
+    "AIMS",
+    "Simpson-Angus",
+    "SAFTEE-GI"
+  ],
+  "rows": [
+    [
+      "Looks for",
+      "Dyskinesia, especially tardive dyskinesia",
+      "Parkinsonism, above all rigidity",
+      "Any new side effect, from any drug"
+    ],
+    [
+      "Method",
+      "Questions plus a short physical examination",
+      "Questions plus a short physical examination",
+      "Three open-ended questions about the past week"
+    ],
+    [
+      "How results are used",
+      "Global severity and each body area; a total is not usually reported",
+      "Mean of the ten items; 0.3 is the upper limit of normal",
+      "Each new symptom is described and other causes are sought"
+    ],
+    [
+      "Time",
+      "Under 10 minutes",
+      "About 10 minutes",
+      "5 to 10 minutes when symptoms are few"
+    ],
+    [
+      "Reliability",
+      "Excellent, especially with experienced raters",
+      "Good",
+      "Fair to good; best for whether a symptom is present"
+    ],
+    [
+      "Best moment",
+      "Long-term antipsychotic treatment",
+      "Following parkinsonian effects and their treatment",
+      "Starting a new drug"
+    ]
+  ],
+  "keys": [
+    "Extra movements point to the **AIMS**; stiffness points to the **Simpson-Angus**.",
+    "A **mean against 0.3** belongs to the Simpson-Angus. The AIMS is followed by **body area**.",
+    "If you do not know what side effect to expect, start with **open questions** in the SAFTEE-GI style."
+  ],
+  "links": [
+    {
+      "ch": "ch07-08a",
+      "sec": "s0708a-b4",
+      "label": "AIMS and Simpson-Angus: Movement Side Effects"
+    },
+    {
+      "ch": "ch07-08a",
+      "sec": "s0708a-b3",
+      "label": "SAFTEE: Asking About Any Side Effect"
+    }
+  ]
+},
+{
+  "id": "depscales0708b",
+  "title": "Five depression scales that are easy to mix up",
+  "summary": "All five rate depression, but they differ in rater, length and emphasis.",
+  "items": [
+    "HAM-D",
+    "MADRS",
+    "BDI-II",
+    "PHQ-9",
+    "IDS"
+  ],
+  "rows": [
+    [
+      "Rater",
+      "Clinician",
+      "Clinician or nurse; self-report form exists",
+      "Self",
+      "Self",
+      "Clinician (IDS-C) or self (IDS-SR)"
+    ],
+    [
+      "Items",
+      "17 in the usual version",
+      "10",
+      "21",
+      "9",
+      "Longer parent form of the 16-item QUIDS"
+    ],
+    [
+      "Time",
+      "15 to 20 minutes",
+      "10 to 15 minutes",
+      "5 to 10 minutes",
+      "Brief",
+      "IDS-SR 15 to 20 minutes; IDS-C 20 to 30 minutes"
+    ],
+    [
+      "Emphasis",
+      "Somatic symptoms",
+      "Sensitivity to change",
+      "Cognitive symptoms and depth",
+      "Symptom frequency over 2 weeks",
+      "Full DSM-5 symptom range"
+    ],
+    [
+      "Best use",
+      "Comparison across many treatment trials",
+      "Antidepressant trials",
+      "Outcome in trials, including psychotherapy",
+      "Primary care screening and tracking",
+      "Subtypes and milder illness"
+    ],
+    [
+      "Watch for",
+      "Medical illness raises the score; misses increased sleep and appetite",
+      "Built for established depression",
+      "Weak as a screen",
+      "Self-report screen, not a diagnosis",
+      "The short form (QUIDS) does not measure subtypes"
+    ]
+  ],
+  "keys": [
+    "**Somatic** focus points to the HAM-D; **cognitive** focus points to the BDI.",
+    "Built for **change in trials**: MADRS. Built for **primary care**: PHQ-9.",
+    "Need **subtypes**? Use the IDS, not the QUIDS."
+  ],
+  "links": [
+    {
+      "ch": "ch07-08b",
+      "sec": "s0708b-a4",
+      "label": "Depression: HAM-D and MADRS"
+    },
+    {
+      "ch": "ch07-08b",
+      "sec": "s0708b-a5",
+      "label": "Depression: BDI, PHQ-9 and IDS"
+    }
+  ]
+},
+{
+  "id": "psychotic-pd-1216",
+  "title": "Psychotic symptoms in four personality disorders",
+  "summary": "All four can become briefly psychotic under stress. The everyday pattern between episodes tells them apart.",
+  "items": [
+    "Schizotypal",
+    "Paranoid",
+    "Schizoid",
+    "Borderline"
+  ],
+  "rows": [
+    [
+      "Core pattern",
+      "Distorted thinking and perception, eccentricity, social deficits",
+      "Lasting mistrust; others' motives seen as hostile",
+      "Detachment and restricted emotional expression",
+      "Unstable self-image, relationships and affect, with impulsivity"
+    ],
+    [
+      "Everyday subthreshold symptoms",
+      "Core feature: magical thinking, ideas of reference, odd speech",
+      "Ideas of reference with related illusions",
+      "Few; reality testing is normal",
+      "Ideas of reference, hypnagogic phenomena, body-image distortions"
+    ],
+    [
+      "Typical trigger",
+      "Stress",
+      "Criticism, disagreement, relocation, new workplace",
+      "Social or interpersonal stress",
+      "Real or imagined abandonment"
+    ],
+    [
+      "Psychosis under stress",
+      "Brief, fragmentary hallucinations, delusions or disorganization",
+      "Mostly paranoid or persecutory delusions",
+      "Rare and very brief",
+      "Transient paranoid ideas or severe dissociation"
+    ],
+    [
+      "Family link to schizophrenia",
+      "Strongest",
+      "Substantial evidence of a link to psychotic disorders",
+      "Contradictory; modest if present",
+      "Not supported by most studies; closer to mood disorders"
+    ]
+  ],
+  "keys": [
+    "**Odd beliefs, perceptions and speech every day** point to schizotypal; detachment **without** them points to schizoid.",
+    "**Mistrust** drives the distance in paranoid personality disorder; **detachment** drives it in schizoid.",
+    "Paranoid ideas that come with **feared abandonment** and pass quickly fit borderline personality disorder."
+  ],
+  "links": [
+    {
+      "ch": "ch12-16",
+      "sec": "s1216-c1",
+      "label": "Brief psychosis in personality disorders"
+    },
+    {
+      "ch": "ch12-16",
+      "sec": "s1216-c2",
+      "label": "Schizotypal personality disorder"
+    },
+    {
+      "ch": "ch12-16",
+      "sec": "s1216-c3",
+      "label": "Paranoid and schizoid personality disorders"
+    },
+    {
+      "ch": "ch12-16",
+      "sec": "s1216-c4",
+      "label": "Psychosis in borderline personality disorder"
+    }
+  ]
+},
+{
+  "id": "depression-theorists-1304",
+  "title": "Five psychoanalytic accounts of depression",
+  "summary": "Freud, Asch, Klein, Bibring and Brenner all speak of anger, loss or self-esteem, but each puts something different at the center.",
+  "items": [
+    "Freud (classic view)",
+    "Asch",
+    "Klein",
+    "Bibring",
+    "Brenner"
+  ],
+  "rows": [
+    [
+      "Core idea",
+      "Hostility toward an internalized object turned on the self",
+      "Submissive tie that cannot be broken",
+      "Fear of failing to protect the good internal other",
+      "Helplessness and damaged self-esteem",
+      "Fantasies of narcissistic injury, especially castration"
+    ],
+    [
+      "Object tie",
+      "Shattered",
+      "Kept through submission",
+      "Threatened by the patient's own rage",
+      "Object loss is secondary",
+      "Object loss is no more likely a basis than injury fantasies"
+    ],
+    [
+      "Anger",
+      "From ambivalence toward the object",
+      "Rage at having to submit",
+      "Destructive rage that endangers the good other",
+      "Anger at the self; conflicts over aggression are secondary",
+      "Reactive aggression toward those blamed"
+    ],
+    [
+      "View of the self",
+      "Attacked irrationally",
+      "Devalued by submitting",
+      "Guilty and inhibited",
+      "Helpless, short of its aspirations",
+      "Injured, then guilty about the anger"
+    ],
+    [
+      "Typical trigger",
+      "A current loss that stirs up an early one",
+      "Having to stay in the submissive role",
+      "Rage, or a success that feels like triumph over a loved one",
+      "Falling short of narcissistic aspirations",
+      "An event felt as injury or castration"
+    ]
+  ],
+  "keys": [
+    "Ask first whether the tie is **broken** (Freud) or **kept through submission** (Asch).",
+    "If **guilt about harming a loved one** or about success leads the story, think of **Klein**.",
+    "If the patient has **fallen short of an aspiration** and feels helpless, think of **Bibring**.",
+    "If injury is followed by **blame, anger and then guilt**, think of **Brenner**."
+  ],
+  "links": [
+    {
+      "ch": "ch13-04",
+      "sec": "s1304-a3",
+      "label": "Loss and Anger Turned Inward"
+    },
+    {
+      "ch": "ch13-04",
+      "sec": "s1304-a4",
+      "label": "Guilt: Klein and the Danger of Success"
+    },
+    {
+      "ch": "ch13-04",
+      "sec": "s1304-a5",
+      "label": "Self-Esteem Regulation and Narcissistic Injury"
+    }
+  ]
 }
 ];

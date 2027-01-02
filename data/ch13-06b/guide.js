@@ -20,7 +20,7 @@ KS.add("ch13-06b", "guide", {
           "blocks": [
             {
               "type": "p",
-              "text": "In bipolar disorder, the factors linked to **suicide attempts** are not the same as the factors linked to **suicide deaths**. Ask about both. The lists below come from a 2015 review by **Schaffer and colleagues** for the **International Society for Bipolar Disorders (ISBD)** task force on suicide."
+              "text": "In bipolar disorder, the factors linked to **suicide attempts** are not the same as the factors linked to **suicide deaths**. Ask about both. The lists below come from a 2015 review by **Schaffer and colleagues** for an **ISBD** task force on suicide (the International Society for Bipolar Disorders)."
             },
             {
               "type": "table",
@@ -1912,6 +1912,13 @@ KS.add("ch13-06b", "guide", {
               "kind": "pearl",
               "title": "Efficacy against cognition",
               "text": "**ECT** wins on response and remission. **MST** wins on cognitive safety. Keep that trade-off in mind when you explain the two to a patient."
+            },
+            {
+              "type": "update",
+              "year": 2018,
+              "title": "The tDCS trial in detail",
+              "text": "The sham-controlled trial (Sampaio-Junior and colleagues) enrolled **59 adults** with bipolar I or II depression on stable medication. Cumulative **response** was **67.6 percent** with active tDCS and **30.4 percent** with sham, an NNT of **2.69**, which matches the figures above. **Remission** was 37.4 against 19.1 percent and **not statistically significant**. Treatment-emergent mood switches were similar (4 active, 5 sham). It is one small trial, so tDCS stays an option after standard treatments, not a replacement for them.",
+              "source": "Sampaio-Junior 2018, tDCS as add-on treatment for bipolar depression (JAMA Psychiatry)"
             }
           ]
         },

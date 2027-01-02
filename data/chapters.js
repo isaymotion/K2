@@ -36,6 +36,26 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch07-06a', number: '7.6a', title: 'Medical Assessment and Laboratory Testing I: Diagnostic Work-up', short: 'Medical Work-up and Lab Tests',
+    summary: 'When to suspect a medical cause of psychiatric symptoms, and which examination findings and laboratory tests help you find it, from electrolytes and infection to hormones, antibodies and drug screens.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-06b', number: '7.6b', title: 'Medical Assessment and Laboratory Testing II: Drug Testing, Imaging and Treatment Monitoring', short: 'Drug Tests, Imaging, Monitoring',
+    summary: 'Urine drug windows, toxins and overdose, CT, MRI and EEG, ECT clearance and the ECG, metabolic checks, and levels and safety tests for clozapine, mood stabilizers and antidepressants.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-08a', number: '7.8a', title: 'Psychiatric Rating Scales I: Principles and General Scales', short: 'Rating scales I: general',
+    summary: 'How to judge and choose psychiatric rating scales, with the general tools for function, side effects, diagnosis, screening and broadband testing.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-08b', number: '7.8b', title: 'Psychiatric Rating Scales II: Disorder-Specific Scales', short: 'Disorder-Specific Rating Scales',
+    summary: 'Disorder-specific rating scales compared: what each measures, who rates it, how it is scored, and its limits, from the PANSS and PHQ-9 to the PCL-5, YBOCS, AUDIT, MoCA, CAM and CBCL.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch12-02a', number: '12.2a', title: 'Phenomenology of Schizophrenia I: Diagnostic Criteria and Psychotic Symptoms', short: 'Criteria and Psychotic Symptoms',
     summary: 'How schizophrenia came to be defined, the current diagnostic criteria, why subtypes gave way to dimensions, and how to recognize and assess hallucinations and delusions.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
@@ -71,6 +91,11 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch12-16', number: '12.16', title: 'Psychosis as a Defining Dimension in Schizophrenia', short: 'Psychosis as a Dimension',
+    summary: 'How DSM-5 defines psychosis, why it cuts across diagnoses, what genetic and brain-based markers show, and how it runs as a continuum from fleeting symptoms and the prodrome to personality disorders and persistent illness.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch12-17a', number: '12.17a', title: 'Other Psychotic Disorders I: Brief Psychotic, Schizophreniform and Delusional Disorders', short: 'Brief and Delusional Psychoses',
     summary: 'Brief psychotic disorder, its ICD-11 acute and transient counterpart, schizophreniform disorder, and the history, causes and criteria of delusional disorder, with the durations and findings that separate them.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
@@ -93,6 +118,11 @@ KS.manifest = [
   {
     id: 'ch13-03c', number: '13.3c', title: 'Mood Disorders, Clinical Features III: Differential Diagnosis', short: 'Mood Differential Diagnosis',
     summary: 'How to tell mood disorders from grief, anxiety, personality problems, substance use, physical illness, dementia, schizophrenia and schizoaffective disorder.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-04', number: '13.4', title: 'Mood Disorders: Intrapsychic and Interpersonal Aspects', short: 'Mood: Psychological Theories',
+    summary: 'Psychodynamic, cognitive and interpersonal theories of depression, dysthymia and mania: who proposed what, how each theory guides treatment, and where CBT, CBASP, IPT and IPSRT fit.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
