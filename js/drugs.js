@@ -57,7 +57,7 @@
         '<p class="update__kicker">Post-publication update' + (u.year ? ' · ' + esc(u.year) : '') + '</p>' +
         (u.title ? '<p class="update__title">' + fmt(u.title) + '</p>' : '') +
         '<p class="update__text">' + fmt(u.text) + '</p>' +
-        '<p class="update__src">Not from the 12th edition.' + (u.source ? ' Source: ' + esc(u.source) + '.' : '') + ' Confirm against current labeling.</p>' + srcLinks(u) + '</aside>';
+        '<p class="update__src">Not from the printed book.' + (u.source ? ' Source: ' + esc(u.source) + '.' : '') + ' Confirm against current labeling.</p>' + srcLinks(u) + '</aside>';
     }
 
     /* ---------- generated drill cards ---------- */

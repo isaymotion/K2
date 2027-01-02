@@ -2,7 +2,7 @@
    Cache names MUST start with this app's PREFIX: all isaymotion apps share one origin and one cache storage,
    so activate deletes only this app's own old caches, nothing else. */
 const PREFIX = 'k2-study-';
-const VERSION = PREFIX + '9.0.0';
+const VERSION = PREFIX + '9.0.1';
 const CORE = ['./data/howto.js', './js/tour.js', './js/offline.js', './offline-files.json', 
   './',
   './index.html',

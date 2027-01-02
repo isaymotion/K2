@@ -11,6 +11,14 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '9.0.1',
+    date: '2027-01-02',
+    title: 'Label on update boxes',
+    items: [
+      { type: 'correction', text: 'Update boxes now say that they are not from the printed book. They named the wrong edition before.' }
+    ]
+  },
+  {
     version: '9.0.0',
     date: '2027-01-02',
     title: 'Suicide, psychiatric emergencies and the anxiety disorders',
