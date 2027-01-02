@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s1405b-a3",
+  "old_fact": "amygdala activation well established in human conditioning",
+  "new_fact": "not reliable in meta-analysis. hy1405b-a3, c1405b-aa08, c1405b-aa09, d1405b-aa07",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1405b-a7",
+  "old_fact": "amygdala phasic, BNST sustained",
+  "new_fact": "one study, disputed model. hy1405b-a7, c1405b-aa24, f1405b-aa21",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1405b-b2",
+  "old_fact": "cortical and gray matter findings in SAD",
+  "new_fact": "tiny subcortical differences only in the large study. hy1405b-b2, d1405b-bb08, c1405b-bb06: ask what the large study showed, or how to read small studies",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1405b-b5",
+  "old_fact": "structural findings in GAD",
+  "new_fact": "no effect in ENIGMA. Also s1405b-b10: d1405b-bb33, hy1405b-b10 on larger amygdala in youth must be replaced",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: dorsal ACC cognitive and ventral emotional (classic model), insula volume increase in panic, dental phobia as a blood-injection type, FA as myelin, panic rest row, N400 as limbic reactivity, 32 percent adolescent prevalence, adjustment disorder as an anxiety disorder (cut it from the list and drop the note).",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

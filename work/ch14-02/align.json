@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1402-a8",
+  "old_fact": "specific phobia lifetime prevalence 9 percent",
+  "new_fact": "past-year figure; lifetime 12.5 percent (US). hy1402-a8",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1402-a4",
+  "old_fact": "agoraphobia wholly under panic disorder in DSM-IV",
+  "new_fact": "as in the box; also a3, a7 table, f1402-aa06",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1402-b5",
+  "old_fact": "SSRIs only for CBT nonresponders, mixed evidence",
+  "new_fact": "CAMS and approvals. p1402-bb05, c1402-bb23, hy1402-b5",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: phobia risk not type-specific, relapse above 50 percent (say naturalistic studies), \"several\" benzodiazepines approved, social anxiety needing impairment (distress or impairment), \"specific\" as a DSM-IV specifier, ICD code 300.29, beta-blocker efficacy, panic attack length, \"many months\" before a primary disorder after substances (do not test a number), no evidence for prolonged benzodiazepine withdrawal, selective mutism 1 percent, separation anxiety and CBT for panic. Durations: teach \"6 months or more\" for the phobias, social anxiety, agoraphobia and GAD.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

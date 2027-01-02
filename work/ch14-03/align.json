@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s1403-a7",
+  "old_fact": "eighth leading cause of YLDs; 370 per 100,000; DALY totals",
+  "new_fact": "older round. Cards teach GBD 2023 (see the update). hy1403-a7",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: every table value flagged as impossible or as differing between text and table (delete the impossible cells for Ukraine any-anxiety and adult separation anxiety, or mark them \"unclear\"), extremes credited to single countries, median age of onset 12, income gradient, severe-impairment rates, Zurich and EDSP totals, South Africa 4.8 percent, NCS-A as the only study.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

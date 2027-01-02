@@ -1,0 +1,128 @@
+({
+"c1405b-bb17": [
+"Fearful faces drew less sgACC activity after CBT, not more, so this reverses the direction.",
+"This swaps the two effects: angry faces came to evoke less activity and happy faces more.",
+"The amygdala did change, and happy faces went with more activity rather than less sgACC response.",
+"The drop was not across the board, since happy faces evoked more activity after CBT.",
+""],
+"c1405b-bb18": [
+"FA is a diffusion imaging measure of white matter. Blood flow is read with methods such as PET.",
+"The direction is wrong, because uncinate FA is reduced on both sides in GAD.",
+"It has been measured in patients, with lower values reported in both GAD and SAD.",
+"",
+"SAD does show lower uncinate FA, but so does GAD, so a low value cannot single out either one."],
+"c1405b-bb19": [
+"The amygdala is over-responsive in panic disorder, so a picture with no increase to any threat does not fit.",
+"",
+"A trigger limited to social stimuli fits social anxiety disorder, not unexpected panic attacks.",
+"The group profile in panic disorder points to more response to general threat, not less.",
+"This narrow pattern leaves out general threat, which also drives the amygdala in panic disorder. Selectivity fits specific phobia or SAD better."],
+"c1405b-bb20": [
+"A thicker pgACC is a structural finding linked with animal-type specific phobia, not one shared by all four disorders.",
+"",
+"A shift of resting function toward the right side is described for panic disorder, not for all four groups.",
+"A selective amygdala response belongs to specific phobia and SAD. In panic disorder it extends to general threat, and in GAD it is nonspecific and less consistent.",
+"Hippocampal abnormalities are implicated in panic disorder, while the evidence is less compelling for the other three."],
+"c1405b-bb21": [
+"",
+"Selective mutism has had very little imaging work, so no profile of this kind is established for it.",
+"In SAD the hippocampal evidence is less compelling and the pgACC results are mixed. Its hallmark is amygdala over-response to social stimuli.",
+"Specific phobia is linked with a pgACC that appears thicker and an amygdala that over-responds to the feared object, with weaker hippocampal evidence.",
+"GAD points to the BNST and to vmPFC involvement in overgeneralized fear. The hippocampal evidence there is less compelling."],
+"c1405b-bb22": [
+"A shared amygdala pattern has not been established, because selective mutism has been imaged very little.",
+"Low uncinate FA is reported in SAD and GAD. It has not been established in selective mutism.",
+"Nothing shows that the prefrontal cortex is spared. The question has barely been studied.",
+"A lack of studies is not evidence of normal circuits, so this reassurance goes too far.",
+""],
+"c1405b-bb23": [
+"The amygdala already has its basic structure at birth.",
+"The hippocampus matures relatively early, but its links with the amygdala are still refined later. It does not stop developing at birth.",
+"",
+"These connections are fine-tuned over a long period through childhood and adolescence.",
+"This reverses the order, since the prefrontal cortex is the slow region and reaches mature organization only by early adulthood."],
+"c1405b-bb24": [
+"Childhood and adulthood both show stronger extinction of cued fear than adolescence does.",
+"",
+"Extinction in childhood is stronger than in adolescence, so the 8-year-old is not expected to do worst.",
+"Extinction of cued fear changes nonlinearly with age, so equal performance is not expected.",
+"Adult extinction is stronger than adolescent extinction, so the 30-year-old is not the likeliest to struggle."],
+"c1405b-bb25": [
+"Pooled data show a similar pattern of extinction in youth with and without anxiety disorders.",
+"",
+"Acquisition followed a similar pattern in both groups, so learning fear to the safe cue instead of the threat cue is not expected.",
+"Youth with anxiety disorders do acquire fear, in a pattern similar to that of their peers.",
+"The difference runs the other way, with larger responses to individual stimuli in anxious youth."],
+"c1405b-bb26": [
+"Anxious adults did show a change: amygdala-vmPFC connectivity was lower as images carried more safety information.",
+"Children can be scanned with fMRI, which is the preferred method in pediatric research.",
+"Youths were included, as the participants ranged from 8 to 50 years of age.",
+"The prefrontal cortex matures slowly, but that does not mean the vmPFC is missing in childhood.",
+""],
+"c1405b-bb27": [
+"Behavioral inhibition is linked with an exaggerated amygdala response to novel faces, not a weak one.",
+"The temperament adds to later risk and does not protect against it.",
+"",
+"It is a temperament that signals vulnerability and can be present without any anxiety disorder.",
+"It is evident in early childhood, as the history in this 3-year-old shows."],
+"c1405b-bb28": [
+"Anxious children still have both the disorder and any earlier risk, so the two remain mixed together.",
+"",
+"This adds severity and medication effects, and it still cannot separate risk from disease.",
+"Healthy adults without the risk factor resemble the existing comparison group and do not isolate the effect of risk.",
+"Comorbidity adds complexity, and everyone in this group still has a disorder, so a risk marker cannot be told apart."],
+"c1405b-bb29": [
+"A fear conditioning study needs an unconditioned stimulus, or there is nothing for the cue to predict.",
+"Air puffs can suit children, but PET involves radiation exposure and is mostly avoided in pediatric research.",
+"",
+"This uses PET with its radiation exposure and does not adapt the unconditioned stimulus to children.",
+"PET is mostly avoided in children, and a neutral tone is not unpleasant enough to act as an unconditioned stimulus."],
+"c1405b-bb30": [
+"Cerebellar activation is not the marker of response reported in the mixed youth sample.",
+"This runs opposite to the finding, since more activation in areas that include the vlPFC went with better response.",
+"",
+"Better response went with more activation of the superior and inferior frontal gyri, not less.",
+"The frontal areas tied to better response include the dlPFC, and the link was with more activation."],
+"c1405b-bb31": [
+"",
+"Hippocampal volume is a structural measure, not a response that rises while waiting for peer feedback.",
+"Uncinate FA is a white matter measure that does not change with the wait for feedback, and in adult SAD it is lower.",
+"Accumbens activity was reduced, and that was while waiting for feedback from selected peers.",
+"N400 amplitude is an EEG measure from a longitudinal study of healthy children, not the response in the chatroom task."],
+"c1405b-bb32": [
+"This is the threat response to unwanted peers. The boy describes weak anticipation of reward from classmates he likes.",
+"Adolescents with SAD showed more positive vmPFC-amygdala connectivity in the chatroom task, and this does not capture blunted anticipation.",
+"More striatal activation appeared on receiving unexpected praise, which is a different moment and direction from low excitement beforehand.",
+"In the socially anxious group, rACC activation to selected peers fell with age, and it is not the reward signal that matches this complaint.",
+""],
+"c1405b-bb33": [
+"The pattern was not seen in adolescents without anxiety.",
+"Adults with SAD did not show it, because the effect of the disorder depended on age.",
+"",
+"Nonanxious adults did not show this pattern.",
+"This is an adult with SAD, and the pattern was not detected in adults with the disorder."],
+"c1405b-bb34": [
+"Resting alpha power is not the measure that predicted later social anxiety in the longitudinal study.",
+"",
+"Seizure threshold is not a measure linked here with later social anxiety.",
+"Skin conductance indexes conditioned fear in laboratory studies. It was not the EEG predictor, and it is not an EEG measure.",
+"Sleep spindle density was not the reported predictor; the signal was an event-related potential tied to processing faces."],
+"c1405b-bb35": [
+"More activation goes with milder symptoms, which argues against the vlPFC driving the anxiety.",
+"The stem gives no treatment or outcome data, so treatment failure cannot be inferred.",
+"The inverse link between activation and severity shows that the region is related to the anxiety.",
+"Raised activation that tracks with milder symptoms does not suggest damage.",
+""],
+"c1405b-bb36": [
+"The direction is reversed in youth. Lower amygdala activation to fearful faces predicted response in the venlafaxine work.",
+"Preliminary studies report larger, not smaller, amygdala volumes in youth with GAD, and volume was not the predictor of improvement.",
+"Preliminary studies describe thicker vmPFC cortex, and neither thinning nor thickness was the reported predictor.",
+"",
+"Activation of the vlPFC is raised, not absent, in youth with GAD, and higher activation was noted after treatment. Absent activation was not a predictor."],
+"c1405b-bb37": [
+"The later work concerns youth with GAD, so a move to adult participants does not explain it.",
+"",
+"A switch to PET is not what distinguishes the later work, and pediatric research mostly avoids PET.",
+"Showing greater activity than controls requires a control group, so excluding healthy controls cannot explain it.",
+"The later positive finding used masked angry faces, not happy faces alone."]
+})

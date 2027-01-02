@@ -1,0 +1,261 @@
+{
+ "intro": "Brain imaging has mapped how fear is learned, controlled and, in anxiety disorders, poorly contained. This entry explains the main structural and functional methods, then sets out the findings in panic disorder, specific phobias, social anxiety disorder and generalized anxiety disorder. It ends with the developing brain, where risk, sensitive periods and early treatment matter most. All of the findings are differences between groups, not diagnostic tests.",
+ "objectives": [
+  "Match each imaging method to what it measures, from volumetric MRI and DTI to PET, fMRI, EEG and MEG",
+  "Distinguish neutral state, symptom provocation and activation designs, and a mechanism from a predictor",
+  "Explain the roles of the hippocampus and ventromedial prefrontal cortex in context and extinction, and the limits of the amygdala evidence in people",
+  "Compare the three hypotheses for spontaneous panic attacks",
+  "Contrast the imaging profiles of panic disorder, specific phobia, social anxiety disorder and generalized anxiety disorder",
+  "Describe how brain responses change with exposure therapy, CBT and medication",
+  "Explain how uneven brain maturation, sensitive periods and behavioral inhibition relate to anxiety in youth"
+ ],
+ "summary": "Imaging methods, fear learning in people, and brain findings in panic disorder, specific phobias, social anxiety and generalized anxiety, with treatment effects, development and markers of risk.",
+ "short": "Anxiety: Imaging Studies",
+ "glossary": [
+  [
+   "Voxel-based morphometry (VBM)",
+   "An automated method that infers structural brain differences, voxel by voxel, from MRI signal intensity.",
+   "Section 14.5b"
+  ],
+  [
+   "Diffusion tensor imaging (DTI)",
+   "An MRI method that studies white matter tracts through the direction of water diffusion.",
+   "Section 14.5b"
+  ],
+  [
+   "Fractional anisotropy (FA)",
+   "The DTI measure of how directional water diffusion is in white matter.",
+   "Section 14.5b"
+  ],
+  [
+   "BOLD signal",
+   "The blood oxygenation level-dependent signal change that fMRI measures.",
+   "Section 14.5b"
+  ],
+  [
+   "Magnetoencephalography (MEG)",
+   "A method that records changes in the external magnetic field produced by brain activity.",
+   "Section 14.5b"
+  ],
+  [
+   "Symptom provocation",
+   "A design that scans people while symptomatic and again in a control condition.",
+   "Section 14.5b"
+  ],
+  [
+   "Backward masking",
+   "A way of showing a face so that the viewer is not explicitly aware of it, which isolates automatic responses.",
+   "Section 14.5b"
+  ],
+  [
+   "Interoception",
+   "The sense of the body's inner state, linked to the insular cortex.",
+   "Section 14.5b"
+  ],
+  [
+   "Anticipatory anxiety",
+   "The mild to moderate chronic anxiety that people with panic disorder often have between attacks.",
+   "Section 14.5b"
+  ],
+  [
+   "False suffocation alarm",
+   "A homeostatic model of panic in which a normal anxiety response is set off by mistake.",
+   "Section 14.5b"
+  ],
+  [
+   "BNST",
+   "Bed nucleus of the stria terminalis, a region with a role in sustained anxiety.",
+   "Section 14.5b"
+  ],
+  [
+   "Cognitive reappraisal",
+   "Rethinking a situation to change how it feels.",
+   "Section 14.5b"
+  ],
+  [
+   "Aversive amplification circuit",
+   "A circuit that includes the dorsal anterior cingulate and dorsomedial prefrontal cortex and is activated by worry.",
+   "Section 14.5b"
+  ],
+  [
+   "Fear generalization",
+   "The spread of learned fear to harmless stimuli that resemble the original threat cue.",
+   "Section 14.5b"
+  ],
+  [
+   "Uncinate fasciculus",
+   "A white matter tract with lower FA in both social anxiety disorder and generalized anxiety disorder.",
+   "Section 14.5b"
+  ],
+  [
+   "Behavioral inhibition (BI)",
+   "An early temperament marked by reactivity to novelty and by withdrawal or avoidance, which raises the risk of anxiety disorders.",
+   "Section 14.5b"
+  ],
+  [
+   "Sensitive period",
+   "A stage of development with heightened neuroplasticity, when the environment may have an unusually strong effect.",
+   "Section 14.5b"
+  ]
+ ],
+ "lookalike": {
+  "id": "anximg-1405b",
+  "title": "Four anxiety disorders on brain imaging",
+  "summary": "The amygdala is implicated in all four disorders, so it does not separate them. Look at what sets it off and at the findings around it.",
+  "items": [
+   "Panic disorder",
+   "Specific phobia",
+   "Social anxiety disorder",
+   "Generalized anxiety disorder"
+  ],
+  "rows": [
+   [
+    "What sets off the amygdala",
+    "Disorder-specific and general threat",
+    "Phobic stimuli only",
+    "Social stimuli, such as faces and self-directed criticism",
+    "Nonspecific when present; results inconsistent"
+   ],
+   [
+    "Anterior insula",
+    "Increased",
+    "Increased",
+    "Increased",
+    "Increased"
+   ],
+   [
+    "Hippocampus",
+    "Abnormalities implicated",
+    "Less compelling evidence",
+    "Less compelling evidence",
+    "Less compelling evidence"
+   ],
+   [
+    "Prefrontal finding",
+    "Deficient pgACC recruitment",
+    "pgACC cortex appears thicker",
+    "Mixed pgACC findings",
+    "Less vmPFC recruitment with overgeneralized fear"
+   ],
+   [
+    "BNST",
+    "No finding listed",
+    "Raised during sustained fear in one spider phobia study",
+    "No finding listed",
+    "More consistently implicated than the amygdala"
+   ],
+   [
+    "Treatment finding",
+    "Less inferior frontal gyrus activation after CBT",
+    "Amygdala still quieter 6 months after one exposure session",
+    "Stronger negative dmPFC-amygdala connectivity after CBT",
+    "Less amygdala and sgACC activation to angry and fearful faces after CBT"
+   ]
+  ],
+  "keys": [
+   "A **narrow trigger** points to specific phobia or social anxiety disorder; **general threat as well** points to panic disorder.",
+   "**Inconsistent amygdala** findings with **BNST** activity fit generalized anxiety disorder.",
+   "**Anterior insula** activity is raised in all four, so it does not tell them apart.",
+   "These are **group differences**. Diagnose from the history, not the scan."
+  ],
+  "links": [
+   {
+    "ch": "ch14-05b",
+    "sec": "s1405b-b6",
+    "label": "Shared and Distinct Findings Across Anxiety Disorders"
+   },
+   {
+    "ch": "ch14-05b",
+    "sec": "s1405b-a6",
+    "label": "Panic disorder: imaging findings"
+   },
+   {
+    "ch": "ch14-05b",
+    "sec": "s1405b-a7",
+    "label": "Specific phobias: functional imaging"
+   },
+   {
+    "ch": "ch14-05b",
+    "sec": "s1405b-b3",
+    "label": "Generalized Anxiety Disorder: Amygdala and BNST"
+   }
+  ]
+ },
+ "pretest": [
+  "c1405b-aa01",
+  "c1405b-aa05",
+  "c1405b-aa15",
+  "c1405b-aa23",
+  "c1405b-bb02",
+  "c1405b-bb12",
+  "c1405b-bb23",
+  "c1405b-bb28"
+ ],
+ "visual": {
+  "sec": "s1405b-b6",
+  "block": {
+   "type": "heatmap",
+   "title": "How strongly each region is implicated in four anxiety disorders",
+   "cols": [
+    "Panic disorder",
+    "Specific phobia",
+    "Social anxiety",
+    "Generalized anxiety"
+   ],
+   "rows": [
+    {
+     "label": "Amygdala",
+     "v": [
+      2,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "label": "BNST",
+     "v": [
+      0,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Anterior insula",
+     "v": [
+      2,
+      3,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Hippocampus",
+     "v": [
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Medial prefrontal (pgACC, vmPFC)",
+     "v": [
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   ],
+   "legend": [
+    "No finding listed, or less compelling evidence",
+    "Mixed, inconsistent or limited findings",
+    "Reported",
+    "Consistently reported"
+   ],
+   "note": "Shading shows how firm the evidence is, not how large the effect is. These are group differences, not diagnostic tests."
+  }
+ }
+}

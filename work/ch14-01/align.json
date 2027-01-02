@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1401-a1",
+  "old_fact": "anxiety second to major depression, 10 percent of the burden",
+  "new_fact": "GBD 2023: anxiety first among mental disorders, 11th overall. hy1401-a1, d1401-aa03, c1401-aa02",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1401-a5",
+  "old_fact": "DSM-IV diagnosed agoraphobia only with reference to panic disorder; DSM-5 list names \"panic disorder with or without agoraphobia\"",
+  "new_fact": "as in the box. hy1401-a5, d1401-aa10, d1401-aa12, c1401-aa16, d1401-aa09 (add selective mutism)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: 17 percent lifetime and 1 in 10 current prevalence (see Section 14.3), lowest treated proportion of all classes, ADIS-R as most comprehensive, CBT equally effective at all ages.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

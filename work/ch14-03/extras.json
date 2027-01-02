@@ -1,0 +1,230 @@
+{
+ "intro": "No class of mental disorder is more common in the general population than anxiety disorders. Most begin in childhood or adolescence, and women are affected about twice as often as men. Community surveys show who is affected, how the subtypes run over time, and how many people never reach treatment.",
+ "objectives": [
+  "Distinguish descriptive from analytic epidemiology, and case-control from cohort designs",
+  "Explain why clinic samples misrepresent anxiety disorders in the community",
+  "Interpret differences in prevalence between surveys, countries and age groups",
+  "Match each anxiety disorder to its peak period of onset",
+  "Describe how sex, social class, family history and temperament relate to anxiety disorders",
+  "Relate comorbid depression, substance use and medical illness to specific anxiety disorders",
+  "Summarize the course, adult outcomes and public health burden of anxiety disorders"
+ ],
+ "summary": "How common anxiety disorders are in adults and youth, who is at risk, when each subtype begins, how they run over time, and what burden they carry.",
+ "short": "Epidemiology of Anxiety",
+ "glossary": [
+  [
+   "Epidemiology",
+   "The study of how disease is distributed in human populations and what determines that distribution.",
+   "Section 14.3"
+  ],
+  [
+   "Descriptive epidemiology",
+   "Work that measures how common a disorder is by person, place and time.",
+   "Section 14.3"
+  ],
+  [
+   "Analytic epidemiology",
+   "Work that tests the determinants of disease in chosen groups, using case-control and cohort designs.",
+   "Section 14.3"
+  ],
+  [
+   "Case-control study",
+   "A design that starts with people who have or lack a disorder and compares their past exposure to risk factors.",
+   "Section 14.3"
+  ],
+  [
+   "Cohort study",
+   "A design that starts with exposure to a suspected risk factor and compares the incidence of a disorder over time.",
+   "Section 14.3"
+  ],
+  [
+   "Proband",
+   "An index case, for example one drawn from a case registry, used as the starting point of an analytic study.",
+   "Section 14.3"
+  ],
+  [
+   "Comorbidity",
+   "Meeting criteria for more than one condition, at the same time or over a lifetime.",
+   "Section 14.3"
+  ],
+  [
+   "NCS-R",
+   "The National Comorbidity Survey-Replication, a survey of U.S. adults.",
+   "Section 14.3"
+  ],
+  [
+   "NCS-A",
+   "The adolescent supplement to the NCS-R, which used the same diagnostic method.",
+   "Section 14.3"
+  ],
+  [
+   "WMH2000",
+   "The WHO World Mental Health 2000 Initiative, which brings together national and regional surveys from over 25 countries.",
+   "Section 14.3"
+  ],
+  [
+   "Behavioral inhibition",
+   "Withdrawal or heightened bodily reactivity when something is new or challenging.",
+   "Section 14.3"
+  ],
+  [
+   "Anxiety sensitivity",
+   "The belief that the sensations of anxiety are harmful to body, mind or social standing.",
+   "Section 14.3"
+  ],
+  [
+   "Diathesis",
+   "An inherited predisposition to illness.",
+   "Section 14.3"
+  ],
+  [
+   "YLD",
+   "Years lived with disability, a measure of healthy time lost to illness in people who are alive.",
+   "Section 14.3"
+  ],
+  [
+   "YLL",
+   "Years of life lost to early death.",
+   "Section 14.3"
+  ],
+  [
+   "DALY",
+   "Disability-adjusted life years, an index of a disease's effect on both mortality and disability.",
+   "Section 14.3"
+  ]
+ ],
+ "lookalike": {
+  "id": "anxtraits1403",
+  "title": "Behavioral inhibition or anxiety sensitivity?",
+  "summary": "Two traits that mark vulnerability to anxiety. One is a reaction to what is new; the other is a belief about the sensations of anxiety.",
+  "items": [
+   "Behavioral inhibition",
+   "Anxiety sensitivity"
+  ],
+  "rows": [
+   [
+    "Core feature",
+    "Withdrawal or heightened bodily reactivity",
+    "Belief that anxiety sensations are harmful"
+   ],
+   [
+    "Trigger",
+    "New stimuli or challenging situations",
+    "Bodily sensations of anxiety"
+   ],
+   [
+    "Typical example",
+    "A child freezes in a new setting",
+    "A racing heart is taken as a coming heart attack"
+   ],
+   [
+    "Timing",
+    "One of the earliest signs of vulnerability",
+    "Comes before anxiety symptoms and disorders"
+   ],
+   [
+    "What it suggests",
+    "A possible biological predisposition",
+    "Later anxiety rather than depression"
+   ]
+  ],
+  "keys": [
+   "Ask what sets off the reaction: **novelty** points to behavioral inhibition.",
+   "Fear of the **sensations themselves** points to anxiety sensitivity.",
+   "Anxiety sensitivity is the trait with **specificity** for anxiety over depression."
+  ],
+  "links": [
+   {
+    "ch": "ch14-03",
+    "sec": "s1403-a6",
+    "label": "Temperament, Medical Illness and Life Experience"
+   }
+  ]
+ },
+ "pretest": [
+  "c1403-aa01",
+  "c1403-aa05",
+  "c1403-aa12",
+  "c1403-aa16",
+  "c1403-aa24",
+  "c1403-aa27",
+  "c1403-aa29",
+  "c1403-aa33"
+ ],
+ "visual": {
+  "sec": "s1403-a3",
+  "block": {
+   "type": "heatmap",
+   "title": "Anxiety disorders in U.S. adolescents",
+   "cols": [
+    "12-month",
+    "Lifetime",
+    "Girls, lifetime",
+    "Boys, lifetime"
+   ],
+   "rows": [
+    {
+     "label": "Specific phobia",
+     "v": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Social anxiety disorder",
+     "v": [
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Separation anxiety disorder",
+     "v": [
+      0,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Agoraphobia",
+     "v": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Panic disorder",
+     "v": [
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "GAD",
+     "v": [
+      0,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "under 2%",
+    "2% to under 5%",
+    "5% to under 10%",
+    "10% or more"
+   ],
+   "note": "Bands drawn from the adolescent columns of Table 14.3-2 (NCS-A, DSM-IV)."
+  }
+ }
+}

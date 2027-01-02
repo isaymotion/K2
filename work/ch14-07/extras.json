@@ -1,0 +1,297 @@
+{
+ "intro": "Many anxious patients need no medicine, yet anxiety disorders are often missed and undertreated. Learn how to assess, choose and monitor treatment, then compare the drug classes: SSRIs and SNRIs first, older and newer drugs after them. The second half matches treatment to each anxiety disorder, including anxiety in children and adolescents.",
+ "objectives": [
+  "Decide which anxious patients need treatment, and plan it using illness, patient and medication factors.",
+  "Start, titrate, judge and stop an SSRI or SNRI safely, and manage sexual and discontinuation effects.",
+  "Compare TCAs, MAOIs, RIMAs and the newer antidepressants by mechanism, place in treatment and main risks.",
+  "Select a benzodiazepine by role, half-life and liver function, and name the patients who should usually avoid one.",
+  "Grade the main drug classes for social anxiety disorder, generalized anxiety disorder and panic disorder.",
+  "Work through nonresponse step by step before adding an augmenting drug.",
+  "Explain the boxed warning on suicidal thoughts and behavior, and weigh treatment for an anxious young person."
+ ],
+ "summary": "Assessment and drug choice in anxiety disorders: SSRIs and SNRIs first, then benzodiazepines, pregabalin, older and newer agents, graded by disorder, with resistant illness, novel treatments and care of anxious youth.",
+ "short": "Somatic Therapies for Anxiety",
+ "glossary": [
+  [
+   "Medicalization",
+   "Turning ordinary worry or shyness into an illness and then prescribing for it.",
+   "Section 14.7"
+  ],
+  [
+   "GAD-7",
+   "The Generalized Anxiety Disorder Scale, a screening questionnaire validated for primary care.",
+   "Section 14.7"
+  ],
+  [
+   "Anxiogenic effect",
+   "The brief rise in anxiety that can occur when an SSRI or SNRI is started; a low starting dose limits it.",
+   "Section 14.7"
+  ],
+  [
+   "Discontinuation syndrome",
+   "Anxiety, irritability, dizziness, tearfulness, poor sleep and other symptoms, typically 2 to 4 days after an SSRI or SNRI is stopped suddenly.",
+   "Section 14.7"
+  ],
+  [
+   "MAOI",
+   "A monoamine oxidase inhibitor such as phenelzine or tranylcypromine, which irreversibly blocks both MAO-A and MAO-B.",
+   "Section 14.7"
+  ],
+  [
+   "RIMA",
+   "A reversible inhibitor of MAO-A, such as moclobemide, with a less strict diet than an MAOI.",
+   "Section 14.7"
+  ],
+  [
+   "Washout",
+   "The gap of at least 2 weeks needed after an MAOI before a different antidepressant class or a second MAOI.",
+   "Section 14.7"
+  ],
+  [
+   "Hypertensive crisis",
+   "A rare reaction to tyramine-rich food in a person taking an MAOI, whose body cannot clear the tyramine.",
+   "Section 14.7"
+  ],
+  [
+   "NaSSA",
+   "A noradrenergic and specific serotonergic antidepressant; mirtazapine is the example.",
+   "Section 14.7"
+  ],
+  [
+   "Azapirone",
+   "The drug group of buspirone, which is used for chronic anxiety, mainly generalized anxiety disorder.",
+   "Section 14.7"
+  ],
+  [
+   "Pregabalin",
+   "A structural analog of GABA with good-quality trials in anxiety, alone and as an add-on.",
+   "Section 14.7"
+  ],
+  [
+   "rTMS",
+   "Repetitive transcranial magnetic stimulation, which has sparse data in pure anxiety disorders.",
+   "Section 14.7"
+  ],
+  [
+   "tDCS",
+   "Transcranial direct current stimulation: a low-intensity direct current applied to chosen brain areas.",
+   "Section 14.7"
+  ],
+  [
+   "Cranial electrotherapy stimulation",
+   "A noninvasive technique that uses a low-intensity alternating current.",
+   "Section 14.7"
+  ],
+  [
+   "Agoraphobia",
+   "Fear or anxiety about places where getting away or getting help would be hard.",
+   "Section 14.7"
+  ],
+  [
+   "Separation anxiety disorder",
+   "Extreme fear of being apart from attachment figures, often with worry that they will be harmed.",
+   "Section 14.7"
+  ],
+  [
+   "Selective mutism",
+   "Silence in certain settings, such as school, in a person who is able to speak and understand.",
+   "Section 14.7"
+  ]
+ ],
+ "lookalike": {
+  "id": "anxiety-drug-choice-1407",
+  "title": "Five anxiety disorders and their treatment",
+  "summary": "Ask what the patient fears. The answer points to the disorder, and the disorder changes the treatment.",
+  "items": [
+   "Generalized anxiety disorder",
+   "Panic disorder",
+   "Agoraphobia",
+   "Social anxiety disorder",
+   "Specific phobia"
+  ],
+  "rows": [
+   [
+    "Core fear",
+    "Worry about many areas of life",
+    "The next unexpected panic attack",
+    "Being where escape or help is hard",
+    "Embarrassment or negative judgment",
+    "One object or situation"
+   ],
+   [
+    "How it presents",
+    "Fatigue, muscle tension and poor sleep in primary care",
+    "Attacks, with few symptoms between them",
+    "Often with panic; without it, often housebound",
+    "Avoidance of social settings",
+    "Usually for comorbid depression or anxiety"
+   ],
+   [
+    "Start with",
+    "SSRI, venlafaxine or duloxetine",
+    "SSRI (usually preferred) or venlafaxine",
+    "Treat panic if present; otherwise CBT with exposure",
+    "SSRI, venlafaxine, duloxetine, pregabalin or clonazepam",
+    "Exposure-based therapy"
+   ],
+   [
+    "Later options",
+    "Pregabalin, imipramine, quetiapine",
+    "Clomipramine, imipramine, phenelzine, tranylcypromine",
+    "Treat comorbid depression or anxiety",
+    "Phenelzine, moclobemide, mirtazapine",
+    "Escitalopram or paroxetine (very limited evidence)"
+   ],
+   [
+    "Negative findings",
+    "Propranolol, tiagabine, ziprasidone",
+    "Propranolol, tiagabine, carbamazepine",
+    "Early studies of alprazolam, diazepam, imipramine and phenelzine (without panic)",
+    "TCAs and quetiapine",
+    "A benzodiazepine may weaken exposure"
+   ]
+  ],
+  "keys": [
+   "Fear of **the next attack** is panic disorder. Fear of **being trapped or without help** is agoraphobia. Fear of **being judged** is social anxiety disorder.",
+   "**Worry across many areas** with tired, tense muscles points to **generalized anxiety disorder**. Fear of **one thing** points to **specific phobia**.",
+   "**Imipramine** has a place in generalized anxiety and panic disorder, but **TCAs are not recommended in social anxiety disorder**.",
+   "**Specific phobia** and **agoraphobia without panic** are treated mainly with **exposure**, not drugs."
+  ],
+  "links": [
+   {
+    "ch": "ch14-07",
+    "sec": "s1407-b3",
+    "label": "Generalized Anxiety Disorder"
+   },
+   {
+    "ch": "ch14-07",
+    "sec": "s1407-b4",
+    "label": "Panic Disorder and Agoraphobia"
+   },
+   {
+    "ch": "ch14-07",
+    "sec": "s1407-b5",
+    "label": "Social Anxiety Disorder and Specific Phobia"
+   }
+  ]
+ },
+ "pretest": [
+  "c1407-aa06",
+  "c1407-aa13",
+  "c1407-aa16",
+  "c1407-aa24",
+  "c1407-aa33",
+  "c1407-bb08",
+  "c1407-bb18",
+  "c1407-bb30"
+ ],
+ "visual": {
+  "sec": "s1407-b2",
+  "block": {
+   "type": "heatmap",
+   "title": "How each drug is graded as a single treatment",
+   "cols": [
+    "Social anxiety disorder",
+    "Generalized anxiety disorder",
+    "Panic disorder"
+   ],
+   "rows": [
+    {
+     "label": "SSRIs",
+     "v": [
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "SNRIs",
+     "v": [
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Pregabalin",
+     "v": [
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Benzodiazepines",
+     "v": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "MAOIs",
+     "v": [
+      2,
+      1,
+      2
+     ]
+    },
+    {
+     "label": "TCAs",
+     "v": [
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "RIMA",
+     "v": [
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Quetiapine",
+     "v": [
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Mirtazapine",
+     "v": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Agomelatine",
+     "v": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Bupropion",
+     "v": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Not advised",
+    "Too little or preliminary evidence, or more study needed",
+    "Second-line",
+    "First-line"
+   ],
+   "note": "Drawn from Table 14.7-3. Grades are for a drug used alone. Clonazepam is counted among the first-line drugs in social anxiety disorder, although its class is second-line."
+  }
+ }
+}

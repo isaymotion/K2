@@ -1,0 +1,68 @@
+{
+ "ch07-07a": [
+  {
+   "sec": "s0707a-b4",
+   "block": {
+    "year": 2019,
+    "title": "What the concussion measure is cleared for",
+    "text": "The US FDA cleared the **Concussion Index** in **September 2019** as an **aid**, beside a standard neurological assessment, for people aged **13 to 25** with a **Glasgow Coma Scale score of 15** within **3 days** of a head injury. It is not EEG alone: the score combines **EEG features, cognitive test results and selected symptoms**. No cleared device is a stand-alone test for traumatic brain injury. Concussion remains a **clinical diagnosis**.",
+    "source": "FDA 510(k) K190815, BrainScope TBI (September 2019); Department of Defense, medical devices for assessment of TBI (2025)"
+   }
+  }
+ ],
+ "ch08-01a": [
+  {
+   "sec": "s0801a-a6",
+   "block": {
+    "year": 2025,
+    "title": "PANDAS now sits inside PANS, and the cause is unproven",
+    "text": "The wider term is **PANS, pediatric acute-onset neuropsychiatric syndrome**: **sudden, severe** OCD, tics or related symptoms, with or without an infection. The **American Academy of Pediatrics (2025)** treats it as a **diagnosis of exclusion** and says **no single microbe has been consistently linked** to it. Test for **group A streptococcus** only when the child has signs of an **acute infection**, and treat a confirmed sore throat in the usual way. **Long-term or preventive antibiotics are not supported.** Start with standard psychiatric and behavioral care. Some specialist groups disagree and advise testing at every sudden onset.",
+    "source": "AAP 2025, Pediatric acute-onset neuropsychiatric syndrome: clinical report; Connecticut Children's pathway for suspected PANS (January 2026)"
+   }
+  }
+ ],
+ "ch58-02": [
+  {
+   "sec": "s5802-b2",
+   "block": {
+    "year": 2017,
+    "title": "Searching for a patient online: purpose decides",
+    "text": "The **American Psychiatric Association** does not call every search unethical. Its ethics guidance says to search only **in the patient's interest**, never out of **curiosity**. It is advisable to get the patient's **consent** first. A search may be justified in an **emergency**, and it may be harmful in psychotherapy. **Check** anything you find before relying on it, and think about how you will tell the patient.",
+    "source": "APA 2017, Ethical considerations regarding internet searches for patient information"
+   }
+  }
+ ],
+ "ch58-01": [
+  {
+   "sec": "s5801-b3",
+   "block": {
+    "year": 1960,
+    "title": "Dusky: the two words people forget, present and rational",
+    "text": "The Court asked about the defendant's **present** ability, at the time of trial, not at the time of the act. The ability to work with the lawyer must include a **reasonable degree of rational understanding**, and the grasp of the proceedings must be **rational as well as factual**. Being oriented and recalling some events is **not enough**. So a defendant who can recite the charge but builds the defense on a delusion may fail the test.",
+    "source": "Dusky v. United States, 362 U.S. 402 (1960)"
+   }
+  }
+ ],
+ "ch07-09a": [
+  {
+   "sec": "s0709a-a6",
+   "block": {
+    "year": 1959,
+    "title": "The usual date for the first telepsychiatry is 1959",
+    "text": "Cecil Wittson proposed the system in **1955**. In **1959** the **Nebraska Psychiatric Institute** used **two-way closed-circuit television** for group therapy, and later for consultation and teaching with the state hospital. The American Psychiatric Association gives **1959**, not 1957, as the start.",
+    "source": "American Psychiatric Association, The History of Telepsychiatry; UNMC, a pioneer in telemedicine (2015)"
+   }
+  }
+ ],
+ "ch12-17b": [
+  {
+   "sec": "s1217b-c1",
+   "block": {
+    "year": 2025,
+    "title": "Catatonia in ICD-11: four diagnoses and a counting rule",
+    "text": "ICD-11 has **four** catatonia diagnoses: associated with **another mental disorder**, **induced by substances or medications**, **secondary** to a medical condition, and **unspecified**. Like DSM-5-TR it needs **at least three features**. They may come from decreased, increased or abnormal psychomotor activity, but only **one** feature of **increased** activity counts. Three signs of excitement alone are therefore not enough.",
+    "source": "Rogers 2025, Catatonia in ICD-11 (BMC Psychiatry)"
+   }
+  }
+ ]
+}

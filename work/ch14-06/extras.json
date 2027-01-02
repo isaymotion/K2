@@ -1,0 +1,270 @@
+{
+ "intro": "Cognitive-behavioral therapy (CBT) has first-line status in the care of anxiety disorders. Emotional processing theory explains why it works: the fear structure must be activated, and information that contradicts it must be taken in. Exposure is the core method, and cognitive techniques direct attention to what the patient learns. Trials support CBT in phobias, social anxiety disorder, panic disorder and generalized anxiety disorder (GAD), with limits in response and access.",
+ "objectives": [
+  "Identify the core fear in each anxiety disorder, OCD and PTSD, and use it to choose the treatment target.",
+  "Explain emotional processing theory, including the fear structure, its two conditions for change and its current indicators.",
+  "Describe how avoidance, safety behaviors and benzodiazepines taken before exposure can block corrective learning.",
+  "Compare emotional processing, belief disconfirmation and inhibitory learning as models of change.",
+  "Select in vivo, imaginal or interoceptive exposure to match the patient's fear.",
+  "Apply cognitive techniques, including Socratic dialogue, the downward arrow, thought records and behavioral experiments.",
+  "Summarize the evidence for CBT in phobias, panic disorder, social anxiety disorder and GAD, including its combination with medication."
+ ],
+ "summary": "How CBT treats anxiety disorders: core fears, emotional processing theory, the three forms of exposure, cognitive and coping techniques, and the evidence in phobias, panic, social anxiety and GAD.",
+ "short": "Anxiety Disorders: CBT",
+ "glossary": [
+  [
+   "Fear structure",
+   "A cognitive network of stimulus, response and meaning representations that acts as a blueprint for getting away from danger.",
+   "Section 14.6"
+  ],
+  [
+   "Emotional processing",
+   "Change in the pathologic parts of a fear structure that leads to lasting fear reduction and recovery.",
+   "Section 14.6"
+  ],
+  [
+   "Between-session habituation",
+   "A fall in fear or distress across repeated exposure sessions, which suggests enduring change.",
+   "Section 14.6"
+  ],
+  [
+   "Within-session habituation",
+   "A gradual fall in fear during one exposure, which is neither necessary nor sufficient for emotional processing.",
+   "Section 14.6"
+  ],
+  [
+   "Prediction error",
+   "The signal created when a surprise contradicts a prediction, often followed by updating of the predictive model.",
+   "Section 14.6"
+  ],
+  [
+   "Safety behavior",
+   "A strategy meant to prevent a bad outcome that also prevents learning.",
+   "Section 14.6"
+  ],
+  [
+   "Inhibitory learning",
+   "A model in which exposure inhibits fear associations without replacing them, so that fear can return.",
+   "Section 14.6"
+  ],
+  [
+   "Systematic desensitization",
+   "Graded imaginal and in vivo exposure combined with relaxation.",
+   "Section 14.6"
+  ],
+  [
+   "In vivo exposure",
+   "Direct, usually graduated contact with feared but safe objects, activities or situations.",
+   "Section 14.6"
+  ],
+  [
+   "Imaginal exposure",
+   "Vividly picturing feared thoughts, images or memories in order to confront and process them.",
+   "Section 14.6"
+  ],
+  [
+   "Interoceptive exposure",
+   "Deliberately bringing on feared bodily sensations under controlled conditions.",
+   "Section 14.6"
+  ],
+  [
+   "Imagery rescripting",
+   "Retelling a past memory from the viewpoint of the current self or another person, who helps the past self cope, and then adding this to the original memory.",
+   "Section 14.6"
+  ],
+  [
+   "Participant modeling",
+   "A form of in vivo exposure in which the therapist shows how to handle the feared object and then helps the patient do it; also called guided mastery.",
+   "Section 14.6"
+  ],
+  [
+   "Downward-arrow technique",
+   "Repeated requests for clarification that uncover a deeper belief or meaning.",
+   "Section 14.6"
+  ],
+  [
+   "Behavioral experiment",
+   "A planned test of a specific prediction about a feared outcome.",
+   "Section 14.6"
+  ],
+  [
+   "Stress inoculation training",
+   "Meichenbaum's form of anxiety management, with coping skills for the cognitive, physiologic and behavioral channels.",
+   "Section 14.6"
+  ],
+  [
+   "Anxiety sensitivity",
+   "The fear of fear, that is, fear of one's own anxiety sensations.",
+   "Section 14.6"
+  ],
+  [
+   "Meta-worry",
+   "Worry about worry, a target in some refined CBT models of GAD.",
+   "Section 14.6"
+  ],
+  [
+   "Dismantling study",
+   "A study that compares versions of a treatment package to find which parts do the work.",
+   "Section 14.6"
+  ]
+ ],
+ "lookalike": {
+  "id": "exposure-1406",
+  "title": "Forms of exposure therapy",
+  "summary": "Four exposure methods that differ in what the patient faces and in whether relaxation is added.",
+  "items": [
+   "In vivo exposure",
+   "Imaginal exposure",
+   "Interoceptive exposure",
+   "Systematic desensitization"
+  ],
+  "rows": [
+   [
+    "What is faced",
+    "Real objects, activities and situations",
+    "Feared thoughts, images and memories",
+    "Feared bodily sensations",
+    "Feared cues, by graded imaginal and in vivo steps"
+   ],
+   [
+    "Typical use",
+    "Phobias, agoraphobia, and social situations in social anxiety disorder",
+    "Trauma memories, feared thoughts, or when real contact is unsafe or not feasible",
+    "Panic disorder and certain phobias, such as fear of vomiting",
+    "Phobias and fear of public speaking in early trials"
+   ],
+   [
+    "Example",
+    "Looking at a caged spider, then touching it with gloves",
+    "Retelling a car accident, or imaginal flooding with the worst scenario",
+    "Hyperventilation, straw breathing or spinning in a chair",
+    "Pairing snake images from a hierarchy with relaxation"
+   ],
+   [
+    "Relaxation",
+    "Not needed",
+    "Not needed",
+    "Not needed",
+    "Part of the method"
+   ],
+   [
+    "Current standing",
+    "Generally more effective than imaginal exposure for phobias",
+    "Essential in most CBT programs for unwanted thoughts",
+    "The newest form; appears to add significantly in panic disorder",
+    "The first to be studied scientifically; now little used"
+   ]
+  ],
+  "keys": [
+   "Ask **what the patient fears**: a thing or place, a thought or memory, or a body sensation.",
+   "**Relaxation paired with a hierarchy** points to systematic desensitization.",
+   "**Spinning or hyperventilating on purpose** is interoceptive exposure; doing it on a bus that was once avoided combines it with in vivo exposure."
+  ],
+  "links": [
+   {
+    "ch": "ch14-06",
+    "sec": "s1406-a8",
+    "label": "Exposure therapy: from desensitization to in vivo exposure"
+   },
+   {
+    "ch": "ch14-06",
+    "sec": "s1406-a9",
+    "label": "Imaginal exposure and imagery rescripting"
+   },
+   {
+    "ch": "ch14-06",
+    "sec": "s1406-a10",
+    "label": "Interoceptive exposure"
+   }
+  ]
+ },
+ "pretest": [
+  "c1406-aa01",
+  "c1406-aa10",
+  "c1406-aa20",
+  "c1406-aa34",
+  "c1406-bb01",
+  "c1406-bb12",
+  "c1406-bb21",
+  "c1406-bb31"
+ ],
+ "visual": {
+  "sec": "s1406-a10",
+  "block": {
+   "type": "heatmap",
+   "title": "Interoceptive exercises and the sensations they bring on",
+   "cols": [
+    "Breathless",
+    "Dizzy",
+    "Tingling",
+    "Unreal",
+    "Fast heart",
+    "Stomach"
+   ],
+   "rows": [
+    {
+     "label": "Hyperventilation",
+     "v": [
+      3,
+      3,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Thin straw",
+     "v": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Spinning",
+     "v": [
+      0,
+      3,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Aerobic exercise",
+     "v": [
+      3,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Spicy food",
+     "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ]
+    }
+   ],
+   "legend": [
+    "Not listed",
+    "Sometimes, or in some people",
+    "Can occur",
+    "Typical"
+   ],
+   "note": "Stomach covers mild nausea and stomach upset. Match the exercise to the sensation that the patient fears and avoids."
+  }
+ }
+}

@@ -1,0 +1,317 @@
+({
+"c1406-aa01": [
+"Feeling responsible for bad outcomes belongs to the OCD picture. This man dreads his own attacks and what the sensations might do to him.",
+"",
+"Rejection by others drives social anxiety disorder. Nothing in the stem involves being judged or embarrassed.",
+"Fear of reminders and what they may unleash is the PTSD pattern, and no traumatic event is given here.",
+"Doubt about what may happen later is the core of GAD. His worry is narrow: another attack and the harm the feelings could do."
+],
+"c1406-aa02": [
+"PTSD centers on what will follow from trauma memories or reminders. Her worries over work, health and money involve no trauma.",
+"A specific phobia needs one circumscribed object or situation, and she has none.",
+"",
+"Panic disorder is a fear of the anxiety reaction itself, read as harmful. She reports no attacks and no dread of bodily sensations.",
+"Social anxiety disorder turns on embarrassment and rejection. Her concerns are not about how others judge her."
+],
+"c1406-aa03": [
+"Fear of losing control during a burst of anxiety points toward panic, and she states that a panic attack is not what she fears.",
+"Dread that a memory cannot be borne fits PTSD. Her concern is about what classmates will do during a presentation.",
+"",
+"Contamination is an example of an OCD concern. She is not afraid of catching or spreading anything.",
+"A circumscribed object or situation defines specific phobia. Her fear hinges on being ridiculed and shunned, which is a social judgment."
+],
+"c1406-aa04": [
+"Panic disorder is not a precondition. The principles carry over to OCD on its own.",
+"CBT is a first-line approach to anxiety problems, so failed medication is not required before using its principles.",
+"This wrongly leaves out OCD, which is the very disorder this man has. Most of the principles apply to it as well as to PTSD.",
+"Limiting the principles to phobias is far too narrow. DSM-5 grouping does not decide which CBT methods are useful.",
+""
+],
+"c1406-aa05": [
+"",
+"Response elements are the arousal and defensive acts, here running away and shouting. Her spoken belief is about what dogs are like.",
+"A prediction error is the surprise when events contradict what was expected. Her statement reports a belief and no contradiction.",
+"The stimulus element is the representation of dogs themselves. The words 'vicious' and 'nobody can control them' say what the dog means to her.",
+"A safety behavior is something done to head off the expected harm. This sentence is an idea about dogs, not an act."
+],
+"c1406-aa06": [
+"Strong arousal does not make a structure pathologic. The test is whether the links match reality, and a venomous snake is truly dangerous.",
+"Escape from a real threat is what an adaptive structure is for. It becomes a problem when the thing avoided is harmless.",
+"A diffuse structure without a central core fear is the GAD picture. Here the feared object is clear and specific.",
+"Inhibition refers to an old fear link being held down by later learning. The stem describes no such learning, only an appropriate retreat.",
+""
+],
+"c1406-aa07": [
+"Social rejection is the fear of social anxiety disorder. He explains the avoidance by what his heartbeat might mean, not by what others think.",
+"",
+"Worry about unknown future events marks GAD. He has one concrete fear: a fast heart means heart failure.",
+"Nothing suggests a concern about dirt or germs, which is what a contamination fear involves.",
+"No traumatic event is reported. Basketball and stairs are avoided because they speed the heart."
+],
+"c1406-aa08": [
+"Homework supports practice between sessions, but it is not one of the two conditions for emotional processing.",
+"",
+"Fear falling during a single exposure is no longer treated as necessary. Her problem is that fear never rose.",
+"A big drop within one session is neither necessary nor sufficient. With no fear present, there was nothing to drop.",
+"Relaxation was found to be unnecessary during exposure and possibly contraindicated. It would lower engagement further."
+],
+"c1406-aa09": [
+"This is the lesson treatment aims for, but the water took the credit, so the safety of panic was never tested.",
+"",
+"He did act, by sitting and sipping at once. He had no chance to see the anxiety pass without that.",
+"Learning that sitting is unnecessary would require staying on his feet through an attack, which he did not do.",
+"He does not see the prediction as wrong. In his view death was prevented, so the belief that an attack can kill stays intact."
+],
+"c1406-aa10": [
+"",
+"Within-session habituation has been dropped as a requirement. Her lower starting fear and new belief a week later show learning.",
+"High fear shows the structure was activated, which is needed for change. Nothing indicates it blocked learning, since she improved afterward.",
+"Emotional processing is judged from engagement, change across sessions and change in meaning. A medication trial plays no part in that.",
+"Relaxation is not needed for exposure to succeed, and the stem does not mention any."
+],
+"c1406-aa11": [
+"More praying would strengthen the ritual that is keeping disconfirming information out.",
+"",
+"Facts alone would leave the praying untouched, and exposure is a basic part of effective OCD treatment.",
+"Shorter sessions give less time to learn that the feared result does not occur without the ritual.",
+"Calm produced by a compulsion is not recovery. His fear returns in full at each new session."
+],
+"c1406-aa12": [
+"",
+"A panic attack is not a stroke, and fainting would not show one. Teaching how to tell them apart is part of psychoeducation.",
+"The 30 percent figure concerns patients with panic who improve greatly with education. It is not a rate of fainting.",
+"Leaving quickly is avoidance and would keep the belief alive. Fainting is very unlikely whether or not she leaves.",
+"Standing does not make a panic attack likely to cause fainting. The noted exception is blood-injection phobia, which she does not have."
+],
+"c1406-aa13": [
+"",
+"No bodily sensation is at issue. The exposure tested what would happen after a social mistake.",
+"Confusing a thought with an action applies to intrusive thoughts. Here he actually made the slip.",
+"His own arousal level is not described. What proved wrong was his expectation of how bad the consequence would be.",
+"Separating memory from event matters in trauma work. This was a live conversation."
+],
+"c1406-aa14": [
+"Checking rituals would treat the thought as a real danger and keep the fear going.",
+"Pushing thoughts away is avoidance, and accepting negative emotion tends to help exposure more than suppression.",
+"She has no wish to harm anyone. Exposure teaches that an unwanted thought is not reality or intent.",
+"A thought is not an action and does not forecast one. Teaching otherwise would confirm her fear.",
+""
+],
+"c1406-aa15": [
+"Straw breathing reproduces air hunger for interoceptive work. It tells her nothing about how she looked to the other person.",
+"",
+"A benzodiazepine may blunt anxiety but can interfere with learning, and it gives no information on whether people stared.",
+"Avoiding group talks removes any chance to test the belief and strengthens avoidance.",
+"Leaving sooner shortens contact with disconfirming information and does nothing to correct her view of the shaking."
+],
+"c1406-aa16": [
+"Expectancy violation happens when a feared prediction fails. By crossing the road she never lets the prediction be tested.",
+"Retrieval competition describes old and new memories competing. She has formed no new safe memory about dogs.",
+"Positive reinforcement means something rewarding is added. Here the behavior grows because distress is taken away.",
+"Spreading activation explains how a fear structure switches on across its links. It does not explain why relief makes the habit stronger.",
+""
+],
+"c1406-aa17": [
+"Relief is still available to him and is what rewards staying off planes.",
+"The stimulus part of the structure, the representation of planes and flying, is still there. Avoidance leaves it unchanged.",
+"Avoidance does not remove negative reinforcement; the habit is maintained by it.",
+"",
+"The urge to escape or avoid is very much present, as ten years of driving show."
+],
+"c1406-aa18": [
+"Hierarchy length is not raised by the stem. The tablet taken before every ride is the problem.",
+"Specific predictions help exposure, since they can be checked against what happens.",
+"A benzodiazepine lowers anxiety, so excessive activation is unlikely. The worry is what she learns while medicated.",
+"Varying contexts is recommended in exposure, and nothing says it was overdone here.",
+""
+],
+"c1406-aa19": [
+"",
+"The evidence cannot support a claim covering all these disorders. Complex problems have been studied much less.",
+"Distraction has reduced anxiety in the short term in some circumstances, so 'never' is wrong.",
+"Degree of distraction may matter, but no rule says only full absorption works.",
+"Results are mixed across studies. A meta-analysis found equal short-term relief only in some circumstances."
+],
+"c1406-aa20": [
+"A spider at a cabin does not show that the original fear matched a real danger. The question is why a treated fear came back.",
+"",
+"Lack of discussion is not how this model explains relapse. It points to held-down associations and to context.",
+"If the fear link had been replaced, there would be nothing left to return. Inhibitory learning holds that it is only suppressed.",
+"The model does not say exposure erases the link. The old association survives, so no new learning of the fear is needed."
+],
+"c1406-aa21": [
+"Office talk alone never tests the prediction of fainting in a real crowd.",
+"Relaxing until dull does not set up a clear violation of the expectation, and relaxation has not been shown necessary.",
+"A trusted nurse is a safety signal, and repeating one quiet mall gives no variation of context.",
+"Leaving before five minutes means the predicted faint is never disproved and rewards escape.",
+""
+],
+"c1406-aa22": [
+"Classical conditioning describes how a neutral stimulus gets paired with an aversive one. It is not a treatment built on discussing beliefs.",
+"Retrieval competition is an account of old and new memories vying for expression. The therapist is working openly on a stated belief.",
+"Reconsolidation concerns memory being rebuilt over time. It does not name this discuss-and-test method.",
+"Systematic desensitization pairs graded exposure with relaxation. No relaxation or hierarchy is used here.",
+""
+],
+"c1406-aa23": [
+"Worry-related metacognitions are the theory-linked variable for GAD, not panic disorder.",
+"Dating skills are an example of a target for skills training. They have no theoretical tie to panic.",
+"A coherent trauma narrative is relevant to PTSD work, and no trauma is given.",
+"",
+"Assertiveness is a specific skill that may be trained when lacking. It is not the variable theory links to panic."
+],
+"c1406-aa24": [
+"Measures are usually repeated during and after treatment to monitor progress and judge outcome.",
+"Patients are told the formulation of their diagnosis. Withholding it would undermine informed choice.",
+"Flooding without explanation skips education and shared planning, which come before any procedure.",
+"",
+"Homework is explained and agreed as part of the plan. Assigning exposure by phone before a rationale is premature."
+],
+"c1406-aa25": [
+"Interoceptive exposure targets feared bodily sensations. His difficulty is not knowing what to say.",
+"Imaginal flooding rehearses a worst-case scenario to reduce fear. It does not teach the words for refusing.",
+"Imagery rescripting reworks a past memory. No distressing memory is described.",
+"Systematic desensitization pairs exposure with relaxation to lower fear, and it leaves the skill gap unfilled.",
+""
+],
+"c1406-aa26": [
+"Education helps, but dropping exposure removes a basic part of effective treatment for agoraphobia.",
+"",
+"Climbing strictly step by step does not seem necessary, and slowing down adds no intensity.",
+"A benzodiazepine before exposure can interfere with learning that carries over.",
+"Relaxation during exposure proved unnecessary and may even be contraindicated."
+],
+"c1406-aa27": [
+"Spinning is an interoceptive exercise for feared dizziness. His cue is spiders.",
+"Bare-hand contact comes at the top of the hierarchy, far beyond looking at photographs.",
+"Keeping away from rooms is avoidance and stops new learning.",
+"",
+"A sedative can blunt learning, and going straight to holding a spider skips the intermediate steps."
+],
+"c1406-aa28": [
+"Headphones would act as a safety behavior and turn attention away from the people at the lunch.",
+"Sitting by the exit prepares an escape, which limits what she can learn.",
+"",
+"Watching for blushing pulls attention inward. It should be directed outward.",
+"Scripting every sentence is a safety behavior meant to prevent disaster, so it also prevents disconfirmation."
+],
+"c1406-aa29": [
+"",
+"CBT with relaxation and cognitive therapy is effective for GAD, so medication is not the only option.",
+"Nothing indicates that people with GAD cannot do homework.",
+"There is no safety objection. The issue is that there is usually no particular object or place to confront.",
+"In vivo exposure has no trauma requirement; it is routinely used in phobias and panic disorder."
+],
+"c1406-aa30": [
+"Driving instruction does not address the distress that comes with recalling the crash.",
+"",
+"Exposure aims to make the memory bearable and change its meaning, not to delete it.",
+"The crash happened and was dangerous. Treatment does not dispute that.",
+"Bringing on dizziness is interoceptive exposure. His distress is set off by a memory."
+],
+"c1406-aa31": [
+"A diffuse structure without a core fear describes GAD and is not something exposure sets out to produce.",
+"Safety signals are cues that can limit learning. His realization is a fact about where he was.",
+"",
+"An interoceptive cue is an internal bodily sensation. What changed is his understanding of the battle.",
+"No change in physical tension is reported. The gain described is in meaning."
+],
+"c1406-aa32": [
+"Education alone does not give exposure to the feared material, and many patients need experiential work.",
+"",
+"Waiting wastes months in which imaginal work can lower anticipatory anxiety.",
+"Not talking about flying is cognitive avoidance and keeps the fear untested.",
+"A sedative with films neither exposes her to the fear nor builds learning that carries over."
+],
+"c1406-aa33": [
+"Imaginal flooding repeats the worst-case scenario. It does not bring in the adult self to change what happens for the child.",
+"In vivo exposure uses real objects and situations, while this work is done entirely in memory and imagery.",
+"Systematic desensitization pairs a graded hierarchy with relaxation, and neither is used here.",
+"",
+"Inhibitory learning is a model of how exposure works, not a procedure of retelling from a new viewpoint."
+],
+"c1406-aa34": [
+"Straw breathing mainly produces a feeling of being short of air, which is not what she fears most.",
+"Viewing a caged animal is a step in exposure for an animal phobia and targets an external cue.",
+"",
+"Spicy food can upset the stomach. It is not the way to produce tingling lips or unreality.",
+"Waiting in a line is in vivo exposure to a situation. It does not reliably bring on these sensations."
+],
+"c1406-aa35": [
+"An elevator is a situational cue used in panic disorder. His trigger is stomach discomfort.",
+"Imagining rejection addresses social anxiety, which the stem does not describe.",
+"Conversation practice is in vivo exposure for social fears and brings on no particular stomach sensation.",
+"Handling a snake targets an animal phobia, an external cue unrelated to vomiting.",
+""
+],
+"c1406-aa36": [
+"Resting would treat breathlessness as a danger. The exercise showed that she could feel it without harm.",
+"The exercise does not claim to stop attacks. It changes what the sensation means to her.",
+"Suppressing tends to work against exposure; acceptance of the feeling helps.",
+"",
+"Some physical symptoms may signal a real health problem, so patients learn to tell them apart, not to ignore all of them."
+],
+"c1406-bb01": [
+"A thought record is a written exercise that weighs evidence for and against a belief. Here the therapist is digging for a deeper meaning aloud.",
+"Covert rehearsal is practicing a behavior in the mind. She is not rehearsing anything.",
+"",
+"A behavioral experiment tests a prediction by doing something. No action is being carried out.",
+"Thought stopping interrupts a spiraling thought with the word 'stop'. The therapist is pursuing the thought further."
+],
+"c1406-bb02": [
+"",
+"Picturing the word 'stop' is thought stopping, which would interrupt the very belief the experiment is meant to test.",
+"Breathing to control the sensations would leave him crediting the technique for his staying sane.",
+"Without a stated prediction there is nothing to compare the result with. Spinning also begins gently and builds.",
+"Reassurance tells him the answer in place of letting him test it, and gives no prediction to check."
+],
+"c1406-bb03": [
+"Worry about worrying is meta-worry, discussed in GAD. He is judging his presentations, not his worry.",
+"Fear of bodily sensations is anxiety sensitivity. No physical feelings are mentioned.",
+"A safety behavior is an act meant to prevent feared harm. Calling successes luck is a way of reading the evidence.",
+"",
+"Intolerance of uncertainty concerns unknown future events. He is discounting results that already happened."
+],
+"c1406-bb04": [
+"Rating childhood memories is not a step in a thought record, which works on the current automatic belief.",
+"Repeating the thought until it fades is not part of this written exercise and leaves no revised belief.",
+"",
+"Having a friend give the talk would be avoidance and would keep the prediction untested.",
+"Tensing and relaxing muscles is progressive muscle relaxation, a physiologic coping tool."
+],
+"c1406-bb05": [
+"",
+"The physiologic channel covers problems such as hyperventilation and tight muscles, handled with breathing and muscle relaxation.",
+"Interoceptive refers to exposure to bodily sensations. It is not one of the three channels in stress inoculation training.",
+"The behavioral channel concerns unhelpful overt acts and uses role-play or covert rehearsal. Her skill is an inner statement answering thoughts.",
+"Interpersonal skills training is a separate add-on approach, not one of the three response channels."
+],
+"c1406-bb06": [
+"No exposure can prove crowds are always safe, and that is not the usual aim in this package.",
+"",
+"Exposure within the training does not make practice between sessions unnecessary.",
+"Exploring early memories is not what this market task is for.",
+"He goes in equipped with breathing and coping statements, so the aim is managing anxiety, not producing panic to record."
+],
+"c1406-bb07": [
+"",
+"Assertiveness training teaches how to state needs with others. Her struggle is with her own anxiety.",
+"Systematic desensitization pairs a graded hierarchy with relaxation and aims to lower fear, not to observe it.",
+"Covert rehearsal is mentally practicing a behavior, which differs from watching anxiety without judgment.",
+"Participant modeling is guided mastery in which the therapist demonstrates handling a feared object."
+],
+"c1406-bb08": [
+"Flooding with snake images targets a snake fear, which he does not have.",
+"Thought stopping interrupts spiraling negative thoughts and teaches nothing about holding a conversation.",
+"",
+"Interoceptive exposure is for feared bodily sensations. His problem is a gap in social skill.",
+"Muscle relaxation may ease tension but leaves him still unable to start or close a conversation."
+],
+"c1406-bb09": [
+"Coping well runs against avoidance. It shows she can face the interview.",
+"",
+"Succeeding does not teach that anxiety lacks physical signs; it shows she can function with the skills she has.",
+"One good interview cannot show that interviews never go badly.",
+"Blaming others is not information the experience provides, and it would not revise her view of herself."
+]
+})

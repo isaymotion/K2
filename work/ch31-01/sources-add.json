@@ -1,0 +1,42 @@
+[
+ {
+  "m": "WHO 2025, regional suicide rates for 2021 (UN News)",
+  "label": "UN News, September 2025: WHO suicide rates for 2021 by region",
+  "url": "https://news.un.org/en/story/2025/09/1165817"
+ },
+ {
+  "m": "IASP 2025, summary of WHO suicide estimates for 2021",
+  "label": "International Association for Suicide Prevention, June 2025: WHO suicide data for 2021",
+  "url": "https://www.iasp.info/2025/06/02/who-suicide-data/"
+ },
+ {
+  "m": "NCHS Data Brief 572, September 2026 (suicide rates, 2014 to 2024)",
+  "label": "CDC/NCHS Data Brief 572, September 2026: Changes in Suicide Rates in the United States From 2023 to 2024",
+  "url": "https://www.cdc.gov/nchs/products/databriefs/db572.htm"
+ },
+ {
+  "m": "CDC FastStats, Suicide and Self-Harm Injury (2024 data)",
+  "label": "CDC FastStats: Suicide and Self-Harm Injury (2024 data)",
+  "url": "https://cdc.gov/nchs/fastats/suicide.htm"
+ },
+ {
+  "m": "NICE guideline NG225, Self-harm (2022)",
+  "label": "Editorial on the 2022 NICE self-harm guideline NG225 (Br J Psychiatry 2023, PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615272"
+ },
+ {
+  "m": "NHS England, Staying safe from suicide (2025)",
+  "label": "NHS England: Staying safe from suicide, best practice guidance for safety assessment, formulation and management",
+  "url": "https://www.england.nhs.uk/long-read/staying-safe-from-suicide/"
+ },
+ {
+  "m": "Wasserman 2015, SEYLE trial of school-based suicide prevention (Lancet)",
+  "label": "Wasserman D et al., School-based suicide prevention programmes: the SEYLE cluster-randomised, controlled trial, Lancet 2015 (PubMed)",
+  "url": "https://www.pubmed.gov/25579833/"
+ },
+ {
+  "m": "InterSePT 2003, clozapine for suicidality in schizophrenia",
+  "label": "Clozapine treatment for suicidality in schizophrenia (InterSePT), Arch Gen Psychiatry 2003 (PubMed)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12511175/"
+ }
+]

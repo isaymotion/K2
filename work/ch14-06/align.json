@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1406-b6",
+  "old_fact": "CBT far superior to psychodynamic therapy; no difference between group CBT and phenelzine",
+  "new_fact": "as in the box. hy1406-b6, c1406-bb29, p1406-bb04",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1406-b4",
+  "old_fact": "White 2010; relapse 5 v 18 percent",
+  "new_fact": "2013; 5.2 v 18.4 percent at 21 months among responders",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: five anxiety disorders (say \"main\"), APA guideline scope, 3 to 1 preference and cost claims, alprazolam flight study details (keep the concept: benzodiazepine use can interfere with exposure, present it as one study), 30 percent improvement with education alone, 0.68 effect size label, ACT as Buddhist in origin (cut), nonresponder drug and time point, thought stopping as recommended practice, systematic desensitization \"contraindicated\" claims, trial dates.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

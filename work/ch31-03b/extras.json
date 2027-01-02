@@ -1,0 +1,257 @@
+{
+ "intro": "Intoxicated, withdrawing, abused and homeless patients are everyday work in the psychiatric emergency service. Each group has its own first step: protect breathing in opioid overdose, treat alcohol withdrawal before it turns into delirium, and restore safety after assault. The legal duties around confidentiality, threats, consent and commitment apply to every one of them.",
+ "objectives": [
+  "Recognize the main intoxication states from their bedside signs",
+  "Choose the right calming measures and drugs for each intoxicated patient",
+  "Identify alcohol, sedative, opioid and stimulant withdrawal, and decide who needs medical care",
+  "Explain when buprenorphine can be started and how methadone treatment is protected",
+  "Respond to suspected domestic, elder, child and sexual abuse, including the duty to report",
+  "Engage homeless patients and high utilizers with support and clear limits",
+  "Apply the rules on confidentiality, threats, capacity, consent and involuntary commitment"
+ ],
+ "summary": "Substance intoxication and withdrawal in the emergency service, abuse and sexual assault, homelessness and high utilizers, and the legal duties that shape emergency care.",
+ "short": "Substances, Abuse and Law",
+ "glossary": [
+  [
+   "Sympathomimetic",
+   "Another name for a stimulant, such as cocaine or an amphetamine salt.",
+   "Section 31.3b"
+  ],
+  [
+   "Formication",
+   "The feeling that insects are crawling on the skin, seen in stimulant intoxication.",
+   "Section 31.3b"
+  ],
+  [
+   "Synesthesia",
+   "The spilling over of one sense into another, such as hearing a color or seeing music.",
+   "Section 31.3b"
+  ],
+  [
+   "Naloxone",
+   "An opioid antagonist that rapidly reverses opioid effects, given as an injection, auto-injector or nasal spray.",
+   "Section 31.3b"
+  ],
+  [
+   "Delirium tremens",
+   "The most severe form of alcohol withdrawal, with altered consciousness or global confusion and sympathetic overactivity.",
+   "Section 31.3b"
+  ],
+  [
+   "Buprenorphine",
+   "A partial agonist at the mu-opioid receptor that eases opioid withdrawal and treats opioid use disorder over the long term.",
+   "Section 31.3b"
+  ],
+  [
+   "Precipitated withdrawal",
+   "Opioid withdrawal that may be set off when buprenorphine is given before withdrawal symptoms have begun.",
+   "Section 31.3b"
+  ],
+  [
+   "Domestic abuse",
+   "A repeated pattern in which one household member causes another injury, pain, fear or mental anguish.",
+   "Section 31.3b"
+  ],
+  [
+   "Neglect",
+   "Failure of a caregiver to give a dependent person the basic needs of life.",
+   "Section 31.3b"
+  ],
+  [
+   "Operant shaping",
+   "A behavioral strategy that sets limits on demanding or unsuitable behavior while staying supportive.",
+   "Section 31.3b"
+  ],
+  [
+   "Privileged information",
+   "Information a patient shares in a clinical relationship, which belongs to the patient and usually needs permission or a court demand for release.",
+   "Section 31.3b"
+  ],
+  [
+   "Clinical capacity",
+   "The ability to reach informed decisions and agree to medical treatment, which any physician can assess.",
+   "Section 31.3b"
+  ],
+  [
+   "Competency",
+   "The legal capacity to take part in decisions about one's own medical care, which only a judge can find absent.",
+   "Section 31.3b"
+  ],
+  [
+   "Therapeutic waiver",
+   "An exception to informed consent in which a competent patient hands the treatment choices to the physician.",
+   "Section 31.3b"
+  ],
+  [
+   "Therapeutic privilege",
+   "An exception to informed consent in which the physician holds back information that would threaten the patient or impair the ability to decide.",
+   "Section 31.3b"
+  ],
+  [
+   "Materiality standard",
+   "A disclosure standard, used in some US states, based on what an average person would need to know to decide.",
+   "Section 31.3b"
+  ],
+  [
+   "Universal precaution",
+   "The habit of treating every patient in the psychiatric emergency service as potentially violent.",
+   "Section 31.3b"
+  ]
+ ],
+ "lookalike": {
+  "id": "intox-3103b",
+  "title": "Four intoxications at the bedside",
+  "summary": "Stimulants, sedatives, opioids and PCP can all bring a confused or unsafe patient. The eyes and one body clue usually separate them.",
+  "items": [
+   "Stimulant",
+   "Sedative or hypnotic",
+   "Opioid",
+   "PCP"
+  ],
+  "rows": [
+   [
+    "Mental state",
+    "Alert, talkative, grandiose, paranoid",
+    "Disinhibited, talkative, dreamlike",
+    "Drowsy, may become comatose",
+    "Calm to violent; paranoid, disoriented"
+   ],
+   [
+    "Eye sign",
+    "Dilated pupils",
+    "Lateral nystagmus",
+    "Pinpoint pupils, with exceptions",
+    "Vertical and horizontal nystagmus"
+   ],
+   [
+    "Body clue",
+    "Formication, teeth grinding, high temperature",
+    "Absent reflexes, low tone, low temperature",
+    "Slow breathing, blue lips",
+    "Loss of pain response, ataxia"
+   ],
+   [
+    "Main danger",
+    "Arrhythmia, seizures, coma",
+    "Loss of the airway; barbiturate overdose above all",
+    "Respiratory depression (see the update)",
+    "Respiratory failure, arrhythmia, muscle breakdown"
+   ],
+   [
+    "Key treatment",
+    "Quiet room, then a benzodiazepine",
+    "Airway support and expert care",
+    "Airway support and naloxone",
+    "Low stimulation; a benzodiazepine for sedation"
+   ]
+  ],
+  "keys": [
+   "**Check the pupils and the breathing first**: pinpoint pupils with slow breathing mean an opioid until shown otherwise.",
+   "**Nystagmus** helps: lateral points to a sedative, and **vertical** points to PCP.",
+   "**Temperature and reflexes** split two talkative patients: high and brisk in a stimulant, low and absent in a sedative."
+  ],
+  "links": [
+   {
+    "ch": "ch31-03b",
+    "sec": "s3103b-a2",
+    "label": "Stimulant Intoxication"
+   },
+   {
+    "ch": "ch31-03b",
+    "sec": "s3103b-a5",
+    "label": "Sedative and Opioid Intoxication"
+   },
+   {
+    "ch": "ch31-03b",
+    "sec": "s3103b-b1",
+    "label": "Phencyclidine Intoxication"
+   }
+  ]
+ },
+ "pretest": [
+  "c3103b-aa04",
+  "c3103b-aa14",
+  "c3103b-aa20",
+  "c3103b-bb08",
+  "c3103b-bb18",
+  "c3103b-bb32",
+  "c3103b-cc06",
+  "c3103b-cc19"
+ ],
+ "visual": {
+  "sec": "s3103b-b6",
+  "block": {
+   "type": "heatmap",
+   "title": "Four withdrawal states and their signs",
+   "cols": [
+    "Alcohol",
+    "Sedatives",
+    "Opioids",
+    "Stimulants"
+   ],
+   "rows": [
+    {
+     "label": "Seizures",
+     "v": [
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Delirium",
+     "v": [
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Nausea and vomiting",
+     "v": [
+      2,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Dilated pupils, gooseflesh, yawning",
+     "v": [
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Long sleep and hunger",
+     "v": [
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Low mood",
+     "v": [
+      2,
+      0,
+      1,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not a listed feature",
+    "In some patients",
+    "Common finding",
+    "Signature or main danger"
+   ],
+   "note": "Assess suicide risk in every withdrawal state, whatever the color shows."
+  }
+ }
+}

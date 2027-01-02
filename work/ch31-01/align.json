@@ -1,0 +1,38 @@
+[
+ {
+  "sec": "s3101-a2",
+  "old_fact": "Europe has the highest age-standardized rate; fourth leading cause at 15 to 29; 703,000 or 700,000 deaths",
+  "new_fact": "WHO 2021: Africa highest, third leading cause, 727,000 deaths, 8.9 per 100,000. The printed regional table stays in the guide labelled as the 2019 table; no card, hy item or exam callout may test a printed regional rate, the region ranking in it, or the female Western Pacific value. Ranking cards teach the WHO 2021 order. Cut the table cell values that are impossible (Western Pacific females; Eastern Mediterranean females aged 70 and over) if the draft still shows them.",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3101-a4",
+  "old_fact": "US rate has returned to its 2018 peak; 2021 figures as current",
+  "new_fact": "stable since 2017; 2024 figures. Cards on US trend follow the box.",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3101-b2",
+  "old_fact": "final decision rests on intuition; scales help predict",
+  "new_fact": "formulation and needs; scales do not predict (see the update)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3101-b4",
+  "old_fact": "lithium substantially reduces suicide and is superior; clozapine is the only approved drug for suicide risk; SSRI data were about ideation only; ketamine",
+  "new_fact": "as in the box: lithium mainly observational with a negative 2022 trial; clozapine is for schizophrenia; the warning covers thoughts and behavior with every antidepressant; esketamine label. Every card must match.",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3101-b9",
+  "old_fact": "the program halves attempts",
+  "new_fact": "relative effect at 12 months, 0.70 against 1.51 percent; not at 3 months",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: shares of violent deaths, 1.5 percent of all deaths, borderline 10 percent, schizophrenia 5 to 10 percent, bipolar 15 to 20 percent, low cholesterol, TeenScreen still running, Family Acceptance Program name, USSR alcohol figures, contact-before-death figures, dementia not a risk, \"psychosis requires hospitalization\" in youth without exception, SSI-C name, US child prevalence. SAFETY: re-check that no method of suicide is named, listed, compared or ranked anywhere in the entry, and that the wording stays respectful (\"died by suicide\").",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

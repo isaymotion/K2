@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s3103a-b3",
+  "old_fact": "every drug can be repeated hourly, up to 3 or 4 doses",
+  "new_fact": "label limits for IM ziprasidone and IM olanzapine. d3103a-bb09, hy3103a-b3 and the steps or caution callout must carry the exception \"(not IM ziprasidone or IM olanzapine, see the update)\"",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3103a-b2",
+  "old_fact": "IM ziprasidone first line without cardiac caution; lorazepam never with olanzapine",
+  "new_fact": "ziprasidone needs a QT check; the warning is about IM olanzapine with a parenteral benzodiazepine. d3103a-bb06, c3103a-bb05, c3103a-bb06, p3103a-bb02, p3103a-bb04 must say so; the oral combination stays as printed and is not tested",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: Joint Commission goal wording, the work-up list as complete (say \"the list here\"), ACA status, wartime percentages, age cut-offs, PD-TS, choosing a diagnosis to justify admission (remove any wording that could read as advice to fit the diagnosis to the admission), handcuffs, pregnancy as an absolute contraindication to restraint, no outcome studies in pregnancy, dystonia as the most common side effect of all antipsychotics, haloperidol dose route. No card answer is a dose.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

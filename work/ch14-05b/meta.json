@@ -1,0 +1,13 @@
+{
+ "intro": "Brain imaging has mapped how fear is learned, controlled and, in anxiety disorders, poorly contained. This entry explains the main structural and functional methods, then sets out the findings in panic disorder, specific phobias, social anxiety disorder and generalized anxiety disorder. It ends with the developing brain, where risk, sensitive periods and early treatment matter most. All of the findings are differences between groups, not diagnostic tests.",
+ "objectives": [
+  "Match each imaging method to what it measures, from volumetric MRI and DTI to PET, fMRI, EEG and MEG",
+  "Distinguish neutral state, symptom provocation and activation designs, and a mechanism from a predictor",
+  "Explain the roles of the hippocampus and ventromedial prefrontal cortex in context and extinction, and the limits of the amygdala evidence in people",
+  "Compare the three hypotheses for spontaneous panic attacks",
+  "Contrast the imaging profiles of panic disorder, specific phobia, social anxiety disorder and generalized anxiety disorder",
+  "Describe how brain responses change with exposure therapy, CBT and medication",
+  "Explain how uneven brain maturation, sensitive periods and behavioral inhibition relate to anxiety in youth"
+ ],
+ "seed": "e"
+}

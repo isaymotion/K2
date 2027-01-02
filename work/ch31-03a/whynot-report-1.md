@@ -1,0 +1,2 @@
+- No keyed answer looked wrong.
+- c3103a-aa01 (minor): the why text says EMTALA covers US hospitals generally; the update box limits it to Medicare-participating hospitals with an emergency department.

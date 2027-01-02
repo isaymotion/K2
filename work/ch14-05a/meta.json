@@ -1,0 +1,13 @@
+{
+ "intro": "Fear is learned, expressed and regulated by a circuit that links the amygdala, prefrontal cortex, hippocampus, hypothalamus and brainstem. Animal conditioning studies mapped most of this circuit, and human imaging now tests how it changes in anxiety disorders. Knowing how extinction works, and why fear can return, also explains the logic of exposure-based therapy.",
+ "objectives": [
+  "List the four steps that link an anxiety disorder to a brain circuit",
+  "Explain fear conditioning, extinction, reinstatement and spontaneous recovery",
+  "Trace sensory signals through the lateral, basal and central nuclei of the amygdala",
+  "Compare the roles of the prelimbic and infralimbic cortex in fear expression and extinction",
+  "Describe how the hippocampus uses context to influence fear and safety memories",
+  "Summarize the parts played by the orbitofrontal cortex, cingulate cortex and medial cerebellum",
+  "Describe the hormonal and autonomic responses to threat, including both kinds of glucocorticoid feedback"
+ ],
+ "seed": "c"
+}

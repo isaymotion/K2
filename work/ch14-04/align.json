@@ -1,0 +1,38 @@
+[
+ {
+  "sec": "s1404-a7",
+  "old_fact": "two positive PH94B studies",
+  "new_fact": "later phase 3 trials negative. hy1404-a7, c1404-aa27, p1404-aa05",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1404-a8",
+  "old_fact": "verucerfont and emicerfont results unpublished",
+  "new_fact": "verucerfont failed in PTSD (2017). p1404-aa06, hy1404-a8, c1404-aa29",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1404-b4",
+  "old_fact": "vigabatrin not approved in the US; SAGE-217 failed in treatment-resistant depression",
+  "new_fact": "as in the box. d1404-bb16, hy1404-b4",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1404-b7",
+  "old_fact": "brexanolone current; PH94B promising",
+  "new_fact": "withdrawn 2025; two negative trials. c1404-bb27, hy1404-b7",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1404-c4",
+  "old_fact": "human FAAH trials still needed",
+  "new_fact": "first trial 2021, primary endpoint missed. d1404-cc14, p1404-cc05, c1404-cc15, c1404-cc17",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: apomorphine as a transporter agonist (write \"dopamine receptor agonist\" only if the drafter's note stays out; do not test it), LY354740 as the drug in the GAD trial and the seizure rationale, SRX246 route, pregnanolone sulfate name, GABA-B as a channel, tiagabine sample, mCPP, dlPAG, NPY trial significance sentence, CCK precursor length, CB2 distribution, CBD binding CB1, hippocampal MR, SAD hair-cortisol sentence, galanin as an autoreceptor, CBD trial in progress, \"only trial\" claims.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

@@ -1,0 +1,254 @@
+{
+ "intro": "The anxiety disorders are told apart less by their symptoms than by what the patient fears and when the fear appears. Learn the criteria, numbers and usual course of each disorder, then practice asking for the motive behind avoidance. Medical illness, medications and other substances can produce the same picture, so they belong on every differential.",
+ "objectives": [
+  "Describe how DSM-5 regrouped the anxiety, trauma-related and obsessive-compulsive disorders",
+  "Distinguish a panic attack from panic disorder and use the panic attack specifier correctly",
+  "Separate agoraphobia, specific phobia, social anxiety disorder and separation anxiety disorder by the motive for avoidance",
+  "Apply the criteria for specific phobia and generalized anxiety disorder, including the differences in children",
+  "Recognize selective mutism and separation anxiety disorder, including adult-onset cases",
+  "Identify medical, medication and substance causes of anxiety and panic",
+  "Choose first-line treatment for each disorder and plan monitoring for relapse and suicide risk"
+ ],
+ "summary": "How to diagnose panic disorder, agoraphobia, social anxiety, specific phobia, GAD, selective mutism, separation anxiety and secondary anxiety, with the numbers, look-alikes, course and treatment of each.",
+ "short": "Anxiety disorders: clinical",
+ "glossary": [
+  [
+   "Panic attack",
+   "A sudden surge of extreme anxiety that peaks within minutes and brings at least 4 of 13 listed symptoms.",
+   "Section 14.2"
+  ],
+  [
+   "Panic attack specifier",
+   "A label added to another diagnosis to record that panic attacks occur with it.",
+   "Section 14.2"
+  ],
+  [
+   "Panic disorder",
+   "Recurrent unexpected panic attacks, followed by at least 1 month of worry about attacks or harmful behavior change.",
+   "Section 14.2"
+  ],
+  [
+   "Agoraphobia",
+   "Fear and avoidance of at least two public situations where escape would be hard or help might not come.",
+   "Section 14.2"
+  ],
+  [
+   "Anxiety sensitivity",
+   "A personality factor that raises the risk of agoraphobia.",
+   "Section 14.2"
+  ],
+  [
+   "Social anxiety disorder",
+   "Out-of-proportion fear of at least one social situation in which the person expects to be harshly judged.",
+   "Section 14.2"
+  ],
+  [
+   "Performance only",
+   "The single DSM-5 specifier for social anxiety disorder, used when the fear is limited to performing.",
+   "Section 14.2"
+  ],
+  [
+   "Mini-SPIN",
+   "The Mini-Social Phobia Inventory, a screening tool for social anxiety disorder in adults.",
+   "Section 14.2"
+  ],
+  [
+   "Specific phobia",
+   "Fear of a particular object or situation that goes beyond the real threat and leads to avoidance and impaired functioning.",
+   "Section 14.2"
+  ],
+  [
+   "Evolutionary preparedness",
+   "A proposed nontraumatic basis for some fears, such as animal phobias, suggested by their own age of onset.",
+   "Section 14.2"
+  ],
+  [
+   "Generalized anxiety disorder",
+   "Excessive worry about several areas of life that is hard to control and lasts at least 6 months.",
+   "Section 14.2"
+  ],
+  [
+   "GAD-7",
+   "A brief scale validated for screening and for monitoring treatment in generalized anxiety disorder.",
+   "Section 14.2"
+  ],
+  [
+   "Selective mutism",
+   "A disorder in which a child who speaks at home cannot speak in certain social situations.",
+   "Section 14.2"
+  ],
+  [
+   "Elective mutism",
+   "The DSM-III name for selective mutism, which hinted at defiance.",
+   "Section 14.2"
+  ],
+  [
+   "Separation anxiety disorder",
+   "Excessive distress when away from a major attachment figure, or when expecting to be apart.",
+   "Section 14.2"
+  ],
+  [
+   "Substance/medication-induced anxiety disorder",
+   "Anxiety or panic tied in time to intoxication or withdrawal from an agent known to produce such symptoms.",
+   "Section 14.2"
+  ],
+  [
+   "Transdiagnostic (unified) CBT",
+   "One CBT protocol that has shown efficacy across several disorders.",
+   "Section 14.2"
+  ]
+ ],
+ "lookalike": {
+  "id": "avoidance1402",
+  "title": "Why does the patient avoid it?",
+  "summary": "Five disorders can keep a patient away from the same place. The reason given and the breadth of avoidance separate them.",
+  "items": [
+   "Agoraphobia",
+   "Specific phobia",
+   "Social anxiety disorder",
+   "Separation anxiety disorder",
+   "Panic disorder"
+  ],
+  "rows": [
+   [
+    "Core fear",
+    "No escape or no help if symptoms strike",
+    "The object or situation itself",
+    "Being judged or shamed",
+    "Harm during separation from an attachment figure",
+    "More attacks, or what they might cause"
+   ],
+   [
+    "Breadth",
+    "At least 2 public situations",
+    "One stimulus for each phobia",
+    "One or more social situations",
+    "Activities without the attachment figure",
+    "Some attacks have no trigger at all"
+   ],
+   [
+    "Panic attacks",
+    "Not required",
+    "Only with the stimulus, if they occur",
+    "Only with social situations, if they occur",
+    "Arise from separation, if they occur",
+    "Required: recurrent and unexpected"
+   ],
+   [
+    "Duration",
+    "At least 6 months",
+    "Typically 6 months or more",
+    "6 months or more",
+    "4 weeks in children, longer in adults",
+    "1 month of worry or behavior change after an attack"
+   ],
+   [
+    "Typical onset",
+    "Late teens to early 20s",
+    "Most prevalent in the teenage years",
+    "Early teenage years",
+    "Childhood, or after age 18 in 43 percent",
+    "Late teens and early 20s"
+   ],
+   [
+    "Therapy with support",
+    "Behavioral treatment",
+    "Exposure-based behavioral therapy",
+    "CBT, ahead of IPT",
+    "CBT in childhood onset; usually tried first in adults",
+    "CBT"
+   ]
+  ],
+  "keys": [
+   "Ask **what the patient fears would happen there**. The place alone does not give the diagnosis.",
+   "Panic attacks can occur in all five. Only **panic disorder** needs attacks that are **unexpected**.",
+   "On a bridge, fear of the **height** suggests specific phobia; fear of having **few exits** suggests agoraphobia.",
+   "Fear for **oneself** suggests agoraphobia; fear for the **attachment figure** suggests separation anxiety disorder."
+  ],
+  "links": [
+   {
+    "ch": "ch14-02",
+    "sec": "s1402-a4",
+    "label": "Agoraphobia"
+   },
+   {
+    "ch": "ch14-02",
+    "sec": "s1402-a6",
+    "label": "Social anxiety disorder: differential, risk and treatment"
+   },
+   {
+    "ch": "ch14-02",
+    "sec": "s1402-b5",
+    "label": "Separation Anxiety Disorder: Differential, Causes and Treatment"
+   }
+  ]
+ },
+ "pretest": [
+  "c1402-aa06",
+  "c1402-aa14",
+  "c1402-aa23",
+  "c1402-aa31",
+  "c1402-bb01",
+  "c1402-bb12",
+  "c1402-bb18",
+  "c1402-bb25"
+ ],
+ "visual": {
+  "sec": "s1402-b5",
+  "block": {
+   "type": "heatmap",
+   "title": "Where the fear points: separation anxiety disorder and its look-alikes",
+   "cols": [
+    "Own safety",
+    "Attachment figure",
+    "Broad range of worries",
+    "Unexpected attacks"
+   ],
+   "rows": [
+    {
+     "label": "Separation anxiety disorder",
+     "v": [
+      2,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Agoraphobia",
+     "v": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Panic disorder",
+     "v": [
+      2,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "label": "GAD",
+     "v": [
+      1,
+      1,
+      3,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not a typical feature",
+    "Can be one theme among many",
+    "Part of the picture",
+    "Defining feature"
+   ],
+   "note": "Panic attacks can occur in separation anxiety disorder and agoraphobia too. Only panic disorder needs some that are unexpected."
+  }
+ }
+}

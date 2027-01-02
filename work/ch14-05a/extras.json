@@ -1,0 +1,74 @@
+{
+ "intro": "Fear is learned, expressed and regulated by a circuit that links the amygdala, prefrontal cortex, hippocampus, hypothalamus and brainstem. Animal conditioning studies mapped most of this circuit, and human imaging now tests how it changes in anxiety disorders. Knowing how extinction works, and why fear can return, also explains the logic of exposure-based therapy.",
+ "objectives": [
+  "List the four steps that link an anxiety disorder to a brain circuit",
+  "Explain fear conditioning, extinction, reinstatement and spontaneous recovery",
+  "Trace sensory signals through the lateral, basal and central nuclei of the amygdala",
+  "Compare the roles of the prelimbic and infralimbic cortex in fear expression and extinction",
+  "Describe how the hippocampus uses context to influence fear and safety memories",
+  "Summarize the parts played by the orbitofrontal cortex, cingulate cortex and medial cerebellum",
+  "Describe the hormonal and autonomic responses to threat, including both kinds of glucocorticoid feedback"
+ ],
+ "summary": "How the amygdala, prefrontal cortex and hippocampus learn, express and hold back fear, why extinguished fear returns, and how hormones and autonomic signs follow.",
+ "short": "Fear circuits in anxiety",
+ "glossary": [
+  ["Unconditioned stimulus (UCS)", "A stimulus that is aversive by nature, such as a shock.", "Section 14.5a"],
+  ["CS+", "The conditioned cue that is paired with the unconditioned stimulus over many trials.", "Section 14.5a"],
+  ["CS-", "The cue that is presented without the unconditioned stimulus.", "Section 14.5a"],
+  ["Extinction", "Repeated presentation of the CS+ without the unconditioned stimulus, which builds a competing safety memory.", "Section 14.5a"],
+  ["Extinction retention", "How well the new safety learning is kept when the cue is tested after a delay.", "Section 14.5a"],
+  ["Reinstatement", "Return of an extinguished fear after the unconditioned stimulus appears without a signal.", "Section 14.5a"],
+  ["Spontaneous recovery", "Return of an extinguished fear with the passage of time or when the CS+ is met again.", "Section 14.5a"],
+  ["Reconsolidation", "The settling of a recalled memory, which is labile for a while and can be updated with new information.", "Section 14.5a"],
+  ["Overgeneralization", "The spread of possible threat to too many situations.", "Section 14.5a"],
+  ["Lateral nucleus (LA)", "The sensory gateway of the amygdala, where signals about the conditioned and unconditioned stimuli converge.", "Section 14.5a"],
+  ["Central nucleus (CE)", "The output nucleus of the amygdala, which reaches the hypothalamus, midbrain and medulla.", "Section 14.5a"],
+  ["Intercalated (ITC) cells", "GABAergic neurons that gate traffic from the basal nucleus to the central nucleus.", "Section 14.5a"],
+  ["Prelimbic cortex", "A rat medial prefrontal area, likely matched to the human dorsal ACC, whose projections to the amygdala increase conditioned fear.", "Section 14.5a"],
+  ["Infralimbic cortex", "A rat medial prefrontal area, likely matched to the human ventromedial PFC, that supports recall of extinction.", "Section 14.5a"],
+  ["Pregenual ACC", "The part of the anterior cingulate in front of the genu of the corpus callosum, where stimulation brings fear, panic or foreboding in humans.", "Section 14.5a"],
+  ["Perseverative interference", "Difficulty learning to hold back a prepotent response that is no longer rewarded, seen in monkeys with lateral OFC and vlPFC lesions.", "Section 14.5a"]
+ ],
+ "lookalike": {
+  "id": "plil-1405a",
+  "title": "Prelimbic or infralimbic cortex?",
+  "summary": "Two neighboring parts of the rat medial prefrontal cortex act on the amygdala in opposite directions.",
+  "items": ["Prelimbic cortex (PL)", "Infralimbic cortex (IL)"],
+  "rows": [
+   ["Likely human match", "Dorsal ACC", "Ventromedial PFC"],
+   ["Main role", "Fear expression", "Extinction memory"],
+   ["Target in the amygdala", "Excites the lateral nucleus", "Excites the intercalated cells"],
+   ["State of the central nucleus", "Activated by LA and BA", "Suppressed"],
+   ["Key evidence", "Its projections to the amygdala increase conditioned fear", "Lesions impair extinction recall after long delays"],
+   ["Outcome", "Physiologic fear response", "Fear is held back"]
+  ],
+  "keys": [
+   "**Prelimbic** drives fear; **infralimbic** helps hold it back.",
+   "A lesion that leaves extinction learning in place but spoils its **recall after a long delay** points to the **infralimbic** cortex.",
+   "The **intercalated cells** belong to the extinction route: they are GABAergic and quiet the **central nucleus**."
+  ],
+  "links": [{ "ch": "ch14-05a", "sec": "s1405a-a5", "label": "Prefrontal control of fear" }]
+ },
+ "pretest": ["c1405a-aa02", "c1405a-aa06", "c1405a-aa13", "c1405a-aa18", "c1405a-aa21", "c1405a-aa27", "c1405a-aa33", "c1405a-aa43"],
+ "visual": {
+  "sec": "s1405a-a6",
+  "block": {
+   "type": "heatmap",
+   "title": "Which lesions weaken startle to a conditioned visual cue?",
+   "cols": ["Loss of fear-potentiated startle"],
+   "rows": [
+    { "label": "Anterior perirhinal cortex", "v": [3] },
+    { "label": "Basolateral amygdala", "v": [3] },
+    { "label": "Central nucleus of the amygdala", "v": [3] },
+    { "label": "Lateral geniculate nucleus", "v": [2] },
+    { "label": "Frontal lobe", "v": [1] },
+    { "label": "Posterior perirhinal cortex", "v": [0] },
+    { "label": "Visual cortex", "v": [0] },
+    { "label": "Insular cortex", "v": [0] },
+    { "label": "Medial prefrontal cortex", "v": [0] }
+   ],
+   "legend": ["No change in size", "Partly reduced", "Can be inhibited", "Can be abolished for some cues"],
+   "note": "The shades rank the wording of the lesion table. They are not measured effect sizes."
+  }
+ }
+}

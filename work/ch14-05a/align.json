@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1405a-a4",
+  "old_fact": "central nucleus for brief fear, BNST for sustained anxiety",
+  "new_fact": "influential model, disputed. d1405a-aa15, c1405a-aa16, c1405a-aa19, hy1405a-a4 must say \"in the classic model\"",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1405a-a3",
+  "old_fact": "amygdala in human conditioning",
+  "new_fact": "animal and lesion evidence; human imaging inconsistent. Cards on rodents stay",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: caption of Figure 14.5-2 (teach excitation, no comment on the caption), prelimbic firing direction, \"automatic\" responses after mPFC lesions, reduced subgenual volume in GAD (d1405a-aa20, c1405a-aa23, hy1405a-a5: replace), reconsolidation window figures as fixed, splanchnic nerves as parasympathetic (f1405a-aa25, hy1405a-a9: replace), consolidation with the amygdala switched off.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

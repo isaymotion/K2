@@ -1,0 +1,254 @@
+{
+ "intro": "Anxiety disorders are the most common class of mental disorders, and many people who have them go untreated. Learn how fear differs from anxiety, when anxiety counts as abnormal, and what DSM-5 changed. Then choose the right assessment tool and know the main parts of treatment.",
+ "objectives": [
+  "Describe the burden of the anxiety disorders and the treatment gap.",
+  "Define emotion, reward, punishment, danger, threat and fear.",
+  "Distinguish fear, anxiety and panic by the timing, distance and severity of the threat.",
+  "Explain why impairment and distress define abnormal anxiety in people, and the problems this creates for research.",
+  "List the changes that DSM-5 made to the anxiety disorders.",
+  "Choose a symptom checklist or diagnostic interview to suit the patient and the interviewer.",
+  "Outline the key circuit, the neurochemical systems and the parts of cognitive-behavioral therapy for anxiety."
+ ],
+ "summary": "Burden of the anxiety disorders, fear versus anxiety, normal versus abnormal anxiety, the DSM-5 changes, assessment tools for adults and children, and an outline of mechanisms and treatment.",
+ "short": "Anxiety Disorders: Overview",
+ "glossary": [
+  [
+   "Emotion",
+   "A brain state that goes with perceiving a motivationally salient stimulus.",
+   "Section 14.1"
+  ],
+  [
+   "Motivationally salient stimulus",
+   "Something that makes the organism need to act; it may be a reward or a punishment.",
+   "Section 14.1"
+  ],
+  [
+   "Punishment (motivational sense)",
+   "A stimulus that an organism works to avoid, which includes nearly all threats.",
+   "Section 14.1"
+  ],
+  [
+   "Threat",
+   "The encounter with a specific dangerous object, such as a predator.",
+   "Section 14.1"
+  ],
+  [
+   "Conspecific",
+   "A member of the same species; a dangerous one is an example of an innate danger.",
+   "Section 14.1"
+  ],
+  [
+   "Fear",
+   "An acute, immediate response to an overt and close danger.",
+   "Section 14.1"
+  ],
+  [
+   "Anxiety",
+   "A sustained response to signals of danger that is distant, uncertain or not yet present.",
+   "Section 14.1"
+  ],
+  [
+   "Panic",
+   "The state that an acute, close and especially dangerous threat may bring out, beyond fear.",
+   "Section 14.1"
+  ],
+  [
+   "Conditioned stimulus (CS+)",
+   "The cue in fear conditioning, such as a tone or light, that predicts the aversive event.",
+   "Section 14.1"
+  ],
+  [
+   "Unconditioned stimulus (UCS)",
+   "The aversive event in fear conditioning, such as a shock.",
+   "Section 14.1"
+  ],
+  [
+   "Impairment",
+   "Disruption of normal functioning, one of the two markers of abnormal anxiety in people.",
+   "Section 14.1"
+  ],
+  [
+   "Etiologic heterogeneity",
+   "Different causes behind the same diagnosis.",
+   "Section 14.1"
+  ],
+  [
+   "Phenotypic heterogeneity",
+   "Different clinical pictures under the same diagnosis.",
+   "Section 14.1"
+  ],
+  [
+   "CIDI",
+   "The Composite International Diagnostic Interview, designed for lay interviewers.",
+   "Section 14.1"
+  ],
+  [
+   "ADIS-R",
+   "The Anxiety Disorder Interview Schedule, Revised, designed for experienced clinicians.",
+   "Section 14.1"
+  ],
+  [
+   "In vivo exposure",
+   "Facing a feared but safe thing in real life.",
+   "Section 14.1"
+  ],
+  [
+   "Imaginal exposure",
+   "Staying with unwanted, upsetting thoughts as part of treatment.",
+   "Section 14.1"
+  ],
+  [
+   "Interoceptive exposure",
+   "Bringing on feared body sensations; it appears to add a significant benefit in panic disorder.",
+   "Section 14.1"
+  ],
+  [
+   "Safety behaviors",
+   "Subtle forms of avoidance that must stop so that false beliefs can be disproved.",
+   "Section 14.1"
+  ]
+ ],
+ "lookalike": {
+  "id": "fear-anxiety-panic-1401",
+  "title": "Fear, anxiety and panic",
+  "summary": "All three are responses to danger. Ask how close the threat is, whether it is present now and how dangerous it is.",
+  "items": [
+   "Fear",
+   "Anxiety",
+   "Panic"
+  ],
+  "rows": [
+   [
+    "Threat",
+    "Overt and present now",
+    "Signaled, not yet present",
+    "Present now and especially dangerous"
+   ],
+   [
+    "Distance",
+    "Proximal",
+    "Distal",
+    "Proximal"
+   ],
+   [
+    "Timing",
+    "Acute and immediate",
+    "Sustained and insidious",
+    "Acute"
+   ],
+   [
+    "Example",
+    "A predator appears directly ahead",
+    "A lonely place where a predator could be hiding",
+    "An immediate, close and extremely dangerous threat"
+   ]
+  ],
+  "keys": [
+   "If the danger is **here now**, think of **fear**. If it **might come**, think of **anxiety**.",
+   "Fear and panic share a **close, sudden** threat. **Panic** may be the better word when the danger is **extreme**.",
+   "In the rodent model, the response to the **cue** is fear and the response to the **cage** is anxiety."
+  ],
+  "links": [
+   {
+    "ch": "ch14-01",
+    "sec": "s1401-a3",
+    "label": "Fear versus anxiety"
+   }
+  ]
+ },
+ "pretest": [
+  "c1401-aa02",
+  "c1401-aa05",
+  "c1401-aa09",
+  "c1401-aa13",
+  "c1401-aa16",
+  "c1401-aa20",
+  "c1401-aa24",
+  "c1401-aa26"
+ ],
+ "visual": {
+  "sec": "s1401-a6",
+  "block": {
+   "type": "heatmap",
+   "title": "Which tool, for whom",
+   "cols": [
+    "Adult, lay interviewer",
+    "Adult, experienced clinician",
+    "Child or adolescent"
+   ],
+   "rows": [
+    {
+     "label": "Clinician-administered checklist",
+     "v": [
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "CIDI",
+     "v": [
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "DIS-IV",
+     "v": [
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "SCID",
+     "v": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "ADIS-R",
+     "v": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "NIMH-DISC-IV",
+     "v": [
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "label": "KSADS-PL",
+     "v": [
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "label": "ADIS-IV-C and P",
+     "v": [
+      0,
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not listed for this use",
+    "Used in a modified form (adolescents)",
+    "Symptom level only",
+    "Diagnostic interview designed for this use"
+   ],
+   "note": "Checklists measure symptoms. Interviews assess whether a disorder is present."
+  }
+ }
+}

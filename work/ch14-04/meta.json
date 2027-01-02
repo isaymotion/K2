@@ -1,0 +1,13 @@
+{
+ "intro": "Fear and anxiety depend on many chemical systems that act together: norepinephrine, cortisol, CRH, dopamine, serotonin, GABA, glutamate, and a range of steroids and peptides. Each one links to a clinical finding, such as panic after yohimbine, or to a drug, such as a beta-blocker for performance anxiety. Several promising targets have failed in trials, so mechanism and proof of benefit need to be kept apart.",
+ "objectives": [
+  "Explain how overgeneralized fear learning separates an anxiety disorder from a normal threat response.",
+  "Compare the noradrenergic and HPA axis findings in panic disorder, generalized anxiety disorder, social anxiety disorder and phobias.",
+  "Predict the effect of alpha-2 agonists, alpha-2 antagonists, lactate, caffeine, flumazenil and CCK-4 in panic disorder.",
+  "Describe how serotonin can raise or lower anxiety and how SSRIs may act in different disorders.",
+  "Match GABA and glutamate drugs to their targets and to their trial results in anxiety disorders.",
+  "Describe how neurosteroids, vasopressin, oxytocin, neuropeptide Y, galanin and endocannabinoids may shape anxiety.",
+  "Judge which new drug targets have failed or remain unproven in patients."
+ ],
+ "seed": "g"
+}

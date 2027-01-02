@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s1407-a5",
+  "old_fact": "5-HT1B printed twice",
+  "new_fact": "antagonist at 5-HT1D. p1407-aa21; drop the drafter's note under the table",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1407-a8",
+  "old_fact": "PH94B has three positive trials; esketamine pending",
+  "new_fact": "two negative phase 3 trials. hy1407-a8, f1407-aa13. Esketamine is approved for depression (2019), not for anxiety: reword \"pending\"",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1407-b6",
+  "old_fact": "SSRIs reserved for nonresponders; absolute rise in suicide",
+  "new_fact": "CAMS and approvals; the warning is about suicidal thoughts and behavior. hy1407-b6, d1407-bb33, c1407-bb29, c1407-bb31, c1407-bb32",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1407-a3",
+  "old_fact": "warning against use in the young",
+  "new_fact": "close monitoring, not a ban",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: NMS and agranulocytosis with SSRIs, desvenlafaxine and reboxetine classes in Table 14.7-2 (place desvenlafaxine with the SNRIs, drop the note), beta-blockers contraindicated in glaucoma and diabetes, milnacipran approval, pregabalin to be avoided in renal impairment (say dose must be adjusted only if the source does; do not test), hydroxyzine evidence, buspirone in social anxiety and panic disorder (text and table differ: do not test), gabapentin in panic, maintenance length (teach \"at least a year\"), benzodiazepines never useful in specific phobia. MAOI switch cards: 2 weeks after an MAOI before an SSRI is right; add nothing. No card answer is a dose.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

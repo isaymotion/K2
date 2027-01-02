@@ -1,0 +1,237 @@
+{
+ "intro": "A psychiatric emergency runs in order: make the setting safe, rule out a medical cause, then complete the evaluation and plan. Learn the medical, substance and psychiatric causes of anxiety, depression, mania, thought disorder and violence. Then practice the interview with frightened, paranoid or difficult patients, and the steps for agitation, from words to medication to restraint. Laws named here are from the United States unless an update says otherwise.",
+ "objectives": [
+  "Rank the three priorities of an emergency psychiatric assessment and act on them in order.",
+  "Recognize the clues that point to a medical cause and choose the first studies.",
+  "Sort the causes of anxiety, depression, mania, thought disorder and violence into medical, substance-induced and psychiatric groups.",
+  "Document suicide and violence risk, including the reasons for a decision not to admit.",
+  "Interview a psychotic, paranoid or difficult patient without arguing, and set limits with two therapeutic alternatives.",
+  "Choose medication for agitation by its likely cause, and name the main warning for each choice.",
+  "Apply verbal deescalation, show of force and restraint from least to most restrictive, with correct monitoring and records."
+ ],
+ "summary": "Emergency psychiatry step by step: safety, medical causes and full evaluation, the main differentials, interviewing paranoid and difficult patients, consent in emergencies, medication for agitation by cause, deescalation and restraint.",
+ "short": "Emergency Evaluation & Agitation",
+ "glossary": [
+  [
+   "Psychiatric emergency service (PES)",
+   "A dedicated emergency program, with separate staff and space, that treats acute psychopathology in the least restrictive setting that works.",
+   "Section 31.3a"
+  ],
+  [
+   "EMTALA",
+   "The US Emergency Medical Treatment and Labor Act of 1986, which bars hospitals from turning away emergency patients, psychiatric emergencies included.",
+   "Section 31.3a"
+  ],
+  [
+   "Patient dumping",
+   "Refusing care to, or moving on, emergency patients who cannot pay.",
+   "Section 31.3a"
+  ],
+  [
+   "Collateral information",
+   "History from other sources, such as family, neighbors, therapists, police, paramedics and old records.",
+   "Section 31.3a"
+  ],
+  [
+   "Secondary gain",
+   "An outside benefit of being ill or admitted, such as obtaining medication or avoiding legal trouble.",
+   "Section 31.3a"
+  ],
+  [
+   "Limit setting",
+   "Naming a behavior as unacceptable, giving the reason, and offering two therapeutic alternatives.",
+   "Section 31.3a"
+  ],
+  [
+   "Clinically significant agitation",
+   "Abnormal, excessive aggression with purposeless movement, heightened arousal and marked disruption of function.",
+   "Section 31.3a"
+  ],
+  [
+   "Verbal deescalation",
+   "The core strategy for agitation: calming a patient through respectful talk, active listening and attention to feelings.",
+   "Section 31.3a"
+  ],
+  [
+   "Affect management",
+   "Acknowledging a patient's feeling, validating it when appropriate and inviting the patient to talk about it.",
+   "Section 31.3a"
+  ],
+  [
+   "Active listening",
+   "Showing that you are trying to understand, for example by briefly paraphrasing what the patient said.",
+   "Section 31.3a"
+  ],
+  [
+   "Thinker stance",
+   "One forearm across the chest, the other elbow propped on it and an index finger at the chin or cheek, which looks calm and keeps you ready.",
+   "Section 31.3a"
+  ],
+  [
+   "Show of force",
+   "Five or more staff or security guards gathered, without threat or humiliation, when words and medication have failed.",
+   "Section 31.3a"
+  ],
+  [
+   "Physical restraint",
+   "The last resort to prevent imminent harm, with continuous monitoring and 15-minute checks.",
+   "Section 31.3a"
+  ],
+  [
+   "Dystonic reaction",
+   "A side effect of antipsychotics that is treated effectively with IM benztropine.",
+   "Section 31.3a"
+  ],
+  [
+   "Akathisia",
+   "A side effect linked to high-potency antipsychotics and managed with an oral beta-blocker such as propranolol.",
+   "Section 31.3a"
+  ]
+ ],
+ "lookalike": {
+  "id": "agitation-cause-3103a",
+  "title": "Agitation: match the drug to the cause",
+  "summary": "Four agitated patients can look alike at the door. The likely cause decides whether a benzodiazepine leads, helps or must be avoided.",
+  "items": [
+   "Primary psychiatric illness",
+   "Stimulant intoxication",
+   "Alcohol withdrawal",
+   "Alcohol intoxication"
+  ],
+  "rows": [
+   [
+    "First line",
+    "Oral risperidone or olanzapine",
+    "A benzodiazepine",
+    "A benzodiazepine",
+    "Haloperidol"
+   ],
+   [
+    "Place of benzodiazepines",
+    "Oral add-on before more antipsychotic",
+    "First line",
+    "First line",
+    "Avoid"
+   ],
+   [
+    "Alternative",
+    "IM ziprasidone when severe and oral is impossible, after a QT check (see the update)",
+    "None specified",
+    "None specified",
+    "A second-generation antipsychotic"
+   ],
+   [
+    "Route",
+    "Oral first when possible",
+    "Oral before IM or IV when possible",
+    "Oral before IM or IV when possible",
+    "Alternative may be PO or IM"
+   ],
+   [
+    "Main warning",
+    "No injected benzodiazepine with IM olanzapine (see the update)",
+    "Do not assume that agitation means psychosis",
+    "Delirium tremens is also a cause of violence",
+    "Benzodiazepines can depress breathing"
+   ]
+  ],
+  "keys": [
+   "Ask about **timing**: recent heavy drinking points to **intoxication**, while stopping points to **withdrawal**.",
+   "Alcohol **withdrawal** calls for a **benzodiazepine**; alcohol **intoxication** calls for **haloperidol**.",
+   "**Stimulant intoxication** follows the same first-line rule as **alcohol withdrawal**."
+  ],
+  "links": [
+   {
+    "ch": "ch31-03a",
+    "sec": "s3103a-b2",
+    "label": "Choosing a Drug by the Cause of Agitation"
+   }
+  ]
+ },
+ "pretest": [
+  "c3103a-aa05",
+  "c3103a-aa09",
+  "c3103a-aa14",
+  "c3103a-aa23",
+  "c3103a-aa31",
+  "c3103a-aa33",
+  "c3103a-bb08",
+  "c3103a-bb10"
+ ],
+ "visual": {
+  "sec": "s3103a-a4",
+  "block": {
+   "type": "heatmap",
+   "title": "Causes that repeat across four presentations",
+   "cols": [
+    "Anxiety",
+    "Depression",
+    "Mania",
+    "Thought disorder"
+   ],
+   "rows": [
+    {
+     "label": "AIDS/HIV",
+     "v": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Bipolar disorder",
+     "v": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Hyperthyroidism",
+     "v": [
+      2,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Steroids",
+     "v": [
+      0,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Schizophrenia",
+     "v": [
+      2,
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Stimulant withdrawal",
+     "v": [
+      2,
+      2,
+      0,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not listed",
+    "Listed only as 'endocrine disease'",
+    "Listed by name",
+    "Listed by name, and found in all four presentations"
+   ],
+   "note": "Shading shows where a cause is listed, not how common it is."
+  }
+ }
+}

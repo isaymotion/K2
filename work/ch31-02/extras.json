@@ -1,0 +1,78 @@
+{
+ "intro": "Suicide can be prevented even when it cannot be predicted. Good care asks about suicide directly, weighs the whole picture, writes a safety plan, limits access to lethal means and stays in touch. Suicidal thinking and behavior are treatment targets in their own right, and several therapies now address them directly. Care also reaches families, clinicians and communities after an attempt or a death.",
+ "objectives": [
+  "Describe the four parts of the recommended standard of care for suicide.",
+  "Conduct a stepwise, documented suicide-risk assessment and use Shea's three layers of intent.",
+  "Weigh risk factors, warning signs and protective factors, and explain why no single factor or scale predicts suicide.",
+  "Build a safety plan with the patient, including means safety, and choose the least restrictive setting that fits.",
+  "Compare the biologic treatments and the suicide-focused psychotherapies by population and evidence.",
+  "Plan admission, discharge and follow-up around the high-risk period after hospital care.",
+  "Support bereaved families, clinicians and schools, and adapt care for military, adolescent and older patients."
+ ],
+ "summary": "Asking about suicide, weighing risk, safety planning and means safety, biologic and suicide-focused therapies, the role of the hospital, care after an attempt, support after a death, records and special populations.",
+ "short": "Suicide Treatment",
+ "glossary": [
+  ["Safety plan", "A written set of steps a patient can follow as a crisis builds, from warning signs to means restriction.", "Section 31.2"],
+  ["Means restriction", "Limiting access to lethal means while risk is raised; it is the last step of a safety plan.", "Section 31.2"],
+  ["Caring contacts", "Calls, emails or postcards sent to patients after a visit or admission.", "Section 31.2"],
+  ["CALM", "Counseling on Access to Lethal Means, training and materials from the Suicide Prevention Resource Center.", "Section 31.2"],
+  ["Stated intent", "The suicidal intent a patient openly tells you about.", "Section 31.2"],
+  ["Reflected intent", "The intent shown by how much suicidal thinking, planning and action has taken place.", "Section 31.2"],
+  ["Withheld intent", "The intent a patient keeps back, on purpose or outside awareness.", "Section 31.2"],
+  ["CASE approach", "Chronological Assessment of Suicide Events, Shea's interviewing approach built on four techniques.", "Section 31.2"],
+  ["Warning signs", "More proximal signals of suicide risk that prompt quicker action.", "Section 31.2"],
+  ["C-SSRS", "Columbia Suicide Severity Rating Scale, a clinician-administered interview that gives an ideation intensity score.", "Section 31.2"],
+  ["ASQ", "Ask Suicide-Screening Questions, a screen first made for pediatric patients and later extended to adults.", "Section 31.2"],
+  ["Experiential avoidance", "The urge to dodge or flee unwanted inner experiences, which may lead to harm.", "Section 31.2"],
+  ["CAMS", "Collaborative Assessment and Management of Suicidality, a framework by David Jobes that treats the patient as the expert.", "Section 31.2"],
+  ["Suicide Status Form", "The CAMS form that keeps suicide at the center of each session.", "Section 31.2"],
+  ["PACT", "Postadmission cognitive therapy, six inpatient sessions adapted from cognitive therapy for preventing attempts.", "Section 31.2"],
+  ["Person with lived experience", "A respectful term for someone who has survived a suicide attempt.", "Section 31.2"],
+  ["Postvention", "Support after a suicide for the family, friends, classmates, coworkers and clinicians affected.", "Section 31.2"],
+  ["SOS group", "Survivors of Suicide Loss group, for people bereaved by suicide and usually led by other survivors.", "Section 31.2"]
+ ],
+ "lookalike": {
+  "id": "suicide-therapies-3102",
+  "title": "Suicide-focused therapies side by side",
+  "summary": "Four therapies that are easy to mix up, separated by who they were made for, format and signature clue.",
+  "items": ["DBT", "Cognitive therapy", "CAMS", "PACT"],
+  "rows": [
+   ["Made for", "Borderline personality disorder", "Suicidal patients", "Suicidal patients, whatever the therapist's orientation", "Inpatients"],
+   ["Core idea", "May also lower suicidal behavior in other disorders", "Change the thoughts and behaviors behind suicidal acts", "The patient is the expert on the suicidal experience", "Cognitive therapy for preventing attempts, adapted for the ward"],
+   ["Format", "Structured therapy", "About 10 sessions in three stages", "A framework; the first session both assesses and treats", "Six sessions of 60 to 90 minutes"],
+   ["Evidence to recall", "Gold standard for borderline personality disorder", "50% fewer repeat attempts than usual care (2005)", "Less ideation; not yet clearly fewer attempts or deaths", "Studied as an addition to enhanced usual care"],
+   ["Signature clue", "Borderline personality disorder", "Early, intermediate and late stages", "Suicide Status Form", "Given during admission"]
+  ],
+  "keys": [
+   "**Suicide Status Form** or **patient as expert** points to **CAMS**.",
+   "**Six** sessions during an admission is **PACT**; about **10** sessions in three stages is the **cognitive therapy** it grew from.",
+   "Fewer **repeat attempts** goes with **cognitive therapy**; less **ideation** goes with **CAMS**."
+  ],
+  "links": [
+   { "ch": "ch31-02", "sec": "s3102-a6", "label": "Psychotherapies That Target Suicide" },
+   { "ch": "ch31-02", "sec": "s3102-a7", "label": "Role of the Hospital" }
+  ]
+ },
+ "pretest": ["c3102-aa05", "c3102-aa12", "c3102-aa14", "c3102-aa19", "c3102-aa25", "c3102-aa27", "c3102-aa30", "c3102-aa40"],
+ "visual": {
+  "sec": "s3102-a1",
+  "block": {
+   "type": "chronology",
+   "title": "How suicide-specific care took shape",
+   "events": [
+    { "year": 1991, "label": "Beck Scale for Suicide Ideation (Beck and Steer)" },
+    { "year": 2001, "label": "SBQ-R questionnaire (Osman)" },
+    { "year": 2005, "label": "Cognitive therapy trial: repeat attempts halved (Brown)" },
+    { "year": 2007, "label": "SITBI interview (Nock)" },
+    { "year": 2009, "label": "Shea's three layers of suicidal intent" },
+    { "year": 2011, "label": "C-SSRS interview (Posner)" },
+    { "year": 2012, "label": "Safety plan (Stanley and Brown)" },
+    { "year": 2015, "label": "Brief CBT in military patients: attempts 60 percent less likely (Rudd)" },
+    { "year": 2016, "label": "CAMS framework (Jobes)" },
+    { "year": 2017, "label": "No single risk factor does much better than chance (Franklin)" },
+    { "year": 2018, "label": "Safety planning after emergency care: less suicidal behavior (Stanley)" }
+   ],
+   "note": "Years are those of the publications. Care has moved from listing risk factors to treating suicidal thinking and behavior directly."
+  }
+ }
+}

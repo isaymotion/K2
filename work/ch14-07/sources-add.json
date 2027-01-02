@@ -1,0 +1,57 @@
+[
+ {
+  "m": "FDA pharmacology review of vortioxetine (2013)",
+  "label": "FDA pharmacology review of vortioxetine, 2013 (receptor profile)",
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204447Orig1s000PharmR.pdf"
+ },
+ {
+  "m": "FDA, benzodiazepine boxed warning updated (September 23, 2020)",
+  "label": "FDA Drug Safety Communication, September 23, 2020: boxed warning updated for the benzodiazepine class",
+  "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+ },
+ {
+  "m": "Joint Clinical Practice Guideline on Benzodiazepine Tapering (2025)",
+  "label": "Brunner E et al., Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025 (PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/"
+ },
+ {
+  "m": "Psychiatric Times, Voyage phase 3 trial of DT120 (August 12, 2026)",
+  "label": "Psychiatric Times, August 12, 2026: DT120 (lysergide) in generalized anxiety disorder, Voyage trial",
+  "url": "https://www.psychiatrictimes.com/view/dt120-lysergide-shows-rapid-lasting-relief-for-generalized-anxiety-in-phase-3-trial"
+ },
+ {
+  "m": "Psychiatric Times, Panorama phase 3 trial of DT120 (September 14, 2026)",
+  "label": "Psychiatric Times, September 14, 2026: DT120 in generalized anxiety disorder, Panorama trial",
+  "url": "https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-3-panorama-study-of-dt120-odt-in-generalized-anxiety-disorder"
+ },
+ {
+  "m": "Psychiatric Times, PALISADE-2 trial of fasedienol (2023)",
+  "label": "Psychiatric Times, 2023: fasedienol met its endpoint in PALISADE-2",
+  "url": "https://psychiatrictimes.com/view/nasal-spray-demonstrates-ability-to-reduce-social-anxiety-disorder-symptoms"
+ },
+ {
+  "m": "Psychiatric Times, PALISADE-3 trial of fasedienol (December 17, 2025)",
+  "label": "Psychiatric Times, December 17, 2025: fasedienol did not beat placebo in PALISADE-3",
+  "url": "https://www.psychiatrictimes.com/view/fasedienol-for-social-anxiety-disorder-does-not-demonstrate-significant-improvement-in-phase-3-study"
+ },
+ {
+  "m": "Epocrates, PALISADE-4 trial of fasedienol (July 2026)",
+  "label": "Epocrates, July 7, 2026: PALISADE-4 trial of fasedienol in social anxiety disorder",
+  "url": "https://www.epocrates.com/online/article/novel-intranasal-therapy-shows-signal-in-very-severe-social-anxiety-disorder"
+ },
+ {
+  "m": "Child/Adolescent Anxiety Multimodal Study (CAMS)",
+  "label": "Child/Adolescent Anxiety Multimodal Study (CAMS): design, and results in brief (PMC)",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2818613/"
+ },
+ {
+  "m": "FDA 2023, escitalopram for generalized anxiety disorder from age 7",
+  "label": "Epocrates, May 22, 2023: FDA approves escitalopram for generalized anxiety disorder from age 7",
+  "url": "https://www.epocrates.com/online/article/fda-approves-lexapro-for-generalized-anxiety-disorder-in-children"
+ },
+ {
+  "m": "NEI 2023, escitalopram and duloxetine in pediatric generalized anxiety disorder",
+  "label": "Neuroscience Education Institute, 2023: escitalopram approved for GAD in children (duloxetine approved October 2014)",
+  "url": "https://www.neiglobal.com/Members/MonthInPsychopharmPost/tabid/509/topic/20748/Default.aspx"
+ }
+]

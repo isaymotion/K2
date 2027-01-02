@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s3102-a8",
+  "old_fact": "cohort described as patients seen in Canadian emergency rooms",
+  "new_fact": "people discharged after a first emergency-treated self-harm episode. Do not name the method.",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3102-a5",
+  "old_fact": "lithium lowers suicide risk",
+  "new_fact": "mainly observational; 2022 trial negative",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3102-a3",
+  "old_fact": "scales used to weigh risk",
+  "new_fact": "scales structure a conversation; they do not predict",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: second leading cause of death in the young, older adults rank, CBT-SP expansion, ASQ year, four ACT processes, the PACT trial results, caring contacts effect size, veteran and active duty comparison, 10.5 global rate. SAFETY: re-check that no method is named anywhere.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

@@ -1,0 +1,239 @@
+{
+ "intro": "Fear and anxiety depend on many chemical systems that act together: norepinephrine, cortisol, CRH, dopamine, serotonin, GABA, glutamate, and a range of steroids and peptides. Each one links to a clinical finding, such as panic after yohimbine, or to a drug, such as a beta-blocker for performance anxiety. Several promising targets have failed in trials, so mechanism and proof of benefit need to be kept apart.",
+ "objectives": [
+  "Explain how overgeneralized fear learning separates an anxiety disorder from a normal threat response.",
+  "Compare the noradrenergic and HPA axis findings in panic disorder, generalized anxiety disorder, social anxiety disorder and phobias.",
+  "Predict the effect of alpha-2 agonists, alpha-2 antagonists, lactate, caffeine, flumazenil and CCK-4 in panic disorder.",
+  "Describe how serotonin can raise or lower anxiety and how SSRIs may act in different disorders.",
+  "Match GABA and glutamate drugs to their targets and to their trial results in anxiety disorders.",
+  "Describe how neurosteroids, vasopressin, oxytocin, neuropeptide Y, galanin and endocannabinoids may shape anxiety.",
+  "Judge which new drug targets have failed or remain unproven in patients."
+ ],
+ "summary": "Norepinephrine, cortisol, CRH, dopamine, serotonin, GABA, glutamate, neurosteroids, peptides, endocannabinoids and inflammation in fear and anxiety, with the challenge tests and drug trials tied to each.",
+ "short": "Anxiety: Neurobiology",
+ "glossary": [
+  [
+   "Locus coeruleus",
+   "A nucleus in the pons that is the brain's main source of norepinephrine and regulates attention and arousal.",
+   "Section 14.4"
+  ],
+  [
+   "MHPG",
+   "3-methoxy-4-hydroxyphenylglycol, a major metabolite of norepinephrine that is found in both plasma and urine.",
+   "Section 14.4"
+  ],
+  [
+   "Sensitization",
+   "A growing release of norepinephrine when a stressful stimulus is repeated.",
+   "Section 14.4"
+  ],
+  [
+   "Overgeneralization",
+   "The spread of learned fear to harmless stimuli, which is thought to characterize anxiety disorders.",
+   "Section 14.4"
+  ],
+  [
+   "DEX/CRH challenge",
+   "A sensitive and specific test of hypothalamic-pituitary-adrenal axis function that combines dexamethasone with corticotropin-releasing hormone.",
+   "Section 14.4"
+  ],
+  [
+   "Corticotropin-releasing hormone (CRH)",
+   "A peptide, also called CRF, that drives the HPA axis and also acts directly in brain areas outside the hypothalamus.",
+   "Section 14.4"
+  ],
+  [
+   "Behavioral inhibition",
+   "A trait seen in children who are more likely to be anxious as adults; it has been associated with a variant of the CRH gene.",
+   "Section 14.4"
+  ],
+  [
+   "Tryptophan depletion",
+   "A challenge test that lowers brain serotonin by giving amino acids without its precursor, l-tryptophan.",
+   "Section 14.4"
+  ],
+  [
+   "Endozepines",
+   "The brain's own ligands for benzodiazepine receptors, whose exact role in anxiety is not yet understood.",
+   "Section 14.4"
+  ],
+  [
+   "Flumazenil",
+   "A benzodiazepine antagonist used for overdose that can provoke panic in people with panic disorder.",
+   "Section 14.4"
+  ],
+  [
+   "D-cycloserine",
+   "A partial agonist at the glycine site of the NMDA receptor, tested as an add-on to exposure therapy to help extinction learning.",
+   "Section 14.4"
+  ],
+  [
+   "Neurosteroid",
+   "A steroid made within the central nervous system from cholesterol or other sterols.",
+   "Section 14.4"
+  ],
+  [
+   "Allopregnanolone",
+   "A neurosteroid that is a positive allosteric modulator of GABA-A receptors and rises in pregnancy.",
+   "Section 14.4"
+  ],
+  [
+   "Galanin",
+   "A peptide made in the same locus coeruleus neurons as norepinephrine that reduces their firing.",
+   "Section 14.4"
+  ],
+  [
+   "CCK-4",
+   "A four-amino-acid fragment of cholecystokinin that acts mainly on CCK-2 receptors and provokes panic.",
+   "Section 14.4"
+  ],
+  [
+   "Anandamide",
+   "One of the two natural ligands of the endocannabinoid system, broken down mainly by the enzyme FAAH.",
+   "Section 14.4"
+  ],
+  [
+   "FAAH",
+   "Fatty acid amide hydrolase, the main enzyme that breaks down anandamide.",
+   "Section 14.4"
+  ],
+  [
+   "SOM+ neurons",
+   "Somatostatin-expressing neurons of the central amygdala whose abnormal activation is tied to anxiety in mice.",
+   "Section 14.4"
+  ]
+ ],
+ "lookalike": {
+  "id": "bio1404",
+  "title": "Biology of panic disorder, GAD and social anxiety disorder",
+  "summary": "Three disorders share many systems but differ in their hormone, challenge and marker findings.",
+  "items": [
+   "Panic disorder",
+   "Generalized anxiety disorder",
+   "Social anxiety disorder"
+  ],
+  "rows": [
+   [
+    "Resting cortisol",
+    "Mixed results",
+    "Unclear: normal, high or low",
+    "Mostly normal in adults on urinary measures"
+   ],
+   [
+    "Dexamethasone suppression test",
+    "Normal in most studies",
+    "Less sensitive negative feedback",
+    "No different from controls"
+   ],
+   [
+    "Platelet serotonin measures",
+    "Reuptake sites unchanged in most studies",
+    "Reuptake sites appear decreased",
+    "5-HT2 density like controls, but related to severity"
+   ],
+   [
+    "Inflammatory markers",
+    "Cytokine results conflict",
+    "C-reactive protein higher in a few studies",
+    "C-reactive protein appears lower, especially in females"
+   ],
+   [
+    "Finding to remember",
+    "Yohimbine and flumazenil provoke attacks",
+    "Hair cortisol 50 to 60 percent lower",
+    "Lower density of D2 receptors and dopamine transporter (preliminary)"
+   ]
+  ],
+  "keys": [
+   "An attack after **yohimbine** points to **panic disorder**; the response in GAD is generally normal.",
+   "**Low hair cortisol** and weaker feedback on dexamethasone testing go with **GAD**.",
+   "**C-reactive protein** has been found higher in **GAD** and lower in **social anxiety disorder**.",
+   "None of these is a **diagnostic test**; the diagnosis is clinical."
+  ],
+  "links": [
+   {
+    "ch": "ch14-04",
+    "sec": "s1404-a3",
+    "label": "Noradrenergic findings and drugs in anxiety disorders"
+   },
+   {
+    "ch": "ch14-04",
+    "sec": "s1404-a6",
+    "label": "The HPA axis in GAD, social anxiety and specific phobia"
+   },
+   {
+    "ch": "ch14-04",
+    "sec": "s1404-c6",
+    "label": "Inflammation and immune factors"
+   }
+  ]
+ },
+ "pretest": [
+  "c1404-aa01",
+  "c1404-aa09",
+  "c1404-aa21",
+  "c1404-aa33",
+  "c1404-bb13",
+  "c1404-bb26",
+  "c1404-cc10",
+  "c1404-cc18"
+ ],
+ "visual": {
+  "sec": "s1404-a6",
+  "block": {
+   "type": "heatmap",
+   "title": "How consistent are HPA axis abnormalities?",
+   "cols": [
+    "Resting cortisol",
+    "Dexamethasone test",
+    "Hair cortisol",
+    "Response to trigger or stress"
+   ],
+   "rows": [
+    {
+     "label": "Panic disorder",
+     "v": [
+      2,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Generalized anxiety disorder",
+     "v": [
+      2,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Social anxiety disorder",
+     "v": [
+      1,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Specific phobia",
+     "v": [
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "No finding given",
+    "Mostly normal",
+    "Mixed or only in some groups",
+    "Abnormal"
+   ],
+   "note": "Shading shows how consistent the abnormality is, not its direction. Hair cortisol in GAD is low. In specific phobia, cortisol rises on exposure. In panic disorder, yohimbine attacks raise cortisol but lactate attacks usually do not."
+  }
+ }
+}

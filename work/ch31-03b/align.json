@@ -1,0 +1,50 @@
+[
+ {
+  "sec": "s3103b-b5",
+  "old_fact": "meperidine onset 1 to 3 days, 10 to 14 days; methadone not to be started in the emergency setting",
+  "new_fact": "as in the two boxes. Remove meperidine and fentanyl rows from any card. c3103b-bb19 and the option in c3103b-bb18 must be rewritten or replaced; hy3103b-b5 follows",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3103b-b8",
+  "old_fact": "reporting is an option that depends on state law; age 3 to 12 is the highest risk",
+  "new_fact": "duty to report in every US state; infants highest. d3103b-bb28, c3103b-bb31, hy3103b-b8",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3103b-b7",
+  "old_fact": "men more likely to be seriously injured or killed; neglect is the most common elder abuse",
+  "new_fact": "women are; psychological abuse is the most common in surveys . c3103b-bb26, hy3103b-b7. Cut the sentence on men being more severely hurt from the guide, keep that men can be victims",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3103b-b3",
+  "old_fact": "complicated withdrawal at 2 to 10 days; mortality 4 to 20 percent; thiamine 100 mg",
+  "new_fact": "seizures 6 to 48 hours, delirium about 2 to 4 days, mortality about 5 percent with care. d3103b-bb08, c3103b-bb08, hy3103b-b3",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3103b-a5",
+  "old_fact": "deaths from pulmonary or cerebral edema",
+  "new_fact": "respiratory depression is the usual cause. f3103b-aa08, hy3103b-a5; naloxone cards add observation and repeat doses",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3103b-c2",
+  "old_fact": "a uniform legal duty to warn",
+  "new_fact": "protect, varies by state",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s3103b-b1",
+  "old_fact": "wrap the whole body in a rolled sheet",
+  "new_fact": "REMOVE this technique from the guide, cards and high-yield list: it is unsafe and outdated. Keep \"avoid restraint where possible; low stimulation; sedation by protocol\". d3103b-bb04, hy3103b-b1, c3103b-bb02",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (not confirmed by search): keep the guide as the source has it, and let no card answer, case key, high-yield item or exam callout depend on it. Read every report-*.md; everything listed there as probably wrong falls under this rule unless an update box settles it. Especially: alcohol clearance per hour (unit), blood alcohol bands, hallucinogen hypothermia and 16-hour duration, screens detecting hallucinogens, \"no known withdrawal\" with PCP, ketamine and MDMA in the list, stimulant 48-hour resolution, cannabis timing for all routes, homicide and suicide shares in alcohol, lorazepam renal excretion (say it has no active metabolites only if the source does; otherwise do not test the reason), benzodiazepine equivalents, pentobarbital challenge doses, stimulant withdrawal timing, inhalant withdrawal, antipsychotic before benzodiazepine for inhalant agitation, buprenorphine maximum, materiality standard as the only standard, hold lengths, incompetence as a ground to treat without a surrogate. No drug routes or street amounts; no method of suicide named.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]
