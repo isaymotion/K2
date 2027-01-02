@@ -2,7 +2,7 @@
    Cache names MUST start with this app's PREFIX: all isaymotion apps share one origin and one cache storage,
    so activate deletes only this app's own old caches, nothing else. */
 const PREFIX = 'k2-study-';
-const VERSION = PREFIX + '4.0.0';
+const VERSION = PREFIX + '5.0.0';
 const CORE = ['./data/howto.js', './js/tour.js', './js/offline.js', './offline-files.json', 
   './',
   './index.html',
@@ -19,6 +19,20 @@ const CORE = ['./data/howto.js', './js/tour.js', './js/offline.js', './offline-f
   './data/hospital.js',
   './data/strings.js',
   './data/chapters.js',
+  './data/ch58-02/guide.js',
+  './data/ch58-02/highyield.js',
+  './data/ch58-02/cards-diagnosis.js',
+  './data/ch58-02/cards-cases.js',
+  './data/ch58-02/cards-pharm.js',
+  './data/ch58-02/cards-foundations.js',
+  './data/ch58-02/learning.js',
+  './data/ch58-01/guide.js',
+  './data/ch58-01/highyield.js',
+  './data/ch58-01/cards-diagnosis.js',
+  './data/ch58-01/cards-cases.js',
+  './data/ch58-01/cards-pharm.js',
+  './data/ch58-01/cards-foundations.js',
+  './data/ch58-01/learning.js',
   './data/ch13-04/guide.js',
   './data/ch13-04/highyield.js',
   './data/ch13-04/cards-diagnosis.js',

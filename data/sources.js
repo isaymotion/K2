@@ -4,6 +4,15 @@
 (function () {
   var DM = function (q) { return 'https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=' + encodeURIComponent(q); };
   KS.sourceLinks = [
+    /* ch58-02 */
+    {"m": "Acta Biomedica article on Percival's Medical Ethics", "label": "Article on Thomas Percival's Medical Ethics (1803) and modern codes of medical ethics, Acta Biomedica (PMC6502118)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6502118"},
+    {"m": "Ochsner Journal article on the AMA Code of Medical Ethics", "label": "Article on the Code of Medical Ethics of the American Medical Association and its history (PMC3399321)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3399321"},
+    {"m": "APA 2017, APA reaffirms support for Goldwater Rule", "label": "American Psychiatric Association news release: APA reaffirms support for Goldwater Rule (March 16, 2017)", "url": "https://psychiatry.org/news-room/news-releases/apa-reaffirms-support-for-goldwater-rule"},
+    {"m": "Psychiatric News 2017 on Section 7.3", "label": "Psychiatric News (2017): the Goldwater Rule, Section 7.3, and the Ethics Committee opinion", "url": "https://psychiatryonline.org/doi/10.1176/appi.pn.2017.4a27"},
+    /* ch58-01 */
+    {"m": "NPDB Guidebook, Reporting medical malpractice payments", "label": "National Practitioner Data Bank Guidebook: Reporting medical malpractice payments, question on minimum amounts", "url": "https://npdb.hrsa.gov/guidebook/EMMPRQA15.jsp"},
+    {"m": "Colorado v. Connelly, 479 U.S. 157", "label": "Colorado v. Connelly, 479 U.S. 157 (1986): case summary", "url": "https://en.wikipedia.org/wiki/Colorado_v._Connelly"},
+    {"m": "In re Winship, 397 U.S. 358", "label": "In re Winship, 397 U.S. 358 (1970), Justia", "url": "https://supreme.justia.com/cases/federal/us/397/358/"},
     /* ch13-04 */
     {"m": "American Journal of Psychiatry, Images in Psychiatry: Heinz Kohut", "label": "Images in Psychiatry: Heinz Kohut, 1913-1981. American Journal of Psychiatry", "url": "https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.160.4.670"},
     /* ch12-16 */

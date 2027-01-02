@@ -149,6 +149,16 @@ KS.manifest = [
     id: 'ch13-07', number: '13.7', title: 'Mood Disorders: Psychotherapy', short: 'Mood Disorders: Psychotherapy',
     summary: 'How psychotherapy for depression developed, what the trials show, how to run CBT for major depression step by step, and how to add therapy to medication in bipolar disorder.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch58-01', number: '58.1', title: 'Clinical-Legal Issues in Psychiatry', short: 'Clinical-Legal Issues',
+    summary: 'Informed consent, capacity and competence, commitment, confidentiality and privilege, malpractice, expert testimony, wills, criminal competencies, the insanity defense, juvenile justice, custody and child abuse, under United States law.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch58-02', number: '58.2', title: 'Ethics in Psychiatry', short: 'Ethics in Psychiatry',
+    summary: 'Five ethical schools, the basic principles with clinical examples, a stepwise approach to dilemmas, and practice standards: boundaries, confidentiality, consent and capacity, dual roles, the Goldwater Rule, Tarasoff, self-care and professionalism.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   }
 ];
 

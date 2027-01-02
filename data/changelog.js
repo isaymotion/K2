@@ -11,6 +11,17 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '5.0.0',
+    date: '2027-01-02',
+    title: 'Sections 58.1 and 58.2: clinical-legal issues and ethics in psychiatry',
+    items: [
+      { type: 'chapter', ch: 'ch58-02', text: 'New: 58.2 Ethics in Psychiatry. Schools of ethical thought, the basic principles with clinical examples, a stepwise approach to dilemmas, and practice standards on boundaries, confidentiality, consent, dual roles, opinions on people not examined, duties to third parties and impairment.', href: '#/c/ch58-02/guide', link: 'Open 58.2' },
+      { type: 'chapter', ch: 'ch58-01', text: 'New: 58.1 Clinical-Legal Issues in Psychiatry. Informed consent and capacity, involuntary treatment, confidentiality and privilege, malpractice, expert testimony, criminal competencies, the insanity defense, and children and the law.', href: '#/c/ch58-01/guide', link: 'Open 58.1' },
+      { type: 'update', text: '13 update boxes in the two sections. Philippine rules under the Mental Health Act (RA 11036): written informed consent, treatment without consent only in an emergency or impaired capacity with review every 15 days, supported decision making, confidentiality and its exceptions, and the psychotherapist privilege in Rule 130. Also the Goldwater Rule (Section 7.3, 1973; reaffirmed 2017), Tarasoff I and II, the US federal insanity test since 1984, and where aid in dying is legal in the United States.' },
+      { type: 'correction', text: 'Corrections: Percival\'s Medical Ethics appeared in 1803; the US Data Bank has no minimum payment for reporting; the confession case is Colorado v. Connelly; the juvenile rulings are In re Gault (1967) and In re Winship (1970).' }
+    ]
+  },
+  {
     version: '4.0.0',
     date: '2027-01-02',
     title: 'Sections 7.6a-b, 7.8a-b, 12.16 and 13.4, and a second quality pass',

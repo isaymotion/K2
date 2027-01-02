@@ -1816,5 +1816,165 @@ KS.lookalikes = [
       "label": "Self-Esteem Regulation and Narcissistic Injury"
     }
   ]
+},
+{
+  "id": "mindtests-5801",
+  "title": "Four legal questions about the mind",
+  "summary": "Each question asks about a different ability at a different time. Name the question before you examine the patient.",
+  "items": [
+    "Capacity to decide on treatment",
+    "Testamentary capacity",
+    "Competence to stand trial",
+    "Insanity defense"
+  ],
+  "rows": [
+    [
+      "What is asked",
+      "Can the patient make this medical decision?",
+      "Could the person make a valid will?",
+      "Can the defendant take part in the proceedings?",
+      "Did mental illness remove the mental state needed for responsibility?"
+    ],
+    [
+      "Time that counts",
+      "Now, for this choice",
+      "When the will was written",
+      "During the criminal proceedings",
+      "At the time of the act"
+    ],
+    [
+      "What to look for",
+      "Choice, understanding, appreciation and reasoning",
+      "Knows the act, the property, the plan and the natural heirs",
+      "Understands the proceedings and can consult with the lawyer",
+      "Depends on the local test, such as M'Naghten or ALI"
+    ],
+    [
+      "Standard or landmark",
+      "In re Maida Yetter (1973)",
+      "Four elements, with the bar set particularly low",
+      "Dusky v. U.S. (1960)",
+      "M'Naghten (1843); ALI (1962)"
+    ],
+    [
+      "Common trap",
+      "A delusion or commitment alone does not remove it",
+      "An Alzheimer diagnosis or poor orientation alone does not remove it",
+      "Psychosis at the time of the act does not settle it",
+      "Recovery before trial does not rule it out"
+    ]
+  ],
+  "keys": [
+    "Fix the **time** first: now, when the will was signed, during the proceedings, or at the act.",
+    "A **diagnosis** alone never answers any of the four questions.",
+    "The clinician assesses **capacity**; a **court** decides competence."
+  ],
+  "links": [
+    {
+      "ch": "ch58-01",
+      "sec": "s5801-a3",
+      "label": "Decision-Making Capacity and Competence"
+    },
+    {
+      "ch": "ch58-01",
+      "sec": "s5801-b2",
+      "label": "Testamentary capacity and undue influence"
+    },
+    {
+      "ch": "ch58-01",
+      "sec": "s5801-b3",
+      "label": "Criminal competencies"
+    },
+    {
+      "ch": "ch58-01",
+      "sec": "s5801-b4",
+      "label": "Criminal responsibility and the insanity defense"
+    }
+  ]
+},
+{
+  "id": "ethical-schools-5802",
+  "title": "Five schools of ethical thought",
+  "summary": "The same case can be argued in five ways. Listen for what each argument treats as most important.",
+  "items": [
+    "Deontology",
+    "Utilitarianism",
+    "Justice-based",
+    "Virtue-based",
+    "Care ethics"
+  ],
+  "rows": [
+    [
+      "Key test",
+      "Duty",
+      "Outcome",
+      "Fairness",
+      "Character",
+      "Relationship and empathy"
+    ],
+    [
+      "Question to ask",
+      "What does duty require?",
+      "What brings the most good to the most people?",
+      "Is each person treated with respect and fairness?",
+      "What would a virtuous person do?",
+      "Has everyone been heard, and are relationships protected?"
+    ],
+    [
+      "Names to know",
+      "Immanuel Kant",
+      "Jeremy Bentham, John Stuart Mill",
+      "John Rawls",
+      "John Gregory, Thomas Percival",
+      "Carol Gilligan"
+    ],
+    [
+      "Signature idea",
+      "Categorical imperative",
+      "Greatest good; judge the act or the rule",
+      "Veil of ignorance",
+      "Humanity, competence and self-effacement",
+      "Attentiveness, responsiveness and interdependence"
+    ],
+    [
+      "Strength",
+      "Some duties, such as respecting persons, hold almost everywhere",
+      "Even-handed weighing of interests helps public policy",
+      "Shows respect for persons; aims at equality",
+      "Values inner qualities over outside rules",
+      "Gives weight to the practical side of caring"
+    ],
+    [
+      "Limit",
+      "Duty is put above outcomes and relationships",
+      "The minority may have to give up too much",
+      "Narrows clinical decisions to fairness",
+      "A virtuous motive can still lead to a wrong act",
+      "Ambiguity can be hard to bear"
+    ]
+  ],
+  "keys": [
+    "If the act is right or wrong **whatever the result**, think of **deontology**. If only the **result** counts, think of **utilitarianism**.",
+    "Both justice-based and care ethics show **respect for persons**: one through **fairness**, the other through **listening and relationships**.",
+    "Rawls also speaks about society, but **each person's worth** comes first. That separates him from the utilitarians.",
+    "If the argument rests on **who the doctor is** and not on a rule or result, think of **virtue-based ethics**."
+  ],
+  "links": [
+    {
+      "ch": "ch58-02",
+      "sec": "s5802-a2",
+      "label": "Five ethical schools compared"
+    },
+    {
+      "ch": "ch58-02",
+      "sec": "s5802-a3",
+      "label": "Duty and consequences: Kant, Bentham and Mill"
+    },
+    {
+      "ch": "ch58-02",
+      "sec": "s5802-a4",
+      "label": "Justice, virtue and care: Rawls, Gregory, Percival and Gilligan"
+    }
+  ]
 }
 ];
