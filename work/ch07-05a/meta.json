@@ -1,0 +1,13 @@
+{
+ "intro": "Personality tests measure enduring traits in a systematic way. They are costly, so they belong to selected patients with a clear clinical question. Their worth rests on norms, validity and reliability. The MMPI family, the PAI, the MCMI-III, the PID-5 and the NEO inventories each suit different questions and different patients.",
+ "objectives": [
+  "Decide when personality testing is worth ordering and frame a clear referral question",
+  "Distinguish narrow-band from broad-band tests and match each to a clinical need",
+  "Judge a test by its normative sample, validity and reliability",
+  "Tell face, criterion, concurrent, predictive and factor validity apart",
+  "Interpret MMPI-2 validity scales, clinical scales and code types without treating a scale name as a diagnosis",
+  "Compare the MMPI-2, MMPI-2-RF and MMPI-3",
+  "Select among the PAI, MCMI-III, PID-5, NEO inventories and rapid instruments for a given patient"
+ ],
+ "seed": "c"
+}

@@ -1,0 +1,247 @@
+{
+ "intro": "Mood disorders are common, disabling and often missed, and they carry a real risk of suicide. Learning them starts with clear definitions: full episodes, the milder states around them, and the border between unipolar and bipolar illness. Many of these ideas are very old. Following them from Greek and Roman medicine to Kraepelin and the unipolar-bipolar split helps explain how mood disorders are classified today.",
+ "objectives": [
+  "Explain why prevalence figures for depression differ between surveys",
+  "Compare the continuum, separate-category and polarity views of mood disorders",
+  "Identify the gaps in care and training that leave mood disorders undertreated",
+  "Distinguish major depressive disorder, bipolar disorder, dysthymia and cyclothymia",
+  "Recognize subthreshold mood states and common comorbid conditions",
+  "Match ancient writers and humors to the mood states they described",
+  "Describe Kraepelin's arguments for manic-depressive illness and the later unipolar-bipolar split"
+ ],
+ "summary": "How common and disabling mood disorders are, how the main syndromes and milder states are defined, and how ideas about them grew from black bile to the unipolar-bipolar split.",
+ "short": "Mood Disorders: Scope & History",
+ "glossary": [
+  [
+   "Affective disorder",
+   "The wider label that takes in both mood and anxiety disorders; earlier DSM editions used affective disorders for what are now called mood disorders.",
+   "Section 13.1a"
+  ],
+  [
+   "Mood",
+   "A sustained emotional state.",
+   "Section 13.1a"
+  ],
+  [
+   "Affect",
+   "The outward expression of the emotion of the moment.",
+   "Section 13.1a"
+  ],
+  [
+   "Bipolar spectrum",
+   "A family of conditions that puts recurrent depressions together with classic bipolar disorder and bipolar II.",
+   "Section 13.1a"
+  ],
+  [
+   "Mixed episode",
+   "Depression and mania or hypomania present at the same time, not one after the other.",
+   "Section 13.1a"
+  ],
+  [
+   "Dysthymic disorder",
+   "A low-grade, on-and-off, long-lasting depression from which major depressive episodes may arise.",
+   "Section 13.1a"
+  ],
+  [
+   "Cyclothymic disorder",
+   "A pattern of many short periods of hypomania alternating with many short periods of depression.",
+   "Section 13.1a"
+  ],
+  [
+   "Trait bipolar condition",
+   "Cyclothymic features that never progress to a full mood episode.",
+   "Section 13.1a"
+  ],
+  [
+   "Oligosymptomatic state",
+   "A mood state with few symptoms that falls short of a full syndrome.",
+   "Section 13.1a"
+  ],
+  [
+   "Involutional melancholia",
+   "An old name for a state of severe anxiety, irritability, agitation and delusions at 40 to 65 years.",
+   "Section 13.1a"
+  ],
+  [
+   "Melancholia",
+   "A Greek term that means black bile, used for a state of low spirits, poor sleep, poor appetite and restlessness.",
+   "Section 13.1a"
+  ],
+  [
+   "Hyperthymic temperament",
+   "The modern name for the sanguine temperament: active, friendly and fond of jokes.",
+   "Section 13.1a"
+  ],
+  [
+   "Six non-natural things",
+   "Burton's environmental causes of melancholy, such as diet, alcohol, biologic rhythms and strong passions.",
+   "Section 13.1a"
+  ],
+  [
+   "Tristimania",
+   "Benjamin Rush's name for melancholia in which sadness leads.",
+   "Section 13.1a"
+  ],
+  [
+   "Lypemania",
+   "Esquirol's name, meaning sorrowful insanity, for melancholia rooted in mood.",
+   "Section 13.1a"
+  ],
+  [
+   "Monomania",
+   "Esquirol's idea of a partial insanity ruled by one delusion.",
+   "Section 13.1a"
+  ],
+  [
+   "Circular insanity",
+   "Falret's name for the illness that joins mania and depression.",
+   "Section 13.1a"
+  ],
+  [
+   "Folie à double forme",
+   "Baillarger's name for the illness that joins mania and depression.",
+   "Section 13.1a"
+  ],
+  [
+   "Endogenous affective disorder",
+   "Kraepelin's group of mood disorders with a somatic cause, set apart from psychogenic depression.",
+   "Section 13.1a"
+  ]
+ ],
+ "lookalike": {
+  "id": "moodtypes-1301a",
+  "title": "Four mood patterns that get confused",
+  "summary": "Two full syndromes and the two milder patterns they often grow from. Polarity and depth of episodes tell them apart.",
+  "items": [
+   "Major depressive disorder",
+   "Bipolar disorder",
+   "Dysthymic disorder",
+   "Cyclothymic disorder"
+  ],
+  "rows": [
+   [
+    "Level",
+    "Full syndrome",
+    "Full syndrome",
+    "Subthreshold",
+    "Subthreshold"
+   ],
+   [
+    "Polarity",
+    "Depression only",
+    "Usually both; a minority have only manias",
+    "Depression only",
+    "Both, in short alternating periods"
+   ],
+   [
+    "Defining pattern",
+    "One depressive episode or several",
+    "At least one manic or hypomanic episode",
+    "Low-grade, on-and-off, long-lasting depression",
+    "Many short hypomanic and depressive periods"
+   ],
+   [
+    "Link between levels",
+    "Often arises from dysthymia",
+    "Outpatient forms often arise from cyclothymia",
+    "May lead to a major depressive episode",
+    "May lead to bipolar episodes"
+   ],
+   [
+    "If it never progresses",
+    "Not applicable",
+    "Not applicable",
+    "Trait depressive condition",
+    "Trait bipolar condition"
+   ]
+  ],
+  "keys": [
+   "Ask about past **hypomania**. Recurrent depression with hypomania points to **bipolar II**, not recurrent MDD.",
+   "Ask what the person was like **before** the episode. Long-standing mild gloom points to **dysthymia** underneath.",
+   "Many **short** highs and lows without a full episode point to **cyclothymia**."
+  ],
+  "links": [
+   {
+    "ch": "ch13-01a",
+    "sec": "s1301a-a4",
+    "label": "Defining Major Depression and Bipolar Disorder"
+   },
+   {
+    "ch": "ch13-01a",
+    "sec": "s1301a-a5",
+    "label": "Dysthymia and Cyclothymia"
+   }
+  ]
+ },
+ "pretest": [
+  "c1301a-aa04",
+  "c1301a-aa07",
+  "c1301a-aa12",
+  "c1301a-aa16",
+  "c1301a-aa20",
+  "c1301a-aa23",
+  "c1301a-aa28",
+  "c1301a-aa32"
+ ],
+ "visual": {
+  "sec": "s1301a-a6",
+  "block": {
+   "type": "heatmap",
+   "title": "What travels with which mood disorder",
+   "cols": [
+    "Depressive disorders",
+    "Bipolar I",
+    "Bipolar II"
+   ],
+   "rows": [
+    {
+     "label": "Anxiety disorders (general)",
+     "v": [
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Panic, social phobia, obsessive-compulsive states",
+     "v": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Alcohol, stimulants or both",
+     "v": [
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Physical illness",
+     "v": [
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Cerebral and cardiovascular factors",
+     "v": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "No specific pattern given here",
+    "Suggested link, still being studied",
+    "More often than chance",
+    "Considerable overlap or particularly likely"
+   ],
+   "note": "The cerebral and cardiovascular link concerns late-onset psychotic depression. A zero does not mean that the two never occur together."
+  }
+ }
+}

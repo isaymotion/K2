@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1308b-a4",
+  "old_fact": "TRH test dose printed as 500 mg",
+  "new_fact": "500 micrograms. The guide table keeps the printed value marked \"as printed\" with the correction; no card uses the dose in mg",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1308b-b5",
+  "old_fact": "infliximab helps when CRP is above 5 mg/L (and for suicidal ideation); placebo significantly better below 5",
+  "new_fact": "no overall benefit; the CRP finding is exploratory; no anti-inflammatory drug is approved for depression. c1308b-aa38, p1308b-aa06, d1308b-bb13, d1308b-bb15, hy1308b-a11 and hy1308b-b5 must say \"exploratory\" or \"post hoc\" and must not teach infliximab or any anti-inflammatory as a treatment to choose by CRP",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1308b-b7",
+  "old_fact": "serotonin transporter s allele as a trait marker",
+  "new_fact": "not supported in large samples (Border 2019). f1308b-bb21 must be reworded or cut",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: sirukumab and the CRP cut-off of 8, omega-3 trials, the mega-analysis (sample and effect size), lurasidone and CRP, CRP above 1 mg/L and drug choice (post hoc: never a case key for choosing a drug), CRP above 3 mg/L in 30% to 45%, BDNF at 126% of baseline, interferon-alpha rates, 42% higher suicide risk after infection, nefazodone and agomelatine (not approved in the United States), hyperintensities. Treatment-choice cases must not key an unapproved or post hoc strategy.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

@@ -1,0 +1,317 @@
+({
+"c0704a-aa01": [
+"A pathognomonic sign speaks for itself and is a habit of behavioral neurology and neuropsychiatry. Resting on such signs alone would not set the neuropsychologist apart or answer a causation question.",
+"",
+"Imaging is combined with measures of thinking and emotion and does not replace them. A scan alone cannot describe this man's cognitive complaints.",
+"Leaving out emotional factors is wrong, especially in a man with depression. Neuropsychologists weigh them alongside history and test pattern.",
+"Internal norms from long bedside experience are what behavioral neurologists and neuropsychiatrists lean on. The neuropsychologist's distinct tool is the standardized test with published norms."
+],
+"c0704a-aa02": [
+"",
+"A neurology residency is medical specialty training and is not a step on this psychology pathway. After internship comes a postdoctoral residency in the specialty.",
+"Neuropsychiatry is a neighboring discipline centered on the mental status examination. A fellowship in it is not how a psychologist reaches neuropsychology board eligibility.",
+"A neuroimaging diploma is not part of the usual route. The remaining step before board eligibility is postdoctoral residency.",
+"A second doctorate is not required, since her doctoral study is already done. What remains is postdoctoral residency."
+],
+"c0704a-aa03": [
+"Base rates tell how common a condition is in the referring setting. They do not describe a judgment drawn from one clinician's experience of how speech sounds.",
+"Demographic norms are published reference data matched on features such as age and education, applied to test scores. No score was used here.",
+"Double dissociation is evidence for localization, where two lesions give opposite results on two tests. One patient's speech judged by ear shows nothing of the kind.",
+"Standardized administration means giving a test the same way so scores can be compared. The neuropsychiatrist gave no test.",
+""
+],
+"c0704a-aa04": [
+"",
+"Bilateral dominance means both hemispheres share a function such as language. The study compares two lesion sites with opposite task failures and says nothing about sharing between sides.",
+"A motor deficit could distort scores, but none is reported. It would not explain why each group passes one task and fails the other in mirror fashion.",
+"Neglect is failure to attend to the space opposite a lesion. The finding here is a crossed pattern between face and word tasks, not a one-sided spatial bias.",
+"Mass action would tie the loss to how much tissue is damaged, whatever the site. Here the site decides which task fails, which argues for localization."
+],
+"c0704a-aa05": [
+"A fixed Halstead-Reitan battery is a lengthy set of tests given in the same way to each patient. Adding language tests because of what early results showed is a flexible step.",
+"",
+"Cytoarchitectonic mapping divides cortex by cell patterns under the microscope, as Brodmann did. It is not a way of choosing tests for a patient.",
+"Connectivity analysis is a functional imaging method. No scan is involved in this stepwise choice of tests.",
+"A mental status examination judged by internal norms is the approach of behavioral neurology and neuropsychiatry. She received a core test set followed by targeted tests."
+],
+"c0704a-aa06": [
+"MRI has already shown where the stroke is, so confirming the site is now a minor use of testing. The open question is what the lesion does to his thinking and behavior.",
+"",
+"Testing remains useful after a lesion is known, for describing strengths and weaknesses and for planning. It is not limited to the search for a lesion.",
+"Testing never replaces the history. An evaluation reads test performance together with medical and psychosocial history.",
+"This reverses the facts. Imaging now shows lesions readily, which is why finding them is a less critical job for testing."
+],
+"c0704a-aa07": [
+"A brainstem site does not account for this set of higher cognitive signs. Right-left confusion, finger agnosia and number alexia point to the left hemisphere.",
+"",
+"A cerebellar site does not explain finger agnosia, right-left disorientation or misreading of numbers. These are left hemisphere signs.",
+"Frontal pole damage does not fit this cluster. The signs together, with detail-poor copying, lateralize to the left hemisphere.",
+"Right hemisphere damage would more likely give neglect, spatial dyscalculia and copies that lose the overall shape. He keeps the outline and loses details."
+],
+"c0704a-aa08": [
+"The left inferior frontal gyrus is the traditional Broca site and a site of progressive nonfluent aphasia. Damage there affects speech production, not dressing or awareness of deficit.",
+"The left arcuate fasciculus is linked to conduction aphasia, a repetition problem. None of her signs involves language.",
+"The left temporoparietal junction is the site tied to logopenic aphasia, with word-finding and repetition trouble. Her signs are spatial and involve denial of illness.",
+"",
+"The left anterior temporal lobe is the site of semantic dementia, with loss of word meaning. It does not explain dressing apraxia, misaligned sums or anosognosia."
+],
+"c0704a-aa09": [
+"",
+"Bilateral language is found in only about 20% of left-handed people. Most are left dominant.",
+"Language is lateralized in most people, including most left-handers. The difference in left-handers is that the side is less predictable.",
+"Left-handers are not a mirror image of right-handers. About two-thirds still have language in the left hemisphere.",
+"Right dominance occurs in only about 20% of left-handers, far from nearly all."
+],
+"c0704a-aa10": [
+"Global aphasia removes comprehension and repetition along with production. He follows requests well.",
+"Semantic dementia is a progressive loss of word meaning and object knowledge. His problem began after a stroke and is one of effortful, agrammatic output.",
+"Wernicke aphasia gives fluent speech with poor comprehension and little awareness of errors. He understands well and corrects himself.",
+"Ideational apraxia is a failure to choose objects or order the steps of an action. It is not a language disorder.",
+""
+],
+"c0704a-aa11": [
+"",
+"Fine motor control concerns dexterity, tested with tasks such as a pegboard. Her trouble is understanding language.",
+"Speech production is relatively kept, since she talks fluently. A primary production deficit would sound nonfluent, as in Broca aphasia.",
+"A repetition deficit in isolation marks conduction aphasia, where comprehension is largely preserved. She does not follow spoken instructions.",
+"Volition is the executive capacity to form a goal and feel moved to reach it. It does not account for fluent, meaningless speech with poor understanding."
+],
+"c0704a-aa12": [
+"Broca aphasia would make his speech effortful and nonfluent. He talks well.",
+"Wernicke aphasia would impair his understanding of others. His comprehension is intact.",
+"Global aphasia affects production, comprehension and repetition together. Only repetition fails here.",
+"Ideomotor apraxia is a disorder of the timing and spatial form of limb movements. Difficulty repeating a phrase is a language sign.",
+""
+],
+"c0704a-aa13": [
+"Logopenic aphasia is a progressive variant with word-finding and repetition trouble. It does not describe a large acute stroke with loss of nearly all language.",
+"Conduction aphasia spares most production and comprehension while repetition fails. She has lost all three.",
+"Broca aphasia leaves comprehension relatively intact. She does not follow commands.",
+"Akinetic mutism is the extreme form of failed response initiation with anterior cingulate damage. Her loss of comprehension and repetition after a middle cerebral artery stroke is aphasia.",
+""
+],
+"c0704a-aa14": [
+"Locating a blocked artery is a vascular question, not something cognitive tests answer. Her trouble has also worsened slowly over two years.",
+"",
+"Surgical safety is not at issue in a suspected degenerative aphasia. Testing is needed to characterize the language problem against her other abilities.",
+"Testing defines a language profile that is commonly linked to a certain pathology, but it cannot identify the protein in one person's brain.",
+"Testing cannot tell whether a degenerative decline will halt. Repeat assessments can only track its course."
+],
+"c0704a-aa15": [
+"Nothing suggests a wrong-sided scan. Limb apraxia after right hemisphere damage does occur, only less often.",
+"There is a difference, because limb apraxia is more frequent after left than right hemisphere damage. The gap is simply smaller than for language.",
+"His normal language after a right hemisphere stroke gives no reason to think language sits on the right. Praxis and language lateralize to different degrees.",
+"",
+"This reverses the pattern. Limb apraxia is more common after left hemisphere damage."
+],
+"c0704a-aa16": [
+"Limb apraxia does follow stroke, including left parietal, temporal and frontal lesions. The problem here is separating it from her other deficits.",
+"Failing to show object use proves nothing about visual attention. Poor comprehension and weakness could both explain the failures.",
+"",
+"Limb apraxia is in fact more frequent after left hemisphere damage.",
+"A bedside screening assessment is available, although standardized tests are few. The obstacle here is her aphasia and weakness."
+],
+"c0704a-aa17": [
+"Dressing apraxia is difficulty putting on clothes and goes with right hemisphere damage. His fault is in how a tool is moved.",
+"Finger agnosia is failure to identify fingers. It does not describe badly aimed cutting strokes.",
+"Neglect means missing stimuli or not acting in the space opposite the lesion. His movements are mistimed and misdirected, not confined to one side.",
+"Ideational apraxia shows as the wrong object or steps in the wrong order. He picks the right knife, and the movement itself is faulty.",
+""
+],
+"c0704a-aa18": [
+"Dressing apraxia concerns putting on garments. Her errors are in the order of steps while making tea.",
+"",
+"Conduction aphasia is a language disorder of repetition. Nothing here concerns speech.",
+"Ideomotor apraxia spoils the timing and spatial form of each movement. Hers are smooth and well aimed, and the sequence is what fails.",
+"Neglect would cause her to miss items or space on one side. Doing steps out of order is not a one-sided failure."
+],
+"c0704a-aa19": [
+"",
+"Finger agnosia is inability to identify fingers and is a left hemisphere sign. It does not explain uneaten food on one side.",
+"His visual fields are normal, so a field cut cannot be the cause. Neglect is failure to attend despite intact primary sensation.",
+"Anosognosia for hemiparesis is unawareness of weakness, and his strength is normal. His problem is ignoring the left side of space.",
+"Ideational apraxia is an error of object choice or step order. It does not produce a left-sided omission."
+],
+"c0704a-aa20": [
+"Naming objects tests language. It does not show whether one side of space is being ignored.",
+"Phrase repetition probes aphasia, especially the conduction type, not spatial attention.",
+"Picking learned words from a list tests recognition memory. It is not a measure of neglect.",
+"Squeezing a hand checks grip and motor response. Neglect is not explained by weakness and needs a spatial task.",
+""
+],
+"c0704a-aa21": [
+"A call bell on the left sits in the space he neglects, so he may not find it when he needs it.",
+"Darkening the room does not draw attention to the left and would make visitors harder to see.",
+"Visitors standing on his left would be in the neglected space and are likely to be missed. They should approach from his right.",
+"With his left side toward the door, people arrive in the space he ignores. The neglected side should face away from the door.",
+""
+],
+"c0704a-aa22": [
+"Losing the overall square is the typical right hemisphere error, so Patient 1 does not fit left-sided damage.",
+"",
+"Patient 2 keeps the outline and errs on a detail, which is the left hemisphere pattern.",
+"Left hemisphere damage tends to keep the overall shape. Patient 1 has lost it, which points to the right.",
+"Right hemisphere damage would break the configuration. Patient 2 keeps the square and misses an inner piece, which points to the left."
+],
+"c0704a-aa23": [
+"A comprehension deficit would hamper both learning the words and choosing among them. His accurate recognition argues against it.",
+"Failed consolidation would leave little stored to recognize. He identifies nearly all the words.",
+"A storage problem lowers recognition as well as free recall. His recognition is nearly complete.",
+"Words that never registered could not be recognized later. He clearly took them in.",
+""
+],
+"c0704a-aa24": [
+"The anterior cingulate circuit governs response initiation and inhibition. It is not the main system for holding new material over a delay.",
+"The arcuate fasciculus is linked to repetition in conduction aphasia. Her initial learning of the story is good.",
+"",
+"Orbitofrontal damage mainly changes personality, with lability and impulsivity. A loss on both recall and recognition points to storage instead.",
+"The occipitoparietal 'how' circuit guides the timing and form of movements and is tied to ideomotor apraxia, not story memory."
+],
+"c0704a-aa25": [
+"",
+"Rapid forgetting would mean losing what was first learned. He keeps most of what he took in.",
+"Loss of semantic knowledge affects word meaning and knowledge of objects. His weakness is in taking in new information while distracted.",
+"Nothing indicates aphasia or a repetition problem. Easy distractibility points to attention.",
+"No spatial memory problem or right-sided lesion is described. His poor score is on story recall with distractibility."
+],
+"c0704a-aa26": [
+"Dorsolateral damage mainly affects working memory, hypothesis forming and word generation. His working memory is intact and the change is in personality.",
+"Anterior cingulate damage reduces initiation, up to akinetic mutism, and weakens response inhibition on go-no go tasks. Marked lability and change of social manner point to orbitofrontal cortex.",
+"The occipitotemporal 'what' system holds knowledge of what objects are for. It is not a prefrontal circuit for personality.",
+"",
+"Medial temporal damage mainly disturbs the storage of new memories. His problem is impulsive, labile behavior."
+],
+"c0704a-aa27": [
+"The left temporoparietal region is tied to logopenic aphasia. He has no language complaint; he fails to start activity.",
+"Dorsolateral damage shows as poor working memory, reasoning and word generation. The striking feature here is lack of initiation.",
+"The occipitoparietal 'how' circuit shapes skilled movement. It does not govern the drive to start acting.",
+"",
+"Orbitofrontal damage tends to produce impulsivity and emotional instability, close to the opposite of sitting contentedly and doing nothing."
+],
+"c0704a-aa28": [
+"Orbitofrontal damage mainly alters personality, and hers is unchanged.",
+"",
+"Medial temporal and diencephalic damage impairs storage of new memories. Holding information in mind, generating words and grouping by category are prefrontal tasks.",
+"Anterior cingulate damage mainly disturbs initiation and inhibition of responses. Her cluster of working memory, fluency and categorization fits the dorsolateral circuit.",
+"The occipitotemporal 'what' system concerns knowledge of objects. It does not explain poor working memory and fluency."
+],
+"c0704a-aa29": [
+"Phrase repetition checks for aphasia and says nothing about hand speed or dexterity.",
+"",
+"Confrontation naming is a language test. The question is whether slow or weak hands lowered the timed score.",
+"Line bisection screens for visual neglect. It does not measure motor speed, strength or dexterity.",
+"Word-list recognition separates storage from retrieval in memory. It cannot show a motor confound."
+],
+"c0704a-aa30": [
+"One mismatched patient does not make a test invalid for everyone. The problem is the fit between these norms and this man.",
+"A retrieval deficit would need poor recall with good recognition, which is not reported. The low score itself is not yet interpretable.",
+"Nothing shows a language disorder. Testing in a second language is not evidence of aphasia.",
+"A medial temporal lesion cannot be inferred from one memory score read against unsuitable norms. Schooling and language could explain it.",
+""
+],
+"c0704a-bb01": [
+"",
+"Specificity is how well a test clears people who do not have a disease. No comparison with diagnostic status is made here.",
+"Negative predictive value is the chance of no disease after a negative result. This design has no disease groups or positive and negative calls.",
+"Internal consistency asks whether items within the test measure the same thing. The comparison here is between two occasions.",
+"Criterion validity compares scores with an outside standard of the same skill or a diagnosis. Here the test is compared only with itself."
+],
+"c0704a-bb02": [
+"",
+"A single measure is not more specific just because it is low, and it is usually less reliable than a composite.",
+"Averaging percentiles by hand is not a validated way to combine scores. The composite index already pools the measures properly.",
+"One low delayed score with an average composite does not establish amnestic mild cognitive impairment.",
+"One discrepant subtest does not invalidate the scale. Single tests vary more than composites."
+],
+"c0704a-bb03": [
+"High average spans the 75th to 90th percentiles, far above the 15th.",
+"Below average is the label for the 2nd to 8th percentiles. The 15th lies above that band.",
+"Average starts at the 25th percentile and runs to the 74th.",
+"Exceptionally low is reserved for scores under the 2nd percentile.",
+""
+],
+"c0704a-bb04": [
+"Test-retest stability asks whether scores repeat across occasions. It does not link them to managing money or medicines.",
+"",
+"The base rate is how common a condition is in the referring setting. It is not a property of the test.",
+"Internal consistency concerns how well the items hang together, not whether scores predict daily tasks.",
+"Agreement between examiners asks whether different testers obtain similar scores. Home functioning is not part of that."
+],
+"c0704a-bb05": [
+"Dementia would be expected to lower related scores in a consistent pattern with a fitting history. He has neither.",
+"A focal frontal lesion would cluster deficits in frontal functions. His low scores are in unrelated domains.",
+"Nothing in the history suggests a head injury, and scattered low scores alone cannot establish one.",
+"",
+"Low effort cannot be inferred from a few stray low scores, which healthy people commonly produce on long batteries."
+],
+"c0704a-bb06": [
+"A sensitivity of 95 percent is high. The doubt is whether that figure holds outside the study's sharply separated groups.",
+"",
+"Nothing in the study design prevents repeat testing of a patient. The issue is who was compared.",
+"Sensitivity and specificity are both reported as 95 percent, so nothing shows that one must be lower.",
+"Healthy or disease-free people are needed to estimate specificity. The limitation is that only carefully screened volunteers were set against definite cases."
+],
+"c0704a-bb07": [
+"No test result replaces the history, least of all one with a predictive value under the base rate.",
+"A 48 percent positive predictive value means about half of positive results are wrong, so a positive result confirms nothing.",
+"Finding nearly all cases is sensitivity. The figure given is positive predictive value.",
+"The base rate describes the referred population. A weak predictive value does not show that it is wrong.",
+""
+],
+"c0704a-bb08": [
+"No memory test has perfect specificity. In dementia testing, results tend to be more sensitive than specific.",
+"A relative's report adds weight, but it does not override testing. The two are read together.",
+"",
+"Both men have three low scores, so number does not distinguish them. The difference is the pattern and the history.",
+"Motor and attention tasks can be valid measures. Scattered low scores without a matching history are simply weak evidence."
+],
+"c0704a-bb09": [
+"A subcortical dementia cannot be inferred when her scores match those of her age peers.",
+"",
+"Nonamnestic mild cognitive impairment requires a deficit in nonmemory functions. Against people her age she shows none.",
+"No mood symptoms are described. Slower timed performance is expected at her age.",
+"Alzheimer disease is not suggested by average scores for age on timed tasks, with no memory decline described."
+],
+"c0704a-bb10": [
+"",
+"Delayed recall of a word list is sensitive to brain damage, so it would underestimate his earlier level.",
+"Motor speed can fall after brain injury or illness and reflects little of prior intellectual level.",
+"Divided attention is easily disrupted by brain disease and cannot serve as a baseline.",
+"Timed symbol copying depends on speed, which illness readily lowers. Crystallized knowledge holds up better."
+],
+"c0704a-bb11": [
+"Early dementia is not supported when scores match what his schooling predicts and no decline is shown.",
+"Scores 1 standard deviation below average are around the 16th percentile, which is low average. Exceptionally low means under the 2nd percentile.",
+"",
+"A minor crash and scores at the expected level do not prove diffuse injury.",
+"Nothing indicates poor effort. Performance at the expected premorbid level needs no such explanation."
+],
+"c0704a-bb12": [
+"One standard deviation above the mean is a T score of 60.",
+"The mean is a T score of 50.",
+"",
+"Three standard deviations below the mean is a T score of 20.",
+"One standard deviation below the mean is a T score of 40. A score of 30 is a full step lower."
+],
+"c0704a-bb13": [
+"",
+"Adding a fixed number of points has no validated basis and would not correct for language or cultural differences.",
+"Imperfect norms do not justify refusing assessment. A better-suited examiner can be sought, and limits can be stated.",
+"Testing in English with standard norms would confuse limited language with memory impairment.",
+"Education helps estimate premorbid level but cannot measure his current memory."
+],
+"c0704a-bb14": [
+"Counting impaired scores still depends on norms that do not fit her, and healthy people often have some low scores.",
+"A firm diagnosis from the single lowest score overreads the data. Conclusions should stay tentative.",
+"Norms from another ethnic or linguistic group may correct for the wrong thing and should not be applied strictly.",
+"",
+"Young adult norms would add an age mismatch to the language and cultural one."
+],
+"c0704a-bb15": [
+"",
+"Motor strength says nothing reliable about learning ability, and the rest cannot be inferred from it.",
+"Distractibility during severe mania is part of the acute state and cannot support a learning disorder diagnosis.",
+"Age correction does not remove the effect of acute mania on performance.",
+"Severe mania can affect cognition enough to make formal scores invalid."
+]
+})

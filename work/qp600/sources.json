@@ -1,0 +1,87 @@
+[
+ {
+  "m": "Am J Clin Nutr review of folate and vitamin B-12 biomarkers (PMC)",
+  "label": "Review of biomarkers and laboratory assessment of folate and vitamin B-12 status, Am J Clin Nutr 2011 (PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3142735"
+ },
+ {
+  "m": "American Family Physician 2003, vitamin B12 deficiency",
+  "label": "Vitamin B12 deficiency, Am Fam Physician 2003",
+  "url": "https://www.aafp.org/afp/2003/0301/p979"
+ },
+ {
+  "m": "AAFP Choosing Wisely collection, contrast media and seafood allergy",
+  "label": "American Family Physician, Choosing Wisely: no link between seafood allergy and reactions to contrast media",
+  "url": "https://www.aafp.org/pubs/afp/collections/choosing-wisely/194.html"
+ },
+ {
+  "m": "J Emerg Med 2010 review of radiocontrast, iodine and seafood allergy",
+  "label": "The relationship of radiocontrast, iodine, and seafood allergies: a medical myth exposed, J Emerg Med 2010",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20045605/"
+ },
+ {
+  "m": "J Gen Intern Med review of the QT interval and torsades de pointes (PMC)",
+  "label": "Review of QT interval measurement and the risk of torsades de pointes for hospital practice (PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7080915"
+ },
+ {
+  "m": "Curr Med Res Opin 2013, QT interval prolongation and the risk of torsades de pointes",
+  "label": "QT interval prolongation and the risk of torsades de pointes: essentials for clinicians, Curr Med Res Opin 2013",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24020938/"
+ },
+ {
+  "m": "EXTRIP Workgroup 2015, extracorporeal treatment for lithium poisoning (PMC)",
+  "label": "Extracorporeal treatment for lithium poisoning: systematic review and recommendations from the EXTRIP Workgroup, Clin J Am Soc Nephrol 2015 (PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+ },
+ {
+  "m": "Clozapine treatment recommendations by ANC (tables in a 2022 CNS Drugs review, PMC)",
+  "label": "Clozapine treatment recommendations based on absolute neutrophil count, adapted from the US prescribing information (tables in a 2022 review, PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9243911/table/Tab6"
+ },
+ {
+  "m": "Clozapine prescribing information",
+  "label": "Label: clozapine (DailyMed)",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=clozapine"
+ },
+ {
+  "m": "APA DSM-5 Level 2 Mania measure for adults (Altman Self-Rating Mania Scale)",
+  "label": "American Psychiatric Association, DSM-5 Level 2, Mania, Adult (Altman Self-Rating Mania Scale): scoring instructions",
+  "url": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM5_Level-2-Mania-Adult.pdf"
+ },
+ {
+  "m": "Wikipedia, Altman Self-Rating Mania Scale",
+  "label": "Wikipedia: Altman Self-Rating Mania Scale (original 0 to 4 item scoring)",
+  "url": "https://en.wikipedia.org/wiki/Altman_Self-Rating_Mania_Scale"
+ },
+ {
+  "m": "Arch Neuropsychiatry 2022 (SANS 25 items in five domains, SAPS 34 items in four domains)",
+  "label": "Archives of Neuropsychiatry 2022: description of the SANS (25 items, five domains) and SAPS (34 items, four domains)",
+  "url": "https://www.noropsikiyatriarsivi.com/sayilar/2022/59_1/en/npa_59-1_14-20.pdf"
+ },
+ {
+  "m": "Shirley Ryan AbilityLab, Rehabilitation Measures Database: Montreal Cognitive Assessment",
+  "label": "Shirley Ryan AbilityLab, Rehabilitation Measures Database: Montreal Cognitive Assessment (cut-off, education point, training requirement)",
+  "url": "https://sralab.org/rehabilitation-measures/montreal-cognitive-assessment"
+ },
+ {
+  "m": "Study of agreement on interpersonal problem areas in IPT (PMC)",
+  "label": "Study of clinician agreement on the four interpersonal problem areas of IPT (PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3330600"
+ },
+ {
+  "m": "Richards 2016, COBRA trial of behavioural activation versus CBT, Lancet (PMC)",
+  "label": "Richards DA et al., Cost and Outcome of Behavioural Activation versus Cognitive Behavioural Therapy for Depression (COBRA), Lancet 2016 (PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007415"
+ },
+ {
+  "m": "Mapping genomic loci implicates genes and synaptic biology in schizophrenia",
+  "label": "Trubetskoy V et al. (PGC), Nature 2022: 287 schizophrenia loci",
+  "url": "https://doi.org/10.1038/s41586-022-04434-5"
+ },
+ {
+  "m": "Evaluating historical candidate genes for schizophrenia",
+  "label": "Farrell MS et al., Evaluating historical candidate genes for schizophrenia, Mol Psychiatry 2015",
+  "url": "https://doi.org/10.1038/mp.2015.16"
+ }
+]

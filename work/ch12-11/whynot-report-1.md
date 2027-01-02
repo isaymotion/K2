@@ -1,0 +1,2 @@
+- c1211-aa01 (minor, key correct): the stem asks for an 'additional' finding, but choices A, C and E (fall in functioning, loss of interests, delusions built on perceptions) are already stated or implied in the stem, which weakens them as distractors. Suggest trimming those details from the stem.
+- No keyed answer looked wrong, and no conflict with the guide's tables or the update box was found.

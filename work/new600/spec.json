@@ -1,0 +1,130 @@
+{
+ "entries": [
+  {
+   "id": "ch07-03",
+   "number": "7.3",
+   "title": "Practice Guidelines in Psychiatry",
+   "short": "Practice Guidelines",
+   "summary": "How psychiatric practice guidelines began, how evidence is graded and turned into recommendations, how the APA writes and updates them, and their benefits, limits, barriers and legal standing."
+  },
+  {
+   "id": "ch07-04a",
+   "number": "7.4a",
+   "title": "Neuropsychological Assessment of Adults I: Foundations and Referral Questions",
+   "short": "Neuropsych Testing: Foundations",
+   "summary": "What neuropsychologists do, how signs map to brain systems, what makes a test score trustworthy, and how to frame referrals for head injury, early dementia, depression and surgery."
+  },
+  {
+   "id": "ch07-04b",
+   "number": "7.4b",
+   "title": "Neuropsychological Assessment of Adults II: Approaches, Domains and Feedback",
+   "short": "Neuropsych Tests and Feedback",
+   "summary": "Capacity and forensic questions, ethics, approaches to testing, mental status screens, remote testing, the main tests for each cognitive domain, validity testing, and how to give results."
+  },
+  {
+   "id": "ch07-05a",
+   "number": "7.5a",
+   "title": "Personality Assessment of Adults I: Purposes, Psychometrics and Objective Tests",
+   "short": "Objective personality tests",
+   "summary": "When to order personality testing, how to judge norms, validity and reliability, and how the MMPI-2, MMPI-3, PAI, MCMI-III, PID-5, NEO and rapid instruments compare."
+  },
+  {
+   "id": "ch07-05b",
+   "number": "7.5b",
+   "title": "Personality Assessment of Adults II: Projective Tests, Behavioral Assessment and Integrated Reports",
+   "short": "Projective and Behavioral Tests",
+   "summary": "How the Rorschach, TAT, sentence completion, rapid instruments, behavioral recording and the BPRS work, where each falls short, and how an integrated report answers a referral question."
+  },
+  {
+   "id": "ch12-10",
+   "number": "12.10",
+   "title": "Neurocognition in Schizophrenia",
+   "short": "Cognition in Schizophrenia",
+   "summary": "Cognitive deficits in schizophrenia: impaired domains and their tests, course from childhood to late life, links with symptoms and daily function, limited effect of medication, cognitive remediation, and choice of assessment tools."
+  },
+  {
+   "id": "ch12-11",
+   "number": "12.11",
+   "title": "Phenotypes of Psychosis",
+   "short": "Phenotypes of Psychosis",
+   "summary": "Why DSM psychosis diagnoses overlap in biology, how the B-SNIP laboratory tasks work, and how three biomarker-defined Biotypes differ from one another."
+  },
+  {
+   "id": "ch13-01a",
+   "number": "13.1a",
+   "title": "Mood Disorders: Overview I: Scope, Definitions and History",
+   "short": "Mood Disorders: Scope & History",
+   "summary": "How common and disabling mood disorders are, how the main syndromes and milder states are defined, and how ideas about them grew from black bile to the unipolar-bipolar split."
+  },
+  {
+   "id": "ch13-01b",
+   "number": "13.1b",
+   "title": "Mood Disorders: Overview II: Models of Depression and Synthesis",
+   "short": "Models of Depression & Synthesis",
+   "summary": "Models of depression from Meyer, Freud, Beck and Seligman to biogenic amines, sleep, imaging and genes, and how an integrative view guides combined treatment."
+  },
+  {
+   "id": "ch13-02",
+   "number": "13.2",
+   "title": "Mood Disorders: Epidemiology",
+   "short": "Mood Disorders: Epidemiology",
+   "summary": "How common bipolar disorder and major depression are, who gets them, and how age, sex, social factors, season, stress, comorbidity and gaps in care shape their course, burden and mortality."
+  },
+  {
+   "id": "ch13-08a",
+   "number": "13.8a",
+   "title": "Mood Disorders: Neurobiology I: Circuits, Stress and Neurotransmitters",
+   "short": "Mood Neurobiology I",
+   "summary": "How symptoms, genes, stress, brain networks and transmitters fit together in mood disorders, from melancholia and early adversity to monoamines, GABA, glutamate and glia."
+  },
+  {
+   "id": "ch13-08b",
+   "number": "13.8b",
+   "title": "Mood Disorders: Neurobiology II: Plasticity, Hormones, Sleep, Imaging and Inflammation",
+   "short": "Mood Neurobiology: Body Systems",
+   "summary": "How growth factors, cortisol, thyroid and growth hormone, sleep, brain imaging and inflammation change in mood disorders, which findings are state or trait, and what they do and do not mean for treatment."
+  }
+ ],
+ "items": [
+  {
+   "type": "chapter",
+   "ch": "ch13-08a",
+   "text": "New: 13.8 Mood Disorders: Neurobiology, in two parts. Circuits, stress, monoamines, GABA and glutamate (13.8a); neuroplasticity, hormones, sleep, imaging and inflammation (13.8b).",
+   "href": "#/c/ch13-08a/guide",
+   "link": "Open 13.8a"
+  },
+  {
+   "type": "chapter",
+   "ch": "ch13-01a",
+   "text": "New: 13.1 Mood Disorders: Historical Introduction and Conceptual Overview, in two parts (scope, definitions and history; models of depression and the integrative synthesis), and 13.2 Mood Disorders: Epidemiology. Chapter 13 is now complete.",
+   "href": "#/c/ch13-01a/guide",
+   "link": "Open 13.1a"
+  },
+  {
+   "type": "chapter",
+   "ch": "ch12-10",
+   "text": "New: 12.10 Neurocognition in Schizophrenia and 12.11 Phenotypes of Psychosis (B-SNIP and the psychosis Biotypes).",
+   "href": "#/c/ch12-10/guide",
+   "link": "Open 12.10"
+  },
+  {
+   "type": "chapter",
+   "ch": "ch07-03",
+   "text": "New: 7.3 Practice Guidelines in Psychiatry, 7.4 Neuropsychological Assessment of Adults (two parts) and 7.5 Personality Assessment of Adults (two parts). Published tests are described, never reproduced.",
+   "href": "#/c/ch07-03/guide",
+   "link": "Open 7.3"
+  },
+  {
+   "type": "update",
+   "text": "26 update boxes in the new sections, each checked against a current source: depression genetics (697 associations at 635 loci, 2025; candidate genes such as 5-HTTLPR not supported), learned helplessness revised by its authors (2016), zuranolone, brexanolone and esketamine status, the negative lithium and infliximab trials, NESARC-III prevalence figures, cognitive remediation (130 trials, 2021), no approved drug for cognition in schizophrenia (iclepertin, 2025), xanomeline-trospium, WAIS-5 (2024), MMPI-3 (2020), valproate where pregnancy is possible, and the 2018 closure of the National Guideline Clearinghouse."
+  },
+  {
+   "type": "correction",
+   "text": "Corrections in the new sections: the TRH test dose is 500 micrograms, not mg; lamotrigine was approved for bipolar maintenance in 2003; bipolar II needs a major depressive episode as well as hypomania; the TBI severity table follows the VA/DoD classification (altered consciousness up to 24 hours in mild injury); the Rorschach dates from 1921 and the TAT from Morgan and Murray, 1935."
+  },
+  {
+   "type": "update",
+   "text": "Third quality pass on earlier sections, 11 new boxes: when to dialyze in lithium poisoning (EXTRIP 2015), current US thresholds for holding clozapine, QTc numbers, seafood allergy is not a contrast risk, methylmalonic acid points to B12 and not folate (7.6); ASRM scoring, SAPS and SANS item counts, MoCA cut-off and training rule (7.8); 287 schizophrenia loci and the fate of the candidate genes (12.16); the four problem areas of IPT and the COBRA trial of behavioral activation (13.4)."
+  }
+ ]
+}

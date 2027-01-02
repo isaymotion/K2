@@ -1,0 +1,13 @@
+{
+ "intro": "DSM sorts the psychoses by symptoms, but schizophrenia, bipolar disorder with psychosis and schizoaffective disorder overlap widely in genetics, cognition and brain measures. The B-SNIP consortium tested these diagnoses against a battery of cognitive, eye movement and EEG measures and found mostly differences in degree. Grouping patients by biomarkers instead gave three psychosis Biotypes with distinct laboratory profiles.",
+ "objectives": [
+  "Explain why a reliable psychosis diagnosis may still lack biologic validity",
+  "Compare dimensional and categorical models of psychosis",
+  "Define endophenotype and explain why several biomarkers are combined",
+  "Describe what the BACS, saccade, stop signal, paired-stimuli and oddball tasks measure",
+  "Summarize how the DSM psychosis groups differ on symptoms and biofactors",
+  "Distinguish the three psychosis Biotypes by their laboratory and clinical profiles",
+  "Discuss the limits of Biotypes and the need to treat distressing symptoms meanwhile"
+ ],
+ "seed": "b"
+}

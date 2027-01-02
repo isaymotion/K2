@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1308a-a3",
+  "old_fact": "more than 100 depression genes",
+  "new_fact": "PGC 2025: 697 associations at 635 loci (loci, not proven genes); candidate genes not supported. hy1308a-a1 item 2 and any card use \"hundreds of loci of very small effect\"",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1308a-c4",
+  "old_fact": "zuranolone in late-stage development for major depression; brexanolone approved",
+  "new_fact": "zuranolone approved August 4, 2023 for postpartum depression only; brexanolone no longer marketed (approval withdrawn April 14, 2025). Cards and high-yield items (hy1308a-c4, c1308a-cc08) must match",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1308a-c5",
+  "old_fact": "esketamine status as printed",
+  "new_fact": "approved 2019 with an oral antidepressant; 2020 acute suicidal ideation or behavior; January 21, 2025 monotherapy; REMS. d1308a-cc23 must not claim proven benefit for years",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: epigenetic irreversibility, default mode network meta-analyses, ACTH release site, locus ceruleus projection direction and the 20% sex difference, 5-HT2 missing from the receptor list, reserpine causing depression, agomelatine (not approved in the United States; do not present it as available), psychomotor meta-analyses, scopolamine, the eEF2 mechanism, glycine as the main inhibitory transmitter, bupropion and the nucleus accumbens, CSF metabolite studies, two- to threefold risk after maltreatment. The detail of milk discharge added to c1308a-cc01 must come out unless the source has it.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

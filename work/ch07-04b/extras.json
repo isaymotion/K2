@@ -1,0 +1,198 @@
+{
+ "intro": "Once the basic cognitive profile is understood, the next questions are practical ones: which approach to testing fits, what each test measures, and what the results can and cannot prove. This entry covers capacity and forensic work, ethics, batteries and screens, remote testing, and the main tests for each cognitive domain. It ends with validity testing and with giving results to the patient and family in a way that helps.",
+ "objectives": [
+  "Explain what a decision-making capacity opinion rests on and who makes the final determination",
+  "Apply the rules on test security, suitable norms and the limits of confidentiality",
+  "Compare the battery, hypothesis-testing and screening approaches",
+  "Interpret mental status screens with age and education in mind, and state the limits of remote testing",
+  "Match common tests to intellect, attention, memory, language, visuospatial, motor and executive functions",
+  "Distinguish performance validity from symptom validity and avoid equating a failed validity test with malingering",
+  "Conduct a therapeutic discussion of results with the patient and family"
+ ],
+ "summary": "Capacity and forensic questions, ethics, approaches to testing, mental status screens, remote testing, the main tests for each cognitive domain, validity testing, and how to give results.",
+ "short": "Neuropsych Tests and Feedback",
+ "glossary": [
+  [
+   "Insight (in capacity work)",
+   "Ability to appreciate personal limitations, judged by comparing self-appraisal with objective evidence of functioning.",
+   "Section 7.4b"
+  ],
+  [
+   "Raw test data",
+   "The examinee's responses, which often contain copyrighted test material and are released only in limited instances.",
+   "Section 7.4b"
+  ],
+  [
+   "Battery approach",
+   "Assessment that traditionally gives every part of a broad set of tests, whatever the complaint.",
+   "Section 7.4b"
+  ],
+  [
+   "Hypothesis testing approach",
+   "Detailed qualitative study of the complaint and of areas predicted to be impaired, with less attention to the rest.",
+   "Section 7.4b"
+  ],
+  [
+   "Screening approach",
+   "A core set of tests given first, followed by more testing of selected areas only if needed.",
+   "Section 7.4b"
+  ],
+  [
+   "Teleneuropsychology",
+   "Neuropsychological evaluation by telephone or video.",
+   "Section 7.4b"
+  ],
+  [
+   "Premorbid level",
+   "A person's longstanding level of ability before the illness or injury, against which deficits are judged.",
+   "Section 7.4b"
+  ],
+  [
+   "Verbal fluency",
+   "Producing words within a category (semantic) or by first letter (phonetic).",
+   "Section 7.4b"
+  ],
+  [
+   "Proactive interference",
+   "Trouble learning new material because of earlier learning, checked on the CVLT-3 with a second word list.",
+   "Section 7.4b"
+  ],
+  [
+   "Semantic clustering",
+   "Grouping words from a list by category, a higher-order strategy that helps memory.",
+   "Section 7.4b"
+  ],
+  [
+   "Double simultaneous stimulation",
+   "Visual, tactile or auditory stimulation of both sides together, used to check basic sensation and neglect.",
+   "Section 7.4b"
+  ],
+  [
+   "Performance validity",
+   "How credible a person's performance on cognitive tests is.",
+   "Section 7.4b"
+  ],
+  [
+   "Symptom validity",
+   "How truthful a person's reported symptoms are.",
+   "Section 7.4b"
+  ],
+  [
+   "Embedded validity measure",
+   "A validity indicator found inside a standard test or inventory, not given as a separate test.",
+   "Section 7.4b"
+  ],
+  [
+   "Response Bias Scale (RBS)",
+   "An MMPI-2/RF/3 scale derived to pick out feigned cognitive dysfunction.",
+   "Section 7.4b"
+  ],
+  [
+   "Cognitive Bias Scale (CBS)",
+   "A PAI scale that works much like the Response Bias Scale.",
+   "Section 7.4b"
+  ]
+ ],
+ "lookalike": {
+  "id": "pvt-svt-0704b",
+  "title": "Performance validity or symptom validity?",
+  "summary": "Both ask whether findings can be trusted, but one looks at test performance and the other at reported symptoms.",
+  "items": [
+   "Performance validity",
+   "Symptom validity"
+  ],
+  "rows": [
+   [
+    "What is judged",
+    "Credibility of cognitive test performance",
+    "Truthfulness of symptom endorsement"
+   ],
+   [
+    "Type of tool",
+    "Performance validity test (PVT)",
+    "Symptom validity test (SVT)"
+   ],
+   [
+    "Free-standing examples",
+    "Test of Memory Malingering, Green's Word Memory Test, Dot Counting Test, Rey's 15-Item Memory Test",
+    "SIMS"
+   ],
+   [
+    "Embedded examples",
+    "Indicators inside standard neuropsychological procedures",
+    "F-family scales and RBS (MMPI-2/RF/3), CBS (PAI)"
+   ],
+   [
+    "Warning sign",
+    "Poor performance on a PVT",
+    "Overreporting of psychiatric, cognitive or somatic symptoms"
+   ],
+   [
+    "Underreporting",
+    "Not its purpose",
+    "Some MMPI-2/RF/3 and PAI scales detect it"
+   ]
+  ],
+  "keys": [
+   "Ask what was measured: **doing a task** is performance validity, **endorsing symptoms** is symptom validity.",
+   "The **RBS** and **CBS** concern cognitive complaints, yet they sit inside personality inventories, so they test **symptom** validity.",
+   "Neither kind of result equals a diagnosis of **malingering**. Read both against the history and the whole test pattern."
+  ],
+  "links": [
+   {
+    "ch": "ch07-04b",
+    "sec": "s0704b-b3",
+    "label": "Psychological Factors and Performance Validity"
+   },
+   {
+    "ch": "ch07-04b",
+    "sec": "s0704b-b4",
+    "label": "Symptom Validity and Noncredible Presentations"
+   }
+  ]
+ },
+ "pretest": [
+  "c0704b-aa02",
+  "c0704b-aa09",
+  "c0704b-aa14",
+  "c0704b-aa17",
+  "c0704b-aa35",
+  "c0704b-bb05",
+  "c0704b-bb11",
+  "c0704b-bb18"
+ ],
+ "visual": {
+  "sec": "s0704b-a9",
+  "block": {
+   "type": "chronology",
+   "title": "Dates behind the tests",
+   "events": [
+    {
+     "year": 1945,
+     "label": "David Wechsler develops the original memory scale, without delayed recall"
+    },
+    {
+     "year": 1987,
+     "label": "Revised memory scale adds delayed memory and five indices"
+    },
+    {
+     "year": 2008,
+     "label": "WAIS-IV released"
+    },
+    {
+     "year": 2009,
+     "label": "WMS-IV published, with norms to age 90 and a brief mental status screen for older adults"
+    },
+    {
+     "year": 2017,
+     "label": "CVLT-3 published"
+    },
+    {
+     "year": 2024,
+     "label": "WAIS-5 published (see the update)"
+    }
+   ],
+   "note": "Always check which edition a report used before comparing scores."
+  }
+ }
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "m": "VA/DoD classification of TBI severity (table reproduced in Neurobiol Dis 2020, PMC)",
+  "label": "Classification of TBI severity, reproduced from the VA/DoD Clinical Practice Guideline for concussion and mild TBI (table in a 2020 review, PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7847277/table/T1"
+ },
+ {
+  "m": "Clinical criteria for TBI severity (Emerg Med Clin North Am 2010, PMC)",
+  "label": "Clinical criteria for TBI severity, adapted from the Institute of Medicine (table in a 2010 review, PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2923650/table/T2"
+ }
+]

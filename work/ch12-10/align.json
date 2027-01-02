@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s1210-b10",
+  "old_fact": "remediation evidence rests on 26 trials with 1,151 patients; real-world value unknown",
+  "new_fact": "Vita 2021: 130 trials, 8,851 participants, benefit for cognition and functioning; three active ingredients. Cards d1210-bb33, d1210-bb34, c1210-bb31 and hy1210-b10 may keep the older figures only if labelled as the earlier meta-analysis, and must not teach that real-world benefit is unknown",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: values read off Figures 12.10-1 to 12.10-3 (approximate graph readings: say \"about\", never a card answer), CATIE sample sizes and the 2-month point, ultrahigh-risk conversion 10% to 40%, adult neurogenesis, course in late life, the two invented illustrative cases in job B (cut them unless every fact is in the source).",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

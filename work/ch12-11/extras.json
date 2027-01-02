@@ -1,0 +1,248 @@
+{
+ "intro": "DSM sorts the psychoses by symptoms, but schizophrenia, bipolar disorder with psychosis and schizoaffective disorder overlap widely in genetics, cognition and brain measures. The B-SNIP consortium tested these diagnoses against a battery of cognitive, eye movement and EEG measures and found mostly differences in degree. Grouping patients by biomarkers instead gave three psychosis Biotypes with distinct laboratory profiles.",
+ "objectives": [
+  "Explain why a reliable psychosis diagnosis may still lack biologic validity",
+  "Compare dimensional and categorical models of psychosis",
+  "Define endophenotype and explain why several biomarkers are combined",
+  "Describe what the BACS, saccade, stop signal, paired-stimuli and oddball tasks measure",
+  "Summarize how the DSM psychosis groups differ on symptoms and biofactors",
+  "Distinguish the three psychosis Biotypes by their laboratory and clinical profiles",
+  "Discuss the limits of Biotypes and the need to treat distressing symptoms meanwhile"
+ ],
+ "summary": "Why DSM psychosis diagnoses overlap in biology, how the B-SNIP laboratory tasks work, and how three biomarker-defined Biotypes differ from one another.",
+ "short": "Phenotypes of Psychosis",
+ "glossary": [
+  [
+   "B-SNIP",
+   "A research consortium, begun in 2008, that looks for distinct biology beneath the psychosis syndromes.",
+   "Section 12.11"
+  ],
+  [
+   "Endophenotype",
+   "A measurable biomarker of inherited predisposition that lies between genes and the clinical syndrome.",
+   "Section 12.11"
+  ],
+  [
+   "Transdiagnostic sample",
+   "A study sample recruited across DSM diagnoses instead of within one.",
+   "Section 12.11"
+  ],
+  [
+   "Kraepelinian dichotomy",
+   "The split of the major psychoses into schizophrenia and bipolar illness.",
+   "Section 12.11"
+  ],
+  [
+   "Biofactor",
+   "A composite score that blends several related biomarker variables; B-SNIP used nine.",
+   "Section 12.11"
+  ],
+  [
+   "Psychosis Biotype",
+   "A subtype of idiopathic psychosis defined by neurobiology instead of symptoms.",
+   "Section 12.11"
+  ],
+  [
+   "CONCORD",
+   "A symptom dimension (conation, cognition, reality distortions) on which schizophrenia scores highest and bipolar disorder with psychosis lowest.",
+   "Section 12.11"
+  ],
+  [
+   "Antisaccade task",
+   "A test of inhibitory control in which the person looks to the mirror image location, away from a cue.",
+   "Section 12.11"
+  ],
+  [
+   "Prosaccade task",
+   "A test of the speed of visual orienting in which the person looks straight at a cue in the periphery.",
+   "Section 12.11"
+  ],
+  [
+   "Stop signal task",
+   "A test of cognitive control in which a person responds to a Go cue but must hold back when a Stop signal appears.",
+   "Section 12.11"
+  ],
+  [
+   "Paired-stimuli task",
+   "A listening task with pairs of clicks that probes the ability to reject irrelevant input, sometimes called P50 gating.",
+   "Section 12.11"
+  ],
+  [
+   "Auditory oddball task",
+   "A listening task in which rare target tones are mixed at random with frequent standard tones.",
+   "Section 12.11"
+  ],
+  [
+   "P300",
+   "A positive brain wave 300 to 400 ms after a target sound that reflects updating of working memory.",
+   "Section 12.11"
+  ],
+  [
+   "K-means clustering",
+   "A numerical taxonomy method that places each case as near as possible to the center of its group.",
+   "Section 12.11"
+  ],
+  [
+   "Cognitive deficit psychosis",
+   "A clinical dimension of occupational and social deficits, conceptual disorganization and blunted affect, worst in Biotype-1.",
+   "Section 12.11"
+  ],
+  [
+   "Neuro-affective dysregulation",
+   "A clinical dimension that includes anxiety, uncooperativeness, stereotyped thinking and mannerisms, and that sets Biotype-2 apart.",
+   "Section 12.11"
+  ]
+ ],
+ "lookalike": {
+  "id": "biotypes-1211",
+  "title": "The three psychosis Biotypes",
+  "summary": "Three biomarker-defined groups within idiopathic psychosis. Two share poor cognition, and the third looks close to healthy on testing.",
+  "items": [
+   "Biotype-1",
+   "Biotype-2",
+   "Biotype-3"
+  ],
+  "rows": [
+   [
+    "In brief",
+    "Too little neural activity",
+    "Too much activity, poor inhibition",
+    "Near-normal physiology"
+   ],
+   [
+    "BACS (cognition)",
+    "Impaired",
+    "Impaired",
+    "Modest deviation"
+   ],
+   [
+    "Ongoing EEG activity",
+    "Low",
+    "Excessive",
+    "Like healthy people"
+   ],
+   [
+    "Evoked responses",
+    "Low N100, P300 and paired-stimuli S2",
+    "Accentuated P200",
+    "Modest P200 change, slightly large S2"
+   ],
+   [
+    "Task performance",
+    "Slowed saccades",
+    "Most deviant on antisaccade and stop signal tasks",
+    "Like healthy people"
+   ],
+   [
+    "Clinical picture",
+    "Worst cognitive deficit psychosis",
+    "Neuro-affective dysregulation",
+    "Mildest symptoms, best social functioning"
+   ]
+  ],
+  "keys": [
+   "A poor **BACS** score does not separate Biotype-1 from Biotype-2. **Ongoing EEG activity** does: low in 1, excessive in 2.",
+   "Failed inhibition on the **antisaccade** and **stop signal** tasks points to **Biotype-2**.",
+   "**Hallucinations, delusions** and the DSM label do not settle the Biotype. Every DSM psychosis diagnosis occurs in all three."
+  ],
+  "links": [
+   {
+    "ch": "ch12-11",
+    "sec": "s1211-b2",
+    "label": "The Three Biotype Profiles"
+   },
+   {
+    "ch": "ch12-11",
+    "sec": "s1211-b3",
+    "label": "Two Dimensions and Clinical Features"
+   }
+  ]
+ },
+ "pretest": [
+  "c1211-aa02",
+  "c1211-aa05",
+  "c1211-aa10",
+  "c1211-aa15",
+  "c1211-aa17",
+  "c1211-aa22",
+  "c1211-bb04",
+  "c1211-bb13"
+ ],
+ "visual": {
+  "sec": "s1211-b2",
+  "block": {
+   "type": "heatmap",
+   "title": "How far each Biotype departs from healthy",
+   "cols": [
+    "Biotype-1",
+    "Biotype-2",
+    "Biotype-3"
+   ],
+   "rows": [
+    {
+     "label": "General cognition (BACS)",
+     "v": [
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Inhibitory control (antisaccade, SST)",
+     "v": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Saccade response speed",
+     "v": [
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "N100 and P300",
+     "v": [
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "P200",
+     "v": [
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Ongoing EEG activity",
+     "v": [
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Paired-stimuli S2",
+     "v": [
+      3,
+      0,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Like healthy people, or not a defining feature",
+    "Modest deviation",
+    "Impaired, but shared by two Biotypes",
+    "Defining feature"
+   ],
+   "note": "Color shows how much a measure marks the group, not its direction. Ongoing EEG activity is low in Biotype-1 and excessive in Biotype-2."
+  }
+ }
+}

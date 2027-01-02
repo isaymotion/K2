@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s0703-a1",
+  "old_fact": "the national clearinghouse of guidelines is described as a current resource",
+  "new_fact": "It closed on July 16, 2018 (opened 1998; the name is National Guideline Clearinghouse). hy0703-a1 and f0703-aa07 must say so; no card may present it as available today",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: the number of Cabana barriers (six printed), the 1851 association name, NCQA and PCPI names, ABPN maintenance of certification, IOM renamed, RANZCP 1981, AACAP 1991, reviewer counts and revision intervals of the APA process.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

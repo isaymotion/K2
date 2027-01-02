@@ -1,0 +1,245 @@
+{
+ "intro": "Projective tests present an ambiguous stimulus and read personality from what the patient makes of it. Behavioral assessment takes the opposite route and measures what a person does. This entry compares the main projective tests, rapid symptom instruments, recording methods and rating scales. It ends with how a psychologist combines findings to answer a specific referral question.",
+ "objectives": [
+  "Explain the projective hypothesis and contrast projective with objective personality tests",
+  "Compare the strengths and weaknesses of common rapid instruments for depression, anxiety, problem drinking and pain",
+  "Describe the response and inquiry phases of the Rorschach test and define location, determinants and content",
+  "Interpret the hero, press and outcome of a Thematic Apperception Test story and state the limits of the test",
+  "Select event, momentary, whole interval or partial interval recording for a target behavior and predict its bias",
+  "Use the Brief Psychiatric Rating Scale after a mental status interview and recognize its limits",
+  "Write a specific referral question and judge whether a report answers it"
+ ],
+ "summary": "How the Rorschach, TAT, sentence completion, rapid instruments, behavioral recording and the BPRS work, where each falls short, and how an integrated report answers a referral question.",
+ "short": "Projective and Behavioral Tests",
+ "glossary": [
+  [
+   "Projective hypothesis",
+   "The idea that answers to an ambiguous stimulus reveal basic features of the person's own personality.",
+   "Section 7.5b"
+  ],
+  [
+   "Broad-band measurement",
+   "Assessment of the personality as a whole, the usual goal of a projective test.",
+   "Section 7.5b"
+  ],
+  [
+   "Narrow-band measurement",
+   "Assessment of a single characteristic, such as type A personality.",
+   "Section 7.5b"
+  ],
+  [
+   "State anxiety",
+   "How anxious a person is at this moment.",
+   "Section 7.5b"
+  ],
+  [
+   "Trait anxiety",
+   "How anxious a person usually is.",
+   "Section 7.5b"
+  ],
+  [
+   "Response proper",
+   "The first phase of the Rorschach test, also called free association, in which answers to every card are recorded verbatim.",
+   "Section 7.5b"
+  ],
+  [
+   "Inquiry",
+   "The second phase of the Rorschach test, in which the patient shows where each response was seen and what made it look that way.",
+   "Section 7.5b"
+  ],
+  [
+   "Determinants",
+   "The features of a blot, such as shape, color or shading, that led to a response.",
+   "Section 7.5b"
+  ],
+  [
+   "Structural summary",
+   "The set of measures usually computed from a patient's scored Rorschach responses.",
+   "Section 7.5b"
+  ],
+  [
+   "Morbid content",
+   "Response themes such as decay that suggest a poor view of the self and the world.",
+   "Section 7.5b"
+  ],
+  [
+   "Hero",
+   "The character in a TAT story with whom the patient identifies.",
+   "Section 7.5b"
+  ],
+  [
+   "Press",
+   "The forces in the hero's environment in a TAT story.",
+   "Section 7.5b"
+  ],
+  [
+   "Covert behavior",
+   "Thoughts and feelings treated as behavior, usually reported by the patient.",
+   "Section 7.5b"
+  ],
+  [
+   "Event recording",
+   "Counting every instance of a discrete behavior that has a clear beginning and end.",
+   "Section 7.5b"
+  ],
+  [
+   "Momentary time sampling",
+   "Noting whether a behavior is present only at set moments, best for very high-frequency behaviors.",
+   "Section 7.5b"
+  ],
+  [
+   "Whole interval recording",
+   "Scoring an interval only if the behavior lasts all of it, which tends to underestimate duration.",
+   "Section 7.5b"
+  ],
+  [
+   "Partial interval recording",
+   "Scoring an interval if the behavior appears at any point in it, which tends to overestimate occurrence.",
+   "Section 7.5b"
+  ],
+  [
+   "Brief Psychiatric Rating Scale (BPRS)",
+   "A clinician rating of psychiatric symptoms completed after a mental status interview.",
+   "Section 7.5b"
+  ]
+ ],
+ "lookalike": {
+  "id": "recording-0705b",
+  "title": "Four ways to record a behavior",
+  "summary": "Event recording counts every instance. The three interval methods sample time, and two of them have opposite biases.",
+  "items": [
+   "Event recording",
+   "Momentary time sampling",
+   "Whole interval recording",
+   "Partial interval recording"
+  ],
+  "rows": [
+   [
+    "What you record",
+    "Every instance",
+    "Whether the behavior is present at a set moment",
+    "Intervals the behavior fills completely",
+    "Intervals in which the behavior appears at all"
+   ],
+   [
+    "Best for",
+    "Discrete behaviors with a clear start and end",
+    "Very high-frequency behaviors",
+    "Behaviors to increase",
+    "Behaviors to decrease"
+   ],
+   [
+    "Bias or limit",
+    "Hard to do if the behavior is very frequent or not discrete",
+    "Records only what is happening at the check",
+    "Tends to underestimate duration",
+    "Tends to overestimate occurrence"
+   ],
+   [
+    "Result",
+    "A count",
+    "Present or absent at each check",
+    "Percentage of intervals",
+    "Percentage of intervals"
+   ],
+   [
+    "Type of interval recording?",
+    "No",
+    "Yes",
+    "Yes",
+    "Yes"
+   ]
+  ],
+  "keys": [
+   "Clear start and end, and few enough to count: **event recording**.",
+   "Checked only at set moments, such as every 15 minutes: **momentary time sampling**.",
+   "**Whole** interval **underestimates** and suits behaviors to increase; **partial** interval **overestimates** and suits behaviors to decrease."
+  ],
+  "links": [
+   {
+    "ch": "ch07-05b",
+    "sec": "s0705b-a7",
+    "label": "Behavioral Assessment"
+   }
+  ]
+ },
+ "pretest": [
+  "c0705b-aa01",
+  "c0705b-aa06",
+  "c0705b-aa10",
+  "c0705b-aa16",
+  "c0705b-aa19",
+  "c0705b-aa26",
+  "c0705b-aa31",
+  "c0705b-aa33"
+ ],
+ "visual": {
+  "sec": "s0705b-a1",
+  "block": {
+   "type": "heatmap",
+   "title": "Projective measures: strong and weak points",
+   "cols": [
+    "Quick to give",
+    "Research support",
+    "Agreed interpretation"
+   ],
+   "rows": [
+    {
+     "label": "Rorschach test",
+     "v": [
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "TAT",
+     "v": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Sentence completion",
+     "v": [
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Holtzman technique",
+     "v": [
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Figure drawing",
+     "v": [
+      3,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Make-a-Picture Story",
+     "v": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not rated here",
+    "Weak point",
+    "Mixed",
+    "Strong point"
+   ],
+   "note": "Ratings sum up the strengths and weaknesses listed in this entry. They are not scores from a study."
+  }
+ }
+}

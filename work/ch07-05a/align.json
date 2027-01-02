@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s0705a-b5",
+  "old_fact": "MMPI-3 Spanish sample printed as 275 men and 271 women; time 25 to 35 minutes in one place and other figures elsewhere",
+  "new_fact": "Spanish norms 275 men and 275 women (550); 25 to 35 minutes by computer, 35 to 50 on paper; 335 items, 52 scales; English norms 1,620. Cards and high-yield items on the MMPI-3 use these",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0705a-a6",
+  "old_fact": "MMPI-2 presented as the current, most used form",
+  "new_fact": "MMPI-3 (2020) is the newest form; cards say \"MMPI-2\" for MMPI-2 facts and do not call it the newest",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: the definition of discriminant validity, SEM used to predict a retest score, 115 translations, reading level, MMPI-2-RF scale counts, MCMI-III scale counts and whether it is superseded, PID-5 item counts, NEO dates, TSCS:2, 16 PF and ACL formats, PAI validity scales and sample percentages, the Oh scale.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

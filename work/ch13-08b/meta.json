@@ -1,0 +1,13 @@
+{
+ "intro": "Depression leaves traces in growth factors, hormones, sleep, brain images and the immune system. This entry sorts those findings into ones that clear with recovery, ones that behave like inherited traits and ones that are acquired and persist. It then follows inflammation from the blood to the brain circuits for reward and threat. It ends with the limits of anti-inflammatory treatment, which is not approved for depression.",
+ "objectives": [
+  "Compare BDNF and GDNF findings in major depressive disorder, bipolar depression and mania",
+  "Interpret cortisol, dexamethasone suppression and TRH stimulation results in depression, including their limits as diagnostic tests",
+  "Describe the sleep changes of depression and separate trait-like from state-like findings",
+  "Relate structural and functional brain imaging findings to symptoms and course",
+  "Explain why inflammation matters in a subgroup of depressed people and which symptoms it favors",
+  "Trace how inflammatory signals reach the brain and disturb dopamine, kynurenine and glutamate pathways",
+  "Appraise the evidence on anti-inflammatory drugs and CRP in depression"
+ ],
+ "seed": "e"
+}

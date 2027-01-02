@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1211-a1",
+  "old_fact": "all antipsychotic drugs work through dopamine",
+  "new_fact": "xanomeline-trospium (2024) does not block D2. p1211-aa01 and any card or high-yield item must not say that all antipsychotics act on dopamine receptors",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1211-b3",
+  "old_fact": "percentages of DSM diagnoses by Biotype (40.7, 42.3, 36.9, 21.8, 48.6)",
+  "new_fact": "UNVERIFIED and probably mislabeled in the source (they fit the share of each diagnosis falling in a Biotype). Keep the table as printed with a one-line note that the direction of the percentages is unclear; d1211-bb11, d1211-bb12, d1211-bb13 must be reworded to test only the qualitative pattern (which diagnosis is most typical of which Biotype), with no percentage in the answer",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: values taken from figure images (r values, group sizes), status of B-SNIP treatment trials, number and stability of Biotypes.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

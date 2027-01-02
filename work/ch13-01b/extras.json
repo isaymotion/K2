@@ -1,0 +1,229 @@
+{
+ "intro": "Many models try to explain depression. This entry starts with Meyer and moves through the psychodynamic, cognitive and behavioral models to the biogenic amines. It then turns to sleep, brain imaging, genes, temperament, life events and sex differences. It ends with an integrative model and what it means for treatment.",
+ "objectives": [
+  "Match each psychological model of depression to its originator, core idea and main weakness",
+  "Explain the pharmacologic bridge and why amine changes are not proven causes of depression",
+  "Interpret neuroendocrine and sleep findings without using them as diagnostic tests",
+  "Describe the final common pathway, kindling and neuroplasticity hypotheses",
+  "Discuss genetic risk in depression as many small effects and not a single gene",
+  "Assess how temperament, life events, thyroid disturbance and sex shape mood episodes",
+  "Choose between psychotherapy, somatic treatment and their combination by form of illness"
+ ],
+ "summary": "Models of depression from Meyer, Freud, Beck and Seligman to biogenic amines, sleep, imaging and genes, and how an integrative view guides combined treatment.",
+ "short": "Models of Depression & Synthesis",
+ "glossary": [
+  [
+   "Psychobiology",
+   "Meyer's view that psychological and biologic factors may both take part in causing a mental disorder.",
+   "Section 13.1b"
+  ],
+  [
+   "Abraham–Freud model",
+   "The idea that depression comes from anger at an ambivalently loved, internalized object that turns back on the self.",
+   "Section 13.1b"
+  ],
+  [
+   "Object loss",
+   "Traumatic separation from important figures of attachment.",
+   "Section 13.1b"
+  ],
+  [
+   "Exits from the social scene",
+   "Paykel's term for concrete losses such as bereavement and similar departures of important people.",
+   "Section 13.1b"
+  ],
+  [
+   "Narcissistic injury",
+   "The blow to self-esteem that the ego's own internalized values inflict when an unattainable ideal cannot be given up.",
+   "Section 13.1b"
+  ],
+  [
+   "Cognitive triad",
+   "Beck's negative view of the self, of events and of the future.",
+   "Section 13.1b"
+  ],
+  [
+   "Negative attributional style",
+   "A habit of explaining bad events by causes that are global, internal and stable.",
+   "Section 13.1b"
+  ],
+  [
+   "Learned helplessness",
+   "In Seligman's original model, the belief that personal action to change unpleasant circumstances is futile; the theory was revised in 2016.",
+   "Section 13.1b"
+  ],
+  [
+   "Noncontingent rewards",
+   "Rewards that are unrelated to what the person does; they may lower self-esteem.",
+   "Section 13.1b"
+  ],
+  [
+   "Pharmacologic bridge",
+   "Reasoning from how a drug acts to the transmitter fault presumed to cause the disorder.",
+   "Section 13.1b"
+  ],
+  [
+   "Permissive amine hypothesis",
+   "Prange's proposal that low serotonin permits catecholamine-driven depression or mania.",
+   "Section 13.1b"
+  ],
+  [
+   "Dexamethasone suppression test (DST)",
+   "A challenge test in which the stress-hormone axis resists suppression in depression; it is not suitable for diagnosis.",
+   "Section 13.1b"
+  ],
+  [
+   "Brain-derived neurotrophic factor (BDNF)",
+   "A factor that neurons need to survive, grow and differentiate; chronic stress can lower its expression.",
+   "Section 13.1b"
+  ],
+  [
+   "Reduced REM latency",
+   "A shortened first NREM period, so that REM sleep arrives early.",
+   "Section 13.1b"
+  ],
+  [
+   "Kindling",
+   "Post's hypothesis that stressors set off early episodes and later episodes recur on their own.",
+   "Section 13.1b"
+  ],
+  [
+   "Final common pathway",
+   "The McKinney and Akiskal model in which many causes converge on reversible deficits in diencephalic areas for pleasure and reward.",
+   "Section 13.1b"
+  ],
+  [
+   "Neuroplasticity hypotheses",
+   "The proposal that depression comes from atrophy of mature neurons, especially in the hippocampus.",
+   "Section 13.1b"
+  ],
+  [
+   "Affective diathesis",
+   "An existing vulnerability to mood disorder that makes adversity more likely to cause illness.",
+   "Section 13.1b"
+  ]
+ ],
+ "lookalike": {
+  "id": "models-1301b",
+  "title": "Four psychological models of depression",
+  "summary": "The four models can sound alike when a patient feels worthless and stuck. Each points to a different core problem.",
+  "items": [
+   "Aggression turned inward",
+   "Loss of self-esteem",
+   "Cognitive",
+   "Learned helplessness"
+  ],
+  "rows": [
+   [
+    "Main names",
+    "Abraham and Freud",
+    "Ego psychology",
+    "Beck",
+    "Seligman"
+   ],
+   [
+    "Core problem",
+    "Anger at a loved object strikes the self",
+    "The ego cannot give up unattainable ideals",
+    "Negative view of self, events and future",
+    "Action seems futile after uncontrollable events"
+   ],
+   [
+    "Listen for",
+    "Ambivalence and guilt",
+    "Lost role, status or identity",
+    "Biased reading of events",
+    "\"Nothing I do makes a difference\""
+   ],
+   [
+    "What does the harm",
+    "Retroflexed anger",
+    "Internalized values",
+    "Negative schemata",
+    "Expectation of uncontrollability"
+   ],
+   [
+    "Main weakness",
+    "Hostility usually falls as depression lifts",
+    "Needs an added instability when self-esteem was higher",
+    "Cause or result is unclear",
+    "Broader than depression; revised in 2016"
+   ]
+  ],
+  "keys": [
+   "**Guilt over anger** at a loved person points to aggression turned inward.",
+   "A **symbolic loss** with a harsh inner standard points to the self-esteem model.",
+   "**Biased interpretation** is cognitive; **giving up on action** is helplessness."
+  ],
+  "links": [
+   {
+    "ch": "ch13-01b",
+    "sec": "s1301b-a2",
+    "label": "Aggression-Turned-Inward Model"
+   },
+   {
+    "ch": "ch13-01b",
+    "sec": "s1301b-a4",
+    "label": "Loss of Self-Esteem and Depression"
+   },
+   {
+    "ch": "ch13-01b",
+    "sec": "s1301b-a5",
+    "label": "Cognitive Model"
+   },
+   {
+    "ch": "ch13-01b",
+    "sec": "s1301b-a6",
+    "label": "Learned Helplessness Model"
+   }
+  ]
+ },
+ "pretest": [
+  "c1301b-aa05",
+  "c1301b-aa14",
+  "c1301b-aa18",
+  "c1301b-aa29",
+  "c1301b-aa35",
+  "c1301b-bb08",
+  "c1301b-bb24",
+  "c1301b-bb31"
+ ],
+ "visual": {
+  "sec": "s1301b-b3",
+  "block": {
+   "type": "chronology",
+   "title": "Milestones in models of depression",
+   "events": [
+    {
+     "year": 1917,
+     "label": "Freud's paper on mourning and melancholia"
+    },
+    {
+     "year": 1950,
+     "label": "1950s: Jean Delay stresses affective dysregulation"
+    },
+    {
+     "year": 1960,
+     "label": "Early 1960s: Coppen studies electrolyte imbalance"
+    },
+    {
+     "year": 1973,
+     "label": "McKinney and Akiskal: the final common pathway"
+    },
+    {
+     "year": 2016,
+     "label": "Maier and Seligman revise learned helplessness"
+    },
+    {
+     "year": 2019,
+     "label": "Large samples give no support to classic candidate genes"
+    },
+    {
+     "year": 2025,
+     "label": "Genome-wide study links depression to 635 loci"
+    }
+   ],
+   "note": "The entries for the 1950s and early 1960s mark a period, not an exact year. The last three come from the update boxes."
+  }
+ }
+}

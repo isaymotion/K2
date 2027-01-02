@@ -1,0 +1,250 @@
+{
+ "intro": "Mood disorders are common, recurrent and costly, and most people who have them do not get proper treatment. This entry gives the rates of bipolar disorder and major depression, then shows how sex, age, social position, season and stress relate to them. It ends with comorbidity, suicide risk, the treatment gap, and the burden of disability and early death. Survey figures depend on method and criteria, so always name the survey with the number.",
+ "objectives": [
+  "Compare the prevalence of bipolar disorder and major depression across the main surveys, and explain why the figures differ",
+  "Describe how the sex ratio changes from pure depression to pure mania",
+  "Contrast age at onset and family history in unipolar and bipolar illness",
+  "Explain why links with marriage, work and social class can run in either direction",
+  "Recognize the seasonal peaks of depression and mania and the effect of stopping medication",
+  "Identify the comorbid disorders and mood states that carry the highest suicide risk",
+  "Locate the points where adults and young people with mood disorders are lost to care"
+ ],
+ "summary": "How common bipolar disorder and major depression are, who gets them, and how age, sex, social factors, season, stress, comorbidity and gaps in care shape their course, burden and mortality.",
+ "short": "Mood Disorders: Epidemiology",
+ "glossary": [
+  [
+   "Bipolar spectrum",
+   "The wider group that joins bipolar I, bipolar II and subthreshold bipolar disorder, with a 2.4 percent lifetime rate in the WMH surveys.",
+   "Section 13.2"
+  ],
+  [
+   "World Mental Health (WMH) surveys",
+   "The World Health Organization survey program that holds the largest international series on mood disorder prevalence.",
+   "Section 13.2"
+  ],
+  [
+   "NESARC",
+   "The National Epidemiologic Survey, a large United States population survey centered on alcohol and related conditions.",
+   "Section 13.2"
+  ],
+  [
+   "Recurrent brief depressive disorder",
+   "Depression that keeps returning in episodes too short to meet the full duration rule.",
+   "Section 13.2"
+  ],
+  [
+   "Minor depressive disorder",
+   "A depressive state with too few or too mild symptoms for a major episode.",
+   "Section 13.2"
+  ],
+  [
+   "Recurrent brief hypomania",
+   "The brief, recurring subthreshold form on the hypomanic side.",
+   "Section 13.2"
+  ],
+  [
+   "Unipolar mania",
+   "A rare pattern of mania without depression, seen mostly in men.",
+   "Section 13.2"
+  ],
+  [
+   "Primary dysthymic disorder",
+   "Dysthymia that begins in the late teens or early adult years and, without proper treatment, almost always leads to major depression.",
+   "Section 13.2"
+  ],
+  [
+   "Seasonal affective disorder",
+   "Recurrent mood disorder with depression in fall and winter, or in spring and summer.",
+   "Section 13.2"
+  ],
+  [
+   "Photoperiod",
+   "Day length, which alone explains little of seasonal depression.",
+   "Section 13.2"
+  ],
+  [
+   "Instrumental support",
+   "Practical help from others, such as money, transport or child care.",
+   "Section 13.2"
+  ],
+  [
+   "State-dependent suicidal behavior",
+   "Suicidal behavior that occurs mostly in certain mood states, above all severe depression, and very rarely in euthymia.",
+   "Section 13.2"
+  ],
+  [
+   "Suicide paradox",
+   "Depression is far more common in women, but most suicide victims are men.",
+   "Section 13.2"
+  ],
+  [
+   "Stepped care",
+   "Treatment that starts with psychosocial care, moves up to medication and then combines both as more intensive help is needed.",
+   "Section 13.2"
+  ],
+  [
+   "Role disability",
+   "Loss of the ability to work and fill daily roles, a major source of indirect cost.",
+   "Section 13.2"
+  ],
+  [
+   "Disability-adjusted life years (DALYs)",
+   "A measure that joins life lost to early death with life lived with disability.",
+   "Section 13.2"
+  ],
+  [
+   "Cohort effect",
+   "A difference between birth groups, such as later-born groups appearing to have more mood disorder.",
+   "Section 13.2"
+  ]
+ ],
+ "lookalike": {
+  "id": "unibip-epi-1302",
+  "title": "Unipolar depression, bipolar disorder and bipolar II: the epidemiology",
+  "summary": "Sex ratio, onset, family breakdown and comorbidity help you suspect which mood disorder you are seeing.",
+  "items": [
+   "Unipolar major depression",
+   "Bipolar disorder (all types)",
+   "Bipolar II"
+  ],
+  "rows": [
+   [
+    "Sex ratio",
+    "Women, about 2 to 1",
+    "About equal",
+    "More women"
+   ],
+   [
+    "Usual onset",
+    "30 to 35 years for recurrent illness, later for a single episode",
+    "Around 20 years; more than half before 20",
+    "Similar to bipolar I, slightly later"
+   ],
+   [
+    "Sex and onset",
+    "Larger female excess when onset is early",
+    "Men start about 4 to 5 years earlier than women",
+    "No separate figure"
+   ],
+   [
+    "Separation and divorce",
+    "Substantial increase",
+    "Marked increase",
+    "Marked increase"
+   ],
+   [
+    "Substance use and anxiety comorbidity",
+    "Raised",
+    "Higher than in unipolar depression",
+    "Highest"
+   ],
+   [
+    "Suicide risk",
+    "Raised, mostly in severe episodes",
+    "Higher, mostly in severe depressive episodes",
+    "Highest"
+   ]
+  ],
+  "keys": [
+   "Depression that starts **before age 20** should make you ask about past **mania and hypomania**.",
+   "Hypomania with a **major depressive episode** and no mania points to **bipolar II**.",
+   "**Good education and work** do not rule out bipolar II, because hypomania disrupts life less than mania."
+  ],
+  "links": [
+   {
+    "ch": "ch13-02",
+    "sec": "s1302-a3",
+    "label": "Sex, gender and sexual orientation"
+   },
+   {
+    "ch": "ch13-02",
+    "sec": "s1302-a4",
+    "label": "Age and age at onset"
+   },
+   {
+    "ch": "ch13-02",
+    "sec": "s1302-a8",
+    "label": "Comorbidity and suicide risk"
+   }
+  ]
+ },
+ "pretest": [
+  "c1302-aa01",
+  "c1302-aa05",
+  "c1302-aa08",
+  "c1302-aa13",
+  "c1302-aa22",
+  "c1302-aa25",
+  "c1302-aa30",
+  "c1302-aa34"
+ ],
+ "visual": {
+  "sec": "s1302-a3",
+  "block": {
+   "type": "heatmap",
+   "title": "Who is affected more, from depression to mania",
+   "cols": [
+    "Women",
+    "Men"
+   ],
+   "rows": [
+    {
+     "label": "Unipolar major depression",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Minor and recurrent brief depression",
+     "v": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Winter depression",
+     "v": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Bipolar II disorder",
+     "v": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Rapid cycling",
+     "v": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Bipolar disorder, all types",
+     "v": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Unipolar mania (rare)",
+     "v": [
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "the less affected sex",
+    "about equal",
+    "more affected",
+    "clearly more affected"
+   ],
+   "note": "The larger the depressive share of the illness, the larger the share of women."
+  }
+ }
+}

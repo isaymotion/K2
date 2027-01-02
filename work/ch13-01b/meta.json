@@ -1,0 +1,13 @@
+{
+ "intro": "Many models try to explain depression. This entry starts with Meyer and moves through the psychodynamic, cognitive and behavioral models to the biogenic amines. It then turns to sleep, brain imaging, genes, temperament, life events and sex differences. It ends with an integrative model and what it means for treatment.",
+ "objectives": [
+  "Match each psychological model of depression to its originator, core idea and main weakness",
+  "Explain the pharmacologic bridge and why amine changes are not proven causes of depression",
+  "Interpret neuroendocrine and sleep findings without using them as diagnostic tests",
+  "Describe the final common pathway, kindling and neuroplasticity hypotheses",
+  "Discuss genetic risk in depression as many small effects and not a single gene",
+  "Assess how temperament, life events, thyroid disturbance and sex shape mood episodes",
+  "Choose between psychotherapy, somatic treatment and their combination by form of illness"
+ ],
+ "seed": "b"
+}

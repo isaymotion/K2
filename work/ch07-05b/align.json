@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s0705b-a3",
+  "old_fact": "Rorschach test dated to around 1910",
+  "new_fact": "Published 1921 (Psychodiagnostik). f0705b-aa08 and any other card or high-yield item must give 1921",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0705b-a5",
+  "old_fact": "TAT credited to Henry Murray alone, 1943; 10 pictures versus 20 cards",
+  "new_fact": "Morgan and Murray, 1935; manual 1943; about 30 picture cards, 10 to 20 shown. f0705b-aa13 and hy0705b-a5 must follow this; no card keys \"10\" or \"20\" as the size of the whole set",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: BDI-II rating period, MAST-R item count, \"most used\" claims, Rorschach scoring systems (R-PAS is not in the source), BPRS versions, norms for the anxiety inventory. The invented case \"Ms. T\" in a5 must stay within the source's facts or be cut.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

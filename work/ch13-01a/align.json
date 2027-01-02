@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1301a-a4",
+  "old_fact": "bipolar disorder defined by one manic or hypomanic episode",
+  "new_fact": "bipolar I: one manic episode; bipolar II: hypomanic plus major depressive episode, never mania (lead, after the editor report)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1301a-a1",
+  "old_fact": "NSDUH 7.1% called the most recent US figure; pooled point 12.9, 1-year 7.2, lifetime 10.8",
+  "new_fact": "NESARC-III: 10.4% (12 months), 20.6% (lifetime). Cards must not call 7.1% the most recent figure; d1301a-aa01, d1301a-aa02, c1301a-aa02 and hy1301a-a1 either name the survey for each figure or use the NESARC-III figures",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1301a-a3",
+  "old_fact": "lithium prevents suicide (stated without qualification)",
+  "new_fact": "observational support in bipolar disorder; the 2022 randomized trial was negative. c1301a-aa09, p1301a-aa01 and hy1301a-a3 must say \"associated with lower suicide rates in observational studies of bipolar disorder\" and not promise prevention",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: every historical date, first-use credit and name (Burton 1621 as the first English text, Esquirol 1840, Rush born 1745, Maudsley coining \"affective disorder\", Falret and Baillarger, Kahlbaum, Kraepelin editions), 50% to 70% of suicides, older adults as the highest-risk group, sex differences in polarity. History cards may test the well-established pairing of a person with a concept, but not a year or a \"first\" that the report flags.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

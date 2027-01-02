@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s1302-a1",
+  "old_fact": "earlier NESARC figures called the most recent",
+  "new_fact": "NESARC-III: bipolar I 1.5% (12 months), 2.1% (lifetime), no sex difference; MDD 10.4% and 20.6%. Cards (d1302-aa01, d1302-aa02, d1302-aa08, hy1302-a1, hy1302-a2) must name the survey for each figure and must not call the older NESARC figures the most recent",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: mania in youth (range printed with 12 months at both ends), leading cause of disability and the 2020 projection, \"most patients with postpartum depression have bipolar disorder\" (keep hedged; c1302-aa14 must not key it), no rise after menopause, transgender findings, Figure 13.2-1 country counts and ranges, class and bipolar disorder, winter depression by region, \"no rise in depression\" and antidepressant and suicide time trends.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

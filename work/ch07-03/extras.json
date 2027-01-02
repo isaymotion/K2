@@ -1,0 +1,211 @@
+{
+ "intro": "Practice guidelines are evidence-based strategies that help doctors and patients make decisions and that aim to improve care. This entry traces them from the propositions of the 1850s to the standards set by the American Medical Association and the Institute of Medicine. It then follows an APA guideline from topic choice and evidence grading to voting, review and updating. It ends with what guidelines do well, where they fall short and why clinicians often do not use them.",
+ "objectives": [
+  "Explain what practice guidelines are and which two problems in care they address",
+  "Apply the eight Institute of Medicine attributes to judge a guideline",
+  "Describe how evidence is searched for, appraised and graded, and separate strength of evidence from size of effect",
+  "Distinguish a recommendation from a suggestion and explain the role of Delphi voting and expert consensus",
+  "Find the parts of a newer-format APA guideline that support shared decision making and exceptions to a statement",
+  "Weigh the advantages of guidelines against comorbidity, cost, liability and other limits",
+  "Match barriers to guideline use with interventions that can raise use"
+ ],
+ "summary": "How psychiatric practice guidelines began, how evidence is graded and turned into recommendations, how the APA writes and updates them, and their benefits, limits, barriers and legal standing.",
+ "short": "Practice Guidelines",
+ "glossary": [
+  [
+   "Evidence-based medicine",
+   "Carrying research knowledge into everyday patient care.",
+   "Section 7.3"
+  ],
+  [
+   "Practice guideline",
+   "An evidence-based strategy that helps doctors and patients reach clinical decisions and that aims to improve care.",
+   "Section 7.3"
+  ],
+  [
+   "Validity (of a guideline)",
+   "Following the guideline brings the projected health and cost outcomes, all else being equal.",
+   "Section 7.3"
+  ],
+  [
+   "Reliability and reproducibility (of a guideline)",
+   "Another group with the same evidence and methods would give the same advice, and clinicians in similar settings would apply it the same way.",
+   "Section 7.3"
+  ],
+  [
+   "Clinical applicability",
+   "The patient population that the guideline covers is clearly named.",
+   "Section 7.3"
+  ],
+  [
+   "Clinical flexibility",
+   "The usual, expected exceptions to the guideline are spelled out.",
+   "Section 7.3"
+  ],
+  [
+   "Systematic review",
+   "The review that supplies a guideline's evidence, built on a detailed literature search and a protocol fixed in advance.",
+   "Section 7.3"
+  ],
+  [
+   "GRADE",
+   "Grading of Recommendations Assessment, Development & Evaluation, a group whose methods have much in common with those of AHRQ.",
+   "Section 7.3"
+  ],
+  [
+   "Strength of research evidence",
+   "How confident we are that more studies would point the same way; it is not the size of the effect.",
+   "Section 7.3"
+  ],
+  [
+   "Directness",
+   "Whether studies show an effect on the health outcome itself.",
+   "Section 7.3"
+  ],
+  [
+   "Precision",
+   "How exact the estimate of effect is.",
+   "Section 7.3"
+  ],
+  [
+   "Delphi process",
+   "Repeated rounds of discussion and blinded voting until the writing group reaches consensus.",
+   "Section 7.3"
+  ],
+  [
+   "Recommendation",
+   "A guideline statement made with confidence that benefits clearly outweigh harms.",
+   "Section 7.3"
+  ],
+  [
+   "Suggestion",
+   "A guideline statement made when benefits and harms are harder to weigh or one side of it is unclear.",
+   "Section 7.3"
+  ],
+  [
+   "Snowball sampling",
+   "Finding experts by asking peers to nominate them.",
+   "Section 7.3"
+  ],
+  [
+   "Psychiatric management",
+   "The work that good care needs whatever the treatment, such as safety assessment, alliance, monitoring, education and adherence.",
+   "Section 7.3"
+  ],
+  [
+   "Opportunity cost",
+   "Time spent on guideline-based care that crowds out something that would help the patient more.",
+   "Section 7.3"
+  ],
+  [
+   "Self-efficacy (as a barrier)",
+   "Lack of it means the clinician doubts being able to do what the guideline asks.",
+   "Section 7.3"
+  ],
+  [
+   "Outcome expectancy (as a barrier)",
+   "Lack of it means the clinician doubts that following the advice will help.",
+   "Section 7.3"
+  ]
+ ],
+ "lookalike": {
+  "id": "guideline-attrs-0703",
+  "title": "Validity, reliability, applicability and flexibility",
+  "summary": "Four Institute of Medicine attributes of a good guideline that are easily swapped.",
+  "items": [
+   "Validity",
+   "Reliability",
+   "Applicability",
+   "Flexibility"
+  ],
+  "rows": [
+   [
+    "Core idea",
+    "Results",
+    "Agreement",
+    "Who is covered",
+    "Expected exceptions"
+   ],
+   [
+    "Question to ask",
+    "Do the promised health and cost outcomes appear?",
+    "Would another group reach the same advice?",
+    "Is the patient population clearly named?",
+    "Are the usual exceptions spelled out?"
+   ],
+   [
+    "Sign that it is missing",
+    "The guideline is followed but the projected outcomes do not appear",
+    "Two groups with the same evidence and methods disagree",
+    "You cannot tell whether your patient is in the covered group",
+    "No stated reason to depart from the advice"
+   ],
+   [
+    "Question at the bedside",
+    "Will following this bring the projected result?",
+    "Would clinicians in like settings use it the same way?",
+    "Is my patient in the covered group?",
+    "Is there a stated reason to depart?"
+   ]
+  ],
+  "keys": [
+   "**Validity** is about outcomes. **Reliability** is about agreement between groups and between users.",
+   "**Applicability** names the population. **Flexibility** names the exceptions within it."
+  ],
+  "links": [
+   {
+    "ch": "ch07-03",
+    "sec": "s0703-a2",
+    "label": "Institute of Medicine Standards for Good Guidelines"
+   }
+  ]
+ },
+ "pretest": [
+  "c0703-aa04",
+  "c0703-aa10",
+  "c0703-aa13",
+  "c0703-aa18",
+  "c0703-aa24",
+  "c0703-aa28",
+  "c0703-aa35",
+  "c0703-aa38"
+ ],
+ "visual": {
+  "sec": "s0703-a1",
+  "block": {
+   "type": "chronology",
+   "title": "Practice guidelines over time",
+   "events": [
+    {
+     "year": 1851,
+     "label": "The forerunner of the APA issues 26 propositions on building hospitals"
+    },
+    {
+     "year": 1989,
+     "label": "The AMA Partnership lists five attributes of guidelines; the APA guideline project begins"
+    },
+    {
+     "year": 1990,
+     "label": "The Institute of Medicine names eight attributes of a good guideline"
+    },
+    {
+     "year": 1992,
+     "label": "A federal agency starts a program that produces 19 guidelines by 1996"
+    },
+    {
+     "year": 1996,
+     "label": "A sixth AMA attribute, on outcomes research, goals and measures, is added"
+    },
+    {
+     "year": 2008,
+     "label": "Knowing What Works in Health Care is published; a Medicare law asks for two more reports"
+    },
+    {
+     "year": 2018,
+     "label": "The National Guideline Clearinghouse closes (see the update)"
+    }
+   ],
+   "note": "Early propositions gave advice without stated evidence or method. Later standards ask for both."
+  }
+ }
+}

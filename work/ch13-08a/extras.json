@@ -1,0 +1,226 @@
+{
+ "intro": "Mood disorders are read today through circuits as well as chemicals. This entry links the signs of depression and mania to brain networks, and covers genetic risk, stress and early adversity. It then follows the transmitters: norepinephrine, serotonin, dopamine, acetylcholine, GABA and glutamate, and the glial cells around them. Many findings are group associations, so learn which ones are settled and which are proposals.",
+ "objectives": [
+  "Link the cognitive, reward, motor and sleep symptoms of depression to the structures they point to",
+  "Compare melancholic, reactive and atypical depression",
+  "Explain how heritability, age of onset, temperament and epigenetic change shape the risk of mood disorder",
+  "Distinguish the default mode, salience, central executive and somatomotor networks and the three CSTC loops",
+  "Trace the acute stress response and describe what changes when stress is prolonged or comes early in life",
+  "Explain why simple monoamine deficit hypotheses are obsolete and what monoamines are now thought to do",
+  "Describe how GABA, glutamate, neurosteroids, ketamine and glial cells fit into current models of depression"
+ ],
+ "summary": "How symptoms, genes, stress, brain networks and transmitters fit together in mood disorders, from melancholia and early adversity to monoamines, GABA, glutamate and glia.",
+ "short": "Mood Neurobiology I",
+ "glossary": [
+  [
+   "Pathoplasty",
+   "The way early illness shapes personality, coping skills, resilience, the brain and the response to drugs.",
+   "Section 13.8a"
+  ],
+  [
+   "Epigenetics",
+   "Functionally important changes to genes, made in response to the environment, that leave the DNA sequence unchanged.",
+   "Section 13.8a"
+  ],
+  [
+   "Stress-diathesis model",
+   "A model in which inborn vulnerability and stress interact to produce illness.",
+   "Section 13.8a"
+  ],
+  [
+   "Default mode network (DMN)",
+   "A network active in resting wakefulness that supports self-referential thought, such as autobiographical memory and daydreaming.",
+   "Section 13.8a"
+  ],
+  [
+   "Salience network (SAN)",
+   "A network that gives emotional meaning to sensory experience; it includes the insula, dorsal ACC, amygdala, VTA and substantia nigra.",
+   "Section 13.8a"
+  ],
+  [
+   "Central executive network (CEN)",
+   "A network centered on the dorsolateral PFC and posterior parietal cortex that supports top-down control, working memory and attention.",
+   "Section 13.8a"
+  ],
+  [
+   "Somatomotor network (SMN)",
+   "A network that supports sensory processing and the planning and execution of complex movement.",
+   "Section 13.8a"
+  ],
+  [
+   "CSTC circuit",
+   "The cortico-striatal-thalamo-cortical circuit, an updating system that feeds new information to the major networks.",
+   "Section 13.8a"
+  ],
+  [
+   "Mentalizing",
+   "Thinking about one's own mind and the minds of others.",
+   "Section 13.8a"
+  ],
+  [
+   "Learned helplessness",
+   "A state in which an animal gives up trying to escape after inescapable stress.",
+   "Section 13.8a"
+  ],
+  [
+   "Locus coeruleus (LC)",
+   "A nucleus in the pons that holds nearly all of the brain's norepinephrine cell bodies.",
+   "Section 13.8a"
+  ],
+  [
+   "Medial forebrain bundle (MFB)",
+   "The key norepinephrine path ascending to anterior cortex.",
+   "Section 13.8a"
+  ],
+  [
+   "5-HIAA",
+   "The principal metabolite of serotonin.",
+   "Section 13.8a"
+  ],
+  [
+   "MHPG",
+   "A metabolite of norepinephrine (3-methoxy-4-hydroxyphenylglycol).",
+   "Section 13.8a"
+  ],
+  [
+   "Homovanillic acid (HVA)",
+   "The principal metabolite of dopamine.",
+   "Section 13.8a"
+  ],
+  [
+   "Allostatic overload",
+   "The disequilibrium behind mood disorders, with network dysfunction as a principal contributor.",
+   "Section 13.8a"
+  ],
+  [
+   "Neurosteroid",
+   "A steroid such as allopregnanolone that binds GABA-A receptors, both synaptic and extrasynaptic.",
+   "Section 13.8a"
+  ],
+  [
+   "Indoleamine 2,3-dioxygenase (IDO)",
+   "Induced by inflammation, this enzyme moves tryptophan toward kynurenine, leaving less for serotonin.",
+   "Section 13.8a"
+  ]
+ ],
+ "lookalike": {
+  "id": "networks1308a",
+  "title": "Four brain networks in mood disorders",
+  "summary": "The default mode, salience, executive and somatomotor networks are easy to mix up because they share symptoms and hubs. Separate them by main job first, then by structure.",
+  "items": [
+   "Default mode (DMN)",
+   "Salience (SAN)",
+   "Central executive (CEN)",
+   "Somatomotor (SMN)"
+  ],
+  "rows": [
+   [
+    "Main job",
+    "Self-referential thought at rest",
+    "Emotional meaning of sensory experience",
+    "Top-down control, working memory, attention",
+    "Sensory processing and complex movement"
+   ],
+   [
+    "Key structures",
+    "Medial PFC, posterior cingulate and precuneus, inferior parietal lobule",
+    "Insula, dorsal ACC, amygdala, VTA, substantia nigra",
+    "Dorsolateral PFC and posterior parietal cortex",
+    "Precentral and postcentral gyri, dorsal striatum, middle cingulate"
+   ],
+   [
+    "In depression",
+    "Rumination and negative recall",
+    "Diminished connectivity goes with anhedonia, anxious avoidance and inattention",
+    "Reduced connectivity among its parts",
+    "Reduced activity with psychomotor slowing"
+   ],
+   [
+    "In mania",
+    "Lowered, with poor self-monitoring",
+    "Raised activity",
+    "Disrupted: inattention and poor decisions",
+    "Raised, with hyperactivity and sharper senses"
+   ],
+   [
+    "Link with the locus coeruleus",
+    "Limited influence",
+    "Close",
+    "Close",
+    "Close"
+   ]
+  ],
+  "keys": [
+   "**Resting and self-focused** means default mode; **emotional meaning** means salience.",
+   "The **dorsal ACC** appears in both the salience and executive networks, so use the partner structures: **insula and amygdala** for salience, **dorsolateral PFC and posterior parietal cortex** for executive.",
+   "Slowing and agitation point to the **somatomotor** network; rumination points to the **default mode** network."
+  ],
+  "links": [
+   {
+    "ch": "ch13-08a",
+    "sec": "s1308a-a7",
+    "label": "Default mode and salience networks"
+   },
+   {
+    "ch": "ch13-08a",
+    "sec": "s1308a-a8",
+    "label": "Motor, reward and CSTC circuits"
+   }
+  ]
+ },
+ "pretest": [
+  "c1308a-aa05",
+  "c1308a-aa12",
+  "c1308a-aa26",
+  "c1308a-aa31",
+  "c1308a-bb05",
+  "c1308a-bb23",
+  "c1308a-cc05",
+  "c1308a-cc26"
+ ],
+ "visual": {
+  "sec": "s1308a-a8",
+  "block": {
+   "type": "heatmap",
+   "title": "Proposed network balance in mood states",
+   "cols": [
+    "Somatomotor (SMN)",
+    "Default mode (DMN)",
+    "Salience (SAN)"
+   ],
+   "rows": [
+    {
+     "label": "Mania",
+     "v": [
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Depression with slowing",
+     "v": [
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Agitated unipolar or bipolar depression",
+     "v": [
+      2,
+      1,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "No specific change proposed",
+    "Lowered or relatively weaker",
+    "Dominant over the DMN",
+    "Raised"
+   ],
+   "note": "These are proposed group patterns from imaging, not a test for one patient. Agitation can occur in mania and in agitated depression."
+  }
+ }
+}

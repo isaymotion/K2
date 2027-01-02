@@ -1,0 +1,209 @@
+{
+ "intro": "Neuropsychological testing turns a complaint about thinking into a measured pattern of strengths and deficits. Learn which signs go with each hemisphere, how aphasia, neglect, memory and executive problems are told apart, and why a score means little without good norms and a fair estimate of the patient's earlier ability. Then use that knowledge to ask useful referral questions about head injury, early dementia, depression and surgery.",
+ "objectives": [
+  "Describe the training and role of the neuropsychologist and how the work differs from neighboring disciplines.",
+  "Localize common cognitive signs to the left or right hemisphere.",
+  "Distinguish Broca, Wernicke, conduction and global aphasia by the function that is lost.",
+  "Separate retrieval failure from encoding or storage failure using recognition testing.",
+  "Interpret scores in light of validity, reliability, base rates, norms and premorbid ability.",
+  "Grade traumatic brain injury and look for treatable causes when symptoms last.",
+  "Write a referral that asks a clear clinical question about dementia, depression, surgery or change over time."
+ ],
+ "summary": "What neuropsychologists do, how signs map to brain systems, what makes a test score trustworthy, and how to frame referrals for head injury, early dementia, depression and surgery.",
+ "short": "Neuropsych Testing: Foundations",
+ "glossary": [
+  [
+   "Double dissociation",
+   "A pattern in which damage to one region impairs only test 1 and damage to another region impairs only test 2; the strongest evidence that a function is localized.",
+   "Section 7.4a"
+  ],
+  [
+   "Internal norms",
+   "Standards that a clinician builds from long personal experience with an examination.",
+   "Section 7.4a"
+  ],
+  [
+   "Pathognomonic sign",
+   "A finding that speaks for itself, such as dysfluent speech or visual neglect.",
+   "Section 7.4a"
+  ],
+  [
+   "Anosognosia",
+   "Failure to appreciate one's own deficits.",
+   "Section 7.4a"
+  ],
+  [
+   "Agrammatism",
+   "Telegraphic speech, part of the full Broca syndrome.",
+   "Section 7.4a"
+  ],
+  [
+   "Ideomotor apraxia",
+   "A disorder of skilled movement in which timing and orientation are wrong although the right object is used.",
+   "Section 7.4a"
+  ],
+  [
+   "Hemispatial neglect",
+   "Failure to notice stimuli, or to move a limb, in the space opposite a lesion, not explained by primary motor or sensory loss.",
+   "Section 7.4a"
+  ],
+  [
+   "Double simultaneous stimulation",
+   "A test for neglect in which both sides are stimulated at once to look for misses opposite the lesion.",
+   "Section 7.4a"
+  ],
+  [
+   "Recognition memory",
+   "Picking learned material from choices or foils; it helps to tell a storage problem from a retrieval problem.",
+   "Section 7.4a"
+  ],
+  [
+   "Validity",
+   "How well a test measures the skill it claims to measure.",
+   "Section 7.4a"
+  ],
+  [
+   "Reliability",
+   "The consistency of test scores across items, occasions and examiners.",
+   "Section 7.4a"
+  ],
+  [
+   "Composite score",
+   "A score built from several measures, often more reliable than any single one.",
+   "Section 7.4a"
+  ],
+  [
+   "Positive predictive value",
+   "The chance of disease after a positive result: accurate positives divided by all positives.",
+   "Section 7.4a"
+  ],
+  [
+   "Base rate",
+   "How common a condition is in the setting that refers the patients.",
+   "Section 7.4a"
+  ],
+  [
+   "Premorbid functioning",
+   "A person's longstanding level of ability before the illness or injury.",
+   "Section 7.4a"
+  ],
+  [
+   "Crystallized intelligence",
+   "Abilities such as vocabulary, general knowledge and word reading, which are thought to be little affected by brain damage.",
+   "Section 7.4a"
+  ],
+  [
+   "Amnestic mild cognitive impairment",
+   "A memory deficit with other domains normal and no or minimal functional complaints, without full criteria for Alzheimer disease.",
+   "Section 7.4a"
+  ],
+  [
+   "Pseudodementia",
+   "The older name for a dementia syndrome associated with depression.",
+   "Section 7.4a"
+  ],
+  [
+   "Wada test",
+   "The intracarotid sodium amobarbital procedure, used to find which hemisphere controls language.",
+   "Section 7.4a"
+  ]
+ ],
+ "lookalike": {
+  "id": "hemi-0704a",
+  "title": "Left or right hemisphere damage?",
+  "summary": "Both sides can disturb calculation, construction and memory. The type of error points to the side.",
+  "items": [
+   "Left hemisphere damage",
+   "Right hemisphere damage"
+  ],
+  "rows": [
+   [
+    "Core deficit",
+    "Aphasia",
+    "Visuospatial deficits and impaired visual perception"
+   ],
+   [
+    "Calculation",
+    "Dyscalculia from number alexia",
+    "Spatial dyscalculia"
+   ],
+   [
+    "Copying a design",
+    "Overall shape kept, details lost",
+    "Details kept, overall arrangement lost"
+   ],
+   [
+    "Memory",
+    "Verbal memory",
+    "Spatial memory"
+   ],
+   [
+    "Praxis",
+    "Limb apraxia",
+    "Dressing apraxia"
+   ],
+   [
+    "Other signs",
+    "Right-left disorientation, finger agnosia",
+    "Hemispatial neglect, anosognosia"
+   ]
+  ],
+  "keys": [
+   "Look at the **type of error**: lost **details** suggest the left hemisphere, and a lost **Gestalt** suggests the right.",
+   "**Language** and **limb praxis** lean left. **Visuospatial ability** and **hemispatial attention** lean right.",
+   "These patterns are described for **right-handed** people; language dominance is less predictable in left-handers."
+  ],
+  "links": [
+   {
+    "ch": "ch07-04a",
+    "sec": "s0704a-a3",
+    "label": "Hemispheric Dominance"
+   },
+   {
+    "ch": "ch07-04a",
+    "sec": "s0704a-a6",
+    "label": "Visuospatial Disorders and Neglect"
+   }
+  ]
+ },
+ "pretest": [
+  "c0704a-aa04",
+  "c0704a-aa10",
+  "c0704a-aa19",
+  "c0704a-aa23",
+  "c0704a-bb05",
+  "c0704a-bb11",
+  "c0704a-bb21",
+  "c0704a-bb26"
+ ],
+ "visual": {
+  "sec": "s0704a-a2",
+  "block": {
+   "type": "chronology",
+   "title": "How neuropsychology took shape",
+   "events": [
+    {
+     "year": 1909,
+     "label": "Brodmann publishes his cytoarchitectonic map of the cortex"
+    },
+    {
+     "year": 1960,
+     "label": "1960s: Geschwind revives localization and stresses connections between regions"
+    },
+    {
+     "year": 1996,
+     "label": "The American Psychological Association recognizes neuropsychology as a specialty"
+    },
+    {
+     "year": 1997,
+     "label": "The Houston Conference issues its policy statement on training"
+    },
+    {
+     "year": 2020,
+     "label": "Amunts and colleagues: more detailed brain maps than Brodmann's"
+    }
+   ],
+   "note": "Broca and Wernicke laid the groundwork in the 19th century, before these dates."
+  }
+ }
+}

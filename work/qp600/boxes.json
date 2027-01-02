@@ -1,0 +1,111 @@
+{
+ "ch07-06a": [
+  {
+   "sec": "s0706a-b8",
+   "block": {
+    "year": 2011,
+    "title": "Correction: methylmalonic acid points to B12, not folate",
+    "text": "The two metabolites do not behave alike. **Homocysteine** rises in **either** vitamin B12 **or** folate deficiency. **Methylmalonic acid** rises in **B12 deficiency only**, because B12 is the cofactor that converts it to succinyl-CoA. So a high homocysteine with a **normal** methylmalonic acid points to folate deficiency, and both raised points to B12 deficiency. In one series of 406 patients with known B12 deficiency, **98.4%** had a raised methylmalonic acid. This matters because folic acid can correct the anemia of B12 deficiency while the **neurologic damage goes on**.",
+    "source": "Am J Clin Nutr review of folate and vitamin B-12 biomarkers (PMC); American Family Physician 2003, vitamin B12 deficiency"
+   }
+  }
+ ],
+ "ch07-06b": [
+  {
+   "sec": "s0706b-a5",
+   "block": {
+    "year": 2010,
+    "title": "Correction: seafood allergy is not a special risk for contrast reactions",
+    "text": "A seafood or shellfish allergy does **not** single out patients at risk from iodinated contrast. Seafood allergy is a reaction to fish or shellfish **proteins**, not to iodine. The risk with a seafood allergy is about the same as with any other food allergy or asthma. The factor that matters most is a **previous reaction to contrast itself**: those patients get a low- or iso-osmolar agent and may be premedicated. Do not withhold a needed scan, or premedicate, because of seafood allergy alone.",
+    "source": "AAFP Choosing Wisely collection, contrast media and seafood allergy; J Emerg Med 2010 review of radiocontrast, iodine and seafood allergy"
+   }
+  },
+  {
+   "sec": "s0706b-a8",
+   "block": {
+    "year": 2013,
+    "title": "QTc: the numbers used at the bedside",
+    "text": "Upper limits of normal differ by sex: the 99th percentile of the QTc is about **470 msec in men** and **480 msec in women**, and lower cut-offs of 450 and 460 are also in use. Two thresholds should prompt action whatever the sex: a QTc of **500 msec or more**, or a rise of **60 msec or more** from the pretreatment value. At those points, review or stop the offending drug where possible, correct **potassium and magnesium**, and monitor. Each 10 msec of added QTc raises the risk of torsades de pointes by roughly **5% to 7%**.",
+    "source": "J Gen Intern Med review of the QT interval and torsades de pointes (PMC); Curr Med Res Opin 2013, QT interval prolongation and the risk of torsades de pointes"
+   }
+  },
+  {
+   "sec": "s0706b-b6",
+   "block": {
+    "year": 2015,
+    "title": "When to dialyze in lithium poisoning",
+    "text": "An international toxicology and nephrology workgroup (**EXTRIP, 2015**) **recommends** extracorporeal treatment when the lithium level is **above 4.0 mEq/L with impaired kidney function**, or when there is **decreased consciousness, seizures or a life-threatening dysrhythmia at any level**. It **suggests** it when the level is **above 5.0 mEq/L**, when there is **significant confusion**, or when the level is expected to take **more than 36 hours** to fall below 1.0 mEq/L. **Intermittent hemodialysis** is preferred. Continue until the level is **below 1.0 mEq/L** or the patient is clearly better, and recheck levels over the next **12 hours**, because lithium rebounds from the tissues. The evidence is very low quality (mostly case reports), so the decision is clinical and belongs with toxicology and nephrology; call a poison center.",
+    "source": "EXTRIP Workgroup 2015, extracorporeal treatment for lithium poisoning (PMC)"
+   }
+  },
+  {
+   "sec": "s0706b-b3",
+   "block": {
+    "year": 2025,
+    "title": "Current US thresholds for holding clozapine",
+    "text": "The US label now uses the **ANC alone**. **Start** only with an ANC of **1,500/μL or more** (1,000 or more in benign ethnic neutropenia, also called Duffy-null associated neutrophil count). **1,000 to 1,499**: **continue**, and check the ANC three times a week until it is back to 1,500. **500 to 999**: **interrupt** treatment, ask hematology, check daily until 1,000 and **resume at 1,000 or more**. **Below 500**: **interrupt**, and rechallenge only if the prescriber judges that the benefit outweighs the risk. Confirm any low value with a repeat count within 24 hours. In **benign ethnic neutropenia**, treatment **continues** at 500 to 999 and is interrupted only **below 500**. Routine monitoring is weekly for 6 months, every 2 weeks to 12 months, then monthly. The US REMS program has ended, but the label monitoring still applies; follow local rules where they differ.",
+    "source": "Clozapine treatment recommendations by ANC (tables in a 2022 CNS Drugs review, PMC); Clozapine prescribing information"
+   }
+  }
+ ],
+ "ch07-08b": [
+  {
+   "sec": "s0708b-a6",
+   "block": {
+    "year": 2013,
+    "title": "ASRM scoring: two conventions",
+    "text": "The original Altman scale scores each of its **5 items from 0 to 4**, so the total runs from **0 to 20**, and **6 or more** suggests mania or hypomania. The version distributed with DSM-5 (Level 2, Mania) numbers the same answers **1 to 5**, which gives a total of **5 to 25**; its scoring sheet keeps the threshold of 6. Check which numbering a form uses before applying the cut-off.",
+    "source": "APA DSM-5 Level 2 Mania measure for adults (Altman Self-Rating Mania Scale); Wikipedia, Altman Self-Rating Mania Scale"
+   }
+  },
+  {
+   "sec": "s0708b-a3",
+   "block": {
+    "year": 2022,
+    "title": "How many items the SAPS and SANS have",
+    "text": "The usual counts are **34 items for the SAPS**, in **four** domains (hallucinations, delusions, bizarre behavior, positive formal thought disorder), and **25 items for the SANS**, in **five** domains (affective blunting, alogia, avolition-apathy, anhedonia-asociality, attention). Each item is rated **0 to 5**, and each domain ends with a **global rating**. Published counts differ by an item or two depending on the version and on whether the global ratings are counted, so a figure of 30 for each scale is an approximation.",
+    "source": "Arch Neuropsychiatry 2022 (SANS 25 items in five domains, SAPS 34 items in four domains)"
+   }
+  },
+  {
+   "sec": "s0708b-b5",
+   "block": {
+    "year": 2019,
+    "title": "MoCA: cut-off, education point and training",
+    "text": "The MoCA is scored out of **30**; **26 or above** is considered normal. **One point is added** for people with **12 years of education or fewer**. At the cut-off of 26 the test is very **sensitive** for mild cognitive impairment and dementia but **not specific**, so a low score calls for assessment, not a diagnosis, and lower cut-offs have been proposed for people with little schooling. Since **September 1, 2019**, the test's owners require users to complete a **training and certification** program.",
+    "source": "Shirley Ryan AbilityLab, Rehabilitation Measures Database: Montreal Cognitive Assessment"
+   }
+  }
+ ],
+ "ch13-04": [
+  {
+   "sec": "s1304-b6",
+   "block": {
+    "year": 2000,
+    "title": "IPT has four problem areas",
+    "text": "Interpersonal psychotherapy links the depression to one of **four** problem areas: **grief** (complicated bereavement), **role disputes**, **role transitions** and **interpersonal deficits**. The fourth, interpersonal deficits, is used when none of the three life events is present and the patient is socially isolated; the work is to reduce that isolation.",
+    "source": "Study of agreement on interpersonal problem areas in IPT (PMC)"
+   }
+  },
+  {
+   "sec": "s1304-b3",
+   "block": {
+    "year": 2016,
+    "title": "Behavioral activation against CBT: the largest trial",
+    "text": "The COBRA trial (UK, **2016**) randomized **440** adults with major depression to behavioral activation given by **junior mental health workers** with brief training, or to CBT given by more highly trained psychological therapists. At 12 months behavioral activation was **non-inferior**: mean PHQ-9 scores were **8.4 in both groups**. It also cost less. The trial supports \"no less effective\"; it does not show that behavioral activation is better than CBT.",
+    "source": "Richards 2016, COBRA trial of behavioural activation versus CBT, Lancet (PMC)"
+   }
+  }
+ ],
+ "ch12-16": [
+  {
+   "sec": "s1216-a10",
+   "block": {
+    "year": 2022,
+    "title": "From 108 loci to 287, and what became of the candidate genes",
+    "text": "The Psychiatric Genomics Consortium's **2022** study of about **76,800** people with schizophrenia and **243,600** controls found common-variant associations at **287** loci, up from 108 in 2014. They are concentrated in genes expressed in excitatory and inhibitory **neurons** and point to **synaptic** biology. Polygenic risk scores built from such studies are research tools and are **not** used for diagnosis. The older candidate genes fared badly: a 2015 review re-examined **25** of them, including **COMT, DISC1, dysbindin (DTNBP1) and NRG1**, against genome-wide data and concluded that the candidate-gene literature had **not** given clear insight, most likely because the early studies were too small.",
+    "source": "Trubetskoy V et al., Mapping genomic loci implicates genes and synaptic biology in schizophrenia, Nature 2022; Farrell MS et al., Evaluating historical candidate genes for schizophrenia, Mol Psychiatry 2015"
+   }
+  }
+ ]
+}

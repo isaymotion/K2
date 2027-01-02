@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s1301b-b10",
+  "old_fact": "valproate as a mood stabilizer with no reproductive warning",
+  "new_fact": "valproate is avoided where pregnancy is possible (MHRA 2024); added by the lead after the editor report",
+  "cards_must_change": false
+ },
+ {
+  "sec": "s1301b-a6",
+  "old_fact": "helplessness is learned after uncontrollable stress",
+  "new_fact": "Maier and Seligman 2016: passivity is the default; control is what is learned. Cards may teach the original model as the historical model and should add the revision in the why or answer where they state the mechanism as fact",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1301b-b5",
+  "old_fact": "genome-wide studies found no significant associations; relevant variants are rare",
+  "new_fact": "PGC 2025: 697 associations at 635 loci; common variants of very small effect; candidate genes not supported (Border 2019). hy1301b-b5, d1301b-bb18, f1301b-aa40 and hy1301b-a10 must not teach \"no significant associations\" or a serotonin transporter or MAO gene as an established risk gene",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1301b-b10",
+  "old_fact": "valproate and lamotrigine both approved for bipolar disorder in the 1990s",
+  "new_fact": "divalproex 1994 (mania); lamotrigine June 2003 (maintenance of bipolar I only). Cards and hy1301b-b10 use these",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: two-thirds response to antidepressants, CBT in melancholia and in schizophrenia, grief turning into depression in 10% of adults and 20% of children, pituitary and adrenal enlargement, dual-action drugs in melancholia, low estrogen with high progesterone after delivery, the 1.7 to 1 ratio, odds ratio 2.84 and heritability 37%, short REM latency as a marker, the unnamed fMRI meta-analysis, misspelled researcher names.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

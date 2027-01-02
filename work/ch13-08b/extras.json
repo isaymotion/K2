@@ -1,0 +1,268 @@
+{
+ "intro": "Depression leaves traces in growth factors, hormones, sleep, brain images and the immune system. This entry sorts those findings into ones that clear with recovery, ones that behave like inherited traits and ones that are acquired and persist. It then follows inflammation from the blood to the brain circuits for reward and threat. It ends with the limits of anti-inflammatory treatment, which is not approved for depression.",
+ "objectives": [
+  "Compare BDNF and GDNF findings in major depressive disorder, bipolar depression and mania",
+  "Interpret cortisol, dexamethasone suppression and TRH stimulation results in depression, including their limits as diagnostic tests",
+  "Describe the sleep changes of depression and separate trait-like from state-like findings",
+  "Relate structural and functional brain imaging findings to symptoms and course",
+  "Explain why inflammation matters in a subgroup of depressed people and which symptoms it favors",
+  "Trace how inflammatory signals reach the brain and disturb dopamine, kynurenine and glutamate pathways",
+  "Appraise the evidence on anti-inflammatory drugs and CRP in depression"
+ ],
+ "summary": "How growth factors, cortisol, thyroid and growth hormone, sleep, brain imaging and inflammation change in mood disorders, which findings are state or trait, and what they do and do not mean for treatment.",
+ "short": "Mood Neurobiology: Body Systems",
+ "glossary": [
+  [
+   "BDNF",
+   "Brain-derived neurotrophic factor, the best-studied growth factor in mood disorders, which supports neuron survival, synaptic plasticity and long-term memory.",
+   "Section 13.8b"
+  ],
+  [
+   "GDNF",
+   "Glia-derived neurotrophic factor, which supports neuronal health, microglia function and GABA and monoamine transmission.",
+   "Section 13.8b"
+  ],
+  [
+   "Second messenger",
+   "A molecule such as cAMP, cGMP, inositol trisphosphate or diacylglycerol that carries a receptor signal inside the cell.",
+   "Section 13.8b"
+  ],
+  [
+   "G protein",
+   "A guanine nucleotide-binding protein that couples a membrane receptor to enzymes inside the cell.",
+   "Section 13.8b"
+  ],
+  [
+   "Dexamethasone suppression test (DST)",
+   "A test of feedback inhibition of the HPA axis, in which failure to suppress cortisol after dexamethasone is abnormal.",
+   "Section 13.8b"
+  ],
+  [
+   "Blunted TSH response",
+   "A reduced rise in TSH after TRH, seen in some depressed people whose thyroid function is normal.",
+   "Section 13.8b"
+  ],
+  [
+   "Somatostatin (SST)",
+   "A hypothalamic neuropeptide that inhibits growth hormone release; its CSF level is decreased in depression and increased in mania.",
+   "Section 13.8b"
+  ],
+  [
+   "Reduced REM latency",
+   "Early arrival of REM sleep because the first NREM period is shortened.",
+   "Section 13.8b"
+  ],
+  [
+   "Emotional amplifier",
+   "A proposed role of paralimbic hypermetabolism, which may distort the signal of stressors in people at high risk of depression.",
+   "Section 13.8b"
+  ],
+  [
+   "NLRP3 inflammasome",
+   "An inflammatory pathway in blood immune cells that activates IL-1-beta.",
+   "Section 13.8b"
+  ],
+  [
+   "Microglia",
+   "The immune cells that live in the brain.",
+   "Section 13.8b"
+  ],
+  [
+   "Anhedonia",
+   "A reward symptom that inflammation splits into parts: effort, learning and anticipation are impaired, while enjoyment in the moment is spared.",
+   "Section 13.8b"
+  ],
+  [
+   "CCL2",
+   "A chemokine that draws monocytes and T-cells out of the bone marrow toward the CNS.",
+   "Section 13.8b"
+  ],
+  [
+   "Tetrahydrobiopterin (BH4)",
+   "A cofactor for making monoamines from precursors, destroyed by oxidative stress.",
+   "Section 13.8b"
+  ],
+  [
+   "IDO",
+   "Indoleamine 2,3-dioxygenase, an enzyme induced by TNF and IFN-gamma that diverts tryptophan from serotonin to kynurenine.",
+   "Section 13.8b"
+  ],
+  [
+   "Quinolinic acid (QUIN)",
+   "A neurotoxic product of kynurenine that stimulates extrasynaptic NMDA receptors.",
+   "Section 13.8b"
+  ],
+  [
+   "EAATs",
+   "Excitatory amino acid transporters, which astrocytes use to clear synaptic glutamate.",
+   "Section 13.8b"
+  ],
+  [
+   "Cytokine antagonist",
+   "A large-molecule drug that blocks a specific cytokine and has few or no off-target effects.",
+   "Section 13.8b"
+  ],
+  [
+   "State-dependent marker",
+   "An abnormality that reverses with treatment or spontaneous remission.",
+   "Section 13.8b"
+  ],
+  [
+   "Trait-like marker",
+   "A more enduring, partly heritable abnormality associated with early onset and recurrence.",
+   "Section 13.8b"
+  ]
+ ],
+ "lookalike": {
+  "id": "hormonetests-1308b",
+  "title": "Hypothyroidism, blunted TSH or dexamethasone nonsuppression?",
+  "summary": "Three hormone findings in depressed patients that are easy to confuse. Separate them by the test used, the direction of the response and what happens after recovery.",
+  "items": [
+   "Undetected hypothyroidism",
+   "Blunted TSH response",
+   "Dexamethasone nonsuppression"
+  ],
+  "rows": [
+   [
+    "Axis tested",
+    "Thyroid",
+    "Thyroid",
+    "HPA (cortisol)"
+   ],
+   [
+    "Key result",
+    "High basal TSH or an exaggerated TSH rise after TRH",
+    "A reduced TSH rise after TRH",
+    "Cortisol not suppressed, or an early escape from suppression"
+   ],
+   [
+    "Hormone state",
+    "Low thyroid hormone",
+    "Usually euthyroid",
+    "Cortisol often high, but the two measures agree only about 60% of the time"
+   ],
+   [
+    "Proposed cause",
+    "Thyroid disease, often with antithyroid antibodies",
+    "Pituitary downregulation from increased TRH drive",
+    "Impaired feedback inhibition"
+   ],
+   [
+    "After effective antidepressant treatment",
+    "Still needs hormone replacement",
+    "Often stays abnormal",
+    "Usually normalizes"
+   ],
+   [
+    "Why it matters",
+    "May weaken the antidepressant response",
+    "Higher relapse risk",
+    "High relapse risk if it persists; not a diagnostic test"
+   ]
+  ],
+  "keys": [
+   "TSH that rises **too much** after TRH points to **hypothyroidism**. TSH that **barely rises** in a euthyroid person is the **blunted response** of depression.",
+   "After recovery, the **DST** usually normalizes, while the **blunted TSH** response often does not.",
+   "None of these results diagnoses depression. **Persistent** nonsuppression or blunting after remission warns of **relapse**."
+  ],
+  "links": [
+   {
+    "ch": "ch13-08b",
+    "sec": "s1308b-a4",
+    "label": "Thyroid Axis Activity"
+   },
+   {
+    "ch": "ch13-08b",
+    "sec": "s1308b-a3",
+    "label": "HPA Axis Activity"
+   }
+  ]
+ },
+ "pretest": [
+  "c1308b-aa07",
+  "c1308b-aa14",
+  "c1308b-aa23",
+  "c1308b-aa28",
+  "c1308b-aa35",
+  "c1308b-bb05",
+  "c1308b-bb14",
+  "c1308b-bb24"
+ ],
+ "visual": {
+  "sec": "s1308b-b7",
+  "block": {
+   "type": "heatmap",
+   "title": "Which markers clear, and which stay?",
+   "cols": [
+    "Reverses with recovery",
+    "Partly heritable",
+    "Persists after recovery"
+   ],
+   "rows": [
+    {
+     "label": "Hypercortisolism",
+     "v": [
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "More phasic REM, poor sleep maintenance",
+     "v": [
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Dexamethasone nonsuppression",
+     "v": [
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Blunted TSH response to TRH",
+     "v": [
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Short REM latency, less slow-wave sleep",
+     "v": [
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Blunted nocturnal GH release",
+     "v": [
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Enlarged adrenal cortex",
+     "v": [
+      0,
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not a described feature",
+    "Sometimes",
+    "Often, but can be slow or incomplete",
+    "Typical of this group"
+   ],
+   "note": "Drawn from the table of state-dependent, trait-like, acquired and hybrid markers. Hybrid markers that persist after remission signal a high risk of relapse."
+  }
+ }
+}

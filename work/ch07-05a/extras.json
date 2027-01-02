@@ -1,0 +1,230 @@
+{
+ "intro": "Personality tests measure enduring traits in a systematic way. They are costly, so they belong to selected patients with a clear clinical question. Their worth rests on norms, validity and reliability. The MMPI family, the PAI, the MCMI-III, the PID-5 and the NEO inventories each suit different questions and different patients.",
+ "objectives": [
+  "Decide when personality testing is worth ordering and frame a clear referral question",
+  "Distinguish narrow-band from broad-band tests and match each to a clinical need",
+  "Judge a test by its normative sample, validity and reliability",
+  "Tell face, criterion, concurrent, predictive and factor validity apart",
+  "Interpret MMPI-2 validity scales, clinical scales and code types without treating a scale name as a diagnosis",
+  "Compare the MMPI-2, MMPI-2-RF and MMPI-3",
+  "Select among the PAI, MCMI-III, PID-5, NEO inventories and rapid instruments for a given patient"
+ ],
+ "summary": "When to order personality testing, how to judge norms, validity and reliability, and how the MMPI-2, MMPI-3, PAI, MCMI-III, PID-5, NEO and rapid instruments compare.",
+ "short": "Objective personality tests",
+ "glossary": [
+  [
+   "Normative sample",
+   "A representative group that takes a test so that expected performance can be set.",
+   "Section 7.5a"
+  ],
+  [
+   "Narrow-band test",
+   "A test that measures one characteristic or a few related ones.",
+   "Section 7.5a"
+  ],
+  [
+   "Broad-band test",
+   "A test that covers a wide spectrum of personality characteristics.",
+   "Section 7.5a"
+  ],
+  [
+   "Face validity",
+   "The degree to which test items look as if they fit the trait.",
+   "Section 7.5a"
+  ],
+  [
+   "Logical content validity",
+   "Validity based on an item selection procedure that does not rest on one person's judgment.",
+   "Section 7.5a"
+  ],
+  [
+   "Criterion validity",
+   "Agreement between test scores and objective data from outside the test.",
+   "Section 7.5a"
+  ],
+  [
+   "Concurrent validity",
+   "Agreement between test scores and a criterion measured at the same time.",
+   "Section 7.5a"
+  ],
+  [
+   "Predictive validity",
+   "The ability of test scores to forecast a criterion measured in the future.",
+   "Section 7.5a"
+  ],
+  [
+   "Factor validity",
+   "Evidence from factor analysis that groups of test items cluster together.",
+   "Section 7.5a"
+  ],
+  [
+   "Test-retest reliability",
+   "The correlation between scores when one test is given twice to the same group.",
+   "Section 7.5a"
+  ],
+  [
+   "Spearman-Brown formula",
+   "A correction for the underestimated reliability that results from splitting a test in half.",
+   "Section 7.5a"
+  ],
+  [
+   "L (Lie) scale",
+   "An MMPI-2 validity scale of 15 items that measures general frankness.",
+   "Section 7.5a"
+  ],
+  [
+   "F scale",
+   "An MMPI-2 validity scale of 60 items that captures answers rarely given by the normative sample.",
+   "Section 7.5a"
+  ],
+  [
+   "VRIN",
+   "An MMPI-2 scale that detects inconsistent answers to pairs of similar items.",
+   "Section 7.5a"
+  ],
+  [
+   "Code type",
+   "The pattern formed by a patient's highest MMPI-2 clinical scales, read together.",
+   "Section 7.5a"
+  ],
+  [
+   "Uniform T score",
+   "A standard score matched across scales for percentile and distribution shape.",
+   "Section 7.5a"
+  ],
+  [
+   "Harris & Lingoes scales",
+   "Logical groupings of the items in one MMPI clinical scale that show which part of it is raised.",
+   "Section 7.5a"
+  ],
+  [
+   "Cutting score",
+   "The score on a rapid instrument above which a problem is considered clinically significant.",
+   "Section 7.5a"
+  ]
+ ],
+ "lookalike": {
+  "id": "inventories-0705a",
+  "title": "Which objective inventory?",
+  "summary": "Five self-report inventories that are easily confused. They differ in framework, answer format and the patients they suit.",
+  "items": [
+   "MMPI-2",
+   "PAI",
+   "MCMI-III",
+   "PID-5",
+   "NEO-PI-R"
+  ],
+  "rows": [
+   [
+    "Items",
+    "567",
+    "344",
+    "175",
+    "220",
+    "240"
+   ],
+   [
+    "Answer format",
+    "True or false",
+    "Four graded choices",
+    "True or false",
+    "Four points, 0 to 3",
+    "Not given here"
+   ],
+   [
+    "Framework",
+    "Empirical clinical scales",
+    "Psychopathology, treatment and interpersonal scales",
+    "DSM-IV disorders",
+    "DSM-5 Section III trait model",
+    "Five Factor Model"
+   ],
+   [
+    "Usual time",
+    "1 to 1½ hours",
+    "45 to 50 minutes",
+    "30 to 45 minutes",
+    "Not given here",
+    "30 to 45 minutes"
+   ],
+   [
+    "Best suited to",
+    "Broad clinical assessment with the largest research base",
+    "Broad clinical assessment when reading is limited",
+    "Describing personality disorders in psychiatric patients",
+    "A dimensional profile of 5 domains and 25 traits",
+    "Describing normal trait dimensions"
+   ],
+   [
+    "Main limit",
+    "Needs reading, comprehension and cooperation",
+    "Smaller research base than the MMPI-2",
+    "Not for nonclinical groups; may overdiagnose",
+    "Research still limited",
+    "Needs sixth-grade reading"
+   ]
+  ],
+  "keys": [
+   "Ask what the question is: **psychopathology** (MMPI-2 or PAI), **personality disorder** (MCMI-III), **DSM-5 traits** (PID-5) or **normal traits** (NEO-PI-R).",
+   "**Graded answers** point to the PAI or PID-5. **True or false** points to the MMPI-2 or MCMI-III.",
+   "The **MCMI-III** is only for adults with a suspected mental health condition."
+  ],
+  "links": [
+   {
+    "ch": "ch07-05a",
+    "sec": "s0705a-b1",
+    "label": "Objective inventories compared"
+   },
+   {
+    "ch": "ch07-05a",
+    "sec": "s0705a-b7",
+    "label": "MCMI-III and NEO inventories"
+   },
+   {
+    "ch": "ch07-05a",
+    "sec": "s0705a-b8",
+    "label": "Personality Assessment Inventory (PAI)"
+   }
+  ]
+ },
+ "pretest": [
+  "c0705a-aa02",
+  "c0705a-aa19",
+  "c0705a-aa24",
+  "c0705a-aa28",
+  "c0705a-bb08",
+  "c0705a-bb15",
+  "c0705a-bb28",
+  "c0705a-bb33"
+ ],
+ "visual": {
+  "sec": "s0705a-b5",
+  "block": {
+   "type": "chronology",
+   "title": "Milestones in objective personality testing",
+   "events": [
+    {
+     "year": 1940,
+     "label": "1940s: the original MMPI is developed with empirically chosen items"
+    },
+    {
+     "year": 1972,
+     "label": "More than 450 supplemental MMPI scales exist"
+    },
+    {
+     "year": 1994,
+     "label": "The MCMI-III is published"
+    },
+    {
+     "year": 2012,
+     "label": "The PID-5 is developed for the DSM-5 trait model"
+    },
+    {
+     "year": 2020,
+     "label": "The MMPI-3 is published with new norms"
+    }
+   ],
+   "note": "The MMPI-2 and MMPI-2-RF remain in use alongside the MMPI-3."
+  }
+ }
+}

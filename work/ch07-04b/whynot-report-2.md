@@ -1,0 +1,2 @@
+- c0704b-bb06: choice 'Agree, as the test is always unilateral after one-sided injury' is awkwardly worded (a test cannot be unilateral; the meaning is that impairment is always one-sided). Suggest 'Agree, as one-sided injury always slows only one hand'. Keyed answer is correct.
+- No other stem, choice or key looked wrong or in conflict with the guide or the WAIS-5 update box.

@@ -1,0 +1,22 @@
+[
+ {
+  "m": "Mayo Clinic drug information, protirelin (intravenous route)",
+  "label": "Mayo Clinic: protirelin (intravenous route), usual adult dose 500 micrograms",
+  "url": "https://www.mayoclinic.org/drugs-supplements/protirelin-intravenous-route/description/drg-20065657"
+ },
+ {
+  "m": "Dose-response studies with protirelin, Arch Gen Psychiatry 1994",
+  "label": "Dose-response studies with protirelin (25 to 800 micrograms) in major depression, Arch Gen Psychiatry 1994",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7944876/"
+ },
+ {
+  "m": "Border 2019, No support for historical candidate gene hypotheses for major depression",
+  "label": "Border R et al., No support for historical candidate gene or candidate gene-by-interaction hypotheses for major depression across multiple large samples, Am J Psychiatry 2019",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30845820/"
+ },
+ {
+  "m": "infliximab for treatment-resistant depression",
+  "label": "Raison CL et al., Infliximab for treatment-resistant depression, JAMA Psychiatry 2013",
+  "url": "https://doi.org/10.1001/2013.jamapsychiatry.4"
+ }
+]

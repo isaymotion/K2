@@ -1,0 +1,249 @@
+{
+ "intro": "Cognitive impairment is a core feature of schizophrenia. It is present before treatment, it is largely separate from hallucinations and delusions, and it shapes whether a patient can work and live independently. Learn the impaired domains and the tests that measure them, how the deficits develop, and how they relate to symptoms and daily function. Then review what medication can and cannot do, how cognitive remediation helps, and how to choose an assessment.",
+ "objectives": [
+  "Name the seven MATRICS cognitive domains and describe the typical deficits in schizophrenia.",
+  "Match common tests, such as the CPT, WCST, digit symbol and digit span, to the domain each one measures.",
+  "Describe cognition before onset, in the prodrome, at the first episode and after an acute exacerbation.",
+  "Explain why positive symptoms do not account for the cognitive deficits, and how negative symptoms, thought disorder and depression relate to them.",
+  "Relate cognitive impairment to work, quality of life, adherence, physical health and functional capacity.",
+  "Counsel patients and families about the limited cognitive effect of antipsychotics and the role of cognitive remediation.",
+  "Choose a cognitive battery, functional capacity test or interview that fits the clinical question."
+ ],
+ "summary": "Cognitive deficits in schizophrenia: impaired domains and their tests, course from childhood to late life, links with symptoms and daily function, limited effect of medication, cognitive remediation, and choice of assessment tools.",
+ "short": "Cognition in Schizophrenia",
+ "glossary": [
+  [
+   "Vigilance",
+   "The ability to keep attention going over time, usually measured with the continuous performance test.",
+   "Section 12.10"
+  ],
+  [
+   "Continuous performance test (CPT)",
+   "A vigilance test; in the Identical Pairs version the patient presses a button whenever two numbers in a row match.",
+   "Section 12.10"
+  ],
+  [
+   "MATRICS",
+   "A project on measurement and treatment research in schizophrenia whose experts chose seven key cognitive domains.",
+   "Section 12.10"
+  ],
+  [
+   "Wisconsin Card Sorting Test (WCST)",
+   "A test of reasoning and problem solving in which the sorting rule changes without warning.",
+   "Section 12.10"
+  ],
+  [
+   "Perseveration",
+   "Sorting again and again by a rule that is no longer correct, seen in schizophrenia and in frontal lobe damage.",
+   "Section 12.10"
+  ],
+  [
+   "Semantic fluency",
+   "Producing words from a meaning-based category, such as animals.",
+   "Section 12.10"
+  ],
+  [
+   "Phonologic fluency",
+   "Producing words that start with a given letter, such as F.",
+   "Section 12.10"
+  ],
+  [
+   "Immediate memory",
+   "Holding a small amount of information for a few seconds, as in digits forward.",
+   "Section 12.10"
+  ],
+  [
+   "Working memory",
+   "Holding information for a short time and, in many definitions, manipulating it, as in digits backward.",
+   "Section 12.10"
+  ],
+  [
+   "Theory of mind",
+   "Working out what other people intend and understanding their mental states.",
+   "Section 12.10"
+  ],
+  [
+   "Follow-back study",
+   "A design that starts with affected adults and links them to their childhood or adolescent test records.",
+   "Section 12.10"
+  ],
+  [
+   "Crystallized intelligence",
+   "Old learning, such as reading and vocabulary, which changes little with age.",
+   "Section 12.10"
+  ],
+  [
+   "Floor effect",
+   "Scores already so low that a test cannot show further decline.",
+   "Section 12.10"
+  ],
+  [
+   "Pseudospecificity",
+   "An apparent change in cognition that is really produced by another clinical change, such as symptom relief.",
+   "Section 12.10"
+  ],
+  [
+   "Practice effect",
+   "A gain in score on repeat testing that does not reflect a true drug effect.",
+   "Section 12.10"
+  ],
+  [
+   "Functional capacity",
+   "What a person can do when asked to show an everyday skill, such as shopping or handling money.",
+   "Section 12.10"
+  ],
+  [
+   "UPSA",
+   "A performance-based test of functional capacity that uses realistic tasks such as paying a bill.",
+   "Section 12.10"
+  ],
+  [
+   "Cognitive remediation",
+   "Training that aims to improve thinking skills or to work around lasting deficits.",
+   "Section 12.10"
+  ]
+ ],
+ "lookalike": {
+  "id": "cognitive-domains-1210",
+  "title": "Four cognitive deficits that look alike",
+  "summary": "A patient who cannot follow a task may have a problem with attention, working memory, reasoning or speed. The test used and the everyday problem help to separate them.",
+  "items": [
+   "Vigilance",
+   "Working memory",
+   "Reasoning and problem solving",
+   "Processing speed"
+  ],
+  "rows": [
+   [
+    "Core ability",
+    "Keep attention going over time",
+    "Hold information briefly and manipulate it",
+    "Learn a rule and adapt when it changes",
+    "Process information rapidly"
+   ],
+   [
+    "Typical test",
+    "Continuous performance test",
+    "Digits backward",
+    "Wisconsin Card Sorting Test",
+    "Digit symbol"
+   ],
+   [
+    "Typical finding",
+    "Moderately severe impairment; misses matching pairs",
+    "Deficits on digits forward and backward",
+    "Perseverative errors",
+    "Few symbols completed in the time"
+   ],
+   [
+    "Everyday effect",
+    "Loses track of conversations, instructions or television",
+    "Related to employment status and job tenure",
+    "Poor adaptation when rules change",
+    "Cannot match the pace of task-oriented jobs"
+   ],
+   [
+    "Caution",
+    "Many other tests also need vigilance",
+    "Some investigators equate it with immediate memory",
+    "The WCST also needs vigilance and visual memory",
+    "Lowered by somnolence and extrapyramidal symptoms"
+   ]
+  ],
+  "keys": [
+   "**Digits forward** only needs holding. **Digits backward** adds reordering, which points to working memory.",
+   "Staying with an old rule after it changes is **perseveration**, a reasoning problem, not slowness.",
+   "Accurate but slow work suggests reduced **processing speed**; check for sedation and stiffness first."
+  ],
+  "links": [
+   {
+    "ch": "ch12-10",
+    "sec": "s1210-a3",
+    "label": "Attention, Verbal Memory and Visual Memory"
+   },
+   {
+    "ch": "ch12-10",
+    "sec": "s1210-a4",
+    "label": "Reasoning, Problem Solving and Processing Speed"
+   },
+   {
+    "ch": "ch12-10",
+    "sec": "s1210-a5",
+    "label": "Verbal Fluency, Working Memory and Social Cognition"
+   }
+  ]
+ },
+ "pretest": [
+  "c1210-aa03",
+  "c1210-aa11",
+  "c1210-aa15",
+  "c1210-aa21",
+  "c1210-bb09",
+  "c1210-bb19",
+  "c1210-bb28",
+  "c1210-bb36"
+ ],
+ "visual": {
+  "sec": "s1210-b5",
+  "block": {
+   "type": "heatmap",
+   "title": "How symptom domains link with cognition",
+   "cols": [
+    "Verbal fluency",
+    "Motor function",
+    "Semantic memory",
+    "Working memory",
+    "Verbal memory"
+   ],
+   "rows": [
+    {
+     "label": "Positive symptoms",
+     "v": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Negative symptoms",
+     "v": [
+      2,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Formal thought disorder",
+     "v": [
+      2,
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Depression",
+     "v": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ]
+    }
+   ],
+   "legend": [
+    "No specific link described",
+    "Isolated reports or a proposed link",
+    "Link found, with overlap or limited study",
+    "Strong link or leading hypothesis"
+   ],
+   "note": "For formal thought disorder, it is the gap between semantic and phonologic fluency that predicts severity. Overall links between symptoms and cognition are weak to modest."
+  }
+ }
+}

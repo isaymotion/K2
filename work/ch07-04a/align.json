@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s0704a-b6",
+  "old_fact": "altered consciousness row printed as mild \"a moment\", moderate \"up to 24 hours\", severe over 24 hours; table introduced as the DSM-5 ratings",
+  "new_fact": "VA/DoD table: mild = a moment up to 24 hours; moderate and severe = more than 24 hours. Any card, case, high-yield item or callout on TBI severity must use the corrected rows; do not call it the DSM-5 table in cards",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. In particular: left-hander language dominance figures, go-no go and the anterior cingulate circuit, the list of executive syndromes, PPA variants and pathology, recovery after mild TBI, ICD-11 counterpart of postconcussional syndrome, CTE status, Halstead-Reitan and WMS-IV figures, race-based norms.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]
