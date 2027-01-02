@@ -4,6 +4,36 @@
 (function () {
   var DM = function (q) { return 'https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=' + encodeURIComponent(q); };
   KS.sourceLinks = [
+    /* ch12-09a */
+    {"m": "Howes 2012, The nature of dopamine dysfunction in schizophrenia", "label": "Howes OD et al., The nature of dopamine dysfunction in schizophrenia and what this means for treatment: meta-analysis of imaging studies, Arch Gen Psychiatry 2012 (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730746"},
+    {"m": "Abi-Dargham 2000, Increased baseline occupancy of D2 receptors by dopamine in schizophrenia", "label": "Abi-Dargham A et al., Increased baseline occupancy of D2 receptors by dopamine in schizophrenia, PNAS 2000 (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC16677"},
+    /* ch12-08 */
+    {"m": "Eklund 2016, Cluster failure, PNAS", "label": "Eklund A, Nichols TE, Knutsson H, Cluster failure: why fMRI inferences for spatial extent have inflated false-positive rates, PNAS 2016 (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948312"},
+    /* ch12-06 */
+    {"m": "Mitchell 2015, regulation of the GAD1 gene in schizophrenia", "label": "Mitchell AC et al., Transcriptional Regulation of GAD1 GABA Synthesis Gene in the Prefrontal Cortex of Subjects with Schizophrenia (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4417100"},
+    {"m": "GAD2 alternative transcripts in the human prefrontal cortex, PLOS ONE 2016", "label": "GAD2 Alternative Transcripts in the Human Prefrontal Cortex, and in Schizophrenia and Affective Disorders, PLOS ONE 2016 (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744057"},
+    /* ch12-04 */
+    {"m": "Hilker 2018, heritability of schizophrenia in the Danish Twin Register", "label": "Hilker R et al., Heritability of Schizophrenia and Schizophrenia Spectrum Based on the Nationwide Danish Twin Register, Biol Psychiatry 2018", "url": "https://pubmed.ncbi.nlm.nih.gov/28987712/"},
+    /* ch12-03a */
+    {"m": "Saha 2005, A Systematic Review of the Prevalence of Schizophrenia", "label": "Saha S et al., A Systematic Review of the Prevalence of Schizophrenia, PLoS Medicine 2005 (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1140952"},
+    {"m": "Cohen 2008, Questioning an Axiom: Better Prognosis for Schizophrenia in the Developing World?", "label": "Cohen A, Patel V, Thara R, Gureje O, Questioning an Axiom: Better Prognosis for Schizophrenia in the Developing World? Schizophr Bull 2008 (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2632419"},
+    /* ch07-11 */
+    {"m": "AHRQ PSNet, Adverse Events, Near Misses, and Errors", "label": "AHRQ Patient Safety Network primer: Adverse Events, Near Misses, and Errors", "url": "https://psnet.ahrq.gov/primer/adverse-events-near-misses-and-errors"},
+    {"m": "AHRQ PSNet glossary, adverse event", "label": "AHRQ Patient Safety Network: adverse event (any injury caused by medical care; does not imply error or negligence)", "url": "https://psnet.ahrq.gov/taxonomy/term/3437"},
+    {"m": "Williams 2018, incidence of suicide in US hospitals", "label": "Williams SC et al., Incidence and Method of Suicide in Hospitals in the United States, Jt Comm J Qual Patient Saf 2018", "url": "https://www.pubmed.gov/30190221/"},
+    {"m": "ACGME, March 10, 2017 (revised Common Program Requirements, Section VI)", "label": "ACGME news release, March 10, 2017: revised Common Program Requirements, Section VI", "url": "https://acgme.org/newsroom/2017/3/acgme-releases-revised-common-program-requirements-section-vi-the-learning-and-working-environment-"},
+    /* ch07-10 */
+    {"m": "Federal Register, March 6, 2025 (Executive Order 14224)", "label": "Federal Register, March 6, 2025: Executive Order 14224, Designating English as the Official Language of the United States (revokes Executive Order 13166)", "url": "https://www.federalregister.gov/documents/2025/03/06/2025-03694/designating-english-as-the-official-language-of-the-united-states"},
+    {"m": "Congressional Research Service, language-access requirements, August 2025", "label": "Congressional Research Service, August 2025: Overview of Language-Access Requirements for Federally Funded Programs and Federal Agencies", "url": "https://www.everycrsreport.com/files/2025-08-01_IF13076_76c3ee75a4a59340f8a5c3da85bfe51f5a98faad.html"},
+    /* ch07-09b */
+    {"m": "Hedman-Lagerlof 2023, therapist-supported internet CBT, World Psychiatry", "label": "Hedman-Lagerlöf E et al., Therapist-supported Internet-based CBT yields similar effects as face-to-face therapy, World Psychiatry 2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37159350/"},
+    /* ch07-09a */
+    {"m": "KFF, Medicare coverage of telehealth (2026)", "label": "KFF: What to Know About Medicare Coverage of Telehealth (flexibilities extended through December 31, 2027)", "url": "https://www.kff.org/medicare/what-to-know-about-medicare-coverage-of-telehealth/"},
+    {"m": "Federal Register, December 2, 2026 (Special Registrations for Telemedicine)", "label": "Federal Register, December 2, 2026: DEA final rule, Special Registrations for Telemedicine and Limited State Telemedicine Registrations", "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations"},
+    {"m": "CCHP fact sheet, DEA Special Telehealth Registrations, December 2026", "label": "Center for Connected Health Policy, December 2026: DEA special telehealth registrations fact sheet", "url": "https://www.cchpca.org/2026/12/2026-DEA-Special-Telehealth-Registrations-Fact-FINAL.pdf"},
+    /* ch07-07a */
+    {"m": "1924-2024: First centennial of EEG, Clinical Neurophysiology", "label": "1924-2024: First centennial of EEG (review by officers of the International Federation of Clinical Neurophysiology)", "url": "https://eprints.bournemouth.ac.uk/40695/1/1-s2.0-S1388245724003778-main.pdf"},
+    {"m": "Westwood 2025, neurofeedback for ADHD, JAMA Psychiatry", "label": "Westwood SJ et al., Neurofeedback for Attention-Deficit/Hyperactivity Disorder: a systematic review and meta-analysis, JAMA Psychiatry 2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39661381/"},
     /* ch09-02b */
     {"m": "primary psychoses in DSM-5 and ICD-11, World Psychiatry 2021", "label": "Primary psychoses in DSM-5 and ICD-11: differences in duration and functioning requirements, World Psychiatry 2021 (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7801854"},
     {"m": "ICD-11 schizophrenia diagnosis, Der Nervenarzt 2025", "label": "Review of the schizophrenia diagnosis in ICD-10 and ICD-11, Der Nervenarzt 2025", "url": "https://link.springer.com/article/10.1007/s00115-025-01861-3"},

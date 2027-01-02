@@ -1,0 +1,12 @@
+/* Section 12.8, Functional Brain Imaging in Schizophrenia: pharmacology cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch12-08", "pharm", [
+  {"id":"p1208-aa01","tag":"Clinical confounds","q":"Why is medication a confound in BOLD studies of schizophrenia?","a":"Most patients take **psychoactive drugs** that affect brain function, and how this shows in the **BOLD signal** is unclear."},
+  {"id":"p1208-aa02","tag":"Clinical confounds","q":"How should an fMRI study handle medication when no controlled trial is possible?","a":"**Document** medication status and examine, as far as possible, whether it **explains** patient-control differences."},
+  {"id":"p1208-aa03","tag":"fMRI and perfusion","q":"What can be gained by combining functional imaging with a drug probe?","a":"It helps connect **basic** and **clinical** neuroscience, with possible implications for **treatment**."},
+  {"id":"p1208-bb01","tag":"Medication effects","q":"Name three weaknesses in the research on how antipsychotics change the BOLD signal.","a":"Few **never-treated** patients, few **repeated** scans of the same people, and **small** samples."},
+  {"id":"p1208-bb02","tag":"Medication effects","q":"Why give a drug challenge to unmedicated relatives of people with schizophrenia?","a":"They share some **heritable** brain traits but have no illness or **treatment** effects to confuse the result."},
+  {"id":"p1208-bb03","tag":"Medication effects","q":"Why must a change in BOLD signal after a drug be read with caution?","a":"BOLD gives only **relative** change, with no **absolute** measure of brain activity."},
+  {"id":"p1208-bb04","tag":"Medication effects","q":"How did alprazolam's effect differ between two emotion tasks in first-degree relatives?","a":"On emotion **identification**, amygdala and hippocampal activation fell **more** than in controls. On emotion **memory**, the fall was **equal**."},
+  {"id":"p1208-bb05","tag":"Medication effects","q":"What underlying abnormality might the alprazolam challenge unmask in relatives?","a":"An **amygdala** and **GABAergic** abnormality."},
+  {"id":"p1208-bb06","tag":"Medication effects","q":"Give three reasons to doubt that antipsychotics themselves normalize brain activity on fMRI.","a":"No **double-blind** studies, mostly **cross-sectional** designs, and possible effects of **clinical stabilization** or practice. BOLD is also only a **relative** measure."}
+]);

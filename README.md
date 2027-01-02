@@ -1,6 +1,6 @@
 # Kaplan Comprehensive (K2)
 
-Version 7.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
+Version 8.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
 
 Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters.js`). The drug reference, glossary and clinical tools are carried over from Kaplan Study and cite their own sources (the drug reference and glossary: Synopsis of Psychiatry, 12th edition).
 
@@ -57,6 +57,23 @@ Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters
 | 9.1b Classification Systems for Mental Disorders II: Debates, RDoC and the Future | 14 | 163 | 134 |
 | 9.2a ICD-11 and Mental Disorders I: History, Purpose and Comparison with DSM | 11 | 141 | 142 |
 | 9.2b ICD-11 and Mental Disorders II: The Chapter, Its Disorders and Harmonization | 18 | 208 | 165 |
+| 7.7a Quantitative Electroencephalography I: Methods and Diagnostic Applications | 12 | 134 | 155 |
+| 7.7b Quantitative Electroencephalography II: Cognition, Treatment and Consciousness | 13 | 138 | 143 |
+| 7.9a Electronic Media in Psychiatry I: Communication, Telepsychiatry, the Internet and Records | 16 | 184 | 163 |
+| 7.9b Electronic Media in Psychiatry II: Privacy, Clinical Use, Ethics and Problematic Internet Use | 12 | 134 | 142 |
+| 7.10 Cultural Competency in the Organization and Delivery of Psychiatric Care | 21 | 246 | 219 |
+| 7.11 Medical Error | 22 | 258 | 210 |
+| 12.1 Schizophrenia and Other Psychotic Disorders: Introduction and Overview | 3 | 36 | 40 |
+| 12.3a Global Burden of Schizophrenia I: Diagnosis, Frequency and Outcome across Cultures | 14 | 175 | 159 |
+| 12.3b Global Burden of Schizophrenia II: Comorbidity, Mortality, High Risk and Costs | 11 | 126 | 103 |
+| 12.4 Genetics of Schizophrenia | 7 | 81 | 82 |
+| 12.5a Clinical Epidemiology of Psychosis I: Risk Factors and Early Signs | 14 | 157 | 150 |
+| 12.5b Clinical Epidemiology of Psychosis II: High-Risk Models, Course and a New Framework | 11 | 121 | 107 |
+| 12.6 Cellular and Molecular Neuropathology of Schizophrenia | 14 | 172 | 163 |
+| 12.7 Structural Brain Imaging in Schizophrenia | 17 | 208 | 235 |
+| 12.8 Functional Brain Imaging in Schizophrenia | 15 | 163 | 153 |
+| 12.9a Molecular Brain Imaging in Schizophrenia I: Methods and Dopamine | 15 | 166 | 149 |
+| 12.9b Molecular Brain Imaging in Schizophrenia II: Other Transmitters, Drug Occupancy and Clinical Use | 16 | 177 | 171 |
 
 App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com
 

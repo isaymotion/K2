@@ -1,0 +1,13 @@
+/* Section 12.9b, Molecular Brain Imaging in Schizophrenia II: Other Transmitters, Drug Occupancy and Clinical Use: pharmacology cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch12-09b", "pharm", [
+  {"id":"p1209b-aa01","tag":"D2 therapeutic window","q":"Why can olanzapine or ziprasidone cause EPS at high doses, although both block 5-HT2?","a":"D2 occupancy passes about **80 percent**, and the **5-HT2 protection is lost**. This happens above about 30 mg of olanzapine or 160 mg of ziprasidone."},
+  {"id":"p1209b-aa02","tag":"Exceptions and D3","q":"Compare clozapine and aripiprazole: both cause few EPS, but how do their D2 profiles differ?","a":"Clozapine occupies only **part** of striatal D2, even at very high doses. Aripiprazole occupies **nearly all** of it but is a **partial agonist**."},
+  {"id":"p1209b-aa03","tag":"Exceptions and D3","q":"Which three antipsychotics are dopamine partial agonists?","a":"**Aripiprazole, brexpiprazole and cariprazine**."},
+  {"id":"p1209b-aa04","tag":"Beyond striatal D2","q":"How does the ratio of 5-HT2A to D2 occupancy differ between risperidone and aripiprazole?","a":"Risperidone: **5-HT2A is higher** than D2. Aripiprazole: **5-HT2A is lower** than D2."},
+  {"id":"p1209b-aa05","tag":"Beyond striatal D2","q":"What happens to EPS and plasma level with risperidone injection 75 mg?","a":"EPS are **relatively frequent** and levels exceed **40 ng/mL**. The dose was tested but is **not approved**."},
+  {"id":"p1209b-aa06","tag":"Beyond striatal D2","q":"What did Gründer and colleagues show with MDL100,907?","a":"5-HT2A occupancy **persisted in the brain** while the **plasma level fell** fairly quickly."},
+  {"id":"p1209b-bb01","tag":"GlyT1 targets","q":"What is bitopertin's mechanism?","a":"It **inhibits GlyT1**, which raises **glycine** at glutamate synapses."},
+  {"id":"p1209b-bb02","tag":"D2/D3 controversy","q":"What does AMPT do, and what happens to D2 tracer binding afterward?","a":"It **inhibits dopamine synthesis**. Receptors that dopamine had covered become free, so binding **rises**, and it rises **more in schizophrenia** than in controls (see the update)."},
+  {"id":"p1209b-bb03","tag":"Clinical use, future","q":"Which approved drug treats schizophrenia without direct D2 blockade, and how does it act?","a":"**Xanomeline-trospium**. Xanomeline stimulates central **M1 and M4 muscarinic** receptors; trospium limits side effects outside the brain (see the update)."},
+  {"id":"p1209b-bb04","tag":"Clinical use, future","q":"Which two modulatory sites of the NMDA receptor need new tracers?","a":"The **glycine** and **serine** sites."}
+]);

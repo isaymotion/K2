@@ -71,6 +71,16 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch07-07a', number: '7.7a', title: 'Quantitative Electroencephalography I: Methods and Diagnostic Applications', short: 'qEEG: Methods and Diagnosis',
+    summary: 'How qEEG turns brain rhythms into age-based scores, maps and probable sources, what research has found in dementia, concussion, psychosis and ADHD, and why it is not accepted for psychiatric diagnosis.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-07b', number: '7.7b', title: 'Quantitative Electroencephalography II: Cognition, Treatment and Consciousness', short: 'qEEG II: Uses and Consciousness',
+    summary: 'What qEEG shows in dementia, chronic pain, psychosis and anesthesia, how it is used in drug studies and neurofeedback, and a qEEG-based theory of consciousness.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch07-08a', number: '7.8a', title: 'Psychiatric Rating Scales I: Principles and General Scales', short: 'Rating scales I: general',
     summary: 'How to judge and choose psychiatric rating scales, with the general tools for function, side effects, diagnosis, screening and broadband testing.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
@@ -78,6 +88,26 @@ KS.manifest = [
   {
     id: 'ch07-08b', number: '7.8b', title: 'Psychiatric Rating Scales II: Disorder-Specific Scales', short: 'Disorder-Specific Rating Scales',
     summary: 'Disorder-specific rating scales compared: what each measures, who rates it, how it is scored, and its limits, from the PANSS and PHQ-9 to the PCL-5, YBOCS, AUDIT, MoCA, CAM and CBCL.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-09a', number: '7.9a', title: 'Electronic Media in Psychiatry I: Communication, Telepsychiatry, the Internet and Records', short: 'Telepsychiatry, Internet, EHRs',
+    summary: 'Email, phone, video visits, apps, the internet and electronic records in psychiatry: US privacy law, telepsychiatry evidence, online risks, gaming disorder, virtual reality therapy and record burden.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-09b', number: '7.9b', title: 'Electronic Media in Psychiatry II: Privacy, Clinical Use, Ethics and Problematic Internet Use', short: 'E-media: privacy, ethics, use',
+    summary: 'Record sharing, HIPAA, breaches and ransomware, clinical uses and limits of email, video and virtual reality, consent and honest notes, problematic internet use, and the evidence for electronic care.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-10', number: '7.10', title: 'Cultural Competency in the Organization and Delivery of Psychiatric Care', short: 'Cultural Competency in Services',
+    summary: 'How culture and social structure shape psychiatric care: disparities, training models, language access and CLAS standards, and how agencies and programs build and measure cultural competency.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-11', number: '7.11', title: 'Medical Error', short: 'Medical Error',
+    summary: 'Types and causes of medical error in medicine and psychiatry, drug name mix-ups, restraint and suicide risk, safer handoffs, reporting without blame, disclosure, privacy and oversight.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
@@ -121,6 +151,11 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch12-01', number: '12.1', title: 'Schizophrenia and Other Psychotic Disorders: Introduction and Overview', short: 'Psychosis: introduction',
+    summary: 'The course and heterogeneity of schizophrenia, what dopamine does and does not explain, symptom dimensions, and the case for early comprehensive care.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch12-02a', number: '12.2a', title: 'Phenomenology of Schizophrenia I: Diagnostic Criteria and Psychotic Symptoms', short: 'Criteria and Psychotic Symptoms',
     summary: 'How schizophrenia came to be defined, the current diagnostic criteria, why subtypes gave way to dimensions, and how to recognize and assess hallucinations and delusions.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
@@ -128,6 +163,56 @@ KS.manifest = [
   {
     id: 'ch12-02b', number: '12.2b', title: 'Phenomenology of Schizophrenia II: Negative Symptoms, Disorganization and Associated Features', short: 'Negative and Disorganized Signs',
     summary: 'Negative symptoms and the deficit syndrome, disorganization and catatonia, depression and anxiety, trauma, obsessions, agitation, violence, suicide and insight in schizophrenia, with a full case history.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-03a', number: '12.3a', title: 'Global Burden of Schizophrenia I: Diagnosis, Frequency and Outcome across Cultures', short: 'Schizophrenia burden I',
+    summary: 'Burden measures, history of the concept, diagnosis across cultures, prevalence and incidence, WHO studies, migrants, minorities, genetic isolates, and course and outcome in different countries.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-03b', number: '12.3b', title: 'Global Burden of Schizophrenia II: Comorbidity, Mortality, High Risk and Costs', short: 'Schizophrenia burden II',
+    summary: 'Why outcome varies, medical and substance comorbidity, excess mortality and suicide, offending and victimization, clinical high risk, psychotic experiences, costs, and early treatment.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-04', number: '12.4', title: 'Genetics of Schizophrenia', short: 'Genetics of schizophrenia',
+    summary: 'Family, twin and adoption evidence, common variants, copy number variants and sequencing in schizophrenia, how they converge on the synapse, and what to tell families.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-05a', number: '12.5a', title: 'Clinical Epidemiology of Psychosis I: Risk Factors and Early Signs', short: 'Psychosis Risk and Early Signs',
+    summary: 'Genetic and environmental risks for psychosis, how to judge cause, and what birth factors, city upbringing, migration, cannabis, adversity and early signs do and do not show.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-05b', number: '12.5b', title: 'Clinical Epidemiology of Psychosis II: High-Risk Models, Course and a New Framework', short: 'Psychosis: risk, course, models',
+    summary: 'How psychosis onset is studied, why outcome findings disagree, the varied course of psychosis, predictors of persistence, and neurodevelopmental, proneness-persistence-impairment and integrated models.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-06', number: '12.6', title: 'Cellular and Molecular Neuropathology of Schizophrenia', short: 'Neuropathology of Schizophrenia',
+    summary: 'Postmortem and molecular findings in schizophrenia: brain regions, transmitter systems, energy use, development, epigenetics and inflammation, and what they can and cannot show.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-07', number: '12.7', title: 'Structural Brain Imaging in Schizophrenia', short: 'Structural Imaging',
+    summary: 'CT, structural MRI and diffusion MRI findings in people at risk, in a first episode and with chronic schizophrenia, what they mean for patients and families, and where imaging research goes next.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-08', number: '12.8', title: 'Functional Brain Imaging in Schizophrenia', short: 'Functional Imaging',
+    summary: 'How fMRI works, what can confound it, and what group studies show in schizophrenia and clinical risk: memory, emotion, connectivity, medication and genes.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-09a', number: '12.9a', title: 'Molecular Brain Imaging in Schizophrenia I: Methods and Dopamine', short: 'Imaging: Methods and Dopamine',
+    summary: 'How PET and SPECT tracers measure dopamine synthesis, release, receptors and transporters, what the results show in schizophrenia, and why no scan can diagnose it.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-09b', number: '12.9b', title: 'Molecular Brain Imaging in Schizophrenia II: Other Transmitters, Drug Occupancy and Clinical Use', short: 'Other Targets and D2 Occupancy',
+    summary: 'Imaging of serotonin, acetylcholine, glutamate, cannabinoid and other targets in schizophrenia, D2 occupancy and dosing, how occupancy is measured, and the links with genetics, MRI subtypes and clinical use.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {

@@ -11,6 +11,30 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '8.0.0',
+    date: '2027-01-02',
+    title: 'Sections 7.7, 7.9 to 7.11, 12.1 and 12.3 to 12.9',
+    items: [
+      { type: 'chapter', text: 'Section 7.7a: how to read a quantitative EEG, and why it does not diagnose a psychiatric disorder. Neurofeedback for ADHD showed no benefit when raters were blinded.', ch: 'ch07-07a' },
+      { type: 'chapter', text: 'Section 7.7b: quantitative EEG in dementia, pain, psychosis, anesthesia and drug studies, and a theory of consciousness.', ch: 'ch07-07b' },
+      { type: 'chapter', text: 'Section 7.9a: email, video visits, apps and electronic records, with the US rules for 2026 and 2027 on Medicare video visits and controlled drugs by telemedicine.', ch: 'ch07-09a' },
+      { type: 'chapter', text: 'Section 7.9b: privacy, breaches, consent, honest notes and problematic internet use. Online CBT with a therapist now compares well with CBT in person.', ch: 'ch07-09b' },
+      { type: 'chapter', text: 'Section 7.10: cultural and structural competency, the CLAS standards and how a service measures itself. Update: the US language access order was revoked in 2025.', ch: 'ch07-10' },
+      { type: 'chapter', text: 'Section 7.11: errors, drug name mix-ups, restraint, handoffs and disclosure. Corrections on adverse events, suicide in hospital, resident hours and psychotherapy notes.', ch: 'ch07-11' },
+      { type: 'chapter', text: 'Section 12.1: a short overview of schizophrenia, with the first drug that does not block dopamine receptors.', ch: 'ch12-01' },
+      { type: 'chapter', text: 'Section 12.3a: how common schizophrenia is and how it runs in different countries. Corrected prevalence figures, and the debate on outcome in poorer countries.', ch: 'ch12-03a' },
+      { type: 'chapter', text: 'Section 12.3b: physical illness, substance use, early death, clinical high risk and costs, with current pooled figures.', ch: 'ch12-03b' },
+      { type: 'chapter', text: 'Section 12.4: family and twin studies, common variants, copy number variants and sequencing, with the 2022 genome-wide results and newer twin figures.', ch: 'ch12-04' },
+      { type: 'chapter', text: 'Section 12.5a: how to judge a cause, and the risks linked with birth, city life, migration, cannabis and adversity.', ch: 'ch12-05a' },
+      { type: 'chapter', text: 'Section 12.5b: how psychosis begins, why follow-up studies disagree, and what predicts a lasting illness.', ch: 'ch12-05b' },
+      { type: 'chapter', text: 'Section 12.6: what postmortem and molecular studies show. Correction: which gene makes which GABA enzyme.', ch: 'ch12-06' },
+      { type: 'chapter', text: 'Section 12.7: CT, MRI and diffusion MRI from high risk to chronic illness, and what the findings mean for a patient.', ch: 'ch12-07' },
+      { type: 'chapter', text: 'Section 12.8: how functional MRI works and what it shows, with the 2016 warning on false positives.', ch: 'ch12-08' },
+      { type: 'chapter', text: 'Section 12.9a: PET and SPECT methods and the dopamine findings. Corrections: the main change lies before the synapse, and how to read the depletion test.', ch: 'ch12-09a' },
+      { type: 'chapter', text: 'Section 12.9b: other transmitters, D2 occupancy and dosing, and the limits of scans in the clinic.', ch: 'ch12-09b' }
+    ]
+  },
+  {
     version: '7.0.0',
     date: '2027-01-02',
     title: 'Chapters 8 and 9: signs and symptoms of psychiatric disorders, DSM-5 and ICD-11; fourth quality pass',

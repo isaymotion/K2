@@ -3252,5 +3252,1051 @@ KS.lookalikes = [
       "label": "Schizoaffective, Schizotypal and Acute Transient Psychoses"
     }
   ]
+},
+{
+  "id": "qeegtools-0707a",
+  "title": "Classifier, cluster analysis or source localization",
+  "summary": "Three qEEG analyses that answer different questions: which group, which subtype, and where in the brain.",
+  "items": [
+    "Classifier",
+    "Cluster analysis",
+    "Source localization"
+  ],
+  "rows": [
+    [
+      "Question",
+      "Which known group does this person fit?",
+      "Are there subtypes inside one diagnosis?",
+      "Where in the brain does the activity arise?"
+    ],
+    [
+      "Starts from",
+      "Groups whose diagnoses are already known",
+      "Patients who look alike clinically",
+      "Scalp voltages or Z scores and an average MRI atlas"
+    ],
+    [
+      "Typical tools",
+      "Discriminant analysis, genetic algorithm, logistic regression, support vector machine",
+      "Cluster analysis of qEEG features",
+      "Inverse solution with VARETA or sLORETA"
+    ],
+    [
+      "Gives",
+      "Probability of belonging to a group",
+      "Subtypes (phenotypes)",
+      "Low-resolution three-dimensional image"
+    ],
+    [
+      "Example",
+      "Concussion biomarker built mainly on connectivity",
+      "Six clusters among 377 patients with psychosis",
+      "Theta excess in the hippocampal region in Alzheimer disease"
+    ],
+    [
+      "Main limit",
+      "Not a stand-alone diagnostic test",
+      "Link to treatment response in ADHD is preliminary",
+      "Shows the most probable source, not the patient's own anatomy"
+    ]
+  ],
+  "keys": [
+    "Diagnoses **known** at the start: **classifier**. Subtypes **unknown** at the start: **cluster analysis**.",
+    "A question about **where** calls for **source localization**.",
+    "None of the three replaces **clinical evaluation**."
+  ],
+  "links": [
+    {
+      "ch": "ch07-07a",
+      "sec": "s0707a-b1",
+      "label": "Multivariate scores and the brain signal space"
+    },
+    {
+      "ch": "ch07-07a",
+      "sec": "s0707a-b2",
+      "label": "From scalp to brain: qEEG tomographic images"
+    },
+    {
+      "ch": "ch07-07a",
+      "sec": "s0707a-b5",
+      "label": "Subtypes inside one diagnosis"
+    }
+  ]
+},
+{
+  "id": "systems-0707b",
+  "title": "Exogenous, endogenous or state modulation?",
+  "summary": "Three systems are proposed to build each conscious moment. Separate them by what they carry and where they act.",
+  "items": [
+    "Exogenous system",
+    "Endogenous system",
+    "State modulation system"
+  ],
+  "rows": [
+    [
+      "What it carries",
+      "The environment, encoded by several senses",
+      "The most relevant and salient memories",
+      "Autonomic balance, endocrine and adrenal activity"
+    ],
+    [
+      "Where it acts",
+      "Basal dendrites of pyramidal neurons",
+      "Apical dendrites of pyramidal neurons",
+      "Both levels, through interneurons"
+    ],
+    [
+      "How it works",
+      "Splits an event into features, then recombines them",
+      "Auto-associative readout: likeness brings back a stored copy",
+      "Shifts firing thresholds to weigh reality against the past"
+    ],
+    [
+      "Interneurons that tune it",
+      "Fast-spiking basket cells",
+      "Low threshold spiking basket cells",
+      "It is made of interneurons itself"
+    ],
+    [
+      "If it fails",
+      "The present is taken in wrongly",
+      "Memories are brought back wrongly",
+      "Thresholds are biased in brief or lasting swings"
+    ]
+  ],
+  "keys": [
+    "**Basal is now, apical is then**: the outside world reaches basal dendrites, memory reaches apical dendrites.",
+    "If the same event feels different because of **mood or arousal**, think of **state modulation**.",
+    "If each part works but the pieces do not join, the problem is **binding**, not one of the three systems."
+  ],
+  "links": [
+    {
+      "ch": "ch07-07b",
+      "sec": "s0707b-b3",
+      "label": "Building the Remembered Present"
+    },
+    {
+      "ch": "ch07-07b",
+      "sec": "s0707b-b4",
+      "label": "Interneurons: Tuning the Present and the Past"
+    }
+  ]
+},
+{
+  "id": "privacy-rules-0709a",
+  "title": "HIPAA, HITECH, Part 2 and Open Notes",
+  "summary": "Four sets of US rules on health records that are easy to mix up.",
+  "items": [
+    "HIPAA",
+    "HITECH Act",
+    "Part 2",
+    "Open Notes (Cures Act)"
+  ],
+  "rows": [
+    [
+      "Main job",
+      "Protects PHI and defines the key terms",
+      "Pays for the spread of electronic records and sharpens HIPAA",
+      "Adds protection for substance use treatment records",
+      "Lets patients read their clinical notes"
+    ],
+    [
+      "Key date",
+      "Passed in 1996",
+      "Passed in 2009; folded into HIPAA in 2013",
+      "Brought closer to HIPAA in 2024",
+      "In effect April 5, 2021"
+    ],
+    [
+      "Who or what it covers",
+      "Health plans, clearinghouses and providers who bill electronically",
+      "Providers adopting certified records, and the security of electronic data",
+      "Federally funded drug and alcohol treatment programs",
+      "Eight types of clinical notes"
+    ],
+    [
+      "Detail to remember",
+      "Does not say who owns PHI",
+      "Subtitle D deals with privacy and security",
+      "Records cannot be used against the patient in legal proceedings without consent or a court order",
+      "Notes may not be blocked and must be free, with specified exceptions"
+    ],
+    [
+      "Typical question",
+      "Is there a contract with the transcriptionist?",
+      "Was meaningful use shown, or was the system only bought?",
+      "Was the patient treated in a federally funded addiction program?",
+      "Can the clinic charge for the notes?"
+    ]
+  ],
+  "keys": [
+    "**HIPAA** protects the information; **HITECH** pushed the technology and tightened HIPAA.",
+    "Addiction treatment with federal funds should make you think of **Part 2**.",
+    "A patient asking to read a note is an **Open Notes** question: no blocking and no fee, apart from the exceptions."
+  ],
+  "links": [
+    {
+      "ch": "ch07-09a",
+      "sec": "s0709a-a2",
+      "label": "HIPAA and Protected Health Information"
+    },
+    {
+      "ch": "ch07-09a",
+      "sec": "s0709a-a3",
+      "label": "HITECH, Breaches, EHR Certification and Open Notes"
+    }
+  ]
+},
+{
+  "id": "record-attacks-0709b",
+  "title": "Targeted attack, data breach and ransomware",
+  "summary": "Three threats to electronic records that differ in aim, method and harm.",
+  "items": [
+    "Targeted attack",
+    "Data breach",
+    "Ransomware"
+  ],
+  "rows": [
+    [
+      "What happens",
+      "Someone goes after one person's record",
+      "Data are exposed or taken",
+      "The system is locked"
+    ],
+    [
+      "Usual aim",
+      "Facts for an adversarial dispute, such as custody or divorce",
+      "Sale of the data",
+      "A ransom payment"
+    ],
+    [
+      "Who is affected",
+      "One individual",
+      "Many people; a large breach has 500 or more records",
+      "One or many facilities in a health system"
+    ],
+    [
+      "Main harm",
+      "Private facts used against the patient",
+      "Loss of confidentiality",
+      "Loss of working systems, with possible loss of life and revenue"
+    ]
+  ],
+  "keys": [
+    "If the **screen is locked** and payment is demanded, it is ransomware.",
+    "If **one patient's** file is opened during a legal dispute, think of a targeted attack.",
+    "A break-in may **leave no trace**, so a working system does not prove that data are safe."
+  ],
+  "links": [
+    {
+      "ch": "ch07-09b",
+      "sec": "s0709b-a2",
+      "label": "Privacy, Security and HIPAA Enforcement"
+    },
+    {
+      "ch": "ch07-09b",
+      "sec": "s0709b-a3",
+      "label": "Data Breaches and Ransomware"
+    }
+  ]
+},
+{
+  "id": "cultural-models-0710",
+  "title": "Expertise, sensitivity, humility and structural competency",
+  "summary": "Four ways to think about culture and inequality in care that sound alike but ask for different actions.",
+  "items": [
+    "Cultural expertise",
+    "Cultural sensitivity",
+    "Cultural humility",
+    "Structural competency"
+  ],
+  "rows": [
+    [
+      "Main goal",
+      "Know the beliefs and behaviors of a group",
+      "Understand each patient's wider psychosocial context",
+      "Take the attitude of a learner with each patient",
+      "Change the institutions and policies that drive inequality"
+    ],
+    [
+      "Focus",
+      "The cultural group",
+      "The individual patient and the clinician's biases",
+      "The patient, the clinician and the community",
+      "Institutions, policies and social determinants"
+    ],
+    [
+      "In practice",
+      "Translation services and cultural consultants",
+      "Ask the patient what is relevant",
+      "Self-evaluation, patient voice, community partnership",
+      "Add transport and social services; work with housing, education and legal aid"
+    ],
+    [
+      "Key word",
+      "Knowledge",
+      "Self-awareness",
+      "Attitude",
+      "Structure"
+    ],
+    [
+      "Who proposed it",
+      "A model that emerged in medical schools",
+      "A model that emerged in medical schools",
+      "Pediatricians",
+      "Jonathan Metzl and Helena Hansen"
+    ]
+  ],
+  "keys": [
+    "Learning **facts about a group** is expertise; asking **this patient** is sensitivity.",
+    "**Humility** extends sensitivity with patient empowerment and **community partnership**.",
+    "If the action changes **services, institutions or policy**, it is **structural** competency.",
+    "**Structural humility** is about partners from other fields and slow change; **cultural humility** is about learning from the patient."
+  ],
+  "links": [
+    {
+      "ch": "ch07-10",
+      "sec": "s0710-a6",
+      "label": "Cultural awareness of caregivers: models of training"
+    },
+    {
+      "ch": "ch07-10",
+      "sec": "s0710-a3",
+      "label": "Structural competency: institutional drivers of inequality"
+    }
+  ]
+},
+{
+  "id": "error-types-0711",
+  "title": "Which type of medical error is it?",
+  "summary": "Five error types that are easily confused when a case is reviewed.",
+  "items": [
+    "Commission",
+    "Omission",
+    "Communication",
+    "Contextual",
+    "Diagnostic"
+  ],
+  "rows": [
+    [
+      "What goes wrong",
+      "A harmful act: wrong, or right but badly performed",
+      "A clearly needed step is left out",
+      "Information does not get across",
+      "Social factors are missed",
+      "The wrong diagnosis is made"
+    ],
+    [
+      "Example",
+      "A correct procedure done with poor technique",
+      "A needed treatment is never started",
+      "A key result is not passed to the next team",
+      "A plan needs transport the patient does not have",
+      "One illness is labelled as another"
+    ],
+    [
+      "Question to ask",
+      "Was something done?",
+      "Was something left undone?",
+      "Was something not conveyed?",
+      "Was the patient's social life overlooked?",
+      "Was the patient misdiagnosed?"
+    ],
+    [
+      "Who or what is involved",
+      "A team member's action",
+      "A step needed for healing",
+      "Two or more providers, or provider and patient",
+      "The patient's life after discharge",
+      "Treatment that is unsuitable or delayed as a result"
+    ]
+  ],
+  "keys": [
+    "**Commission** is an act that harms; **omission** is a needed act that was never done.",
+    "**Communication** errors lie between people; **contextual** errors lie in the patient's social situation after discharge.",
+    "**Diagnostic** error includes calling a physical illness psychiatric, and the reverse."
+  ],
+  "links": [
+    {
+      "ch": "ch07-11",
+      "sec": "s0711-a2",
+      "label": "Types of error in general medicine"
+    },
+    {
+      "ch": "ch07-11",
+      "sec": "s0711-a3",
+      "label": "Types of error specific to psychiatry"
+    }
+  ]
+},
+{
+  "id": "dopamine-claims-1201",
+  "title": "Dopamine in treatment and dopamine as cause",
+  "summary": "Two claims about dopamine that are often treated as one.",
+  "items": [
+    "Dopamine in drug action",
+    "Dopamine as the cause"
+  ],
+  "rows": [
+    [
+      "What it claims",
+      "Dopamine-blocking drugs ease psychosis by lowering dopamine transmission",
+      "Dopamine is the core pathophysiology of schizophrenia"
+    ],
+    [
+      "Support",
+      "Consistent",
+      "Inconsistent and still being tested"
+    ],
+    [
+      "Where it came from",
+      "The effect of chlorpromazine and its link to receptor blockade",
+      "An extension of the treatment finding"
+    ],
+    [
+      "Main gap",
+      "How the blockade calms symptoms is not fully known",
+      "Too much dopamine is unlikely to explain cognitive dysfunction"
+    ]
+  ],
+  "keys": [
+    "A good drug response supports **drug action**, not **cause**.",
+    "Not every antipsychotic blocks dopamine: **xanomeline-trospium** has no direct D2 blockade (see the update)."
+  ],
+  "links": [
+    {
+      "ch": "ch12-01",
+      "sec": "s1201-a2",
+      "label": "Dopamine, cognition and disease mechanisms"
+    }
+  ]
+},
+{
+  "id": "la-rates-1203a",
+  "title": "Four ways to count schizophrenia",
+  "summary": "Point, period and lifetime prevalence and incidence all describe how common schizophrenia is, but each counts different people.",
+  "items": [
+    "Point prevalence",
+    "Period prevalence",
+    "Lifetime prevalence",
+    "Incidence"
+  ],
+  "rows": [
+    [
+      "What is counted",
+      "Cases at one moment",
+      "Cases over a set stretch of time",
+      "Current cases plus past episodes",
+      "New first-onset cases in a year"
+    ],
+    [
+      "Median in large reviews, per 1,000",
+      "4.6",
+      "3.3 (see the update)",
+      "4.0 (see the update)",
+      "0.15 a year (studies from 1965 to 2001)"
+    ],
+    [
+      "Person in long remission",
+      "Easily missed",
+      "Counted only if ill in that time",
+      "Counted, if past episodes are asked about",
+      "Not counted; the onset is past"
+    ],
+    [
+      "Example survey or design",
+      "Bali, Indonesia (2005)",
+      "United Kingdom, 12-month (1997)",
+      "Butajira, Ethiopia (2003)",
+      "First-contact study"
+    ]
+  ],
+  "keys": [
+    "**Incidence** counts people who **fall ill**; **prevalence** counts people who **are or have been ill**.",
+    "For **risk factors**, choose **incidence**, because it sits closer in time to what came before the illness.",
+    "Check the **unit**: reviews often use per **1,000**, while GBD rates use per **100,000**."
+  ],
+  "links": [
+    {
+      "ch": "ch12-03a",
+      "sec": "s1203a-a6",
+      "label": "Prevalence: How Many People Have It"
+    },
+    {
+      "ch": "ch12-03a",
+      "sec": "s1203a-a7",
+      "label": "Incidence: How Many New Cases Appear"
+    }
+  ]
+},
+{
+  "id": "la-risk-states-1203b",
+  "title": "Four states below or before psychotic disorder",
+  "summary": "Attenuated symptoms, genetic risk with decline, basic symptoms and psychotic experiences in the community overlap in name but differ in what you look for.",
+  "items": [
+    "Attenuated symptoms (APS)",
+    "Genetic risk with decline (GRD)",
+    "Basic symptoms",
+    "Community psychotic experiences"
+  ],
+  "rows": [
+    [
+      "Key feature",
+      "Attenuated psychotic symptoms",
+      "Genetic risk plus marked drop in functioning",
+      "Subjective changes in thinking, perception, attention and drive",
+      "Subthreshold experiences reported in surveys"
+    ],
+    [
+      "Meets CHR criteria alone?",
+      "Yes",
+      "Yes",
+      "No, a separate approach",
+      "No, not by itself"
+    ],
+    [
+      "How it is found",
+      "CAARMS or SIPS interview",
+      "CAARMS or SIPS interview",
+      "Basic symptom criteria",
+      "Population questionnaires"
+    ],
+    [
+      "What it may mean",
+      "Raised risk, but most do not convert",
+      "Raised risk, but most do not convert",
+      "May mark an earlier prodromal state",
+      "Vulnerability to mood, anxiety, substance use and psychotic disorders"
+    ]
+  ],
+  "keys": [
+    "Functional decline plus **genetic risk** can meet criteria even **without** psychotic symptoms.",
+    "**Basic symptoms** are private and subjective, and may come **earlier** than CHR symptoms.",
+    "**Help-seeking** people with CHR convert more often than people with CHR found in the **general population**."
+  ],
+  "links": [
+    {
+      "ch": "ch12-03b",
+      "sec": "s1203b-a6",
+      "label": "Clinical high risk for psychosis"
+    },
+    {
+      "ch": "ch12-03b",
+      "sec": "s1203b-a7",
+      "label": "Psychotic experiences in the general population"
+    }
+  ]
+},
+{
+  "id": "gene-methods-1204",
+  "title": "Three ways to find genetic risk",
+  "summary": "Genome-wide association, copy number and sequencing studies look for different kinds of variant.",
+  "items": [
+    "Genome-wide association",
+    "Copy number analysis",
+    "Exome sequencing"
+  ],
+  "rows": [
+    [
+      "Variant found",
+      "Common single nucleotide polymorphisms",
+      "Deletions and duplications over 1 kb",
+      "Rare single nucleotide variants and small insertions or deletions"
+    ],
+    [
+      "Frequency",
+      "More than 1 percent of people",
+      "Rare",
+      "Rare"
+    ],
+    [
+      "Effect on one person",
+      "Small",
+      "Large",
+      "Large for the leading genes"
+    ],
+    [
+      "Example",
+      "A locus that contains DRD2",
+      "22q11.2 deletion",
+      "SETD1A"
+    ],
+    [
+      "Main caution",
+      "A locus is not a proven gene",
+      "Each also raises the risk of other developmental disorders",
+      "The type of variant matters as well as the gene"
+    ]
+  ],
+  "keys": [
+    "**Common** variants have **small** effects; **rare** variants can have **large** ones.",
+    "Arrays detect SNPs and CNVs but **miss** rare single nucleotide variants and small **indels**.",
+    "All three methods point to the **synapse**."
+  ],
+  "links": [
+    {
+      "ch": "ch12-04",
+      "sec": "s1204-a2",
+      "label": "Genome-wide association studies"
+    },
+    {
+      "ch": "ch12-04",
+      "sec": "s1204-a4",
+      "label": "Copy number variants"
+    },
+    {
+      "ch": "ch12-04",
+      "sec": "s1204-a5",
+      "label": "Sequencing studies"
+    }
+  ]
+},
+{
+  "id": "gxe-1205a",
+  "title": "Gene-environment correlation or interaction?",
+  "summary": "Both link genes with surroundings. One concerns who meets an exposure, and the other concerns who is harmed by it.",
+  "items": [
+    "Gene-environment correlation",
+    "Gene-environment interaction"
+  ],
+  "rows": [
+    [
+      "What genes change",
+      "The chance of exposure",
+      "Sensitivity to the exposure"
+    ],
+    [
+      "What is inherited",
+      "Traits that lead toward certain surroundings",
+      "Susceptibility, not the disease itself"
+    ],
+    [
+      "Example",
+      "A child's temperament shapes the surroundings they choose",
+      "Regular cannabis use adds more risk with high genetic liability"
+    ],
+    [
+      "Evidence from birth research",
+      "Parents with psychosis more often have children with birth complications",
+      "Brain differences after fetal hypoxia appear only in those at genetic risk"
+    ],
+    [
+      "Key study",
+      "E-Risk: social exposures were linked to polygenic scores",
+      "EU-GEI: genetic risk interacted with cannabis use and early-life adversity"
+    ],
+    [
+      "What it means for cause",
+      "The exposure may still be causal",
+      "The exposure harms some people more than others"
+    ]
+  ],
+  "keys": [
+    "Ask what the genes alter: **exposure** means correlation, and **sensitivity** means interaction.",
+    "Correlation does **not** cancel a causal effect of the exposure.",
+    "Two people with the **same exposure** and different outcomes suggest interaction."
+  ],
+  "links": [
+    {
+      "ch": "ch12-05a",
+      "sec": "s1205a-b5",
+      "label": "Gene-Environment Correlation and Interaction"
+    }
+  ]
+},
+{
+  "id": "la-onset-designs-1205b",
+  "title": "Three study designs for the onset of psychosis",
+  "summary": "A transition rate means little until you know which design produced it.",
+  "items": [
+    "Clinical high-risk study",
+    "Population cohort",
+    "Follow-back sample"
+  ],
+  "rows": [
+    [
+      "Who is sampled",
+      "Selected help-seekers",
+      "Representative population",
+      "Representative patients"
+    ],
+    [
+      "Enriched for risk?",
+      "Yes",
+      "No",
+      "No"
+    ],
+    [
+      "Type of prediction",
+      "Homotypic",
+      "Homotypic and heterotypic",
+      "Homotypic and heterotypic"
+    ],
+    [
+      "Nonpsychotic problems",
+      "Used to exclude",
+      "Essential mechanism",
+      "Essential mechanism"
+    ],
+    [
+      "Yearly transition rate",
+      "Under 10%",
+      "Under 1%",
+      "100% by definition"
+    ],
+    [
+      "Follow-up",
+      "Mostly 1 to 3 years",
+      "Mostly 5 to 20 years",
+      "Looks back"
+    ]
+  ],
+  "keys": [
+    "Recruitment through **advertising or a prodromal clinic** points to a **clinical high-risk** study.",
+    "If **everyone already has** a psychotic disorder, it is a **follow-back** sample and cannot give a risk.",
+    "A **representative** sample with a transition rate **under 1%** a year is a **population cohort**."
+  ],
+  "links": [
+    {
+      "ch": "ch12-05b",
+      "sec": "s1205b-a1",
+      "label": "Three Ways to Study How Psychosis Begins"
+    },
+    {
+      "ch": "ch12-05b",
+      "sec": "s1205b-a2",
+      "label": "Clinical High-Risk and Population Cohorts: Strengths and Limits"
+    }
+  ]
+},
+{
+  "id": "transmitters-1206",
+  "title": "Four transmitter systems in schizophrenia",
+  "summary": "Each system is altered in its own way. Match the marker to the system and to the evidence behind it.",
+  "items": [
+    "Dopamine",
+    "Glutamate",
+    "GABA",
+    "Acetylcholine"
+  ],
+  "rows": [
+    [
+      "Main change",
+      "More synthesis, subcortical content and release",
+      "Less AMPA and GluN1",
+      "Less GAD67 messenger RNA",
+      "Fewer nicotinic and muscarinic receptors"
+    ],
+    [
+      "Where",
+      "Subcortical regions high, PFC low",
+      "Hippocampus; GluN1 also in temporal cortex and thalamus",
+      "PFC",
+      "Striatum, thalamus, hippocampus and frontal cortex"
+    ],
+    [
+      "Best evidence",
+      "Imaging in living patients",
+      "Postmortem receptor studies and the effects of NMDA blockers",
+      "Postmortem PFC",
+      "Postmortem receptor studies"
+    ],
+    [
+      "Clinical link",
+      "Positive symptoms; low PFC dopamine with cognitive deficits",
+      "PCP and ketamine can mimic schizophrenia",
+      "Cognitive dysfunction",
+      "Cognition and memory"
+    ],
+    [
+      "Cells or receptors to know",
+      "D2",
+      "NMDA (GluN1)",
+      "Parvalbumin and somatostatin interneurons",
+      "Alpha-7, alpha-4-beta-2, M1 and M4"
+    ]
+  ],
+  "keys": [
+    "**Dopamine** is the one best shown in **living** patients; postmortem tissue gives it little support.",
+    "**Glutamate** findings concern **receptors**; the key **GABA** finding concerns the **enzyme** GAD67.",
+    "**Acetylcholine** is the system with losses in **both** nicotinic and muscarinic receptor families."
+  ],
+  "links": [
+    {
+      "ch": "ch12-06",
+      "sec": "s1206-a6",
+      "label": "Dopamine: Strong in Living Patients, Weak in Postmortem Tissue"
+    },
+    {
+      "ch": "ch12-06",
+      "sec": "s1206-a7",
+      "label": "Glutamate and GABA"
+    },
+    {
+      "ch": "ch12-06",
+      "sec": "s1206-b1",
+      "label": "Acetylcholine, Adenosine and Primary Pathology"
+    }
+  ]
+},
+{
+  "id": "imaging-stages-1207",
+  "title": "Imaging findings by risk group and illness stage",
+  "summary": "Four groups that are easy to mix up when reading imaging studies of schizophrenia.",
+  "items": [
+    "Familial high risk",
+    "Clinical high risk",
+    "First episode",
+    "Chronic illness"
+  ],
+  "rows": [
+    [
+      "Who is included",
+      "Unaffected people with an affected relative",
+      "People with subthreshold symptoms",
+      "People near their first psychotic episode, usually within 5 years",
+      "People with long illness, mostly medicated for years"
+    ],
+    [
+      "What the group helps to show",
+      "Inherited, trait-related features",
+      "State-related features before onset",
+      "What is present at the transition to illness",
+      "The effects of long illness, aging and medication"
+    ],
+    [
+      "Gray matter",
+      "Converters lose cortical thickness, while nonconverters and controls gain thickness or area",
+      "No baseline difference in NAPLS, then faster right frontal loss in converters",
+      "Already reduced, with faster loss in the first few years",
+      "Faster loss from age 20 to 45, slowing after 50"
+    ],
+    [
+      "White matter",
+      "Higher frontostriatal FA in adolescents, without the usual rise with age",
+      "Lower FAt and normal FW in the Tang study",
+      "FW raised widely, FAt low in a few tracts",
+      "Widespread low FA with faster age-related decline"
+    ],
+    [
+      "Main confounder or limit",
+      "Genes may interact with environment",
+      "Very mixed group and inconsistent results",
+      "Early white matter results are less consistent than in chronic illness",
+      "Years of medication and years of illness"
+    ]
+  ],
+  "keys": [
+    "**Symptoms or relatives?** Subthreshold symptoms mean clinical high risk. A well person with an affected relative is at familial high risk.",
+    "**Free water** separates at-risk from first-episode groups. It was normal in the Tang high-risk study and raised widely in the first episode.",
+    "**Direction of FA** is the clue to familial risk. It was higher in adolescents with an affected parent and lower in illness.",
+    "**Repeat scans** matter most in high-risk groups, because baseline scans did not separate converters from nonconverters."
+  ],
+  "links": [
+    {
+      "ch": "ch12-07",
+      "sec": "s1207-b3",
+      "label": "Clinical High Risk: Who Converts and What Changes"
+    },
+    {
+      "ch": "ch12-07",
+      "sec": "s1207-b4",
+      "label": "Familial and Genetic High Risk"
+    },
+    {
+      "ch": "ch12-07",
+      "sec": "s1207-c6",
+      "label": "Familial Risk, NODDI and the Diffusion Summary"
+    }
+  ]
+},
+{
+  "id": "fmrimethods-1208",
+  "title": "Block, event-related, ASL or connectivity?",
+  "summary": "Four kinds of fMRI result that are easy to mix up. Separate them by what is measured and which question is answered.",
+  "items": [
+    "Block BOLD",
+    "Event-related BOLD",
+    "ASL",
+    "Functional connectivity"
+  ],
+  "rows": [
+    [
+      "What is measured",
+      "Signal summed over a block of trials",
+      "Signal time-locked to each stimulus",
+      "Perfusion of brain tissue",
+      "Correlation of activity between regions over time"
+    ],
+    [
+      "Question answered",
+      "Which regions serve this task?",
+      "Which regions respond to this stimulus?",
+      "How much blood flows to this tissue?",
+      "Which regions rise and fall together?"
+    ],
+    [
+      "Result given as",
+      "Percentage signal change",
+      "Percentage signal change",
+      "mL/100 g/min",
+      "Strength of association"
+    ],
+    [
+      "Correct and incorrect trials",
+      "Mixed together",
+      "Can be separated",
+      "Not its purpose",
+      "Not its purpose"
+    ],
+    [
+      "Example",
+      "Circuit for naming facial emotion",
+      "Limbic response to each fearful face",
+      "Flow map of a healthy person",
+      "Default mode network at rest"
+    ]
+  ],
+  "keys": [
+    "If the report gives **mL/100 g/min**, it is **ASL**.",
+    "If it separates **correct from incorrect** trials, it is **event-related**.",
+    "If it speaks of regions that **fluctuate together**, it is **connectivity**, and this does not prove a direct wire."
+  ],
+  "links": [
+    {
+      "ch": "ch12-08",
+      "sec": "s1208-a2",
+      "label": "The BOLD Signal, Block and Event-Related Designs"
+    },
+    {
+      "ch": "ch12-08",
+      "sec": "s1208-a1",
+      "label": "Why fMRI, and How Perfusion Imaging Differs"
+    },
+    {
+      "ch": "ch12-08",
+      "sec": "s1208-a4",
+      "label": "Connectivity and Graph Theory"
+    }
+  ]
+},
+{
+  "id": "d2-tracers-1209a",
+  "title": "Three D2 tracers compared",
+  "summary": "NMSP, raclopride and fallypride all label D2-like receptors, but they differ in class, selectivity and best region.",
+  "items": [
+    "[11C]NMSP",
+    "[11C]raclopride",
+    "[18F]fallypride"
+  ],
+  "rows": [
+    [
+      "Chemical class",
+      "Butyrophenone, made from spiperone",
+      "Substituted benzamide",
+      "Substituted benzamide"
+    ],
+    [
+      "Receptors",
+      "D2, D3, D4 and 5-HT2A",
+      "D2 and D3",
+      "D2 and D3"
+    ],
+    [
+      "Affinity or binding potential",
+      "Very high affinity",
+      "About 3",
+      "0.5 to 1.5 in cortex"
+    ],
+    [
+      "Best use",
+      "Gave the first D2-like images in the human brain",
+      "Striatum, where receptors are dense",
+      "Cortex, where receptors are sparse"
+    ],
+    [
+      "Main problem",
+      "Not exclusive to dopamine receptors",
+      "Cortical signal too low for routine use",
+      "Striatal signal depends on delivery"
+    ],
+    [
+      "Response to synaptic dopamine",
+      "Probably not seen with this class",
+      "Binding falls when dopamine rises",
+      "Probably responds as raclopride does"
+    ]
+  ],
+  "keys": [
+    "Cortical signal with NMSP is mainly **5-HT2A**, not dopamine.",
+    "Use **raclopride** for the striatum and **fallypride** for the cortex.",
+    "Tracking changes in synaptic dopamine is probably unique to **benzamides**."
+  ],
+  "links": [
+    {
+      "ch": "ch12-09a",
+      "sec": "s1209a-b2",
+      "label": "Choosing a D2 Tracer"
+    }
+  ]
+},
+{
+  "id": "d2profiles-1209b",
+  "title": "Three D2 profiles of antipsychotics",
+  "summary": "All three groups act at D2 receptors, but they differ in how much they occupy, what that does and what limits the dose.",
+  "items": [
+    "Typical window antagonists (haloperidol, risperidone)",
+    "Low-affinity antagonists (clozapine, quetiapine)",
+    "Partial agonists (aripiprazole, brexpiprazole, cariprazine)"
+  ],
+  "rows": [
+    [
+      "Action at D2",
+      "Blocks the receptor",
+      "Blocks the receptor",
+      "Partly activates the receptor it occupies"
+    ],
+    [
+      "Striatal D2 occupancy",
+      "Climbs with dose and can pass 80 percent",
+      "Stays limited, even at very high doses",
+      "Very high at usual clinical doses"
+    ],
+    [
+      "EPS",
+      "More likely above about 80 percent occupancy",
+      "Rare",
+      "Rare, despite high occupancy"
+    ],
+    [
+      "What limits the dose",
+      "EPS",
+      "Anticholinergic, antihistaminic and alpha-adrenergic effects",
+      "Other effects such as psychomotor activation"
+    ],
+    [
+      "5-HT2A compared with D2",
+      "Risperidone: 5-HT2A is higher",
+      "Quetiapine: 5-HT2A is higher",
+      "5-HT2A is lower"
+    ]
+  ],
+  "keys": [
+    "Few EPS with a **nearly full** striatum points to a **partial agonist**.",
+    "Few EPS with **limited** striatal occupancy points to **clozapine or quetiapine**.",
+    "New stiffness or tremor after a dose increase of a D2 antagonist suggests occupancy above about **80 percent**."
+  ],
+  "links": [
+    {
+      "ch": "ch12-09b",
+      "sec": "s1209b-a6",
+      "label": "D2 Occupancy and the Therapeutic Window"
+    },
+    {
+      "ch": "ch12-09b",
+      "sec": "s1209b-a7",
+      "label": "Exceptions to the D2 Window and Newer D2/D3 Drugs"
+    }
+  ]
 }
 ];
