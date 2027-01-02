@@ -738,6 +738,13 @@ KS.add("ch07-06b", "guide", {
               "kind": "pearl",
               "title": "Match the scan to the suspicion",
               "text": "Fresh blood, calcium or a skull fracture points to **CT**. Demyelination, a temporal lobe seizure focus or a cerebellar lesion points to **MRI**."
+            },
+            {
+              "type": "update",
+              "year": 2010,
+              "title": "Correction: seafood allergy is not a special risk for contrast reactions",
+              "text": "A seafood or shellfish allergy does **not** single out patients at risk from iodinated contrast. Seafood allergy is a reaction to fish or shellfish **proteins**, not to iodine. The risk with a seafood allergy is about the same as with any other food allergy or asthma. The factor that matters most is a **previous reaction to contrast itself**: those patients get a low- or iso-osmolar agent and may be premedicated. Do not withhold a needed scan, or premedicate, because of seafood allergy alone.",
+              "source": "AAFP Choosing Wisely collection, contrast media and seafood allergy; J Emerg Med 2010 review of radiocontrast, iodine and seafood allergy"
             }
           ]
         },
@@ -1126,6 +1133,13 @@ KS.add("ch07-06b", "guide", {
               "kind": "pearl",
               "title": "Flat T plus U",
               "text": "In a patient with an eating disorder, **flattened T waves** and **U waves** suggest a low **potassium**."
+            },
+            {
+              "type": "update",
+              "year": 2013,
+              "title": "QTc: the numbers used at the bedside",
+              "text": "Upper limits of normal differ by sex: the 99th percentile of the QTc is about **470 msec in men** and **480 msec in women**, and lower cut-offs of 450 and 460 are also in use. Two thresholds should prompt action whatever the sex: a QTc of **500 msec or more**, or a rise of **60 msec or more** from the pretreatment value. At those points, review or stop the offending drug where possible, correct **potassium and magnesium**, and monitor. Each 10 msec of added QTc raises the risk of torsades de pointes by roughly **5% to 7%**.",
+              "source": "J Gen Intern Med review of the QT interval and torsades de pointes (PMC); Curr Med Res Opin 2013, QT interval prolongation and the risk of torsades de pointes"
             }
           ]
         },
@@ -1837,6 +1851,13 @@ KS.add("ch07-06b", "guide", {
               "title": "Clozapine counts: ANC only, and the US registry has ended",
               "text": "The white-count-plus-neutrophil rules describe the older US system. The current US label uses the **absolute neutrophil count (ANC) alone**: a baseline ANC of at least **1,500 per microliter** (**1,000** in benign ethnic neutropenia), then **weekly for the first 6 months**, **every 2 weeks for months 7 to 12**, and **monthly** after that while the ANC stays normal. The FDA removed the clozapine **REMS** program in **2025**, so a US pharmacy no longer needs registry confirmation of the count before dispensing; the monitoring itself still stands. Rules and schedules differ between countries. Check current local rules.",
               "source": "FDA, Information on clozapine; Clozaril prescribing information, revised 6/2025"
+            },
+            {
+              "type": "update",
+              "year": 2025,
+              "title": "Current US thresholds for holding clozapine",
+              "text": "The US label now uses the **ANC alone**. **Start** only with an ANC of **1,500/μL or more** (1,000 or more in benign ethnic neutropenia, also called Duffy-null associated neutrophil count). **1,000 to 1,499**: **continue**, and check the ANC three times a week until it is back to 1,500. **500 to 999**: **interrupt** treatment, ask hematology, check daily until 1,000 and **resume at 1,000 or more**. **Below 500**: **interrupt**, and rechallenge only if the prescriber judges that the benefit outweighs the risk. Confirm any low value with a repeat count within 24 hours. In **benign ethnic neutropenia**, treatment **continues** at 500 to 999 and is interrupted only **below 500**. Routine monitoring is weekly for 6 months, every 2 weeks to 12 months, then monthly. The US REMS program has ended, but the label monitoring still applies; follow local rules where they differ.",
+              "source": "Clozapine treatment recommendations by ANC (tables in a 2022 CNS Drugs review, PMC); Clozapine prescribing information"
             }
           ]
         },
@@ -2314,6 +2335,13 @@ KS.add("ch07-06b", "guide", {
               "title": "Lithium: which maintenance level to aim for",
               "text": "A general range of 0.6 to 1.2 mEq/L and a maintenance range of 0.6 to 0.8 both appear in this section. For maintenance, a 2019 task force of the ISBD and IGSLi agreed on a **standard level of 0.60 to 0.80 mmol/L** in adults, lowered to **0.40 to 0.60** when response is good but tolerance poor, or raised to **0.80 to 1.00** when response is insufficient and tolerance good. Lower targets were favored for older adults. The top of the 0.6 to 1.2 range belongs to acute mania, not to long-term treatment. For lithium, mEq/L and mmol/L are the same number. Entry 13.6c has the details.",
               "source": "Nolen 2019, ISBD/IGSLi Task Force on lithium serum levels (Bipolar Disord)"
+            },
+            {
+              "type": "update",
+              "year": 2015,
+              "title": "When to dialyze in lithium poisoning",
+              "text": "An international toxicology and nephrology workgroup (**EXTRIP, 2015**) **recommends** extracorporeal treatment when the lithium level is **above 4.0 mEq/L with impaired kidney function**, or when there is **decreased consciousness, seizures or a life-threatening dysrhythmia at any level**. It **suggests** it when the level is **above 5.0 mEq/L**, when there is **significant confusion**, or when the level is expected to take **more than 36 hours** to fall below 1.0 mEq/L. **Intermittent hemodialysis** is preferred. Continue until the level is **below 1.0 mEq/L** or the patient is clearly better, and recheck levels over the next **12 hours**, because lithium rebounds from the tissues. The evidence is very low quality (mostly case reports), so the decision is clinical and belongs with toxicology and nephrology; call a poison center.",
+              "source": "EXTRIP Workgroup 2015, extracorporeal treatment for lithium poisoning (PMC)"
             }
           ]
         },

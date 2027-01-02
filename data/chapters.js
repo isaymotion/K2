@@ -36,6 +36,31 @@ KS.manifest = [
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
+    id: 'ch07-03', number: '7.3', title: 'Practice Guidelines in Psychiatry', short: 'Practice Guidelines',
+    summary: 'How psychiatric practice guidelines began, how evidence is graded and turned into recommendations, how the APA writes and updates them, and their benefits, limits, barriers and legal standing.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-04a', number: '7.4a', title: 'Neuropsychological Assessment of Adults I: Foundations and Referral Questions', short: 'Neuropsych Testing: Foundations',
+    summary: 'What neuropsychologists do, how signs map to brain systems, what makes a test score trustworthy, and how to frame referrals for head injury, early dementia, depression and surgery.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-04b', number: '7.4b', title: 'Neuropsychological Assessment of Adults II: Approaches, Domains and Feedback', short: 'Neuropsych Tests and Feedback',
+    summary: 'Capacity and forensic questions, ethics, approaches to testing, mental status screens, remote testing, the main tests for each cognitive domain, validity testing, and how to give results.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-05a', number: '7.5a', title: 'Personality Assessment of Adults I: Purposes, Psychometrics and Objective Tests', short: 'Objective personality tests',
+    summary: 'When to order personality testing, how to judge norms, validity and reliability, and how the MMPI-2, MMPI-3, PAI, MCMI-III, PID-5, NEO and rapid instruments compare.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch07-05b', number: '7.5b', title: 'Personality Assessment of Adults II: Projective Tests, Behavioral Assessment and Integrated Reports', short: 'Projective and Behavioral Tests',
+    summary: 'How the Rorschach, TAT, sentence completion, rapid instruments, behavioral recording and the BPRS work, where each falls short, and how an integrated report answers a referral question.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
     id: 'ch07-06a', number: '7.6a', title: 'Medical Assessment and Laboratory Testing I: Diagnostic Work-up', short: 'Medical Work-up and Lab Tests',
     summary: 'When to suspect a medical cause of psychiatric symptoms, and which examination findings and laboratory tests help you find it, from electrolytes and infection to hormones, antibodies and drug screens.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
@@ -63,6 +88,16 @@ KS.manifest = [
   {
     id: 'ch12-02b', number: '12.2b', title: 'Phenomenology of Schizophrenia II: Negative Symptoms, Disorganization and Associated Features', short: 'Negative and Disorganized Signs',
     summary: 'Negative symptoms and the deficit syndrome, disorganization and catatonia, depression and anxiety, trauma, obsessions, agitation, violence, suicide and insight in schizophrenia, with a full case history.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-10', number: '12.10', title: 'Neurocognition in Schizophrenia', short: 'Cognition in Schizophrenia',
+    summary: 'Cognitive deficits in schizophrenia: impaired domains and their tests, course from childhood to late life, links with symptoms and daily function, limited effect of medication, cognitive remediation, and choice of assessment tools.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch12-11', number: '12.11', title: 'Phenotypes of Psychosis', short: 'Phenotypes of Psychosis',
+    summary: 'Why DSM psychosis diagnoses overlap in biology, how the B-SNIP laboratory tasks work, and how three biomarker-defined Biotypes differ from one another.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
@@ -103,6 +138,21 @@ KS.manifest = [
   {
     id: 'ch12-17b', number: '12.17b', title: 'Other Psychotic Disorders II: Delusional Types, Schizoaffective, Substance-Induced and Medical Psychoses', short: 'Other Psychotic Disorders II',
     summary: 'Types, differential and course of delusional disorder; schizoaffective disorder; psychosis caused by substances, medications or medical illness; catatonia; and the other specified and unspecified categories, with attenuated psychosis and shared delusions.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-01a', number: '13.1a', title: 'Mood Disorders: Overview I: Scope, Definitions and History', short: 'Mood Disorders: Scope & History',
+    summary: 'How common and disabling mood disorders are, how the main syndromes and milder states are defined, and how ideas about them grew from black bile to the unipolar-bipolar split.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-01b', number: '13.1b', title: 'Mood Disorders: Overview II: Models of Depression and Synthesis', short: 'Models of Depression & Synthesis',
+    summary: 'Models of depression from Meyer, Freud, Beck and Seligman to biogenic amines, sleep, imaging and genes, and how an integrative view guides combined treatment.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-02', number: '13.2', title: 'Mood Disorders: Epidemiology', short: 'Mood Disorders: Epidemiology',
+    summary: 'How common bipolar disorder and major depression are, who gets them, and how age, sex, social factors, season, stress, comorbidity and gaps in care shape their course, burden and mortality.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {
@@ -148,6 +198,16 @@ KS.manifest = [
   {
     id: 'ch13-07', number: '13.7', title: 'Mood Disorders: Psychotherapy', short: 'Mood Disorders: Psychotherapy',
     summary: 'How psychotherapy for depression developed, what the trials show, how to run CBT for major depression step by step, and how to add therapy to medication in bipolar disorder.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-08a', number: '13.8a', title: 'Mood Disorders: Neurobiology I: Circuits, Stress and Neurotransmitters', short: 'Mood Neurobiology I',
+    summary: 'How symptoms, genes, stress, brain networks and transmitters fit together in mood disorders, from melancholia and early adversity to monoamines, GABA, glutamate and glia.',
+    files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
+  },
+  {
+    id: 'ch13-08b', number: '13.8b', title: 'Mood Disorders: Neurobiology II: Plasticity, Hormones, Sleep, Imaging and Inflammation', short: 'Mood Neurobiology: Body Systems',
+    summary: 'How growth factors, cortisol, thyroid and growth hormone, sleep, brain imaging and inflammation change in mood disorders, which findings are state or trait, and what they do and do not mean for treatment.',
     files: ['guide', 'highyield', 'cards-diagnosis', 'cards-cases', 'cards-pharm', 'cards-foundations', 'learning']
   },
   {

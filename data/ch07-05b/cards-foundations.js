@@ -1,0 +1,25 @@
+/* Section 7.5b, Personality Assessment of Adults II: Projective Tests, Behavioral Assessment and Integrated Reports: foundations cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch07-05b", "foundations", [
+  {"id":"f0705b-aa01","tag":"Projective tests","q":"What is the projective hypothesis?","a":"Responses to an **ambiguous stimulus** reflect basic aspects of the person's own **personality**."},
+  {"id":"f0705b-aa02","tag":"Projective tests","q":"Contrast broad-band and narrow-band personality measurement.","a":"**Broad-band** assesses the personality as a whole. **Narrow-band** measures one characteristic, such as type A personality."},
+  {"id":"f0705b-aa03","tag":"Projective tests","q":"How does Hamlet illustrate projection onto an ambiguous stimulus?","a":"While feigning insanity, he saw images in a **cloud** that presumably reflected his personality. **Arthur Carr** drew attention to this."},
+  {"id":"f0705b-aa04","tag":"Projective tests","q":"What is special about the information that MAPS gives?","a":"It is **idiographic**: specific to the person, drawn from themes in their stories."},
+  {"id":"f0705b-aa05","tag":"Rapid instruments","q":"How is anxiety defined for the State Trait Anxiety Inventory?","a":"Subjective **tension and worry** with heightened **autonomic arousal**."},
+  {"id":"f0705b-aa06","tag":"Rapid instruments","q":"What three aspects of pain do the McGill adjectives describe?","a":"**Sensory, affective and evaluative**."},
+  {"id":"f0705b-aa07","tag":"Rapid instruments","q":"Who was the Beck Depression Inventory first designed to be given by, and how is version II given now?","a":"It was first meant for **trained interviewers**. It is now **self-administered**."},
+  {"id":"f0705b-aa08","tag":"Rorschach administration","q":"Who was Hermann Rorschach, and when did he publish his inkblot method?","a":"A **Swiss psychiatrist** who published it in **1921** (see the update)."},
+  {"id":"f0705b-aa09","tag":"Rorschach administration","q":"What did John E. Exner contribute?","a":"The **Comprehensive System** for giving, scoring and interpreting the Rorschach test."},
+  {"id":"f0705b-aa10","tag":"Rorschach administration","q":"Define location, determinants and content in Rorschach scoring.","a":"**Location** is where it was seen. **Determinants** are the shape, color or shading behind it. **Content** is what was seen."},
+  {"id":"f0705b-aa11","tag":"Rorschach interpretation","q":"Name the eight Exner cluster variables.","a":"**Control and stress tolerance, situation-related stress, affective features, self-perception, interpersonal perception, information processing, cognitive mediation and ideation**."},
+  {"id":"f0705b-aa12","tag":"Rorschach interpretation","q":"How do cognitive mediation and ideation differ?","a":"**Mediation** is about how conventional or distorted perceptions are. **Ideation** is about how logical and coherent thinking is."},
+  {"id":"f0705b-aa13","tag":"TAT","q":"Who introduced the TAT, when and where?","a":"**Christiana Morgan and Henry Murray**, at **Harvard**, in **1935**. The 1943 manual carries Murray's name alone (see the update)."},
+  {"id":"f0705b-aa14","tag":"TAT","q":"Define hero, press and outcome in the TAT.","a":"**Hero**: the figure the patient identifies with. **Press**: forces in the hero's environment. **Outcome**: how needs and press are resolved."},
+  {"id":"f0705b-aa15","tag":"TAT","q":"Why does the TAT stay in use despite weak reliability and validity?","a":"Clinicians find it **useful in practice**, especially with a skilled interpreter."},
+  {"id":"f0705b-aa16","tag":"Sentence completion","q":"What is Julian Rotter known for in personality testing?","a":"A **sentence completion** form with some established validity and reliability."},
+  {"id":"f0705b-aa17","tag":"Behavioral assessment","q":"How do overt and covert behavior differ?","a":"**Overt** behavior can be seen, such as crying. **Covert** behavior is thinking and feeling, usually reported by the patient."},
+  {"id":"f0705b-aa18","tag":"Behavioral assessment","q":"Which three features of a target behavior can you measure?","a":"**Frequency, duration and intensity**."},
+  {"id":"f0705b-aa19","tag":"Behavioral assessment","q":"Name the three types of interval recording.","a":"**Momentary time sampling, whole interval recording and partial interval recording**."},
+  {"id":"f0705b-aa20","tag":"Behavioral assessment","q":"Why do strict behaviorists avoid terms such as ego strength and repression?","a":"They see them as **vague**. They prefer behavior that can be **observed and measured**."},
+  {"id":"f0705b-aa21","tag":"Rating scales","q":"What did a summary of over 300 BPRS studies find?","a":"Interrater reliability of **0.80 or higher** for the total score in most studies."},
+  {"id":"f0705b-aa22","tag":"Referral questions","q":"How does a psychological referral differ from a laboratory order?","a":"A laboratory order **names a test**. A psychological referral **asks a question** and leaves the choice of tests to the psychologist."}
+]);

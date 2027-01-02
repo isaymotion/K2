@@ -1,6 +1,6 @@
 # Kaplan Comprehensive (K2)
 
-Version 5.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
+Version 6.0.0 (January 2027). Study app for psychiatry residents, a companion to *Kaplan & Sadock's Comprehensive Textbook of Psychiatry*, 11th edition (Boland & Verduin, eds.). It runs on the same framework as Kaplan Study and is published at https://isaymotion.github.io/K2/.
 
 Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters.js`). The drug reference, glossary and clinical tools are carried over from Kaplan Study and cite their own sources (the drug reference and glossary: Synopsis of Psychiatry, 12th edition).
 
@@ -37,6 +37,18 @@ Chapters are added section by section (`data/chNN-NN/`, listed in `data/chapters
 | 13.4 Mood Disorders: Intrapsychic and Interpersonal Aspects | 16 | 181 | 165 |
 | 58.1 Clinical-Legal Issues in Psychiatry | 17 | 206 | 194 |
 | 58.2 Ethics in Psychiatry | 19 | 223 | 180 |
+| 7.3 Practice Guidelines in Psychiatry | 10 | 133 | 108 |
+| 7.4a Neuropsychological Assessment of Adults I: Foundations and Referral Questions | 17 | 194 | 178 |
+| 7.4b Neuropsychological Assessment of Adults II: Approaches, Domains and Feedback | 14 | 188 | 167 |
+| 7.5a Personality Assessment of Adults I: Purposes, Psychometrics and Objective Tests | 15 | 191 | 190 |
+| 7.5b Personality Assessment of Adults II: Projective Tests, Behavioral Assessment and Integrated Reports | 9 | 108 | 91 |
+| 12.10 Neurocognition in Schizophrenia | 18 | 205 | 187 |
+| 12.11 Phenotypes of Psychosis | 11 | 135 | 141 |
+| 13.1a Mood Disorders: Overview I: Scope, Definitions and History | 11 | 122 | 122 |
+| 13.1b Mood Disorders: Overview II: Models of Depression and Synthesis | 20 | 234 | 221 |
+| 13.2 Mood Disorders: Epidemiology | 10 | 129 | 106 |
+| 13.8a Mood Disorders: Neurobiology I: Circuits, Stress and Neurotransmitters | 21 | 290 | 268 |
+| 13.8b Mood Disorders: Neurobiology II: Plasticity, Hormones, Sleep, Imaging and Inflammation | 18 | 221 | 182 |
 
 App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com
 

@@ -1,7 +1,7 @@
 /* Read aloud for study guides and high-yield pages. This file only turns the app's content into plain text;
    the player itself is the shared one at https://isaymotion.github.io/isabella-voice/voice.js (same for every app).
-   K2's Isabella clips will live in their own repo, isabella-voice-k2 (none recorded yet: the device voice reads).
-   After changing guide or high-yield wording, re-record that section with the isabella-voice repo's tools (an extract script for K2, then make_audio.py).
+   K2's Isabella clips live in their own repo, K2audio (audio/k2/). A section with no clip yet, or with changed wording, is read by the device voice.
+   After changing guide or high-yield wording, re-record that section with the isabella-voice repo's tools (tools/k2: the Record clips job in K2audio, or record_ci.py, then publish.py).
    Until then the app reads the changed section with the device voice, so listeners never hear old text.
    If voice.js did not load (first visit offline), js/app.js uses its older built-in reader instead. */
 (function () {
@@ -73,7 +73,7 @@
   var cur = {};
   A.voiceTrack = track;   // for the recording tools, which wait for it: set only once the player is in
   V.init({
-    app: 'k2', audioBase: 'https://isaymotion.github.io/isabella-voice-k2/', tabbar: '.tabbar', set: A.store.set,
+    app: 'k2', audioBase: 'https://isaymotion.github.io/K2audio/', tabbar: '.tabbar', set: A.store.set,
     get: function (k, d) {   // the read-aloud speed chosen before this player existed carries over
       var v = A.store.get(k, null);
       if (v === null && k === 'voiceSpeed') v = { '0.8': 0.8, '1.2': 1.15, '1.5': 1.5, '1.8': 1.5 }[A.store.get('ttsRate', '1')] || null;

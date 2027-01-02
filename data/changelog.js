@@ -11,6 +11,21 @@
        href: "#/c/ch01-01/guide/s-map", link: "See the corrected section" } */
 window.APP_CHANGELOG = [
   {
+    version: '6.0.0',
+    date: '2027-01-02',
+    title: 'Sections 7.3 to 7.5, 12.10, 12.11, 13.1, 13.2 and 13.8; third quality pass',
+    items: [
+      { type: 'feature', text: 'Listen: the recorded Isabella voice is coming to Kaplan Comprehensive. Choose Isabella under the voice settings; it needs internet. Sections are being recorded now, and any section without a clip yet is read by the device voice.' },
+      { type: 'chapter', ch: 'ch13-08a', text: 'New: 13.8 Mood Disorders: Neurobiology, in two parts. Circuits, stress, monoamines, GABA and glutamate (13.8a); neuroplasticity, hormones, sleep, imaging and inflammation (13.8b).', href: '#/c/ch13-08a/guide', link: 'Open 13.8a' },
+      { type: 'chapter', ch: 'ch13-01a', text: 'New: 13.1 Mood Disorders: Historical Introduction and Conceptual Overview, in two parts (scope, definitions and history; models of depression and the integrative synthesis), and 13.2 Mood Disorders: Epidemiology. Chapter 13 is now complete.', href: '#/c/ch13-01a/guide', link: 'Open 13.1a' },
+      { type: 'chapter', ch: 'ch12-10', text: 'New: 12.10 Neurocognition in Schizophrenia and 12.11 Phenotypes of Psychosis (B-SNIP and the psychosis Biotypes).', href: '#/c/ch12-10/guide', link: 'Open 12.10' },
+      { type: 'chapter', ch: 'ch07-03', text: 'New: 7.3 Practice Guidelines in Psychiatry, 7.4 Neuropsychological Assessment of Adults (two parts) and 7.5 Personality Assessment of Adults (two parts). Published tests are described, never reproduced.', href: '#/c/ch07-03/guide', link: 'Open 7.3' },
+      { type: 'update', text: '26 update boxes in the new sections, each checked against a current source: depression genetics (697 associations at 635 loci, 2025; candidate genes such as 5-HTTLPR not supported), learned helplessness revised by its authors (2016), zuranolone, brexanolone and esketamine status, the negative lithium and infliximab trials, NESARC-III prevalence figures, cognitive remediation (130 trials, 2021), no approved drug for cognition in schizophrenia (iclepertin, 2025), xanomeline-trospium, WAIS-5 (2024), MMPI-3 (2020), valproate where pregnancy is possible, and the 2018 closure of the National Guideline Clearinghouse.' },
+      { type: 'correction', text: 'Corrections in the new sections: the TRH test dose is 500 micrograms, not mg; lamotrigine was approved for bipolar maintenance in 2003; bipolar II needs a major depressive episode as well as hypomania; the TBI severity table follows the VA/DoD classification (altered consciousness up to 24 hours in mild injury); the Rorschach dates from 1921 and the TAT from Morgan and Murray, 1935.' },
+      { type: 'update', text: 'Third quality pass on earlier sections, 11 new boxes: when to dialyze in lithium poisoning (EXTRIP 2015), current US thresholds for holding clozapine, QTc numbers, seafood allergy is not a contrast risk, methylmalonic acid points to B12 and not folate (7.6); ASRM scoring, SAPS and SANS item counts, MoCA cut-off and training rule (7.8); 287 schizophrenia loci and the fate of the candidate genes (12.16); the four problem areas of IPT and the COBRA trial of behavioral activation (13.4).' }
+    ]
+  },
+  {
     version: '5.0.0',
     date: '2027-01-02',
     title: 'Sections 58.1 and 58.2: clinical-legal issues and ethics in psychiatry',

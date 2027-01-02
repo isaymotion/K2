@@ -1976,5 +1976,792 @@ KS.lookalikes = [
       "label": "Justice, virtue and care: Rawls, Gregory, Percival and Gilligan"
     }
   ]
+},
+{
+  "id": "guideline-attrs-0703",
+  "title": "Validity, reliability, applicability and flexibility",
+  "summary": "Four Institute of Medicine attributes of a good guideline that are easily swapped.",
+  "items": [
+    "Validity",
+    "Reliability",
+    "Applicability",
+    "Flexibility"
+  ],
+  "rows": [
+    [
+      "Core idea",
+      "Results",
+      "Agreement",
+      "Who is covered",
+      "Expected exceptions"
+    ],
+    [
+      "Question to ask",
+      "Do the promised health and cost outcomes appear?",
+      "Would another group reach the same advice?",
+      "Is the patient population clearly named?",
+      "Are the usual exceptions spelled out?"
+    ],
+    [
+      "Sign that it is missing",
+      "The guideline is followed but the projected outcomes do not appear",
+      "Two groups with the same evidence and methods disagree",
+      "You cannot tell whether your patient is in the covered group",
+      "No stated reason to depart from the advice"
+    ],
+    [
+      "Question at the bedside",
+      "Will following this bring the projected result?",
+      "Would clinicians in like settings use it the same way?",
+      "Is my patient in the covered group?",
+      "Is there a stated reason to depart?"
+    ]
+  ],
+  "keys": [
+    "**Validity** is about outcomes. **Reliability** is about agreement between groups and between users.",
+    "**Applicability** names the population. **Flexibility** names the exceptions within it."
+  ],
+  "links": [
+    {
+      "ch": "ch07-03",
+      "sec": "s0703-a2",
+      "label": "Institute of Medicine Standards for Good Guidelines"
+    }
+  ]
+},
+{
+  "id": "hemi-0704a",
+  "title": "Left or right hemisphere damage?",
+  "summary": "Both sides can disturb calculation, construction and memory. The type of error points to the side.",
+  "items": [
+    "Left hemisphere damage",
+    "Right hemisphere damage"
+  ],
+  "rows": [
+    [
+      "Core deficit",
+      "Aphasia",
+      "Visuospatial deficits and impaired visual perception"
+    ],
+    [
+      "Calculation",
+      "Dyscalculia from number alexia",
+      "Spatial dyscalculia"
+    ],
+    [
+      "Copying a design",
+      "Overall shape kept, details lost",
+      "Details kept, overall arrangement lost"
+    ],
+    [
+      "Memory",
+      "Verbal memory",
+      "Spatial memory"
+    ],
+    [
+      "Praxis",
+      "Limb apraxia",
+      "Dressing apraxia"
+    ],
+    [
+      "Other signs",
+      "Right-left disorientation, finger agnosia",
+      "Hemispatial neglect, anosognosia"
+    ]
+  ],
+  "keys": [
+    "Look at the **type of error**: lost **details** suggest the left hemisphere, and a lost **Gestalt** suggests the right.",
+    "**Language** and **limb praxis** lean left. **Visuospatial ability** and **hemispatial attention** lean right.",
+    "These patterns are described for **right-handed** people; language dominance is less predictable in left-handers."
+  ],
+  "links": [
+    {
+      "ch": "ch07-04a",
+      "sec": "s0704a-a3",
+      "label": "Hemispheric Dominance"
+    },
+    {
+      "ch": "ch07-04a",
+      "sec": "s0704a-a6",
+      "label": "Visuospatial Disorders and Neglect"
+    }
+  ]
+},
+{
+  "id": "pvt-svt-0704b",
+  "title": "Performance validity or symptom validity?",
+  "summary": "Both ask whether findings can be trusted, but one looks at test performance and the other at reported symptoms.",
+  "items": [
+    "Performance validity",
+    "Symptom validity"
+  ],
+  "rows": [
+    [
+      "What is judged",
+      "Credibility of cognitive test performance",
+      "Truthfulness of symptom endorsement"
+    ],
+    [
+      "Type of tool",
+      "Performance validity test (PVT)",
+      "Symptom validity test (SVT)"
+    ],
+    [
+      "Free-standing examples",
+      "Test of Memory Malingering, Green's Word Memory Test, Dot Counting Test, Rey's 15-Item Memory Test",
+      "SIMS"
+    ],
+    [
+      "Embedded examples",
+      "Indicators inside standard neuropsychological procedures",
+      "F-family scales and RBS (MMPI-2/RF/3), CBS (PAI)"
+    ],
+    [
+      "Warning sign",
+      "Poor performance on a PVT",
+      "Overreporting of psychiatric, cognitive or somatic symptoms"
+    ],
+    [
+      "Underreporting",
+      "Not its purpose",
+      "Some MMPI-2/RF/3 and PAI scales detect it"
+    ]
+  ],
+  "keys": [
+    "Ask what was measured: **doing a task** is performance validity, **endorsing symptoms** is symptom validity.",
+    "The **RBS** and **CBS** concern cognitive complaints, yet they sit inside personality inventories, so they test **symptom** validity.",
+    "Neither kind of result equals a diagnosis of **malingering**. Read both against the history and the whole test pattern."
+  ],
+  "links": [
+    {
+      "ch": "ch07-04b",
+      "sec": "s0704b-b3",
+      "label": "Psychological Factors and Performance Validity"
+    },
+    {
+      "ch": "ch07-04b",
+      "sec": "s0704b-b4",
+      "label": "Symptom Validity and Noncredible Presentations"
+    }
+  ]
+},
+{
+  "id": "inventories-0705a",
+  "title": "Which objective inventory?",
+  "summary": "Five self-report inventories that are easily confused. They differ in framework, answer format and the patients they suit.",
+  "items": [
+    "MMPI-2",
+    "PAI",
+    "MCMI-III",
+    "PID-5",
+    "NEO-PI-R"
+  ],
+  "rows": [
+    [
+      "Items",
+      "567",
+      "344",
+      "175",
+      "220",
+      "240"
+    ],
+    [
+      "Answer format",
+      "True or false",
+      "Four graded choices",
+      "True or false",
+      "Four points, 0 to 3",
+      "Not given here"
+    ],
+    [
+      "Framework",
+      "Empirical clinical scales",
+      "Psychopathology, treatment and interpersonal scales",
+      "DSM-IV disorders",
+      "DSM-5 Section III trait model",
+      "Five Factor Model"
+    ],
+    [
+      "Usual time",
+      "1 to 1½ hours",
+      "45 to 50 minutes",
+      "30 to 45 minutes",
+      "Not given here",
+      "30 to 45 minutes"
+    ],
+    [
+      "Best suited to",
+      "Broad clinical assessment with the largest research base",
+      "Broad clinical assessment when reading is limited",
+      "Describing personality disorders in psychiatric patients",
+      "A dimensional profile of 5 domains and 25 traits",
+      "Describing normal trait dimensions"
+    ],
+    [
+      "Main limit",
+      "Needs reading, comprehension and cooperation",
+      "Smaller research base than the MMPI-2",
+      "Not for nonclinical groups; may overdiagnose",
+      "Research still limited",
+      "Needs sixth-grade reading"
+    ]
+  ],
+  "keys": [
+    "Ask what the question is: **psychopathology** (MMPI-2 or PAI), **personality disorder** (MCMI-III), **DSM-5 traits** (PID-5) or **normal traits** (NEO-PI-R).",
+    "**Graded answers** point to the PAI or PID-5. **True or false** points to the MMPI-2 or MCMI-III.",
+    "The **MCMI-III** is only for adults with a suspected mental health condition."
+  ],
+  "links": [
+    {
+      "ch": "ch07-05a",
+      "sec": "s0705a-b1",
+      "label": "Objective inventories compared"
+    },
+    {
+      "ch": "ch07-05a",
+      "sec": "s0705a-b7",
+      "label": "MCMI-III and NEO inventories"
+    },
+    {
+      "ch": "ch07-05a",
+      "sec": "s0705a-b8",
+      "label": "Personality Assessment Inventory (PAI)"
+    }
+  ]
+},
+{
+  "id": "recording-0705b",
+  "title": "Four ways to record a behavior",
+  "summary": "Event recording counts every instance. The three interval methods sample time, and two of them have opposite biases.",
+  "items": [
+    "Event recording",
+    "Momentary time sampling",
+    "Whole interval recording",
+    "Partial interval recording"
+  ],
+  "rows": [
+    [
+      "What you record",
+      "Every instance",
+      "Whether the behavior is present at a set moment",
+      "Intervals the behavior fills completely",
+      "Intervals in which the behavior appears at all"
+    ],
+    [
+      "Best for",
+      "Discrete behaviors with a clear start and end",
+      "Very high-frequency behaviors",
+      "Behaviors to increase",
+      "Behaviors to decrease"
+    ],
+    [
+      "Bias or limit",
+      "Hard to do if the behavior is very frequent or not discrete",
+      "Records only what is happening at the check",
+      "Tends to underestimate duration",
+      "Tends to overestimate occurrence"
+    ],
+    [
+      "Result",
+      "A count",
+      "Present or absent at each check",
+      "Percentage of intervals",
+      "Percentage of intervals"
+    ],
+    [
+      "Type of interval recording?",
+      "No",
+      "Yes",
+      "Yes",
+      "Yes"
+    ]
+  ],
+  "keys": [
+    "Clear start and end, and few enough to count: **event recording**.",
+    "Checked only at set moments, such as every 15 minutes: **momentary time sampling**.",
+    "**Whole** interval **underestimates** and suits behaviors to increase; **partial** interval **overestimates** and suits behaviors to decrease."
+  ],
+  "links": [
+    {
+      "ch": "ch07-05b",
+      "sec": "s0705b-a7",
+      "label": "Behavioral Assessment"
+    }
+  ]
+},
+{
+  "id": "cognitive-domains-1210",
+  "title": "Four cognitive deficits that look alike",
+  "summary": "A patient who cannot follow a task may have a problem with attention, working memory, reasoning or speed. The test used and the everyday problem help to separate them.",
+  "items": [
+    "Vigilance",
+    "Working memory",
+    "Reasoning and problem solving",
+    "Processing speed"
+  ],
+  "rows": [
+    [
+      "Core ability",
+      "Keep attention going over time",
+      "Hold information briefly and manipulate it",
+      "Learn a rule and adapt when it changes",
+      "Process information rapidly"
+    ],
+    [
+      "Typical test",
+      "Continuous performance test",
+      "Digits backward",
+      "Wisconsin Card Sorting Test",
+      "Digit symbol"
+    ],
+    [
+      "Typical finding",
+      "Moderately severe impairment; misses matching pairs",
+      "Deficits on digits forward and backward",
+      "Perseverative errors",
+      "Few symbols completed in the time"
+    ],
+    [
+      "Everyday effect",
+      "Loses track of conversations, instructions or television",
+      "Related to employment status and job tenure",
+      "Poor adaptation when rules change",
+      "Cannot match the pace of task-oriented jobs"
+    ],
+    [
+      "Caution",
+      "Many other tests also need vigilance",
+      "Some investigators equate it with immediate memory",
+      "The WCST also needs vigilance and visual memory",
+      "Lowered by somnolence and extrapyramidal symptoms"
+    ]
+  ],
+  "keys": [
+    "**Digits forward** only needs holding. **Digits backward** adds reordering, which points to working memory.",
+    "Staying with an old rule after it changes is **perseveration**, a reasoning problem, not slowness.",
+    "Accurate but slow work suggests reduced **processing speed**; check for sedation and stiffness first."
+  ],
+  "links": [
+    {
+      "ch": "ch12-10",
+      "sec": "s1210-a3",
+      "label": "Attention, Verbal Memory and Visual Memory"
+    },
+    {
+      "ch": "ch12-10",
+      "sec": "s1210-a4",
+      "label": "Reasoning, Problem Solving and Processing Speed"
+    },
+    {
+      "ch": "ch12-10",
+      "sec": "s1210-a5",
+      "label": "Verbal Fluency, Working Memory and Social Cognition"
+    }
+  ]
+},
+{
+  "id": "biotypes-1211",
+  "title": "The three psychosis Biotypes",
+  "summary": "Three biomarker-defined groups within idiopathic psychosis. Two share poor cognition, and the third looks close to healthy on testing.",
+  "items": [
+    "Biotype-1",
+    "Biotype-2",
+    "Biotype-3"
+  ],
+  "rows": [
+    [
+      "In brief",
+      "Too little neural activity",
+      "Too much activity, poor inhibition",
+      "Near-normal physiology"
+    ],
+    [
+      "BACS (cognition)",
+      "Impaired",
+      "Impaired",
+      "Modest deviation"
+    ],
+    [
+      "Ongoing EEG activity",
+      "Low",
+      "Excessive",
+      "Like healthy people"
+    ],
+    [
+      "Evoked responses",
+      "Low N100, P300 and paired-stimuli S2",
+      "Accentuated P200",
+      "Modest P200 change, slightly large S2"
+    ],
+    [
+      "Task performance",
+      "Slowed saccades",
+      "Most deviant on antisaccade and stop signal tasks",
+      "Like healthy people"
+    ],
+    [
+      "Clinical picture",
+      "Worst cognitive deficit psychosis",
+      "Neuro-affective dysregulation",
+      "Mildest symptoms, best social functioning"
+    ]
+  ],
+  "keys": [
+    "A poor **BACS** score does not separate Biotype-1 from Biotype-2. **Ongoing EEG activity** does: low in 1, excessive in 2.",
+    "Failed inhibition on the **antisaccade** and **stop signal** tasks points to **Biotype-2**.",
+    "**Hallucinations, delusions** and the DSM label do not settle the Biotype. Every DSM psychosis diagnosis occurs in all three."
+  ],
+  "links": [
+    {
+      "ch": "ch12-11",
+      "sec": "s1211-b2",
+      "label": "The Three Biotype Profiles"
+    },
+    {
+      "ch": "ch12-11",
+      "sec": "s1211-b3",
+      "label": "Two Dimensions and Clinical Features"
+    }
+  ]
+},
+{
+  "id": "moodtypes-1301a",
+  "title": "Four mood patterns that get confused",
+  "summary": "Two full syndromes and the two milder patterns they often grow from. Polarity and depth of episodes tell them apart.",
+  "items": [
+    "Major depressive disorder",
+    "Bipolar disorder",
+    "Dysthymic disorder",
+    "Cyclothymic disorder"
+  ],
+  "rows": [
+    [
+      "Level",
+      "Full syndrome",
+      "Full syndrome",
+      "Subthreshold",
+      "Subthreshold"
+    ],
+    [
+      "Polarity",
+      "Depression only",
+      "Usually both; a minority have only manias",
+      "Depression only",
+      "Both, in short alternating periods"
+    ],
+    [
+      "Defining pattern",
+      "One depressive episode or several",
+      "At least one manic or hypomanic episode",
+      "Low-grade, on-and-off, long-lasting depression",
+      "Many short hypomanic and depressive periods"
+    ],
+    [
+      "Link between levels",
+      "Often arises from dysthymia",
+      "Outpatient forms often arise from cyclothymia",
+      "May lead to a major depressive episode",
+      "May lead to bipolar episodes"
+    ],
+    [
+      "If it never progresses",
+      "Not applicable",
+      "Not applicable",
+      "Trait depressive condition",
+      "Trait bipolar condition"
+    ]
+  ],
+  "keys": [
+    "Ask about past **hypomania**. Recurrent depression with hypomania points to **bipolar II**, not recurrent MDD.",
+    "Ask what the person was like **before** the episode. Long-standing mild gloom points to **dysthymia** underneath.",
+    "Many **short** highs and lows without a full episode point to **cyclothymia**."
+  ],
+  "links": [
+    {
+      "ch": "ch13-01a",
+      "sec": "s1301a-a4",
+      "label": "Defining Major Depression and Bipolar Disorder"
+    },
+    {
+      "ch": "ch13-01a",
+      "sec": "s1301a-a5",
+      "label": "Dysthymia and Cyclothymia"
+    }
+  ]
+},
+{
+  "id": "models-1301b",
+  "title": "Four psychological models of depression",
+  "summary": "The four models can sound alike when a patient feels worthless and stuck. Each points to a different core problem.",
+  "items": [
+    "Aggression turned inward",
+    "Loss of self-esteem",
+    "Cognitive",
+    "Learned helplessness"
+  ],
+  "rows": [
+    [
+      "Main names",
+      "Abraham and Freud",
+      "Ego psychology",
+      "Beck",
+      "Seligman"
+    ],
+    [
+      "Core problem",
+      "Anger at a loved object strikes the self",
+      "The ego cannot give up unattainable ideals",
+      "Negative view of self, events and future",
+      "Action seems futile after uncontrollable events"
+    ],
+    [
+      "Listen for",
+      "Ambivalence and guilt",
+      "Lost role, status or identity",
+      "Biased reading of events",
+      "\"Nothing I do makes a difference\""
+    ],
+    [
+      "What does the harm",
+      "Retroflexed anger",
+      "Internalized values",
+      "Negative schemata",
+      "Expectation of uncontrollability"
+    ],
+    [
+      "Main weakness",
+      "Hostility usually falls as depression lifts",
+      "Needs an added instability when self-esteem was higher",
+      "Cause or result is unclear",
+      "Broader than depression; revised in 2016"
+    ]
+  ],
+  "keys": [
+    "**Guilt over anger** at a loved person points to aggression turned inward.",
+    "A **symbolic loss** with a harsh inner standard points to the self-esteem model.",
+    "**Biased interpretation** is cognitive; **giving up on action** is helplessness."
+  ],
+  "links": [
+    {
+      "ch": "ch13-01b",
+      "sec": "s1301b-a2",
+      "label": "Aggression-Turned-Inward Model"
+    },
+    {
+      "ch": "ch13-01b",
+      "sec": "s1301b-a4",
+      "label": "Loss of Self-Esteem and Depression"
+    },
+    {
+      "ch": "ch13-01b",
+      "sec": "s1301b-a5",
+      "label": "Cognitive Model"
+    },
+    {
+      "ch": "ch13-01b",
+      "sec": "s1301b-a6",
+      "label": "Learned Helplessness Model"
+    }
+  ]
+},
+{
+  "id": "unibip-epi-1302",
+  "title": "Unipolar depression, bipolar disorder and bipolar II: the epidemiology",
+  "summary": "Sex ratio, onset, family breakdown and comorbidity help you suspect which mood disorder you are seeing.",
+  "items": [
+    "Unipolar major depression",
+    "Bipolar disorder (all types)",
+    "Bipolar II"
+  ],
+  "rows": [
+    [
+      "Sex ratio",
+      "Women, about 2 to 1",
+      "About equal",
+      "More women"
+    ],
+    [
+      "Usual onset",
+      "30 to 35 years for recurrent illness, later for a single episode",
+      "Around 20 years; more than half before 20",
+      "Similar to bipolar I, slightly later"
+    ],
+    [
+      "Sex and onset",
+      "Larger female excess when onset is early",
+      "Men start about 4 to 5 years earlier than women",
+      "No separate figure"
+    ],
+    [
+      "Separation and divorce",
+      "Substantial increase",
+      "Marked increase",
+      "Marked increase"
+    ],
+    [
+      "Substance use and anxiety comorbidity",
+      "Raised",
+      "Higher than in unipolar depression",
+      "Highest"
+    ],
+    [
+      "Suicide risk",
+      "Raised, mostly in severe episodes",
+      "Higher, mostly in severe depressive episodes",
+      "Highest"
+    ]
+  ],
+  "keys": [
+    "Depression that starts **before age 20** should make you ask about past **mania and hypomania**.",
+    "Hypomania with a **major depressive episode** and no mania points to **bipolar II**.",
+    "**Good education and work** do not rule out bipolar II, because hypomania disrupts life less than mania."
+  ],
+  "links": [
+    {
+      "ch": "ch13-02",
+      "sec": "s1302-a3",
+      "label": "Sex, gender and sexual orientation"
+    },
+    {
+      "ch": "ch13-02",
+      "sec": "s1302-a4",
+      "label": "Age and age at onset"
+    },
+    {
+      "ch": "ch13-02",
+      "sec": "s1302-a8",
+      "label": "Comorbidity and suicide risk"
+    }
+  ]
+},
+{
+  "id": "networks1308a",
+  "title": "Four brain networks in mood disorders",
+  "summary": "The default mode, salience, executive and somatomotor networks are easy to mix up because they share symptoms and hubs. Separate them by main job first, then by structure.",
+  "items": [
+    "Default mode (DMN)",
+    "Salience (SAN)",
+    "Central executive (CEN)",
+    "Somatomotor (SMN)"
+  ],
+  "rows": [
+    [
+      "Main job",
+      "Self-referential thought at rest",
+      "Emotional meaning of sensory experience",
+      "Top-down control, working memory, attention",
+      "Sensory processing and complex movement"
+    ],
+    [
+      "Key structures",
+      "Medial PFC, posterior cingulate and precuneus, inferior parietal lobule",
+      "Insula, dorsal ACC, amygdala, VTA, substantia nigra",
+      "Dorsolateral PFC and posterior parietal cortex",
+      "Precentral and postcentral gyri, dorsal striatum, middle cingulate"
+    ],
+    [
+      "In depression",
+      "Rumination and negative recall",
+      "Diminished connectivity goes with anhedonia, anxious avoidance and inattention",
+      "Reduced connectivity among its parts",
+      "Reduced activity with psychomotor slowing"
+    ],
+    [
+      "In mania",
+      "Lowered, with poor self-monitoring",
+      "Raised activity",
+      "Disrupted: inattention and poor decisions",
+      "Raised, with hyperactivity and sharper senses"
+    ],
+    [
+      "Link with the locus coeruleus",
+      "Limited influence",
+      "Close",
+      "Close",
+      "Close"
+    ]
+  ],
+  "keys": [
+    "**Resting and self-focused** means default mode; **emotional meaning** means salience.",
+    "The **dorsal ACC** appears in both the salience and executive networks, so use the partner structures: **insula and amygdala** for salience, **dorsolateral PFC and posterior parietal cortex** for executive.",
+    "Slowing and agitation point to the **somatomotor** network; rumination points to the **default mode** network."
+  ],
+  "links": [
+    {
+      "ch": "ch13-08a",
+      "sec": "s1308a-a7",
+      "label": "Default mode and salience networks"
+    },
+    {
+      "ch": "ch13-08a",
+      "sec": "s1308a-a8",
+      "label": "Motor, reward and CSTC circuits"
+    }
+  ]
+},
+{
+  "id": "hormonetests-1308b",
+  "title": "Hypothyroidism, blunted TSH or dexamethasone nonsuppression?",
+  "summary": "Three hormone findings in depressed patients that are easy to confuse. Separate them by the test used, the direction of the response and what happens after recovery.",
+  "items": [
+    "Undetected hypothyroidism",
+    "Blunted TSH response",
+    "Dexamethasone nonsuppression"
+  ],
+  "rows": [
+    [
+      "Axis tested",
+      "Thyroid",
+      "Thyroid",
+      "HPA (cortisol)"
+    ],
+    [
+      "Key result",
+      "High basal TSH or an exaggerated TSH rise after TRH",
+      "A reduced TSH rise after TRH",
+      "Cortisol not suppressed, or an early escape from suppression"
+    ],
+    [
+      "Hormone state",
+      "Low thyroid hormone",
+      "Usually euthyroid",
+      "Cortisol often high, but the two measures agree only about 60% of the time"
+    ],
+    [
+      "Proposed cause",
+      "Thyroid disease, often with antithyroid antibodies",
+      "Pituitary downregulation from increased TRH drive",
+      "Impaired feedback inhibition"
+    ],
+    [
+      "After effective antidepressant treatment",
+      "Still needs hormone replacement",
+      "Often stays abnormal",
+      "Usually normalizes"
+    ],
+    [
+      "Why it matters",
+      "May weaken the antidepressant response",
+      "Higher relapse risk",
+      "High relapse risk if it persists; not a diagnostic test"
+    ]
+  ],
+  "keys": [
+    "TSH that rises **too much** after TRH points to **hypothyroidism**. TSH that **barely rises** in a euthyroid person is the **blunted response** of depression.",
+    "After recovery, the **DST** usually normalizes, while the **blunted TSH** response often does not.",
+    "None of these results diagnoses depression. **Persistent** nonsuppression or blunting after remission warns of **relapse**."
+  ],
+  "links": [
+    {
+      "ch": "ch13-08b",
+      "sec": "s1308b-a4",
+      "label": "Thyroid Axis Activity"
+    },
+    {
+      "ch": "ch13-08b",
+      "sec": "s1308b-a3",
+      "label": "HPA Axis Activity"
+    }
+  ]
 }
 ];

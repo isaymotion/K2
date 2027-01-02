@@ -1,0 +1,14 @@
+/* Section 12.10, Neurocognition in Schizophrenia: pharmacology cards. Source: Kaplan & Sadock's Comprehensive Textbook of Psychiatry, 11th ed. */
+KS.add("ch12-10", "pharm", [
+  {"id":"p1210-aa01","tag":"Core feature","q":"Are the cognitive deficits of schizophrenia caused by antipsychotic drugs?","a":"**No.** They are present **before antipsychotic treatment** and are found in unmedicated first-episode and chronic patients."},
+  {"id":"p1210-aa02","tag":"Reasoning and speed","q":"Which medication side effects can lower a processing speed score?","a":"**Somnolence** and **extrapyramidal symptoms**."},
+  {"id":"p1210-aa03","tag":"Reasoning and speed","q":"A digit symbol score is lower after an antipsychotic change. What should be checked before calling it illness-related decline?","a":"**Drowsiness** and **extrapyramidal symptoms**, because both slow performance."},
+  {"id":"p1210-bb01","tag":"Drugs and cognition","q":"How can high doses of first-generation antipsychotics impair cognition?","a":"They cause **lethargy, somnolence and extrapyramidal symptoms**, and may also act directly."},
+  {"id":"p1210-bb02","tag":"Drugs and cognition","q":"Which drugs used to control antipsychotic side effects worsen cognition?","a":"**Anticholinergic** medications."},
+  {"id":"p1210-bb03","tag":"Drugs and cognition","q":"Which drugs were compared for cognitive effects in CATIE?","a":"**Olanzapine, quetiapine, risperidone and ziprasidone** against the first-generation drug **perphenazine**."},
+  {"id":"p1210-bb04","tag":"Drugs and cognition","q":"What did CATIE show about second-generation antipsychotics and cognition?","a":"They gave **no advantage over perphenazine**. The small gains fit **practice effects and expectation bias**."},
+  {"id":"p1210-bb05","tag":"Drugs and cognition","q":"What did two industry-sponsored first-episode studies suggest about cognition?","a":"**Olanzapine and risperidone** improved it more than low doses of **haloperidol**, but gains were **small** and may reflect practice and expectation."},
+  {"id":"p1210-bb06","tag":"Drugs and cognition","q":"Is any drug FDA approved for cognitive impairment in schizophrenia?","a":"**No.** Candidate **cotreatments** have been studied, with failures and false starts (see the update)."},
+  {"id":"p1210-bb07","tag":"Drugs and cognition","q":"What does lowering the dose of a first-generation antipsychotic do for cognition?","a":"It gives **modest** benefit, but patients remain as impaired as those **never medicated**."},
+  {"id":"p1210-bb08","tag":"Drugs and cognition","q":"Name common weaknesses of studies that favored second-generation drugs for cognition.","a":"**Small samples, short treatment, no comparator or a high-dose one**, and little attention to symptom change, anticholinergics and extrapyramidal symptoms."}
+]);
