@@ -377,7 +377,7 @@ KS.add("ch12-17b", "highYield", [
       "Transition risk in 23 cohort studies was **11 percent** at 6 months.",
       "Transition risk in the same studies was **15 percent** at 12 months and **20 percent** at 24 months.",
       "Transition risk in the same studies was **23 percent** at 36 months.",
-      "One long-term study found transition in as many as **65 to 79 percent**.",
+      "A 2021 meta-analysis of 130 studies put transition at **25 percent** by 3 years and **35 percent** by 10 years; one older long-term study reported 65 to 79 percent, which is not typical (see the update).",
       "For self-limited symptoms, **monitoring** may be better than an antipsychotic."
     ]
   },
@@ -386,7 +386,7 @@ KS.add("ch12-17b", "highYield", [
     "topic": "Shared delusions",
     "items": [
       "The first description, in 1860, was by **Jules Baillarger**.",
-      "The name folie à deux came from **Lasègue and Falret** in 1877.",
+      "The name folie à deux came from **Lasègue and Jules Falret** in 1877 (not his father Jean-Pierre Falret; see the correction).",
       "DSM-III called the condition **shared paranoid disorder**.",
       "DSM-III-R widened the content to **all types** of delusion.",
       "DSM-5-TR places shared delusions under **other specified** psychotic disorder.",

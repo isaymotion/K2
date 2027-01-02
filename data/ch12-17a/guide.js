@@ -225,6 +225,13 @@ KS.add("ch12-17a", "guide", {
               "kind": "caution",
               "title": "One word, two meanings",
               "text": "Langfeldt's schizophreniform psychosis was a **good-prognosis, precipitated** illness. The DSM disorder of that name is defined mainly by **duration**."
+            },
+            {
+              "type": "update",
+              "year": 1964,
+              "title": "Correction: Hollender and Hirsch",
+              "text": "The 1964 paper that first set out hysterical psychosis as an entity was by **Marc H. Hollender and Steven J. Hirsch** (American Journal of Psychiatry, May 1964). The surname is spelled **Hollender**.",
+              "source": "Hollender and Hirsch 1964, Hysterical psychosis (Am J Psychiatry)"
             }
           ]
         },
@@ -935,6 +942,13 @@ KS.add("ch12-17a", "guide", {
               "kind": "caution",
               "title": "A positive screen is not an answer",
               "text": "Do not stop at a positive toxicology result. Ask whether psychosis came **before or after** the use began."
+            },
+            {
+              "type": "update",
+              "year": 2022,
+              "title": "How long after the substance? DSM-5-TR says about a month",
+              "text": "DSM-5-TR is more exact than \"many days\". A substance or medication-induced psychotic disorder begins during or soon after intoxication or withdrawal. Psychotic symptoms that **persist for a substantial period, about 1 month,** after acute withdrawal or severe intoxication has ended point to an **independent psychotic disorder**, as do symptoms that were present before the substance use began. Psychosis after amphetamines, cocaine or phencyclidine can last for weeks, so a few drug-free days are not enough to settle the question.",
+              "source": "DSM-5-TR (American Psychiatric Association, 2022); MSD Manual Professional, Substance- or medication-induced psychotic disorder (2025)"
             }
           ]
         }

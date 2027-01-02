@@ -53,7 +53,7 @@ KS.add("ch12-17b", "foundations", [
   {"id":"f1217b-cc12","tag":"Attenuated psychosis","q":"What aim drove the creation of the attenuated psychosis category?","a":"**Early detection and treatment** of schizophrenia, to reduce **chronicity** and long-term **disability**."},
   {"id":"f1217b-cc13","tag":"Attenuated psychosis","q":"What do imaging studies show in attenuated psychosis syndrome?","a":"**Structural** results are mixed. Some **functional** studies suggest **dopamine and glutamate** abnormalities. The cause is unknown."},
   {"id":"f1217b-cc14","tag":"Shared delusions","q":"Who first described shared delusions, and when?","a":"**Jules Baillarger**, in **1860**."},
-  {"id":"f1217b-cc15","tag":"Shared delusions","q":"Who introduced the name folie à deux, and when?","a":"**Lasègue and Falret**, in **1877**."},
+  {"id":"f1217b-cc15","tag":"Shared delusions","q":"Who introduced the name folie à deux, and when?","a":"**Charles Lasègue and Jules Falret**, in **1877**. Jules was the son of Jean-Pierre Falret."},
   {"id":"f1217b-cc16","tag":"Shared delusions","q":"How did the DSM view of shared delusions change from DSM-III to DSM-III-R?","a":"DSM-III stressed **persecutory** content under shared paranoid disorder. DSM-III-R allowed **any type** of delusion."},
   {"id":"f1217b-cc17","tag":"Shared delusions","q":"What are theories about the cause of shared delusions mainly based on?","a":"**Family and interpersonal dynamics**."}
 ]);

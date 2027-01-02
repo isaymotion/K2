@@ -147,6 +147,13 @@ KS.add("ch13-06c", "guide", {
               "kind": "pearl",
               "title": "Plan the exit",
               "text": "When lithium must stop for a clinical reason in a patient with therapeutic levels, **taper over several weeks**. A fast stop brings the next episode **sooner**."
+            },
+            {
+              "type": "update",
+              "year": 2019,
+              "title": "The usual lithium maintenance level is lower than 0.8 to 1.2",
+              "text": "A 2019 lithium task force of two societies, the ISBD (bipolar disorders) and IGSLi (lithium-treated patients), reached consensus on a **standard maintenance level of 0.60 to 0.80 mmol/L** for adults. It can be lowered to **0.40 to 0.60** when response is good but tolerance poor, or raised to **0.80 to 1.00** when response is insufficient and tolerance good. Other guidelines give 0.6 to 0.8 (NICE, RANZCP, BAP), 0.6 to 1.0 (CANMAT and ISBD) and 0.6 to 1.2 (CINP). A target of 0.8 to 1.2 for every adult sits at the **top** of these ranges and raises the risk of toxicity and kidney and thyroid effects. For older adults the task force majority favored **0.40 to 0.60**, up to 0.70 or 0.80 at ages 65 to 79 and no more than 0.70 from age 80. For lithium, mEq/L and mmol/L are the same number.",
+              "source": "Nolen 2019, ISBD/IGSLi Task Force on lithium serum levels (Bipolar Disord)"
             }
           ]
         },
@@ -304,6 +311,13 @@ KS.add("ch13-06c", "guide", {
               "title": "Two safety checks before valproate or carbamazepine",
               "text": "Valproate labels carry a **boxed warning for fetal risk**: neural tube defects, other major malformations and lower IQ after exposure in the womb. Valproate should **not be given to a woman who could become pregnant** unless other medicines have failed or are unacceptable, and then only with **effective contraception**. Carbamazepine labels carry a **boxed warning for Stevens-Johnson syndrome and toxic epidermal necrolysis** linked to the **HLA-B∗1502** allele, which is found almost only in people with ancestry across broad areas of Asia. **Test for HLA-B∗1502 before starting carbamazepine** in patients with such ancestry, which includes Filipino patients, and avoid the drug in carriers unless the benefit clearly outweighs the risk. A negative test does not rule out a serious rash.",
               "source": "Depakote prescribing information (FDA); Tegretol prescribing information (FDA); FDA 2018 statement on HLA-B∗1502"
+            },
+            {
+              "type": "update",
+              "year": 2018,
+              "title": "Pregnancy risks of carbamazepine, topiramate and lithium",
+              "text": "Valproate carries the highest malformation risk of the antiseizure drugs, but it is not the only one. **Carbamazepine** is consistently linked to more major malformations than no exposure, including **neural tube defects**, and the risk rises with dose (above about 700 mg a day). **Topiramate** in early pregnancy raises the risk of **oral clefts** (about 4.1 against 1.1 per 1,000 births in one large cohort, a relative risk near 2.9) and of major malformations overall (5.1% against 2.1% with lamotrigine in registry data). **Lithium** in the first trimester raises cardiac malformations, including Ebstein anomaly, but less than once thought: **2.41% against 1.15%** in unexposed infants (adjusted risk ratio 1.65; Patorno and colleagues, 2017), with higher risk at higher doses. Discuss contraception and pregnancy plans **before** starting any of these, and plan pregnancy with obstetric and perinatal psychiatry input.",
+              "source": "Andrade 2018, Major congenital malformations with antiepileptic drugs (J Clin Psychiatry); MGH Center for Women's Mental Health, Topiramate and risk of major malformations; Patorno 2017, Lithium use in pregnancy and cardiac malformations (N Engl J Med)"
             }
           ]
         },
@@ -432,6 +446,13 @@ KS.add("ch13-06c", "guide", {
               "kind": "caution",
               "title": "A gap in the evidence is not proof",
               "text": "**Oral risperidone** and **ziprasidone alone** have not been tested for prevention. Their use here is an **extrapolation** from acute benefit."
+            },
+            {
+              "type": "update",
+              "year": 2024,
+              "title": "The cariprazine maintenance trial was negative",
+              "text": "The large trial that was awaited has reported. After open-label stabilization on cariprazine, 440 patients with bipolar I disorder were randomized to **3 mg, 1.5 mg or placebo** for up to 39 weeks. **Neither dose delayed relapse** compared with placebo (relapse 17.9%, 16.8% and 19.7%); the authors noted an unusually low relapse rate on placebo. Cariprazine remains an acute treatment for mania and bipolar depression, without proven maintenance efficacy.",
+              "source": "McIntyre 2024, Cariprazine as maintenance therapy in bipolar I disorder (Bipolar Disord)"
             }
           ]
         },

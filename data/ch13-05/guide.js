@@ -109,6 +109,13 @@ KS.add("ch13-05", "guide", {
               "kind": "caution",
               "title": "An attempt is a chance to diagnose",
               "text": "People who receive medical attention after an attempt often have a mood disorder that is **unrecognized or undertreated**. Look for it before the patient leaves your care."
+            },
+            {
+              "type": "update",
+              "year": 2025,
+              "title": "Current world figures",
+              "text": "The World Health Organization's latest estimate is **727,000 suicide deaths in 2021**, a little more than 1 in every 100 deaths. **73%** occurred in low- and middle-income countries, and suicide was the **third** leading cause of death at ages 15 to 29. WHO estimates about **20 attempts** for each death. The older figure of about 800,000 comes from earlier estimates.",
+              "source": "WHO 2025, Suicide worldwide in 2021: global health estimates"
             }
           ]
         },
@@ -2290,6 +2297,13 @@ KS.add("ch13-05", "guide", {
               "kind": "caution",
               "title": "If the patient goes home",
               "text": "Before they leave, name **who will observe**, confirm that the family has **removed possible means**, and arrange **psychiatric consultation**. Without these, outpatient care is not a safe plan."
+            },
+            {
+              "type": "update",
+              "year": 2018,
+              "title": "Safety planning, and consent law in the Philippines",
+              "text": "**Safety planning.** A written safety plan is now a standard part of managing suicide risk. In the Safety Planning Intervention the clinician and patient write a short, prioritized list of coping strategies and sources of support to use when suicidal thoughts return, and the team follows up by telephone after discharge. In five US veterans' emergency departments, patients who received it had **about half the odds of suicidal behavior over 6 months** (3.03% against 5.29% with usual care; odds ratio 0.56) and were about twice as likely to attend follow-up treatment (Stanley and Brown, 2018). The study compared sites and was not randomized.\n\n**Philippines.** Under the **Mental Health Act (Republic Act 11036, 2018)**, treatment needs the service user's informed consent, and an advance directive must be respected. **Section 13** allows treatment, restraint or confinement without consent only during a **psychiatric or neurologic emergency** or an **impairment or temporary loss of decision-making capacity**, only to the extent necessary and only while that state lasts, with safeguards that include review by the facility's internal review board. Follow the Act's implementing rules and your hospital's protocol for involuntary admission.",
+              "source": "Stanley 2018, Safety Planning Intervention with follow-up vs usual care (JAMA Psychiatry); Republic Act No. 11036, Mental Health Act (Philippines)"
             }
           ]
         },
@@ -2409,6 +2423,13 @@ KS.add("ch13-05", "guide", {
               "title": "Lithium and esketamine: what newer evidence and labels say",
               "text": "**Lithium.** A randomized US Veterans Affairs trial (**Katz and colleagues, 2022**) added lithium or placebo to usual care after a recent suicide-related event in veterans with major depression or bipolar disorder. It was **stopped for futility after 519 participants**, with no reduction in repeat suicide-related events. The strong antisuicidal effect taught here rests mainly on observational studies and older trials, so present it as likely in bipolar disorder under long-term treatment, not as proven. **Esketamine.** The US label covers two uses: depressive symptoms in adults with major depressive disorder and **acute suicidal ideation or behavior** (with an oral antidepressant), and **treatment-resistant depression**, for which it has been approved **without an oral antidepressant** since January 2025. The label states that esketamine has **not been shown to prevent suicide** or to reduce suicidal ideation or behavior.",
               "source": "Katz 2022, Lithium Treatment in the Prevention of Repeat Suicide-Related Outcomes in Veterans; Johnson & Johnson 2025, Spravato approved as monotherapy for treatment-resistant depression; Drugs.com, Spravato FDA approval history"
+            },
+            {
+              "type": "update",
+              "year": 2008,
+              "title": "Antiepileptic drugs carry a suicidality warning",
+              "text": "Observational studies link long-term mood stabilizer treatment with fewer suicide deaths. Randomized data point the other way for the class as a whole: in **2008** the US FDA pooled **199 placebo-controlled trials of 11 antiepileptic drugs** and found suicidal thoughts or behavior in **0.43%** of treated patients against **0.24%** on placebo, about one extra case per 530 patients treated, appearing as early as the first week. Every antiepileptic label, including **valproate, carbamazepine and lamotrigine**, now carries the warning. It is a reason to **monitor** mood and suicidal thoughts after starting or changing these drugs, not a reason to withhold a mood stabilizer from a patient with bipolar disorder.",
+              "source": "FDA 2008, Suicidal behavior and ideation and antiepileptic drugs; Psychiatric News 2009, FDA orders suicide risk warning on epilepsy drug labels"
             }
           ]
         },
