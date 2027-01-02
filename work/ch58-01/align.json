@@ -1,0 +1,50 @@
+[
+ {
+  "sec": "s5801-a5",
+  "old_fact": "Tarasoff dated 1976 as a single ruling on a duty to protect the community",
+  "new_fact": "Tarasoff I 1974 (warn), Tarasoff II July 1, 1976 (protect an identifiable intended victim); state rules differ. Cards and cases use these facts and say 'in California' or 'in many US states'",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s5801-a7",
+  "old_fact": "malpractice settlements above a threshold amount must be reported to the NPDB",
+  "new_fact": "No minimum: any payment for a named practitioner on a written claim is reportable. d5801-aa33 and c5801-aa31 must teach 'any amount' and point to the correction",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s5801-a3",
+  "old_fact": "aid in dying legal in ten states and DC",
+  "new_fact": "12 states and DC by statute plus Montana by court ruling (late 2026); cards must not test a count of ten; d5801-aa13 uses the current figure with '(see the update)'",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s5801-b3",
+  "old_fact": "'Connelly v. Colorado'; physical coercion",
+  "new_fact": "Colorado v. Connelly (1986): coercive police activity is required before a confession is involuntary. Cards and cases use the corrected name",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s5801-b5",
+  "old_fact": "unnamed 1967 and 1970 juvenile rulings, linked to the Warren Court",
+  "new_fact": "In re Gault (1967); In re Winship (March 31, 1970). Cards may name them; do not credit the 1970 ruling to the Warren Court",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s5801-b4",
+  "old_fact": "insanity standards described for states only",
+  "new_fact": "Federal test since 1984 and Kahler v. Kansas (2020) are in the update; cards on US federal courts must follow the update",
+  "cards_must_change": false
+ },
+ {
+  "sec": "s5801-a4",
+  "old_fact": "United States law throughout",
+  "new_fact": "Philippine rules are in two update boxes (RA 11036 sections 5, 8, 10, 11, 13; Rule 130 section 24(c)). Guide sentences on jurisdiction-specific rules say 'in the United States'. Cards may cite the update boxes for Philippine rules but must add nothing beyond them",
+  "cards_must_change": false
+ },
+ {
+  "sec": "s5801-a7",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer): Institute of Medicine 'more than 100,000' deaths a year; claims-sample percentages (89, 9, 2, 40; psychiatry 4 and 3.6) and whether they count paid claims; other malpractice statistics without a source; res ipsa loquitur shifting the burden of proof (use the correct Latin spelling); HIPAA described only as covering electronic transactions; USC settlement figures; punitive damages never insured; privilege never applying in commitment; Joint Commission wording on suicide screening; Godinez v. Moran scope; Dusky wording; Miller, Atkins and Panetti without their later cases; Frye and Daubert without years; count of 46 states and M'Naghten share; insanity defense statistics (1 percent, 25 percent, 93 percent); jury instruction on acquittal; judicial waiver described as the prosecutor's choice; 'less than 5 percent of crimes'; Virginia Tech '33 murdered' and the Sandy Hook attacker called an adolescent (omit both details); divorce 'about half'; undue influence as part of testamentary capacity; Brooke Astor details",
+  "new_fact": "keep as source with 'in the United States'; do not test as card or case answers; a card whose answer is one of these gets a different, undisputed fact",
+  "cards_must_change": true
+ }
+]

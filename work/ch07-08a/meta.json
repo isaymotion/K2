@@ -1,0 +1,13 @@
+{
+ "intro": "Rating scales standardize what clinicians collect, so that scores can be compared across visits and raters. This entry explains what scales measure, how to judge their reliability and validity, and how to choose one. It then covers the general tools: scales for function, side effects, diagnosis, screening and broad psychological testing.",
+ "objectives": [
+  "State what rating scales add to care and how they can mislead",
+  "Match a scale to its goal: diagnosis, severity, functioning, outcome or screening",
+  "Choose the right statistic for internal consistency, interrater and test-retest reliability",
+  "Explain face, content, criterion and construct validity, and predict how threshold and prevalence change accuracy",
+  "Compare WHODAS 2.0, BASIS-24 and SF-36 as measures of function and outcome",
+  "Use SAFTEE, AIMS and Simpson-Angus to look for medication side effects",
+  "Select among the SCID, MINI, PHQ, DSM-5 Level 1 measures, MMPI and PAI for a given patient and setting"
+ ],
+ "seed": "b"
+}

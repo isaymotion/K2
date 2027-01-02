@@ -1,0 +1,243 @@
+{
+ "intro": "Disorder-specific rating scales measure how severe a condition is, screen for cases and track change with treatment. Most do not make a diagnosis by themselves. This entry compares the main scales for psychosis, mood, anxiety, trauma, obsessive-compulsive, substance use, eating, neurocognitive, personality and childhood disorders. For each one, know who rates it, what it measures, how it is scored and where it fails.",
+ "objectives": [
+  "Choose a rating scale that fits the disorder, the rater, the time available and the clinical question",
+  "Interpret PHQ-9, HAM-D, BDI-II, GAD-7 and PCL-5 scores by their bands and cut-offs",
+  "Distinguish screening tools from instruments that support a formal diagnosis",
+  "Compare the PANSS, BPRS, SAPS and SANS for rating psychotic symptoms",
+  "Apply the CAGE, AUDIT, DAST and ASI to the right patient and purpose",
+  "Explain why education, insight, medical illness and underreporting can distort a score",
+  "Use the CAM rule to identify delirium and the CDR to stage dementia"
+ ],
+ "summary": "Disorder-specific rating scales compared: what each measures, who rates it, how it is scored, and its limits, from the PANSS and PHQ-9 to the PCL-5, YBOCS, AUDIT, MoCA, CAM and CBCL.",
+ "short": "Disorder-Specific Rating Scales",
+ "glossary": [
+  [
+   "General Psychopathology Index (GPI)",
+   "The global SPECTRA score that combines the three spectra into one marker of overall psychiatric burden, also called the p-factor.",
+   "Section 7.8b"
+  ],
+  [
+   "PANSS",
+   "A 30-item clinician-rated scale with 7 positive, 7 negative and 16 general psychopathology items, and the standard outcome tool in schizophrenia trials.",
+   "Section 7.8b"
+  ],
+  [
+   "BPRS",
+   "An 18-item clinician-rated scale that measures severity of psychiatric symptoms in fairly impaired, mainly psychotic, patients.",
+   "Section 7.8b"
+  ],
+  [
+   "Reverse neurovegetative signs",
+   "Signs that run opposite to the usual loss of sleep and appetite, notably sleeping and eating more; the 17-item HAM-D leaves them out.",
+   "Section 7.8b"
+  ],
+  [
+   "MADRS",
+   "A 10-item interviewer-rated depression scale built to be sensitive to change in clinical trials.",
+   "Section 7.8b"
+  ],
+  [
+   "PHQ-9",
+   "A nine-item self-report depression screen scored 0 to 27 that covers the last 2 weeks.",
+   "Section 7.8b"
+  ],
+  [
+   "YMRS",
+   "An 11-item clinician-rated scale of mania severity with a total of 0 to 60.",
+   "Section 7.8b"
+  ],
+  [
+   "T score",
+   "A converted score, used by the PROMIS Anxiety Short-Form, that lets a result be compared with the general population.",
+   "Section 7.8b"
+  ],
+  [
+   "CAPS-5",
+   "The current clinician interview for PTSD, with 20 items that each get a single severity rating.",
+   "Section 7.8b"
+  ],
+  [
+   "YBOCS",
+   "The standard 10-item measure of OCD severity, scored 0 to 40, with equal halves for obsessions and compulsions.",
+   "Section 7.8b"
+  ],
+  [
+   "Hazardous alcohol use",
+   "Drinking that carries a risk of harm.",
+   "Section 7.8b"
+  ],
+  [
+   "Harmful alcohol use",
+   "Drinking where harm is already present.",
+   "Section 7.8b"
+  ],
+  [
+   "Ceiling effect",
+   "The tendency of able or highly educated patients to score at or near the maximum on a test, which hides decline.",
+   "Section 7.8b"
+  ],
+  [
+   "CDR Sum of Boxes",
+   "The total obtained by adding the six Clinical Dementia Rating domain ratings instead of combining them into one weighted stage.",
+   "Section 7.8b"
+  ],
+  [
+   "Confusion Assessment Method (CAM)",
+   "A standard method that identifies delirium from acute or fluctuating change and inattention, plus disorganized thinking or altered consciousness.",
+   "Section 7.8b"
+  ],
+  [
+   "Facet",
+   "A lower-order personality trait on the PID-5; the 25 facets group under five domains.",
+   "Section 7.8b"
+  ],
+  [
+   "Stem question",
+   "A gateway question on the DISC; a no answer skips the rest of that diagnostic area.",
+   "Section 7.8b"
+  ]
+ ],
+ "lookalike": {
+  "id": "depscales0708b",
+  "title": "Five depression scales that are easy to mix up",
+  "summary": "All five rate depression, but they differ in rater, length and emphasis.",
+  "items": [
+   "HAM-D",
+   "MADRS",
+   "BDI-II",
+   "PHQ-9",
+   "IDS"
+  ],
+  "rows": [
+   [
+    "Rater",
+    "Clinician",
+    "Clinician or nurse; self-report form exists",
+    "Self",
+    "Self",
+    "Clinician (IDS-C) or self (IDS-SR)"
+   ],
+   [
+    "Items",
+    "17 in the usual version",
+    "10",
+    "21",
+    "9",
+    "Longer parent form of the 16-item QUIDS"
+   ],
+   [
+    "Time",
+    "15 to 20 minutes",
+    "10 to 15 minutes",
+    "5 to 10 minutes",
+    "Brief",
+    "IDS-SR 15 to 20 minutes; IDS-C 20 to 30 minutes"
+   ],
+   [
+    "Emphasis",
+    "Somatic symptoms",
+    "Sensitivity to change",
+    "Cognitive symptoms and depth",
+    "Symptom frequency over 2 weeks",
+    "Full DSM-5 symptom range"
+   ],
+   [
+    "Best use",
+    "Comparison across many treatment trials",
+    "Antidepressant trials",
+    "Outcome in trials, including psychotherapy",
+    "Primary care screening and tracking",
+    "Subtypes and milder illness"
+   ],
+   [
+    "Watch for",
+    "Medical illness raises the score; misses increased sleep and appetite",
+    "Built for established depression",
+    "Weak as a screen",
+    "Self-report screen, not a diagnosis",
+    "The short form (QUIDS) does not measure subtypes"
+   ]
+  ],
+  "keys": [
+   "**Somatic** focus points to the HAM-D; **cognitive** focus points to the BDI.",
+   "Built for **change in trials**: MADRS. Built for **primary care**: PHQ-9.",
+   "Need **subtypes**? Use the IDS, not the QUIDS."
+  ],
+  "links": [
+   {
+    "ch": "ch07-08b",
+    "sec": "s0708b-a4",
+    "label": "Depression: HAM-D and MADRS"
+   },
+   {
+    "ch": "ch07-08b",
+    "sec": "s0708b-a5",
+    "label": "Depression: BDI, PHQ-9 and IDS"
+   }
+  ]
+ },
+ "pretest": [
+  "c0708b-aa05",
+  "c0708b-aa14",
+  "c0708b-aa17",
+  "c0708b-aa30",
+  "c0708b-bb06",
+  "c0708b-bb22",
+  "c0708b-bb26",
+  "c0708b-bb35"
+ ],
+ "visual": {
+  "sec": "s0708b-b6",
+  "block": {
+   "type": "heatmap",
+   "title": "What the CDR, NPI and CAM each tell you",
+   "cols": [
+    "Dementia stage",
+    "Behavioral symptoms",
+    "Delirium",
+    "Use of an informant",
+    "Time needed"
+   ],
+   "rows": [
+    {
+     "label": "CDR",
+     "v": [
+      3,
+      0,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "label": "NPI",
+     "v": [
+      0,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "label": "CAM",
+     "v": [
+      0,
+      0,
+      3,
+      0,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Not its purpose, or not a set part of the tool",
+    "Small: about 5 to 10 minutes",
+    "Medium: one of several sources, or 15 to 20 minutes",
+    "Main purpose or main source, or 1 hour or more"
+   ],
+   "note": "Shading summarizes the comparison table in this section. The CDR time is for the full protocol; a clinician who knows the patient well can rate it quickly."
+  }
+ }
+}

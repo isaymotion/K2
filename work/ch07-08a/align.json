@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s0708a-a1",
+  "old_fact": "DSM-5 called the latest release",
+  "new_fact": "DSM-5-TR (March 2022) is current; cards say DSM-5-TR where they name the current edition",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0708a-a2",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer): BASIS-24 five subscales (may be the BASIS-32 set), minimum age 14 and response format; HAM-D cutoff above 8 for major depression; alpha, kappa and ICC ranges 0 to 1 and the 0.6/0.7/0.8 bands (one rule of thumb); factor analysis under content validity; criterion validity 'also called' predictive or concurrent; MMSE below 24; Simpson-Angus 'one akathisia item'; AIMS '12 items each 0 to 4' (the dental items are usually yes or no); child Level 1 thresholds; MMPI-3 languages; MMPI-2 time 45 to 60 minutes; PHQ '54 questions'; SCID origin dates and module count; SF-36 year 1993; MINI year 1990; Table 7.8-1 citation years (BPRS 1991, CAPS 1990, HAM-A 1959, PHQ-9 2002); older versions listed (CBCL 4-18, DISC-2.3, CAPS-1, PDQ 1988)",
+  "new_fact": "keep as source; present reliability bands as one common rule of thumb; do not test any of these as a card or case answer; a card whose answer is one of these gets a different, undisputed fact",
+  "cards_must_change": true
+ }
+]

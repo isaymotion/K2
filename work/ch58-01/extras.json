@@ -1,0 +1,263 @@
+{
+ "intro": "Most legal rules assume that an adult of sound mind can understand, appreciate, reason and choose. Psychiatrists are called on when that assumption is in doubt, both in everyday care (consent, commitment, confidentiality, malpractice) and in court (wills, trial competence, insanity, custody). The law described here is United States law; update boxes add the main Philippine rules.",
+ "objectives": [
+  "Explain the three elements of informed consent, the three exceptions and the disclosure standards.",
+  "Separate clinical capacity from legal competence and test the four decision-making abilities at the bedside.",
+  "Describe the grounds, process and limits of involuntary hospitalization in the United States.",
+  "Distinguish confidentiality from privilege and list the exceptions to each.",
+  "Apply the four Ds of malpractice to a clinical scenario and name the high-risk areas of practice.",
+  "Compare the treating role with the expert role, and trial competence with the insanity defense and testamentary capacity.",
+  "Summarize the legal protections for juveniles, the custody standard and the duty to report suspected child abuse."
+ ],
+ "summary": "Informed consent, capacity and competence, commitment, confidentiality and privilege, malpractice, expert testimony, wills, criminal competencies, the insanity defense, juvenile justice, custody and child abuse, under United States law.",
+ "short": "Clinical-Legal Issues",
+ "glossary": [
+  [
+   "Beneficence",
+   "Acting for the patient's medical benefit; it was once used to justify paternalism.",
+   "Section 58.1"
+  ],
+  [
+   "Informed consent",
+   "Agreement to treatment that rests on disclosure, voluntariness and competence.",
+   "Section 58.1"
+  ],
+  [
+   "Therapeutic privilege",
+   "An exception to informed consent, used when the information itself would be detrimental to the patient.",
+   "Section 58.1"
+  ],
+  [
+   "Capacity",
+   "A clinical finding about a patient's ability to make a decision.",
+   "Section 58.1"
+  ],
+  [
+   "Competence",
+   "A court's ruling about a person's ability to make decisions; adults are presumed competent.",
+   "Section 58.1"
+  ],
+  [
+   "Parens patriae",
+   "The government's power to look after people who cannot care for themselves.",
+   "Section 58.1"
+  ],
+  [
+   "Police power",
+   "The government's power to keep the community safe from possible harm.",
+   "Section 58.1"
+  ],
+  [
+   "Confidentiality",
+   "The physician's duty not to share patient information with third parties unless the patient consents or an exception applies.",
+   "Section 58.1"
+  ],
+  [
+   "Privilege",
+   "The patient's right to keep a physician from being compelled to reveal protected information in court.",
+   "Section 58.1"
+  ],
+  [
+   "Standard of care",
+   "Skillful treatment that prudent peers in the same specialty would accept as appropriate in the circumstances.",
+   "Section 58.1"
+  ],
+  [
+   "Proximate cause",
+   "The legal idea of cause, usually tested by asking whether the harm would have happened but for the act.",
+   "Section 58.1"
+  ],
+  [
+   "Res ipsa loquitur",
+   "\"The thing speaks for itself\": a doctrine for egregious errors, such as a clamp left in the abdomen.",
+   "Section 58.1"
+  ],
+  [
+   "Respondeat superior",
+   "The doctrine that an employer is liable for the wrongful or negligent acts of its employees.",
+   "Section 58.1"
+  ],
+  [
+   "Punitive damages",
+   "Money added to compensatory damages to punish egregious or malicious behavior and deter others; also called exemplary damages.",
+   "Section 58.1"
+  ],
+  [
+   "Testamentary capacity",
+   "The mental ability needed to make a valid will.",
+   "Section 58.1"
+  ],
+  [
+   "Fact witness",
+   "A witness who speaks to clinical facts such as diagnosis, symptoms and prognosis, not to the ultimate legal question.",
+   "Section 58.1"
+  ],
+  [
+   "Actus reus",
+   "The prohibited act that the prosecution must prove.",
+   "Section 58.1"
+  ],
+  [
+   "Mens rea",
+   "The \"guilty mind\": the mental state that an offense requires.",
+   "Section 58.1"
+  ],
+  [
+   "Status offense",
+   "Conduct that is a violation only because the person is a minor, such as truancy.",
+   "Section 58.1"
+  ],
+  [
+   "Judicial waiver",
+   "Transfer of a youth from juvenile to adult court, which removes the juvenile system's protections.",
+   "Section 58.1"
+  ]
+ ],
+ "lookalike": {
+  "id": "mindtests-5801",
+  "title": "Four legal questions about the mind",
+  "summary": "Each question asks about a different ability at a different time. Name the question before you examine the patient.",
+  "items": [
+   "Capacity to decide on treatment",
+   "Testamentary capacity",
+   "Competence to stand trial",
+   "Insanity defense"
+  ],
+  "rows": [
+   [
+    "What is asked",
+    "Can the patient make this medical decision?",
+    "Could the person make a valid will?",
+    "Can the defendant take part in the proceedings?",
+    "Did mental illness remove the mental state needed for responsibility?"
+   ],
+   [
+    "Time that counts",
+    "Now, for this choice",
+    "When the will was written",
+    "During the criminal proceedings",
+    "At the time of the act"
+   ],
+   [
+    "What to look for",
+    "Choice, understanding, appreciation and reasoning",
+    "Knows the act, the property, the plan and the natural heirs",
+    "Understands the proceedings and can consult with the lawyer",
+    "Depends on the local test, such as M'Naghten or ALI"
+   ],
+   [
+    "Standard or landmark",
+    "In re Maida Yetter (1973)",
+    "Four elements, with the bar set particularly low",
+    "Dusky v. U.S. (1960)",
+    "M'Naghten (1843); ALI (1962)"
+   ],
+   [
+    "Common trap",
+    "A delusion or commitment alone does not remove it",
+    "An Alzheimer diagnosis or poor orientation alone does not remove it",
+    "Psychosis at the time of the act does not settle it",
+    "Recovery before trial does not rule it out"
+   ]
+  ],
+  "keys": [
+   "Fix the **time** first: now, when the will was signed, during the proceedings, or at the act.",
+   "A **diagnosis** alone never answers any of the four questions.",
+   "The clinician assesses **capacity**; a **court** decides competence."
+  ],
+  "links": [
+   {
+    "ch": "ch58-01",
+    "sec": "s5801-a3",
+    "label": "Decision-Making Capacity and Competence"
+   },
+   {
+    "ch": "ch58-01",
+    "sec": "s5801-b2",
+    "label": "Testamentary capacity and undue influence"
+   },
+   {
+    "ch": "ch58-01",
+    "sec": "s5801-b3",
+    "label": "Criminal competencies"
+   },
+   {
+    "ch": "ch58-01",
+    "sec": "s5801-b4",
+    "label": "Criminal responsibility and the insanity defense"
+   }
+  ]
+ },
+ "pretest": [
+  "c5801-aa04",
+  "c5801-aa11",
+  "c5801-aa16",
+  "c5801-aa21",
+  "c5801-aa33",
+  "c5801-bb06",
+  "c5801-bb18",
+  "c5801-bb29"
+ ],
+ "visual": {
+  "sec": "s5801-a1",
+  "block": {
+   "type": "chronology",
+   "title": "Landmarks in United States psychiatry and law",
+   "events": [
+    {
+     "year": 1843,
+     "label": "M'Naghten: the English insanity standard, soon adopted by US courts"
+    },
+    {
+     "year": 1845,
+     "label": "In re Oakes: parens patriae applied to mental illness"
+    },
+    {
+     "year": 1899,
+     "label": "First juvenile court, in Illinois"
+    },
+    {
+     "year": 1914,
+     "label": "Schloendorff: the adult of sound mind decides"
+    },
+    {
+     "year": 1957,
+     "label": "Salgo: informed consent doctrine"
+    },
+    {
+     "year": 1960,
+     "label": "Dusky: competence to stand trial"
+    },
+    {
+     "year": 1962,
+     "label": "American Law Institute insanity test"
+    },
+    {
+     "year": 1972,
+     "label": "Canterbury v. Spence: liability for nondisclosure"
+    },
+    {
+     "year": 1973,
+     "label": "In re Maida Yetter: delusional, yet competent to refuse"
+    },
+    {
+     "year": 1976,
+     "label": "Tarasoff II, California: duty to protect"
+    },
+    {
+     "year": 1996,
+     "label": "Jaffee v. Redmond: privilege in federal courts; HIPAA enacted"
+    },
+    {
+     "year": 2005,
+     "label": "Roper: no execution for crimes committed under 18"
+    },
+    {
+     "year": 2012,
+     "label": "Miller: no mandatory life without parole for juveniles"
+    }
+   ],
+   "note": "These are United States decisions and laws, apart from the English M'Naghten standard. State rules differ."
+  }
+ }
+}

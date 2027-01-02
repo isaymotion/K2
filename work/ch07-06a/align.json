@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s0706a-a11",
+  "old_fact": "HIV testing: ELISA screen, Western blot confirmation",
+  "new_fact": "CDC/APHL 2014 algorithm: antigen/antibody combination immunoassay, then HIV-1/HIV-2 differentiation immunoassay, then HIV-1 nucleic acid test. No card or case may teach Western blot as the confirmatory test as current practice; reword such cards to the current algorithm or frame as 'the older sequence' and point to the update. Western blot may stay as a wrong choice.",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706a-b10",
+  "old_fact": "routine drug panel described without fentanyl",
+  "new_fact": "Standard opiate immunoassays miss fentanyl; cases on a negative opiate screen must not conclude that opioids are excluded; point to the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706a-b10",
+  "old_fact": "Table 7.6-1 is referred to but its rows are in entry 7.6b",
+  "new_fact": "Say that detection times are tabulated in entry 7.6b (section 'Urine Drug Windows and the Alcohol Workup'); do not invent rows",
+  "cards_must_change": false
+ },
+ {
+  "sec": "s0706a-a1",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer): yearly HIV test for 'one or more' partners; chronic HBV chance in adults (under 5% and 1 to 2% both printed); HCV cirrhosis 'as many as 50%'; no universal adult HCV or HBV screening; syphilis traditional algorithm only and FTA-ABS 'for years'; chlamydia sample types; class statement on second-generation antipsychotic doses in liver disease; laxative abuse and hypocalcemia; HBV incubation; US driving limit 80 mg/dL 'in many states'; methylmalonic acid given for folate as well as B12 (it rises in B12 deficiency); valproate and pregnancy wording (see the update in 7.6b); high-risk background list for drug screening (keep neutral); Huntington testing without counseling; prolactin after seizure timing; testosterone ratio cut-offs; VGKC antibodies; hCG at 7 days; PET as main malignancy test",
+  "new_fact": "keep as source; do not test as card or case answers; where a card answer rests on one of these, change the card to a fact that is not in doubt",
+  "cards_must_change": true
+ }
+]

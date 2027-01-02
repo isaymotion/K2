@@ -1,0 +1,277 @@
+{
+ "intro": "Many medical illnesses cause or imitate psychiatric symptoms, so the history and examination come first and the tests follow from them. Order a test only when its result could change what you do. This entry covers physical health monitoring and the work-up of electrolyte, kidney, liver, infectious, endocrine, autoimmune, neurologic, genetic, nutritional and toxic causes.",
+ "objectives": [
+  "Choose laboratory tests from clinical hypotheses instead of routine panels",
+  "Recognize physical signs of substance use, withdrawal and neurologic disease",
+  "Interpret electrolyte, renal and liver results in psychiatric patients",
+  "Identify when infection, including HIV, syphilis and viral hepatitis, should be part of the work-up",
+  "Distinguish central and nephrogenic diabetes insipidus, SIADH and primary polydipsia",
+  "Recognize autoimmune encephalopathy and plan its first investigations",
+  "Interpret urine drug screens and blood alcohol levels, including false results"
+ ],
+ "summary": "When to suspect a medical cause of psychiatric symptoms, and which examination findings and laboratory tests help you find it, from electrolytes and infection to hormones, antibodies and drug screens.",
+ "short": "Medical Work-up and Lab Tests",
+ "glossary": [
+  [
+   "Track marks",
+   "Small scars that trace the line of a vein after repeated intravenous injection.",
+   "Section 7.6a"
+  ],
+  [
+   "Skin popping",
+   "Subcutaneous drug injection, which leaves round, depressed, fibrotic, hyperpigmented papules.",
+   "Section 7.6a"
+  ],
+  [
+   "Porphobilinogen",
+   "A urine marker that rises during symptoms of acute intermittent porphyria.",
+   "Section 7.6a"
+  ],
+  [
+   "Cholestasis",
+   "The liver pattern in which alkaline phosphatase rises more than the aminotransferases.",
+   "Section 7.6a"
+  ],
+  [
+   "Hepatocellular injury",
+   "The liver pattern in which the aminotransferases rise more than alkaline phosphatase.",
+   "Section 7.6a"
+  ],
+  [
+   "HAND",
+   "HIV-associated neurocognitive disorder, whose milder forms remain common despite antiretroviral therapy.",
+   "Section 7.6a"
+  ],
+  [
+   "Nontreponemal test",
+   "A syphilis test such as the RPR or VDRL, whose quantified level tracks the response to treatment.",
+   "Section 7.6a"
+  ],
+  [
+   "Treponemal test",
+   "A syphilis test such as the FTA-ABS that detects antibodies to Treponema pallidum and may stay positive after treatment.",
+   "Section 7.6a"
+  ],
+  [
+   "HBsAg",
+   "Hepatitis B surface antigen, the first evidence of infection; beyond 6 months it means chronic infection.",
+   "Section 7.6a"
+  ],
+  [
+   "Anti-HBs",
+   "Antibody that signals immunity to hepatitis B after recovery or vaccination.",
+   "Section 7.6a"
+  ],
+  [
+   "Diabetes insipidus",
+   "Large volumes of dilute urine caused by too little vasopressin or by kidneys that respond poorly to it.",
+   "Section 7.6a"
+  ],
+  [
+   "SIADH",
+   "Excessive vasopressin secretion that retains water and lowers sodium while the urine stays concentrated.",
+   "Section 7.6a"
+  ],
+  [
+   "Subclinical hypothyroidism",
+   "A high TSH with a normal free T4.",
+   "Section 7.6a"
+  ],
+  [
+   "Anti-dsDNA",
+   "An antibody that, together with a positive antinuclear antibody test, strongly suggests lupus and often tracks disease activity.",
+   "Section 7.6a"
+  ],
+  [
+   "Anti-NMDA receptor encephalitis",
+   "An autoimmune encephalitis, typically in a young woman, with rapid psychiatric change, seizures and abnormal movements, sometimes with an ovarian teratoma.",
+   "Section 7.6a"
+  ],
+  [
+   "Ceruloplasmin",
+   "The protein that carries copper in the blood; it is low in Wilson disease.",
+   "Section 7.6a"
+  ],
+  [
+   "6-monoacetylmorphine",
+   "A breakdown product found only with heroin, so its presence in urine separates heroin from other opioids.",
+   "Section 7.6a"
+  ]
+ ],
+ "lookalike": {
+  "id": "water-0706a",
+  "title": "Too much urine or too little sodium",
+  "summary": "Four water-balance problems seen in psychiatric patients, told apart by sodium, urine concentration and the response to vasopressin.",
+  "items": [
+   "Central DI",
+   "Nephrogenic DI",
+   "SIADH",
+   "Polydipsia"
+  ],
+  "rows": [
+   [
+    "Main problem",
+    "Too little AVP",
+    "Kidney tubules respond poorly to AVP",
+    "Too much AVP",
+    "Excessive water drinking"
+   ],
+   [
+    "Typical setting",
+    "Head trauma affecting the pituitary or hypothalamus",
+    "Long-term lithium; inherited X-linked form",
+    "Brain injury; SSRIs, carbamazepine, oxcarbazepine",
+    "Dry mouth from psychiatric drugs; psychogenic polydipsia"
+   ],
+   [
+    "Sodium",
+    "High if intake falls short",
+    "High if intake falls short",
+    "Low",
+    "Low in psychogenic polydipsia"
+   ],
+   [
+    "Urine",
+    "Dilute, large volume",
+    "Dilute, large volume",
+    "Concentrated",
+    "May have low specific gravity"
+   ],
+   [
+    "Key clue",
+    "Urine output falls when vasopressin is given",
+    "Poor urine-concentrating ability on lithium",
+    "Low serum with high urine osmolality",
+    "Heavy drinking, often with a dry mouth"
+   ]
+  ],
+  "keys": [
+   "Low sodium with **concentrated** urine points to **SIADH**; low sodium with **dilute** urine points to **excess water intake**.",
+   "A fall in urine output after **vasopressin** marks **central DI**.",
+   "On **lithium**, polyuria may be **nephrogenic DI** or **primary polydipsia**; consider both."
+  ],
+  "links": [
+   {
+    "ch": "ch07-06a",
+    "sec": "s0706a-b2",
+    "label": "Vasopressin, Lithium and Sodium"
+   },
+   {
+    "ch": "ch07-06a",
+    "sec": "s0706a-a7",
+    "label": "Renal Function and Urinalysis"
+   }
+  ]
+ },
+ "pretest": [
+  "c0706a-aa01",
+  "c0706a-aa14",
+  "c0706a-aa19",
+  "c0706a-aa29",
+  "c0706a-aa47",
+  "c0706a-bb05",
+  "c0706a-bb19",
+  "c0706a-bb34"
+ ],
+ "visual": {
+  "sec": "s0706a-a6",
+  "block": {
+   "type": "heatmap",
+   "title": "Which electrolyte moves, and which way",
+   "cols": [
+    "Potassium",
+    "Magnesium",
+    "Phosphorus",
+    "Sodium",
+    "Chloride",
+    "Calcium"
+   ],
+   "rows": [
+    {
+     "label": "Purging by vomiting",
+     "v": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Alcohol use disorder or malnutrition",
+     "v": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Hyperventilation in anxiety",
+     "v": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Psychogenic polydipsia or SIADH",
+     "v": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Carbamazepine or oxcarbazepine",
+     "v": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Hyperparathyroidism (sometimes from lithium)",
+     "v": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Hypoparathyroidism",
+     "v": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      2
+     ]
+    }
+   ],
+   "legend": [
+    "not a listed change",
+    "may be low",
+    "low",
+    "high"
+   ],
+   "note": "Drawn from the electrolyte and parathyroid tables in this section. Not every patient shows every change."
+  }
+ }
+}

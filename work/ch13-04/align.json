@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s1304-a6",
+  "old_fact": "Hans Kohut",
+  "new_fact": "Heinz Kohut. Cards and cases use Heinz Kohut; the guide may say once '(the book prints Hans)'",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1304-a1",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer): 'no systematic research support' for analytic positions; CBT and IPT 'better tested' than psychodynamic therapy; behavioral activation 'at least as efficacious' as CBT; IPT focal areas given as three (standard IPT also lists interpersonal deficits: say 'among its focal areas'); IPT origin decade; interpersonal theory dated after World War II; maternal loss in the first decade as a risk factor; claims that some interpersonal therapies are untested; title 'Group Psychology and Analysis of the Ego'; 'St. Theresa'; 'interpersonal social rhythms therapy' (usual name: interpersonal and social rhythm therapy, which cards should use). DSM-5 name: persistent depressive disorder (dysthymia)",
+  "new_fact": "keep as source with hedges; no verdict on which theory is right; do not test the unverified items as card or case answers",
+  "cards_must_change": true
+ }
+]

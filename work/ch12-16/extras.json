@@ -1,0 +1,256 @@
+{
+ "intro": "Psychosis is a syndrome that appears in many diagnoses, and no single psychotic symptom is pathognomonic. This entry treats it as a dimension: how DSM-5 defines it, where it overlaps schizophrenia and mood disorders, and what family, genetic and brain-based studies show. It then follows psychosis along a continuum, from fleeting experiences in healthy people, through the prodrome and personality disorders, to persistent illness.",
+ "objectives": [
+  "List the four symptom domains of psychosis and the five Criterion A symptoms of schizophrenia",
+  "Compare the categorical and dimensional approaches to psychotic disorders",
+  "Describe the symptom dimensions of schizophrenia and which of them antipsychotics mainly help",
+  "Explain how family and twin studies show shared risk for schizophrenia and mood disorders",
+  "Interpret P50, P300, prepulse inhibition and eye movement findings as research markers, not clinical tests",
+  "Recognize premorbid and prodromal signs and counsel families about uncertain outcomes",
+  "Distinguish the brief psychotic symptoms of schizotypal, paranoid, schizoid and borderline personality disorders"
+ ],
+ "summary": "How DSM-5 defines psychosis, why it cuts across diagnoses, what genetic and brain-based markers show, and how it runs as a continuum from fleeting symptoms and the prodrome to personality disorders and persistent illness.",
+ "short": "Psychosis as a Dimension",
+ "glossary": [
+  [
+   "Formal thought disorder",
+   "Disorganized thinking, one of the four symptom domains of psychosis.",
+   "Section 12.16"
+  ],
+  [
+   "Delusion of passivity",
+   "The feeling of being steered or influenced by an outside force or being; also called a delusion of control.",
+   "Section 12.16"
+  ],
+  [
+   "Schneiderian features",
+   "Bizarre delusions, a voice giving a running commentary, and two or more voices that talk together; DSM-5 gives them no special weight.",
+   "Section 12.16"
+  ],
+  [
+   "Loss of ego boundaries",
+   "Losing the clear sense of where one's own mind or body stops and another person or object starts.",
+   "Section 12.16"
+  ],
+  [
+   "Symptom dimension",
+   "A group of symptoms that resemble one another and occur together, thought to rest on related mechanisms.",
+   "Section 12.16"
+  ],
+  [
+   "Alogia",
+   "Reduced flow and output of thought and speech.",
+   "Section 12.16"
+  ],
+  [
+   "Avolition",
+   "Trouble starting goal-directed activity.",
+   "Section 12.16"
+  ],
+  [
+   "Pentagonal model",
+   "A five-domain model of psychotic disorders: reality distortion, disorganization, negative symptoms, mania and depression.",
+   "Section 12.16"
+  ],
+  [
+   "Copy number variation (CNV)",
+   "A change that affects a sizable chromosomal segment and may matter most in sporadic schizophrenia.",
+   "Section 12.16"
+  ],
+  [
+   "Intermediate phenotype",
+   "A measurable change in the brain or a peripheral system that is thought to lie between abnormal genes and clinical illness; often called a disease biomarker.",
+   "Section 12.16"
+  ],
+  [
+   "Smooth pursuit deficit",
+   "Inability of the eyes to track a moving target closely.",
+   "Section 12.16"
+  ],
+  [
+   "Sensory gating",
+   "The healthy brain's filter for irrelevant or excessive input.",
+   "Section 12.16"
+  ],
+  [
+   "P50 suppression",
+   "The normal fall in the P50 wave to the second of two clicks; it is reduced in schizophrenia.",
+   "Section 12.16"
+  ],
+  [
+   "P300",
+   "A positive EEG wave evoked by the rare stimulus in an oddball task; it is smaller and later in schizophrenia.",
+   "Section 12.16"
+  ],
+  [
+   "Prepulse inhibition (PPI)",
+   "Dampening of the startle by a weak stimulus that comes just before it; an index of sensorimotor gating.",
+   "Section 12.16"
+  ],
+  [
+   "B-SNIP",
+   "Short for Bipolar-Schizophrenia Network for Intermediate Phenotypes; a consortium that studies biomarkers across psychotic disorders.",
+   "Section 12.16"
+  ],
+  [
+   "Biotyping",
+   "Sorting individual patients by their biomarker profile.",
+   "Section 12.16"
+  ],
+  [
+   "Prodrome",
+   "The phase of change from the person's usual self, with subthreshold symptoms, that comes before frank psychosis.",
+   "Section 12.16"
+  ],
+  [
+   "Attenuated psychosis syndrome",
+   "Psychosis-like symptoms that stay below the threshold: less severe, more transient, and often with fairly preserved insight.",
+   "Section 12.16"
+  ],
+  [
+   "Schizophrenia spectrum personality disorders",
+   "Another name for cluster A: paranoid, schizoid and schizotypal personality disorders.",
+   "Section 12.16"
+  ]
+ ],
+ "lookalike": {
+  "id": "psychotic-pd-1216",
+  "title": "Psychotic symptoms in four personality disorders",
+  "summary": "All four can become briefly psychotic under stress. The everyday pattern between episodes tells them apart.",
+  "items": [
+   "Schizotypal",
+   "Paranoid",
+   "Schizoid",
+   "Borderline"
+  ],
+  "rows": [
+   [
+    "Core pattern",
+    "Distorted thinking and perception, eccentricity, social deficits",
+    "Lasting mistrust; others' motives seen as hostile",
+    "Detachment and restricted emotional expression",
+    "Unstable self-image, relationships and affect, with impulsivity"
+   ],
+   [
+    "Everyday subthreshold symptoms",
+    "Core feature: magical thinking, ideas of reference, odd speech",
+    "Ideas of reference with related illusions",
+    "Few; reality testing is normal",
+    "Ideas of reference, hypnagogic phenomena, body-image distortions"
+   ],
+   [
+    "Typical trigger",
+    "Stress",
+    "Criticism, disagreement, relocation, new workplace",
+    "Social or interpersonal stress",
+    "Real or imagined abandonment"
+   ],
+   [
+    "Psychosis under stress",
+    "Brief, fragmentary hallucinations, delusions or disorganization",
+    "Mostly paranoid or persecutory delusions",
+    "Rare and very brief",
+    "Transient paranoid ideas or severe dissociation"
+   ],
+   [
+    "Family link to schizophrenia",
+    "Strongest",
+    "Substantial evidence of a link to psychotic disorders",
+    "Contradictory; modest if present",
+    "Not supported by most studies; closer to mood disorders"
+   ]
+  ],
+  "keys": [
+   "**Odd beliefs, perceptions and speech every day** point to schizotypal; detachment **without** them points to schizoid.",
+   "**Mistrust** drives the distance in paranoid personality disorder; **detachment** drives it in schizoid.",
+   "Paranoid ideas that come with **feared abandonment** and pass quickly fit borderline personality disorder."
+  ],
+  "links": [
+   {
+    "ch": "ch12-16",
+    "sec": "s1216-c1",
+    "label": "Brief psychosis in personality disorders"
+   },
+   {
+    "ch": "ch12-16",
+    "sec": "s1216-c2",
+    "label": "Schizotypal personality disorder"
+   },
+   {
+    "ch": "ch12-16",
+    "sec": "s1216-c3",
+    "label": "Paranoid and schizoid personality disorders"
+   },
+   {
+    "ch": "ch12-16",
+    "sec": "s1216-c4",
+    "label": "Psychosis in borderline personality disorder"
+   }
+  ]
+ },
+ "pretest": [
+  "c1216-aa01",
+  "c1216-aa07",
+  "c1216-aa18",
+  "c1216-aa21",
+  "c1216-bb07",
+  "c1216-bb33",
+  "c1216-cc04",
+  "c1216-cc13"
+ ],
+ "visual": {
+  "sec": "s1216-a6",
+  "block": {
+   "type": "heatmap",
+   "title": "The pentagonal model: where each group peaks",
+   "cols": [
+    "Schizophrenia",
+    "Affective diagnoses"
+   ],
+   "rows": [
+    {
+     "label": "Reality distortion (psychosis)",
+     "v": [
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Disorganization",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Negative symptoms",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Mania",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Depression",
+     "v": [
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not among the peaks",
+    "Lower",
+    "Lower, but the domain of overlap",
+    "Highest"
+   ],
+   "note": "Mania is the best discriminator between the groups. Psychosis is the domain they share."
+  }
+ }
+}

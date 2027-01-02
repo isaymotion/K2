@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s5802-a4",
+  "old_fact": "Percival's Medical Ethics dated to the late 1800s",
+  "new_fact": "1803; AMA code 1847 drew on it. Cards use 1803 with '(see the correction)'",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s5802-b7",
+  "old_fact": "APA position presented as an immediate response in 1964, no section number",
+  "new_fact": "Goldwater Rule: Section 7.3, 1973; 12,356 surveyed, 2,417 replied, 1,189 unfit; reaffirmed March 16, 2017, covering any professional opinion. Cards d5802-bb26 to bb28, c5802-bb28, c5802-bb29, f5802-bb15 and hy5802-b7 use these facts",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s5802-b8",
+  "old_fact": "Tarasoff: duty to protect 'the community', no year",
+  "new_fact": "Two decisions, 1974 warn and 1976 protect; identifiable intended victim; California law. c5802-bb32, f5802-bb16 and hy5802-b8 follow the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s5802-b3",
+  "old_fact": "American codes and rules throughout",
+  "new_fact": "Philippine rules are in two update boxes (RA 11036 sections 5(l), 8, 10, 11, 13; Rule 130 section 24(c); Data Privacy Act). Say 'in the United States' for AMA and APA rules; cards may cite the update boxes but add nothing beyond them",
+  "cards_must_change": false
+ },
+ {
+  "sec": "s5802-a2",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer): physicians 'legally' held to AMA and APA codes; confidentiality defined as a legal privilege; Rawls described as resting on intent like Kant; utilitarianism placed in 19th-century England; countertransference defined narrowly; virtue ethics credited only to Gregory and Percival; confidentiality released 'only' with authorization or legal compulsion; boundary examples (gifts, touch, out-of-hours visits) listed flatly as violations; the weighting of the four-part model; duty to report impaired colleagues; case years Lipari 1980, Jablonski 1983, Petersen 1983, Naidu 1988 and the weapons or driving link; forced treatment for execution or trial; Exploitation Index credit; burnout definition; 'John Stewart Mill' (use Stuart)",
+  "new_fact": "keep as source; do not test as card or case answers; a card whose answer is one of these gets a different, undisputed fact",
+  "cards_must_change": true
+ }
+]

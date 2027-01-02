@@ -1,0 +1,13 @@
+{
+ "intro": "Tests in psychiatry do two jobs: they find a medical cause behind the symptoms, and they keep treatment safe. This entry starts with urine drug windows, toxins and overdose, then covers CT, MRI, EEG and sleep studies. It ends with ECT clearance, the ECG, metabolic checks, and the levels and blood tests that each major psychotropic needs.",
+ "objectives": [
+  "Interpret a urine drug screen against the detection window of each drug",
+  "Recognize common toxic exposures and time the blood level after an acetaminophen overdose",
+  "Choose between CT, MRI and EEG from the clinical question, and state the limits of each",
+  "Prepare a patient for ECT and identify the risk factors that make a long QTc dangerous",
+  "Plan baseline and follow-up metabolic monitoring for a patient on an antipsychotic",
+  "Monitor clozapine safely and tell myocarditis from neuroleptic malignant syndrome",
+  "Apply serum targets and safety tests for lithium, valproate, carbamazepine and antidepressants"
+ ],
+ "seed": "e"
+}

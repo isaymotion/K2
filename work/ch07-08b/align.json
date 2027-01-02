@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s0708b-a5",
+  "old_fact": "BDI range 0 to 84; bands 10 to 16 and 17 to 29",
+  "new_fact": "21 items at 0 to 3 give 0 to 63; BDI-II bands 0-13, 14-19, 20-28, 29-63; original BDI 0-9, 10-18, 19-29, 30-63. Cards on BDI totals or bands use the BDI-II bands with '(the printed table differs; see the correction)'; d0708b-aa21 must not teach a cut-off that conflicts",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0708b-a8",
+  "old_fact": "CAPS: 17 items, separate frequency and intensity, 1/3/2 rule",
+  "new_fact": "CAPS-5: 20 items, single 0 to 4 severity rating; PCL-5 20 items, 0 to 80, cut-off 31 to 33. Cases c0708b-aa30 to aa32, d0708b-aa39 and hy0708b-a8 must teach CAPS-5 facts or frame the 17-item rule as the DSM-IV version with a pointer to the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0708b-a1",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer): ASRM range 5 to 25 beside a cut-off of 6; SAPS and SANS 30 items each; HAM-D total 0 to 50 and retardation listed as missing; PCL-5 civilian and military versions; SPECTRA 93 versus 96 items and '70% longer'; BPRS late 1960s versus 1962 and 0 to 6 versus 1 to 7 scoring; IDS 1982 and QIDS 2000; PHQ-9 bands credited to the APA; PROMIS child ages; Repetitive Thoughts and Behaviors average-score labels; CDR dates 1992 and 1993; PID-5 anhedonia under Negative Affect (it belongs to Detachment in the DSM-5 model); AUDIT cut-off 10 'more specific at a cost in specificity'; ADI-R three areas said to match DSM-5-TR (which has two domains); ten substance classes all as use disorders; Level 2 substance module 10 versus 15 items; ADI-R 2003; DISC and SCID-PD origin dates; MoCA cut-off 26, training rule and origin date; MMSE 24 overlapping the mild band; Conners, PID-5 and EDA-5 called new; CAM 14 languages; ASI 142 items; DAST threshold 5",
+  "new_fact": "keep as source with 'as printed' where the numbers cannot both be right; do not test any of these as a card or case answer; a card whose answer is one of these gets a different, undisputed fact",
+  "cards_must_change": true
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "sec": "s0706b-a2",
+  "old_fact": "insecticides are strongly anticholinergic; no readily available test",
+  "new_fact": "Organophosphates and carbamates inhibit cholinesterase: CHOLINERGIC toxicity; red cell cholinesterase can be measured. The guide keeps the printed sentence marked 'as printed' with a pointer to the correction; replace or rewrite card d0706b-aa09 and any other card, high-yield item, check or case that teaches 'anticholinergic' for insecticides so that it teaches the cholinergic picture (the book prints anticholinergic)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706b-a3",
+  "old_fact": "acetaminophen 4 g can cause acute hepatic failure; a low level means no treatment",
+  "new_fact": "Toxic dose about 150 mg/kg (7.5 to 10 g in adults) within 24 h; 4 g/day is the maximum therapeutic dose; nomogram needs a level at 4 h or later after a single acute ingestion with known time; it cannot be used for unknown-time or staggered ingestion. Cases c0706b-aa08 and aa09 and high-yield items must not teach that a low level alone excludes treatment: add the known-time, single-ingestion condition and point to the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706b-a10",
+  "old_fact": "metabolic monitoring: 12 weeks, 1 year, then yearly versus quarterly or semiannual",
+  "new_fact": "APA 2020: glucose or HbA1c and lipids at baseline, 4 months, then at least yearly; weight every visit for 6 months then quarterly. Cards on intervals teach the 2020 schedule and point to the update (same rule as entry 12.14)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706b-b3",
+  "old_fact": "clozapine WBC plus ANC thresholds; pharmacy must receive results",
+  "new_fact": "Current US label: ANC only (baseline at least 1,500 per microliter; 1,000 in benign ethnic neutropenia); weekly 6 months, every 2 weeks to 12 months, then monthly; REMS ended 2025. Cards d0706b-bb08 to bb14, hy0706b-b3 and related cases must not teach WBC thresholds or the registry rule as current: reword to the ANC schedule or frame as 'the older rule' with a pointer to the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706b-b5",
+  "old_fact": "HLA-B*1502 in Asian ancestry for carbamazepine only",
+  "new_fact": "Also oxcarbazepine; HLA-A*31:01 as a second risk allele; parts of the Philippines above 15 percent. Cards may add these; write the allele with the character U+2217 instead of a plain asterisk when a string would contain two asterisks",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706b-b6",
+  "old_fact": "lithium 0.6 to 1.2 as the range for all",
+  "new_fact": "Maintenance standard 0.60 to 0.80 (ISBD/IGSLi 2019); cards on the maintenance target teach 0.6 to 0.8 and point to the update",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706b-b7",
+  "old_fact": "valproate: avoid in women with childbearing potential; neural tube defects 3% to 5%",
+  "new_fact": "UK: PPP since 2018; from January 31, 2024 not started under 55 in either sex without two specialists; about 11 percent birth defects and 30 to 40 percent developmental problems. Cards keep 'avoid when pregnancy is possible' and may point to the update; do not use 3% to 5% as a card answer",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0706b-a1",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer): urine detection windows for daily cannabis users, long-acting benzodiazepines and alcohol; GGT as a marker of acute misuse; CT preferred for acute infarction and meningeal tumor; seafood allergy and contrast reactions; MRI contraindicated with any pacemaker or clip; salicylate dialysis thresholds; dementia imaging called controversial; one QTc threshold of 450 msec for both sexes; waist and BMI cut-offs not adjusted for Asian populations; oxcarbazepine monitoring only as indicated; lithium dialysis at 'high' levels; valproic acid raising carbamazepine levels; clozapine efficacy levels (100, 200 to 400, 350 ng/mL all printed); TCA levels for only three drugs and QRS 100 ms for both seizures and arrhythmias; lithium and heart defects; no troponin or CRP schedule for clozapine; monitoring schedules that differ between Table 7.6-2 and the text (carbamazepine, valproate, lithium)",
+  "new_fact": "keep as source, say where two printed schedules differ, do not test as card or case answers; a card whose answer is one of these gets a different, undisputed fact",
+  "cards_must_change": true
+ }
+]

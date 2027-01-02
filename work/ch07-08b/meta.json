@@ -1,0 +1,13 @@
+{
+ "intro": "Disorder-specific rating scales measure how severe a condition is, screen for cases and track change with treatment. Most do not make a diagnosis by themselves. This entry compares the main scales for psychosis, mood, anxiety, trauma, obsessive-compulsive, substance use, eating, neurocognitive, personality and childhood disorders. For each one, know who rates it, what it measures, how it is scored and where it fails.",
+ "objectives": [
+  "Choose a rating scale that fits the disorder, the rater, the time available and the clinical question",
+  "Interpret PHQ-9, HAM-D, BDI-II, GAD-7 and PCL-5 scores by their bands and cut-offs",
+  "Distinguish screening tools from instruments that support a formal diagnosis",
+  "Compare the PANSS, BPRS, SAPS and SANS for rating psychotic symptoms",
+  "Apply the CAGE, AUDIT, DAST and ASI to the right patient and purpose",
+  "Explain why education, insight, medical illness and underreporting can distort a score",
+  "Use the CAM rule to identify delirium and the CDR to stage dementia"
+ ],
+ "seed": "g"
+}

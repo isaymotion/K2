@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1216-a3",
+  "old_fact": "Criterion A: at least two symptoms",
+  "new_fact": "At least one must be delusions, hallucinations or disorganized speech. Cards d1216-aa08, d1216-aa09, cases c1216-aa06, c1216-aa07 and hy1216-a3 must state the full rule; no case may key 'meets Criterion A' on disorganized behavior plus negative symptoms alone",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1216-b10",
+  "old_fact": "attenuated psychosis syndrome is a new DSM-5 diagnostic category; 40.8% conversion at 12 months; one-third rule",
+  "new_fact": "Section III condition for further study and an example under other specified; 25% by 3 years and 35% by 10 years (Salazar de Pablo 2021). Cards d1216-bb37, c1216-bb33, f1216-bb31 and hy1216-b10 teach the current figures with '(early clinic reports were higher; see the update)'",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1216-c4",
+  "old_fact": "ambulatory schizophrenia credited to Helene Deutsch; 'psychotic character disorder'",
+  "new_fact": "Zilboorg 1941 (ambulatory schizophrenia); Deutsch 1942 (as-if personality); Frosch 1964 (psychotic character). f1216-cc10 and f1216-cc11 use the corrected credit with '(the book prints Deutsch)'. Antipsychotics in borderline personality disorder: adjunct for a defined target, reviewed at least every 6 months (APA 2024); p1216-cc01, c1216-cc16 and hy1216-c4 must not present them as treatment of the disorder",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1216-a1",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer): 'no effective treatment' for cognitive and negative symptoms (entry 12.12 has the newer drugs); GWAS 108 loci with 36,989 cases (2014; larger studies followed); candidate genes NRG1, DISC1, dysbindin, COMT, G72/G30, BDNF, RGS4, CHRNA7 (large genome-wide studies have mostly not supported historical candidate genes: keep every such claim attributed and hedged); CACNA11 (probably CACNA1I); CNV as 'deletion or insertion'; monozygotic concordance 47 to 56 percent; Finnish sibling figures; Kraepelin 1896; relative rates in bipolar I; oddball task 'targets' label; P300 and P50 timing wording; P50 and PPI trait versus state statements; postmortem claims; P300 heritability by sex; personality disorder prevalences (DSM-IV era); borderline psychosis lasting 'minutes to hours'; factitious psychotic symptoms 'Canadian studies, up to 13%'; Roscommon sample sizes; derealization as a core schizotypal feature; B-SNIP relatives' rates",
+  "new_fact": "keep as source with the source's hedges; do not test as card or case answers; a card whose answer is one of these gets a different, undisputed fact; gene cards must say 'candidate' or 'reported' and never 'causes'",
+  "cards_must_change": true
+ }
+]

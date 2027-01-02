@@ -1,0 +1,245 @@
+{
+ "intro": "Ethics is part of everyday psychiatric work, from making a diagnosis to starting involuntary treatment. Learn the five schools of ethical thought, the basic principles of medical ethics, and a stepwise way to handle a dilemma. Then apply them to boundaries, confidentiality, consent, dual roles, public opinions and duties to others. Many of the codes and court rulings come from the United States, so check your own country's rules.",
+ "objectives": [
+  "Compare the five ethical schools (duty, outcome, fairness, character and care) by main idea, strengths and limits.",
+  "Define the eleven principles of medical ethics and match each to a clinical example.",
+  "Work through an ethical dilemma by recognizing the conflict, gathering information, adding safeguards, staying within scope and reflecting on your own values.",
+  "Distinguish a boundary violation from a boundary crossing, and explain why sex with current or former patients is barred.",
+  "Assess the three components of informed consent and the four parts of decisional capacity, using the sliding scale.",
+  "Explain what to tell a person before a dual-agency evaluation and name safeguards for conflicts of interest.",
+  "State the Goldwater Rule and the scope of the Tarasoff duty, and tell misconduct from impairment."
+ ],
+ "summary": "Five ethical schools, the basic principles with clinical examples, a stepwise approach to dilemmas, and practice standards: boundaries, confidentiality, consent and capacity, dual roles, the Goldwater Rule, Tarasoff, self-care and professionalism.",
+ "short": "Ethics in Psychiatry",
+ "glossary": [
+  [
+   "Ethical dilemma",
+   "A situation in which two seemingly good things compete, often because basic principles conflict or cannot all be met.",
+   "Section 58.2"
+  ],
+  [
+   "Deontology",
+   "The school, centered on Kant, that judges acts by duty and holds some ways of behaving to be absolute whatever the consequences.",
+   "Section 58.2"
+  ],
+  [
+   "Categorical imperative",
+   "Kant's master rule: act only on principles you could want everyone to follow, and never treat a person merely as a means.",
+   "Section 58.2"
+  ],
+  [
+   "Utilitarianism",
+   "The school of Bentham and Mill that judges acts or rules by their effects, seeking the greatest good for the most people.",
+   "Section 58.2"
+  ],
+  [
+   "Veil of ignorance",
+   "Rawls's test for fair rules: choose them as if you do not know who you will be in the system.",
+   "Section 58.2"
+  ],
+  [
+   "Care ethics",
+   "Gilligan's approach, which puts relationships, empathy and compassion ahead of prescriptive rules and values everyone in the decision.",
+   "Section 58.2"
+  ],
+  [
+   "Autonomy",
+   "Self-rule: being able to make authentic choices about one's own body and mind.",
+   "Section 58.2"
+  ],
+  [
+   "Beneficence",
+   "Doing good: a commitment to seek benefit for the patient.",
+   "Section 58.2"
+  ],
+  [
+   "Nonmaleficence",
+   "Not harming or injuring others.",
+   "Section 58.2"
+  ],
+  [
+   "Distributive justice",
+   "Fair sharing of benefits and burdens across society.",
+   "Section 58.2"
+  ],
+  [
+   "Respect for persons",
+   "Basic regard for each individual's dignity, sacredness and value.",
+   "Section 58.2"
+  ],
+  [
+   "Fidelity",
+   "Staying faithful and loyal to ethical ideals.",
+   "Section 58.2"
+  ],
+  [
+   "Integrity",
+   "Being whole or complete: able to hold fully to the profession's principles.",
+   "Section 58.2"
+  ],
+  [
+   "Veracity",
+   "Honesty: a positive duty (be truthful) and a negative duty (do not deceive).",
+   "Section 58.2"
+  ],
+  [
+   "Boundary violation",
+   "A behavior that puts the physician's interests above the patient's; it is exploitative by definition and need not be sexual.",
+   "Section 58.2"
+  ],
+  [
+   "Boundary crossing",
+   "A behavior that departs from usual practice but is meant to serve the patient's interests.",
+   "Section 58.2"
+  ],
+  [
+   "Voluntarism",
+   "The capacity to act freely, without coercion, and to express what one truly wants.",
+   "Section 58.2"
+  ],
+  [
+   "Sliding scale",
+   "The rule that the standard for consent or refusal becomes stricter as the risk of the decision rises.",
+   "Section 58.2"
+  ],
+  [
+   "Substituted judgment",
+   "A standard for surrogates: choose what the patient would pick if able to choose.",
+   "Section 58.2"
+  ],
+  [
+   "Dual agency",
+   "Holding more than one role when the duties of each do not line up perfectly.",
+   "Section 58.2"
+  ]
+ ],
+ "lookalike": {
+  "id": "ethical-schools-5802",
+  "title": "Five schools of ethical thought",
+  "summary": "The same case can be argued in five ways. Listen for what each argument treats as most important.",
+  "items": [
+   "Deontology",
+   "Utilitarianism",
+   "Justice-based",
+   "Virtue-based",
+   "Care ethics"
+  ],
+  "rows": [
+   [
+    "Key test",
+    "Duty",
+    "Outcome",
+    "Fairness",
+    "Character",
+    "Relationship and empathy"
+   ],
+   [
+    "Question to ask",
+    "What does duty require?",
+    "What brings the most good to the most people?",
+    "Is each person treated with respect and fairness?",
+    "What would a virtuous person do?",
+    "Has everyone been heard, and are relationships protected?"
+   ],
+   [
+    "Names to know",
+    "Immanuel Kant",
+    "Jeremy Bentham, John Stuart Mill",
+    "John Rawls",
+    "John Gregory, Thomas Percival",
+    "Carol Gilligan"
+   ],
+   [
+    "Signature idea",
+    "Categorical imperative",
+    "Greatest good; judge the act or the rule",
+    "Veil of ignorance",
+    "Humanity, competence and self-effacement",
+    "Attentiveness, responsiveness and interdependence"
+   ],
+   [
+    "Strength",
+    "Some duties, such as respecting persons, hold almost everywhere",
+    "Even-handed weighing of interests helps public policy",
+    "Shows respect for persons; aims at equality",
+    "Values inner qualities over outside rules",
+    "Gives weight to the practical side of caring"
+   ],
+   [
+    "Limit",
+    "Duty is put above outcomes and relationships",
+    "The minority may have to give up too much",
+    "Narrows clinical decisions to fairness",
+    "A virtuous motive can still lead to a wrong act",
+    "Ambiguity can be hard to bear"
+   ]
+  ],
+  "keys": [
+   "If the act is right or wrong **whatever the result**, think of **deontology**. If only the **result** counts, think of **utilitarianism**.",
+   "Both justice-based and care ethics show **respect for persons**: one through **fairness**, the other through **listening and relationships**.",
+   "Rawls also speaks about society, but **each person's worth** comes first. That separates him from the utilitarians.",
+   "If the argument rests on **who the doctor is** and not on a rule or result, think of **virtue-based ethics**."
+  ],
+  "links": [
+   {
+    "ch": "ch58-02",
+    "sec": "s5802-a2",
+    "label": "Five ethical schools compared"
+   },
+   {
+    "ch": "ch58-02",
+    "sec": "s5802-a3",
+    "label": "Duty and consequences: Kant, Bentham and Mill"
+   },
+   {
+    "ch": "ch58-02",
+    "sec": "s5802-a4",
+    "label": "Justice, virtue and care: Rawls, Gregory, Percival and Gilligan"
+   }
+  ]
+ },
+ "pretest": [
+  "c5802-aa05",
+  "c5802-aa08",
+  "c5802-aa16",
+  "c5802-aa20",
+  "c5802-bb06",
+  "c5802-bb16",
+  "c5802-bb28",
+  "c5802-bb32"
+ ],
+ "visual": {
+  "sec": "s5802-b8",
+  "block": {
+   "type": "chronology",
+   "title": "Codes and rulings worth a date",
+   "events": [
+    {
+     "year": 1803,
+     "label": "Thomas Percival publishes Medical Ethics"
+    },
+    {
+     "year": 1964,
+     "label": "Fact magazine surveys US psychiatrists about Barry Goldwater"
+    },
+    {
+     "year": 1973,
+     "label": "The APA adopts the Goldwater Rule (Section 7.3)"
+    },
+    {
+     "year": 1974,
+     "label": "First Tarasoff decision: duty to warn"
+    },
+    {
+     "year": 1976,
+     "label": "Second Tarasoff decision: duty to protect"
+    },
+    {
+     "year": 2017,
+     "label": "The APA reaffirms the Goldwater Rule for any professional opinion"
+    }
+   ],
+   "note": "All but the first event are from the United States. The Hippocratic Oath is far older (4th century BC)."
+  }
+ }
+}

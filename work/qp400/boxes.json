@@ -1,0 +1,102 @@
+{
+ "ch13-05": [
+  {
+   "sec": "s1305-b12",
+   "block": {
+    "year": 2024,
+    "title": "Lithium is dangerous in overdose: plan the supply",
+    "text": "Lithium has a **narrow therapeutic range** and can be **lethal in overdose**, a point that is missing beside the advice to keep lithium in a patient at risk. The **VA/DoD suicide risk guideline** found **insufficient evidence to recommend for or against** lithium as a way to reduce suicide or attempts in mood disorders, and it tells prescribers to attend to the overdose risk and **limit the amount dispensed** when indicated. Its options are **smaller quantities per prescription**, **safe storage**, and **a caregiver or family member holding the supply**. Toxicity can also build up without any extra tablets, because dehydration, interacting medicines and other conditions change how the body handles lithium, so serum levels and kidney function need regular checks. Make the supply plan part of the safety plan, and weigh lithium against the alternatives together with the patient.",
+    "source": "VA/DoD Clinical Practice Guideline on suicide risk, lithium recommendation; MedlinePlus, Lithium toxicity"
+   }
+  },
+  {
+   "sec": "s1305-b14",
+   "block": {
+    "year": 1989,
+    "title": "Gotland: the fall in suicides faded and was seen mainly in women",
+    "text": "The course ran in **1983 and 1984** for the island's general practitioners. The suicide rate on Gotland fell in **1985**, below both the island's long-term trend and the national rate, and antidepressant prescribing rose while sedative prescribing fell. Two limits matter. The **effect faded** within a few years, which is why repeated training is advised. And a review of every suicide on the island in the 1980s found the fall was **mainly among women** with recognized depression who were in contact with their GP; **male suicides were almost unchanged**. A repeat program in the 1990s again lowered suicides mostly in women. The numbers come from one small island, so they suggest an effect and do not prove it. A county program in Jämtland, Sweden, reported a similar trend in 2006.",
+    "source": "Rutz 1989 and later Gotland Study reports (Acta Psychiatr Scand)"
+   }
+  }
+ ],
+ "ch13-06a": [
+  {
+   "sec": "s1306a-b6",
+   "block": {
+    "year": 2016,
+    "title": "Correction: the 2016 psilocybin study gave two doses",
+    "text": "The early study (Carhart-Harris and colleagues, 2016) gave **two** oral doses, **10 mg and then 25 mg, 7 days apart**, with psychological support before, during and after each session. It was an **open-label feasibility study of 12 patients** with no control group. Depression scores were markedly lower **1 week and 3 months** after the 25-mg dose. An open-label result of this size cannot show efficacy; psilocybin remains investigational.",
+    "source": "Carhart-Harris 2016, Psilocybin with psychological support for treatment-resistant depression (Lancet Psychiatry)"
+   }
+  },
+  {
+   "sec": "s1306a-b6",
+   "block": {
+    "year": 2025,
+    "title": "Kappa-opioid antagonists did not pass phase 3",
+    "text": "The early signal on anhedonia and reward circuitry did not carry through to depression trials. **Navacaprant** given alone matched placebo in KOASTAL-1 (**383 adults**; both groups improved by 12.5 MADRS points at week 6; reported **January 2, 2025**), and the KOASTAL-2 and KOASTAL-3 studies also missed their primary endpoints. Johnson & Johnson ended the phase 3 VENTURA program of add-on **aticaprant** on **March 6, 2025** for insufficient efficacy. No kappa-opioid antagonist is approved for depression. Fast-fail testing remains a sound way to drop weak compounds early, but passing an early mechanistic test did not predict clinical benefit here.",
+    "source": "Neumora KOASTAL-1 results (January 2, 2025); Johnson & Johnson VENTURA statement (March 6, 2025)"
+   }
+  }
+ ],
+ "ch13-06b": [
+  {
+   "sec": "s1306b-b4",
+   "block": {
+    "year": 2018,
+    "title": "The tDCS trial in detail",
+    "text": "The sham-controlled trial (Sampaio-Junior and colleagues) enrolled **59 adults** with bipolar I or II depression on stable medication. Cumulative **response** was **67.6 percent** with active tDCS and **30.4 percent** with sham, an NNT of **2.69**, which matches the figures above. **Remission** was 37.4 against 19.1 percent and **not statistically significant**. Treatment-emergent mood switches were similar (4 active, 5 sham). It is one small trial, so tDCS stays an option after standard treatments, not a replacement for them.",
+    "source": "Sampaio-Junior 2018, tDCS as add-on treatment for bipolar depression (JAMA Psychiatry)"
+   }
+  }
+ ],
+ "ch13-06c": [
+  {
+   "sec": "s1306c-a5",
+   "block": {
+    "year": 2016,
+    "title": "The add-on trial: benefit to 24 weeks, then the two drugs differed",
+    "text": "The trial (Yatham and colleagues, a CANMAT study of **159 patients** with bipolar I disorder) stopped the add-on at entry, at **24 weeks** or at **52 weeks**. Staying on it for 24 weeks delayed any mood episode compared with stopping at once (hazard ratio **0.53**). Continuing to 52 weeks added nothing over 24 weeks overall (hazard ratio 1.18). The two drugs pulled apart in a subgroup analysis: the result leaned toward benefit with **olanzapine** (0.48, not significant) and toward harm with **risperidone** (1.85). The 52-week group gained an average of **3.2 kg**; the other groups gained none. Review the add-on at about 6 months, and weigh weight and metabolic effects if it continues.",
+    "source": "Yatham 2016, Optimal duration of risperidone or olanzapine adjunctive therapy after mania (Mol Psychiatry)"
+   }
+  },
+  {
+   "sec": "s1306c-b3",
+   "block": {
+    "year": 2019,
+    "title": "Pregabalin and gabapentin are not risk-free",
+    "text": "\"No destabilization risk\" refers to **mood switching** only. On **December 19, 2019** the FDA required new warnings that gabapentin and pregabalin can cause **serious breathing problems** in people with respiratory risk factors: use with **opioids or other CNS depressants**, lung disease, and older age. The FDA also noted growing **misuse**. Pregabalin is a Schedule V controlled drug in the United States, and in the United Kingdom both drugs have been **Class C controlled substances since April 1, 2019** because of abuse and dependence. Ask about substance use and sedating co-prescriptions before choosing either drug, adjust the dose for kidney function, and check current local rules.",
+    "source": "FDA Drug Safety Communication on gabapentinoids (December 19, 2019); MHRA Drug Safety Update on pregabalin and gabapentin (April 2019)"
+   }
+  },
+  {
+   "sec": "s1306c-b3",
+   "block": {
+    "year": 2016,
+    "title": "Vortioxetine in GAD: the trials disagree",
+    "text": "Vortioxetine is approved for **major depressive disorder** (FDA, September 2013), not for generalized anxiety disorder. Its short-term GAD trials gave **inconsistent** results. One meta-analysis of the four randomized trials (Pae 2015) found a possible benefit, mostly in severe GAD. Another (Fu 2016; four trials, **1,843 adults**) found **no significant improvement over placebo** at 2.5, 5 or 10 mg a day. Calling it effective in GAD overstates the evidence, and data in bipolar disorder are still lacking.",
+    "source": "Fu 2016 and Pae 2015, meta-analyses of vortioxetine in generalized anxiety disorder"
+   }
+  },
+  {
+   "sec": "s1306c-b4",
+   "block": {
+    "year": 2023,
+    "title": "PTSD guidance today, and how it fits bipolar disorder",
+    "text": "The **2023 VA/DoD guideline** for PTSD recommends **trauma-focused psychotherapy** (prolonged exposure, cognitive processing therapy or EMDR) **ahead of medication**. When a drug is chosen it recommends **paroxetine, sertraline or venlafaxine**. It recommends **against benzodiazepines** and cannabis, suggests against **divalproex** and several other drugs for PTSD symptoms, and suggests **prazosin only for nightmares**. That guideline covers PTSD in general. In bipolar disorder the recommended antidepressants carry a switch risk, so preferring anticonvulsants here is an expert judgment for the comorbid case, made without controlled trials. Both sources agree on two points: **avoid benzodiazepines**, and offer trauma-focused psychotherapy once mood is stable.",
+    "source": "VA/DoD Clinical Practice Guideline for PTSD and Acute Stress Disorder (2023)"
+   }
+  }
+ ],
+ "ch12-17a": [
+  {
+   "sec": "s1217a-b7",
+   "block": {
+    "year": 1913,
+    "title": "Correction: paraphrenia came with Kraepelin's eighth edition",
+    "text": "The word paraphrenia is older than Kraepelin: **Kahlbaum** used it in **1863**, with a different meaning (an illness of puberty). Kraepelin made paraphrenia a diagnosis in the **eighth edition** of his textbook (**1913**), not the sixth. He meant a chronic illness with marked delusions and hallucinations but **without the deterioration of dementia praecox**, and he described four forms: systematic, expansive, confabulatory and fantastic. The sixth edition (1899) is where he set out his mature view of paranoia. Paraphrenia is not a diagnosis in DSM-5-TR or ICD-11.",
+    "source": "Kendler 2022, Kraepelin's paraphrenia (Mol Psychiatry); Ribeiro 2024, Paraphrenia: a review of a forgotten diagnosis"
+   }
+  }
+ ]
+}

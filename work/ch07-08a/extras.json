@@ -1,0 +1,269 @@
+{
+ "intro": "Rating scales standardize what clinicians collect, so that scores can be compared across visits and raters. This entry explains what scales measure, how to judge their reliability and validity, and how to choose one. It then covers the general tools: scales for function, side effects, diagnosis, screening and broad psychological testing.",
+ "objectives": [
+  "State what rating scales add to care and how they can mislead",
+  "Match a scale to its goal: diagnosis, severity, functioning, outcome or screening",
+  "Choose the right statistic for internal consistency, interrater and test-retest reliability",
+  "Explain face, content, criterion and construct validity, and predict how threshold and prevalence change accuracy",
+  "Compare WHODAS 2.0, BASIS-24 and SF-36 as measures of function and outcome",
+  "Use SAFTEE, AIMS and Simpson-Angus to look for medication side effects",
+  "Select among the SCID, MINI, PHQ, DSM-5 Level 1 measures, MMPI and PAI for a given patient and setting"
+ ],
+ "summary": "How to judge and choose psychiatric rating scales, with the general tools for function, side effects, diagnosis, screening and broadband testing.",
+ "short": "Rating scales I: general",
+ "glossary": [
+  [
+   "Construct",
+   "An area a scale sets out to assess, such as a diagnosis, severity or quality of life, that is not a simple observed fact.",
+   "Section 7.8a"
+  ],
+  [
+   "Cutoff",
+   "The score at which a person counts as a member of a category; it supports a diagnosis but does not make it.",
+   "Section 7.8a"
+  ],
+  [
+   "Ordinal classification",
+   "A finite set of categories in order, such as mild, moderate and severe.",
+   "Section 7.8a"
+  ],
+  [
+   "Likert scale",
+   "Graded answers in ordinal form, with three to seven points.",
+   "Section 7.8a"
+  ],
+  [
+   "Anchors",
+   "Meanings attached to the numeric levels of a scale.",
+   "Section 7.8a"
+  ],
+  [
+   "Skip-out section",
+   "A built-in point where the rater can pass over questions that do not apply, which limits administration time.",
+   "Section 7.8a"
+  ],
+  [
+   "Reliability",
+   "The consistency or repeatability of ratings.",
+   "Section 7.8a"
+  ],
+  [
+   "Validity",
+   "Agreement with the truth, or with a gold standard that can stand in for it.",
+   "Section 7.8a"
+  ],
+  [
+   "Coefficient alpha",
+   "The usual statistic for internal consistency, the agreement among items within one measure.",
+   "Section 7.8a"
+  ],
+  [
+   "Kappa",
+   "A measure of agreement on categorical constructs, corrected for chance.",
+   "Section 7.8a"
+  ],
+  [
+   "Intraclass correlation coefficient (ICC)",
+   "A measure of agreement on continuous constructs, corrected for chance.",
+   "Section 7.8a"
+  ],
+  [
+   "LEAD standard",
+   "Longitudinal, Expert, All Data: the accepted gold standard for diagnostic interviews.",
+   "Section 7.8a"
+  ],
+  [
+   "Sensitivity",
+   "The true-positive rate: how well a test finds true cases.",
+   "Section 7.8a"
+  ],
+  [
+   "Specificity",
+   "One minus the false-positive rate: how well a test recognizes noncases.",
+   "Section 7.8a"
+  ],
+  [
+   "Predictive value positive",
+   "The share of positive results that is correct in a given population.",
+   "Section 7.8a"
+  ],
+  [
+   "External validator",
+   "An attribute with a well-known relationship to the construct that the instrument does not measure directly.",
+   "Section 7.8a"
+  ],
+  [
+   "Discriminant validity",
+   "How well a measure separates populations that should differ on the construct.",
+   "Section 7.8a"
+  ],
+  [
+   "Nomological net",
+   "The constructs to be measured and the ways they are thought to relate, used to judge construct validity.",
+   "Section 7.8a"
+  ],
+  [
+   "Broadband measure",
+   "A test that covers many areas of psychological functioning at once, such as the MMPI or the PAI.",
+   "Section 7.8a"
+  ],
+  [
+   "Response style",
+   "Whether a person presents in an overly positive or overly negative way.",
+   "Section 7.8a"
+  ]
+ ],
+ "lookalike": {
+  "id": "movement-scales-0708a",
+  "title": "AIMS, Simpson-Angus and SAFTEE-GI",
+  "summary": "Three tools for medication side effects that answer different questions.",
+  "items": [
+   "AIMS",
+   "Simpson-Angus",
+   "SAFTEE-GI"
+  ],
+  "rows": [
+   [
+    "Looks for",
+    "Dyskinesia, especially tardive dyskinesia",
+    "Parkinsonism, above all rigidity",
+    "Any new side effect, from any drug"
+   ],
+   [
+    "Method",
+    "Questions plus a short physical examination",
+    "Questions plus a short physical examination",
+    "Three open-ended questions about the past week"
+   ],
+   [
+    "How results are used",
+    "Global severity and each body area; a total is not usually reported",
+    "Mean of the ten items; 0.3 is the upper limit of normal",
+    "Each new symptom is described and other causes are sought"
+   ],
+   [
+    "Time",
+    "Under 10 minutes",
+    "About 10 minutes",
+    "5 to 10 minutes when symptoms are few"
+   ],
+   [
+    "Reliability",
+    "Excellent, especially with experienced raters",
+    "Good",
+    "Fair to good; best for whether a symptom is present"
+   ],
+   [
+    "Best moment",
+    "Long-term antipsychotic treatment",
+    "Following parkinsonian effects and their treatment",
+    "Starting a new drug"
+   ]
+  ],
+  "keys": [
+   "Extra movements point to the **AIMS**; stiffness points to the **Simpson-Angus**.",
+   "A **mean against 0.3** belongs to the Simpson-Angus. The AIMS is followed by **body area**.",
+   "If you do not know what side effect to expect, start with **open questions** in the SAFTEE-GI style."
+  ],
+  "links": [
+   {
+    "ch": "ch07-08a",
+    "sec": "s0708a-b4",
+    "label": "AIMS and Simpson-Angus: Movement Side Effects"
+   },
+   {
+    "ch": "ch07-08a",
+    "sec": "s0708a-b3",
+    "label": "SAFTEE: Asking About Any Side Effect"
+   }
+  ]
+ },
+ "pretest": [
+  "c0708a-aa05",
+  "c0708a-aa15",
+  "c0708a-aa18",
+  "c0708a-aa29",
+  "c0708a-aa34",
+  "c0708a-bb12",
+  "c0708a-bb20",
+  "c0708a-bb29"
+ ],
+ "visual": {
+  "sec": "s0708a-b1",
+  "block": {
+   "type": "chronology",
+   "title": "Key references for common scales",
+   "events": [
+    {
+     "year": 1960,
+     "label": "HAM-D for depression (Hamilton)"
+    },
+    {
+     "year": 1970,
+     "label": "Simpson-Angus scale for extrapyramidal side effects"
+    },
+    {
+     "year": 1975,
+     "label": "MMSE for cognition (Folstein)"
+    },
+    {
+     "year": 1978,
+     "label": "YMRS for mania (Young)"
+    },
+    {
+     "year": 1979,
+     "label": "MADRS for depression (Montgomery and Asberg)"
+    },
+    {
+     "year": 1984,
+     "label": "CAGE for alcohol problems (Ewing)"
+    },
+    {
+     "year": 1986,
+     "label": "SAFTEE for side effects (Levine and Schooler)"
+    },
+    {
+     "year": 1987,
+     "label": "PANSS for schizophrenia (Kay)"
+    },
+    {
+     "year": 1989,
+     "label": "YBOCS for obsessive-compulsive symptoms (Goodman); MMPI-2 manual"
+    },
+    {
+     "year": 1990,
+     "label": "CAM for delirium (Inouye)"
+    },
+    {
+     "year": 1993,
+     "label": "AUDIT for alcohol (Saunders)"
+    },
+    {
+     "year": 1999,
+     "label": "PHQ for primary care (Spitzer)"
+    },
+    {
+     "year": 2004,
+     "label": "BASIS-24 for treatment outcome (Eisen)"
+    },
+    {
+     "year": 2005,
+     "label": "MoCA for mild cognitive impairment (Nasreddine)"
+    },
+    {
+     "year": 2010,
+     "label": "WHODAS 2.0 for disability (WHO)"
+    },
+    {
+     "year": 2015,
+     "label": "PCL-5 for PTSD (Blevins)"
+    },
+    {
+     "year": 2020,
+     "label": "MMPI-3 manual (Ben-Porath and Tellegen)"
+    }
+   ],
+   "note": "Years are those of the key reference for each scale (see Table 7.8-1)."
+  }
+ }
+}

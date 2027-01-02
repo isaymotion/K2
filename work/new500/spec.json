@@ -1,0 +1,42 @@
+{
+ "entries": [
+  {
+   "id": "ch58-01",
+   "number": "58.1",
+   "title": "Clinical-Legal Issues in Psychiatry",
+   "short": "Clinical-Legal Issues",
+   "summary": "Informed consent, capacity and competence, commitment, confidentiality and privilege, malpractice, expert testimony, wills, criminal competencies, the insanity defense, juvenile justice, custody and child abuse, under United States law."
+  },
+  {
+   "id": "ch58-02",
+   "number": "58.2",
+   "title": "Ethics in Psychiatry",
+   "short": "Ethics in Psychiatry",
+   "summary": "Five ethical schools, the basic principles with clinical examples, a stepwise approach to dilemmas, and practice standards: boundaries, confidentiality, consent and capacity, dual roles, the Goldwater Rule, Tarasoff, self-care and professionalism."
+  }
+ ],
+ "items": [
+  {
+   "type": "chapter",
+   "ch": "ch58-02",
+   "text": "New: 58.2 Ethics in Psychiatry. Schools of ethical thought, the basic principles with clinical examples, a stepwise approach to dilemmas, and practice standards on boundaries, confidentiality, consent, dual roles, opinions on people not examined, duties to third parties and impairment.",
+   "href": "#/c/ch58-02/guide",
+   "link": "Open 58.2"
+  },
+  {
+   "type": "chapter",
+   "ch": "ch58-01",
+   "text": "New: 58.1 Clinical-Legal Issues in Psychiatry. Informed consent and capacity, involuntary treatment, confidentiality and privilege, malpractice, expert testimony, criminal competencies, the insanity defense, and children and the law.",
+   "href": "#/c/ch58-01/guide",
+   "link": "Open 58.1"
+  },
+  {
+   "type": "update",
+   "text": "13 update boxes in the two sections. Philippine rules under the Mental Health Act (RA 11036): written informed consent, treatment without consent only in an emergency or impaired capacity with review every 15 days, supported decision making, confidentiality and its exceptions, and the psychotherapist privilege in Rule 130. Also the Goldwater Rule (Section 7.3, 1973; reaffirmed 2017), Tarasoff I and II, the US federal insanity test since 1984, and where aid in dying is legal in the United States."
+  },
+  {
+   "type": "correction",
+   "text": "Corrections: Percival's Medical Ethics appeared in 1803; the US Data Bank has no minimum payment for reporting; the confession case is Colorado v. Connelly; the juvenile rulings are In re Gault (1967) and In re Winship (1970)."
+  }
+ ]
+}

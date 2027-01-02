@@ -1,0 +1,13 @@
+{
+ "intro": "Many medical illnesses cause or imitate psychiatric symptoms, so the history and examination come first and the tests follow from them. Order a test only when its result could change what you do. This entry covers physical health monitoring and the work-up of electrolyte, kidney, liver, infectious, endocrine, autoimmune, neurologic, genetic, nutritional and toxic causes.",
+ "objectives": [
+  "Choose laboratory tests from clinical hypotheses instead of routine panels",
+  "Recognize physical signs of substance use, withdrawal and neurologic disease",
+  "Interpret electrolyte, renal and liver results in psychiatric patients",
+  "Identify when infection, including HIV, syphilis and viral hepatitis, should be part of the work-up",
+  "Distinguish central and nephrogenic diabetes insipidus, SIADH and primary polydipsia",
+  "Recognize autoimmune encephalopathy and plan its first investigations",
+  "Interpret urine drug screens and blood alcohol levels, including false results"
+ ],
+ "seed": "a"
+}

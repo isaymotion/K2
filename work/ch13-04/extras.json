@@ -1,0 +1,264 @@
+{
+ "intro": "Depression and mania can be understood through three psychotherapy theories: psychodynamic, cognitive and interpersonal. Each explains part of the illness and shapes a different treatment, and none has been fully tested. Learn what each theorist proposed, how the ideas apply to a real patient, and why mania still needs medication.",
+ "objectives": [
+  "Compare the focus, history and related therapies of the psychodynamic, cognitive and interpersonal approaches to mood disorders.",
+  "Match the main psychoanalytic ideas about depression to Freud, Asch, Klein, Bibring, Brenner, Jacobson, Kohut, Stone and Blatt.",
+  "Explain how self-directed aggression, shame, guilt and impaired self-esteem combine in the psychodynamic synthesis of depression.",
+  "Identify the cognitive triad, common distortions, automatic thoughts and schemas in what a patient says.",
+  "Describe how cognitive therapy tests negative thoughts and how third wave approaches differ.",
+  "Frame a depressive episode in IPT terms as complicated bereavement, role dispute or role transition.",
+  "Describe how psychotherapy is added to medication in bipolar disorder, including psychoeducation and IPSRT."
+ ],
+ "summary": "Psychodynamic, cognitive and interpersonal theories of depression, dysthymia and mania: who proposed what, how each theory guides treatment, and where CBT, CBASP, IPT and IPSRT fit.",
+ "short": "Mood: Psychological Theories",
+ "glossary": [
+  [
+   "Object loss",
+   "Loss, real or only in fantasy, of the other person in an emotionally important relationship.",
+   "Section 13.4"
+  ],
+  [
+   "Anger turned inward",
+   "Hostility meant for an ambivalently held object that is aimed at the self instead.",
+   "Section 13.4"
+  ],
+  [
+   "Ego ideal",
+   "The inner mechanism that holds moral values and sets off guilt in depression when they are not met.",
+   "Section 13.4"
+  ],
+  [
+   "Retroflected hostility",
+   "Hostility bent back onto the self, described in borderline and obsessional pathology as well as depression.",
+   "Section 13.4"
+  ],
+  [
+   "Triumphing",
+   "Klein's idea that success feels like beating, humiliating or damaging a parent or sibling.",
+   "Section 13.4"
+  ],
+  [
+   "Manic defenses",
+   "Klein's name for idealization and devaluation used against guilt and loss.",
+   "Section 13.4"
+  ],
+  [
+   "Narcissistic injury",
+   "A blow to self-esteem; Brenner linked depression to fantasies of such injury, especially castration.",
+   "Section 13.4"
+  ],
+  [
+   "Anaclitic depression",
+   "Blatt's type marked by anxious attachment and excessive dependence, with loneliness, helplessness and weakness.",
+   "Section 13.4"
+  ],
+  [
+   "Introjective depression",
+   "Blatt's type marked by compulsive self-reliance, with worthlessness, self-criticism and guilt.",
+   "Section 13.4"
+  ],
+  [
+   "Cognitive triad",
+   "Negative views of the self, the environment and the future in depression.",
+   "Section 13.4"
+  ],
+  [
+   "Automatic thought",
+   "An immediate, specific, involuntary idea that matches the mood and is rarely questioned.",
+   "Section 13.4"
+  ],
+  [
+   "Schema (core belief)",
+   "A stable, global assumption about the self that grows out of early childhood experience.",
+   "Section 13.4"
+  ],
+  [
+   "Catastrophizing",
+   "Jumping from one imagined disaster to a worse one in a cascade.",
+   "Section 13.4"
+  ],
+  [
+   "Third wave approaches",
+   "Newer cognitive approaches that use mindfulness to let negative thoughts pass without judgment.",
+   "Section 13.4"
+  ],
+  [
+   "CBASP",
+   "Cognitive behavioral analysis system of psychotherapy, McCullough's eclectic treatment for chronic depression centered on interpersonal encounters.",
+   "Section 13.4"
+  ],
+  [
+   "Secure base",
+   "The attachment figure from whom a growing child sets out to explore.",
+   "Section 13.4"
+  ],
+  [
+   "Interpersonal psychotherapy (IPT)",
+   "A manualized, time-limited treatment for major depression that links mood to life events.",
+   "Section 13.4"
+  ],
+  [
+   "Role dispute",
+   "The IPT term for a problem in an important relationship that becomes the focus of treatment.",
+   "Section 13.4"
+  ],
+  [
+   "Role transition",
+   "The IPT term for a major life change, such as a new school, a breakup or a medical illness, that becomes the focus of treatment.",
+   "Section 13.4"
+  ],
+  [
+   "IPSRT",
+   "Interpersonal and social rhythm therapy, which joins IPT with social zeitgeber theory as an adjunct to medication in bipolar disorder.",
+   "Section 13.4"
+  ]
+ ],
+ "lookalike": {
+  "id": "depression-theorists-1304",
+  "title": "Five psychoanalytic accounts of depression",
+  "summary": "Freud, Asch, Klein, Bibring and Brenner all speak of anger, loss or self-esteem, but each puts something different at the center.",
+  "items": [
+   "Freud (classic view)",
+   "Asch",
+   "Klein",
+   "Bibring",
+   "Brenner"
+  ],
+  "rows": [
+   [
+    "Core idea",
+    "Hostility toward an internalized object turned on the self",
+    "Submissive tie that cannot be broken",
+    "Fear of failing to protect the good internal other",
+    "Helplessness and damaged self-esteem",
+    "Fantasies of narcissistic injury, especially castration"
+   ],
+   [
+    "Object tie",
+    "Shattered",
+    "Kept through submission",
+    "Threatened by the patient's own rage",
+    "Object loss is secondary",
+    "Object loss is no more likely a basis than injury fantasies"
+   ],
+   [
+    "Anger",
+    "From ambivalence toward the object",
+    "Rage at having to submit",
+    "Destructive rage that endangers the good other",
+    "Anger at the self; conflicts over aggression are secondary",
+    "Reactive aggression toward those blamed"
+   ],
+   [
+    "View of the self",
+    "Attacked irrationally",
+    "Devalued by submitting",
+    "Guilty and inhibited",
+    "Helpless, short of its aspirations",
+    "Injured, then guilty about the anger"
+   ],
+   [
+    "Typical trigger",
+    "A current loss that stirs up an early one",
+    "Having to stay in the submissive role",
+    "Rage, or a success that feels like triumph over a loved one",
+    "Falling short of narcissistic aspirations",
+    "An event felt as injury or castration"
+   ]
+  ],
+  "keys": [
+   "Ask first whether the tie is **broken** (Freud) or **kept through submission** (Asch).",
+   "If **guilt about harming a loved one** or about success leads the story, think of **Klein**.",
+   "If the patient has **fallen short of an aspiration** and feels helpless, think of **Bibring**.",
+   "If injury is followed by **blame, anger and then guilt**, think of **Brenner**."
+  ],
+  "links": [
+   {
+    "ch": "ch13-04",
+    "sec": "s1304-a3",
+    "label": "Loss and Anger Turned Inward"
+   },
+   {
+    "ch": "ch13-04",
+    "sec": "s1304-a4",
+    "label": "Guilt: Klein and the Danger of Success"
+   },
+   {
+    "ch": "ch13-04",
+    "sec": "s1304-a5",
+    "label": "Self-Esteem Regulation and Narcissistic Injury"
+   }
+  ]
+ },
+ "pretest": [
+  "c1304-aa09",
+  "c1304-aa13",
+  "c1304-aa17",
+  "c1304-aa22",
+  "c1304-aa30",
+  "c1304-bb04",
+  "c1304-bb13",
+  "c1304-bb23"
+ ],
+ "visual": {
+  "sec": "s1304-b7",
+  "block": {
+   "type": "heatmap",
+   "title": "What each theory of depression looks at",
+   "cols": [
+    "Psychoanalytic",
+    "Cognitive",
+    "Interpersonal (IPT)"
+   ],
+   "rows": [
+    {
+     "label": "Unconscious fantasy",
+     "v": [
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Irrational thoughts and schemas",
+     "v": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Current events and relationships",
+     "v": [
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Self-critical thinking",
+     "v": [
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Early life experience",
+     "v": [
+      2,
+      1,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Not a stated focus",
+    "Part of the picture",
+    "Major focus",
+    "Defining focus"
+   ],
+   "note": "A study aid that ranks emphasis only. It does not rank evidence or say which theory is right."
+  }
+ }
+}

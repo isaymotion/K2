@@ -1,0 +1,307 @@
+{
+ "intro": "Tests in psychiatry do two jobs: they find a medical cause behind the symptoms, and they keep treatment safe. This entry starts with urine drug windows, toxins and overdose, then covers CT, MRI, EEG and sleep studies. It ends with ECT clearance, the ECG, metabolic checks, and the levels and blood tests that each major psychotropic needs.",
+ "objectives": [
+  "Interpret a urine drug screen against the detection window of each drug",
+  "Recognize common toxic exposures and time the blood level after an acetaminophen overdose",
+  "Choose between CT, MRI and EEG from the clinical question, and state the limits of each",
+  "Prepare a patient for ECT and identify the risk factors that make a long QTc dangerous",
+  "Plan baseline and follow-up metabolic monitoring for a patient on an antipsychotic",
+  "Monitor clozapine safely and tell myocarditis from neuroleptic malignant syndrome",
+  "Apply serum targets and safety tests for lithium, valproate, carbamazepine and antidepressants"
+ ],
+ "summary": "Urine drug windows, toxins and overdose, CT, MRI and EEG, ECT clearance and the ECG, metabolic checks, and levels and safety tests for clozapine, mood stabilizers and antidepressants.",
+ "short": "Drug Tests, Imaging, Monitoring",
+ "glossary": [
+  [
+   "Detection window",
+   "The time after use during which a drug can still be found in urine.",
+   "Section 7.6b"
+  ],
+  [
+   "Carbohydrate-deficient transferrin (CDT)",
+   "A blood marker that may help to identify chronic heavy alcohol use.",
+   "Section 7.6b"
+  ],
+  [
+   "Free erythrocyte protoporphyrin",
+   "A lead test that looks back over the past 3 months, longer than the blood lead level.",
+   "Section 7.6b"
+  ],
+  [
+   "Acetylcysteine",
+   "The antidote for acetaminophen overdose, which protects the liver by maintaining glutathione.",
+   "Section 7.6b"
+  ],
+  [
+   "Structural imaging",
+   "Imaging that shows the shape of the brain: x-ray, CT and MRI.",
+   "Section 7.6b"
+  ],
+  [
+   "Functional imaging",
+   "Imaging that maps where particular biochemical processes take place: PET, SPECT, fMRI and MRS.",
+   "Section 7.6b"
+  ],
+  [
+   "Triphasic waves",
+   "An EEG pattern that suggests hepatic encephalopathy.",
+   "Section 7.6b"
+  ],
+  [
+   "Evoked potential",
+   "The timed and averaged EEG response to a repeated visual, auditory or somatosensory stimulus.",
+   "Section 7.6b"
+  ],
+  [
+   "Polysomnography",
+   "A sleep recording that combines EEG, ECG, breathing, oxygen, temperature, muscle and eye movement signals.",
+   "Section 7.6b"
+  ],
+  [
+   "REM latency",
+   "The time to the first REM period, which is shortened in major depression.",
+   "Section 7.6b"
+  ],
+  [
+   "QTc",
+   "The corrected QT interval; a longer one is associated with torsades de pointes.",
+   "Section 7.6b"
+  ],
+  [
+   "Hemoglobin A1c",
+   "A blood test that reflects average glucose during the past 8 to 12 weeks.",
+   "Section 7.6b"
+  ],
+  [
+   "Trough level",
+   "A drug level drawn before the next dose, usually in the morning before the morning dose.",
+   "Section 7.6b"
+  ],
+  [
+   "Poor metabolizer",
+   "A person whose CYP enzyme works badly, so that an ordinary dose may give a high level.",
+   "Section 7.6b"
+  ],
+  [
+   "Autoinduction",
+   "The speeding up by a drug of its own metabolism, as carbamazepine does several weeks after starting.",
+   "Section 7.6b"
+  ],
+  [
+   "Absolute neutrophil count (ANC)",
+   "The count that guides clozapine monitoring under the current US label.",
+   "Section 7.6b"
+  ],
+  [
+   "Neuroleptic malignant syndrome (NMS)",
+   "A rare, sometimes fatal reaction to neuroleptics with hyperthermia, rigidity, altered mental status and autonomic instability.",
+   "Section 7.6b"
+  ],
+  [
+   "HLA-B∗1502",
+   "An allele, more common with Asian ancestry, that raises the risk of Stevens-Johnson syndrome with carbamazepine.",
+   "Section 7.6b"
+  ],
+  [
+   "Narrow therapeutic index",
+   "A small distance between the helpful and the harmful level of a drug, as with lithium.",
+   "Section 7.6b"
+  ]
+ ],
+ "lookalike": {
+  "id": "moodstab-0706b",
+  "title": "Confused on a mood stabilizer: which drug, which test?",
+  "summary": "Four mood stabilizers can all leave a patient drowsy or confused. The drug tells you which blood test to send.",
+  "items": [
+   "Lithium",
+   "Valproate",
+   "Carbamazepine",
+   "Oxcarbazepine"
+  ],
+  "rows": [
+   [
+    "Key test for new confusion",
+    "Lithium level, drawn without waiting for the usual time",
+    "Ammonia, even if LFTs are normal",
+    "Serum sodium and carbamazepine level",
+    "Serum sodium"
+   ],
+   [
+    "Serum target",
+    "In mEq/L: acute mania 0.8 to 1.2, maintenance 0.6 to 0.8",
+    "85 to 125 mcg/mL in acute mania",
+    "4 to 12 μg/mL, set in seizure disorders",
+    "None established"
+   ],
+   [
+    "Main organs at risk",
+    "Thyroid and parathyroid",
+    "Liver; rarely pancreas",
+    "Blood, skin and liver, all rare; low sodium is common",
+    "Low sodium, more often than with carbamazepine"
+   ],
+   [
+    "White cells",
+    "Mild leukocytosis is common",
+    "Mild leukopenia may occur",
+    "Counts may change; agranulocytosis is rare",
+    "CBC is not part of the baseline set"
+   ],
+   [
+    "Allele to test first",
+    "None",
+    "None",
+    "HLA-B∗1502",
+    "The same allele (see the update)"
+   ],
+   [
+    "Pregnancy",
+    "Weigh risk and benefit in the first trimester",
+    "Avoid if pregnancy is possible",
+    "Neural tube defects; hormonal contraception may be weaker",
+    "Pregnancy test first; hormonal contraception may be weaker"
+   ]
+  ],
+  "keys": [
+   "Confused on **valproate** with normal liver tests: send an **ammonia**.",
+   "Confused on **carbamazepine or oxcarbazepine**: send a **sodium**.",
+   "**Tremor**, sedation and confusion on **lithium** can be toxicity even **below 1.2 mEq/L** in an older patient."
+  ],
+  "links": [
+   {
+    "ch": "ch07-06b",
+    "sec": "s0706b-b6",
+    "label": "Lithium: Levels, Toxicity and Follow-Up"
+   },
+   {
+    "ch": "ch07-06b",
+    "sec": "s0706b-b7",
+    "label": "Valproate: Levels, Liver, Blood and Pregnancy"
+   },
+   {
+    "ch": "ch07-06b",
+    "sec": "s0706b-b5",
+    "label": "Carbamazepine, Oxcarbazepine and Lamotrigine"
+   }
+  ]
+ },
+ "pretest": [
+  "c0706b-aa01",
+  "c0706b-aa08",
+  "c0706b-aa19",
+  "c0706b-aa26",
+  "c0706b-bb09",
+  "c0706b-bb16",
+  "c0706b-bb22",
+  "c0706b-bb31"
+ ],
+ "visual": {
+  "sec": "s0706b-a9",
+  "block": {
+   "type": "heatmap",
+   "title": "Which tests go with which drug",
+   "cols": [
+    "CBC",
+    "LFTs",
+    "BMP",
+    "TSH and calcium",
+    "Lipids and glucose",
+    "Pregnancy test",
+    "ECG"
+   ],
+   "rows": [
+    {
+     "label": "Atypical antipsychotics",
+     "v": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Clozapine",
+     "v": [
+      3,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Lithium",
+     "v": [
+      2,
+      0,
+      3,
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Valproate",
+     "v": [
+      3,
+      3,
+      0,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Carbamazepine",
+     "v": [
+      3,
+      3,
+      3,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Oxcarbazepine",
+     "v": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "TCAs",
+     "v": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Not in the schedule",
+    "Baseline if over 40 or at cardiac risk (QT risk for antipsychotics)",
+    "Baseline",
+    "Baseline, then repeated on a schedule"
+   ],
+   "note": "Drawn from the baseline and follow-up tables in this section (Table 7.6-2)."
+  }
+ }
+}
