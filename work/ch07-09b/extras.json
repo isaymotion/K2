@@ -1,0 +1,221 @@
+{
+ "intro": "Electronic care brings people closer to treatment, but each medium loses some clinical information and adds some risk. This entry covers record sharing, privacy, breaches and ransomware, and the clinical uses and limits of email, video and virtual reality. It then turns to consent, honest records, problematic internet use and the evidence for care at a distance.",
+ "objectives": [
+  "Recognize copy-and-paste, autopopulate and other record errors before they cause harm",
+  "Explain how HIPAA complaints are handled in the United States and when a case becomes criminal",
+  "Distinguish a data breach from ransomware and from a targeted attack on one record",
+  "Choose among email, video, virtual reality and in-person care, and name who may not be suited to virtual reality",
+  "Obtain consent for electronic treatment that covers data storage, limits and hacking",
+  "Assess problematic internet use and screen for the disorders that often come with it",
+  "Summarize the evidence for telepsychiatry, online CBT, virtual reality and electronic records"
+ ],
+ "summary": "Record sharing, HIPAA, breaches and ransomware, clinical uses and limits of email, video and virtual reality, consent and honest notes, problematic internet use, and the evidence for electronic care.",
+ "short": "E-media: privacy, ethics, use",
+ "glossary": [
+  [
+   "Interoperability",
+   "The ability of one record system to share patient data with another.",
+   "Section 7.9b"
+  ],
+  [
+   "Autopopulate error",
+   "A record field that fills itself with wrong information.",
+   "Section 7.9b"
+  ],
+  [
+   "Secondary source of PHI",
+   "An extra place where health information is held; each one makes a leak harder to trace.",
+   "Section 7.9b"
+  ],
+  [
+   "Office for Civil Rights (OCR)",
+   "The part of the US federal health department that handles HIPAA complaints.",
+   "Section 7.9b"
+  ],
+  [
+   "Minimum necessary",
+   "The HIPAA idea that no more health information should be used or shared than is needed.",
+   "Section 7.9b"
+  ],
+  [
+   "Data breach",
+   "An event that exposes patient data; a large one involves 500 or more records.",
+   "Section 7.9b"
+  ],
+  [
+   "Ransomware",
+   "An attack that locks a system until someone pays.",
+   "Section 7.9b"
+  ],
+  [
+   "Virtual reality therapy (VRT)",
+   "Treatment that simulates feared situations, with stimuli added or removed as the patient copes.",
+   "Section 7.9b"
+  ],
+  [
+   "Virtual presence",
+   "The sense of being in the virtual scene, which grows with time as the real world partly fades.",
+   "Section 7.9b"
+  ],
+  [
+   "Disinhibition in email",
+   "A loosening of emotion in unstructured messages, which can be an indication for therapy or a limitation.",
+   "Section 7.9b"
+  ],
+  [
+   "Cyborg theory",
+   "A theory used to explain blurred lines between animal and man, and between man and computer.",
+   "Section 7.9b"
+  ],
+  [
+   "Data reduction",
+   "The loss of clinical information that comes with any contact short of an in-person meeting.",
+   "Section 7.9b"
+  ],
+  [
+   "Distributive justice",
+   "The ethical question of whether everyone in need is reached by electronic care.",
+   "Section 7.9b"
+  ],
+  [
+   "Problematic internet use",
+   "A pattern of use that harms life or serves as an escape.",
+   "Section 7.9b"
+  ],
+  [
+   "Smart card",
+   "A card that records each service and opens the record only when the patient is present and the card is in the reader.",
+   "Section 7.9b"
+  ]
+ ],
+ "lookalike": {
+  "id": "record-attacks-0709b",
+  "title": "Targeted attack, data breach and ransomware",
+  "summary": "Three threats to electronic records that differ in aim, method and harm.",
+  "items": [
+   "Targeted attack",
+   "Data breach",
+   "Ransomware"
+  ],
+  "rows": [
+   [
+    "What happens",
+    "Someone goes after one person's record",
+    "Data are exposed or taken",
+    "The system is locked"
+   ],
+   [
+    "Usual aim",
+    "Facts for an adversarial dispute, such as custody or divorce",
+    "Sale of the data",
+    "A ransom payment"
+   ],
+   [
+    "Who is affected",
+    "One individual",
+    "Many people; a large breach has 500 or more records",
+    "One or many facilities in a health system"
+   ],
+   [
+    "Main harm",
+    "Private facts used against the patient",
+    "Loss of confidentiality",
+    "Loss of working systems, with possible loss of life and revenue"
+   ]
+  ],
+  "keys": [
+   "If the **screen is locked** and payment is demanded, it is ransomware.",
+   "If **one patient's** file is opened during a legal dispute, think of a targeted attack.",
+   "A break-in may **leave no trace**, so a working system does not prove that data are safe."
+  ],
+  "links": [
+   {
+    "ch": "ch07-09b",
+    "sec": "s0709b-a2",
+    "label": "Privacy, Security and HIPAA Enforcement"
+   },
+   {
+    "ch": "ch07-09b",
+    "sec": "s0709b-a3",
+    "label": "Data Breaches and Ransomware"
+   }
+  ]
+ },
+ "pretest": [
+  "c0709b-aa02",
+  "c0709b-aa10",
+  "c0709b-aa17",
+  "c0709b-aa22",
+  "c0709b-aa24",
+  "c0709b-aa29",
+  "c0709b-bb05",
+  "c0709b-bb13"
+ ],
+ "visual": {
+  "sec": "s0709b-a7",
+  "block": {
+   "type": "heatmap",
+   "title": "How much each medium carries",
+   "cols": [
+    "Words",
+    "Tone of voice",
+    "Facial expression",
+    "Posture"
+   ],
+   "rows": [
+    {
+     "label": "Text-based e-therapy",
+     "v": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Telephone",
+     "v": [
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Telepsychiatry, one camera",
+     "v": [
+      3,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Several cameras and observers",
+     "v": [
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "label": "In person",
+     "v": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Lost",
+    "Often missed",
+    "Mostly carried",
+    "Carried"
+   ],
+   "note": "A teaching summary of what each medium loses, not measured values."
+  }
+ }
+}

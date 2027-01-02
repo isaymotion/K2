@@ -1,0 +1,74 @@
+{
+"intro": "Psychosis spectrum disorder arises from many small genetic and environmental influences that act together over development. Family, adoption, twin and genome studies show a major inherited component that crosses diagnostic lines. Urban upbringing, minority position, cannabis and childhood adversity are linked to higher risk, and early developmental signs and attenuated symptoms may come years before onset. All of these findings describe groups and predict poorly for one person.",
+"objectives": [
+"Explain how risk factors combine and why they predict psychosis poorly in one person.",
+"Compare what family, adoption and twin studies can and cannot show about genetic risk.",
+"Describe the polygenic model and list possible sources of the heritability gap.",
+"Apply the causal criteria to an association and name the one that is necessary.",
+"Interpret the evidence on birth factors, urban upbringing, migration, cannabis and childhood adversity.",
+"Distinguish gene-environment correlation from gene-environment interaction.",
+"Counsel families about developmental signs and attenuated psychotic symptoms without overstating prediction."
+],
+"summary": "Genetic and environmental risks for psychosis, how to judge cause, and what birth factors, city upbringing, migration, cannabis, adversity and early signs do and do not show.",
+"short": "Psychosis Risk and Early Signs",
+"glossary": [
+["Clinical epidemiology","The science underlying preventive medicine, which studies why susceptibility, onset, course and outcome differ within defined populations.","Section 12.5a"],
+["Attributable fraction","The share of cases that a given risk factor accounts for; it is small for single factors in psychosis.","Section 12.5a"],
+["Morbidity risk","A family study measure of how often relatives are affected, usually adjusted for how long the unaffected have been at risk.","Section 12.5a"],
+["Schizotypic features","Faint versions of psychotic or negative symptoms seen in some relatives who have never been openly psychotic.","Section 12.5a"],
+["Polygenic risk score","A single number for molecular genetic risk, made by adding the log odds ratio of each variant multiplied by how many risk alleles the person carries.","Section 12.5a"],
+["Heritability gap","The distance between heritability estimated from twins and the smaller share of variance explained by measured genetic markers.","Section 12.5a"],
+["Epistasis","Interaction between genes; some of it may explain why risk rises so steeply as relatives get closer.","Section 12.5a"],
+["Temporality","The causal criterion that the cause must come before the disease; it is the only necessary one.","Section 12.5a"],
+["Pleiotropy","One factor raises the risk of several disorders, both psychotic and nonpsychotic.","Section 12.5a"],
+["Etiologic heterogeneity","One disorder is linked to many different risk factors.","Section 12.5a"],
+["Social drift","Movement to the city or to poorer areas as illness develops, a form of reverse causation.","Section 12.5a"],
+["Ethnic density","The share of residents in an area who belong to a given ethnic group; higher density goes with less psychosis in that group.","Section 12.5a"],
+["Social capital","The trust, give-and-take and mutual help present in a neighborhood.","Section 12.5a"],
+["Omitted variable bias","A distortion in observational studies that arises because some confounders can never all be measured exactly.","Section 12.5a"],
+["Gene-environment correlation","Genes change the chance that a person meets an exposure.","Section 12.5a"],
+["Gene-environment interaction","Genes change how sensitive a person is to an exposure.","Section 12.5a"],
+["Exposome score","One number for the sum of a person's nongenetic exposures, built by predictive modeling.","Section 12.5a"],
+["Homotypic continuity","An early problem is followed by the same kind of problem later.","Section 12.5a"],
+["Heterotypic continuity","An early problem is followed by a different disorder later.","Section 12.5a"]
+],
+"lookalike": {
+"id": "gxe-1205a",
+"title": "Gene-environment correlation or interaction?",
+"summary": "Both link genes with surroundings. One concerns who meets an exposure, and the other concerns who is harmed by it.",
+"items": ["Gene-environment correlation","Gene-environment interaction"],
+"rows": [
+["What genes change","The chance of exposure","Sensitivity to the exposure"],
+["What is inherited","Traits that lead toward certain surroundings","Susceptibility, not the disease itself"],
+["Example","A child's temperament shapes the surroundings they choose","Regular cannabis use adds more risk with high genetic liability"],
+["Evidence from birth research","Parents with psychosis more often have children with birth complications","Brain differences after fetal hypoxia appear only in those at genetic risk"],
+["Key study","E-Risk: social exposures were linked to polygenic scores","EU-GEI: genetic risk interacted with cannabis use and early-life adversity"],
+["What it means for cause","The exposure may still be causal","The exposure harms some people more than others"]
+],
+"keys": [
+"Ask what the genes alter: **exposure** means correlation, and **sensitivity** means interaction.",
+"Correlation does **not** cancel a causal effect of the exposure.",
+"Two people with the **same exposure** and different outcomes suggest interaction."
+],
+"links": [{"ch":"ch12-05a","sec":"s1205a-b5","label":"Gene-Environment Correlation and Interaction"}]
+},
+"pretest": ["c1205a-aa08","c1205a-aa15","c1205a-aa19","c1205a-aa24","c1205a-bb02","c1205a-bb13","c1205a-bb19","c1205a-bb23"],
+"visual": {
+"sec": "s1205a-a6",
+"block": {
+"type": "heatmap",
+"title": "Parental factors and later psychosis: size of the odds ratio",
+"cols": ["Mother","Father"],
+"rows": [
+{"label":"Psychosis","v":[3,0]},
+{"label":"Any psychopathology","v":[3,2]},
+{"label":"Affective disorder","v":[2,0]},
+{"label":"Age under 20 years","v":[1,1]},
+{"label":"Age 30 to 34 years","v":[1,0]},
+{"label":"Age over 35 years","v":[0,1]}
+],
+"legend": ["No raised odds ratio listed","Above 1 and below 2","2 to under 3","3 or more"],
+"note": "Drawn from the parents and family table. These are associations in groups and do not prove cause."
+}
+}
+}

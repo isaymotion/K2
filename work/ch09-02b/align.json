@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s0902b-a6",
+  "old_fact": "two of eight symptoms; 4 weeks",
+  "new_fact": "at least two symptoms, one core, one month or more, no impairment requirement. d0902b-aa17, aa18, aa19, c0902b-aa17, aa18, aa20 and hy0902b-a6 use \"one month\" and never \"eight\"; passivity experiences count as core. Short-duration label (unspecified primary psychotic disorder) is UNVERIFIED: d0902b-aa20, c0902b-aa18 and aa22 must not depend on it",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0902b-a9",
+  "old_fact": "bereavement position during drafting",
+  "new_fact": "released version: higher threshold for bereaved people, not an exclusion. d0902b-aa31, c0902b-aa28, f0902b-aa28, hy0902b-a9 must agree",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0902b-b5",
+  "old_fact": "2015 proposal: late onset qualifier, long duration, 6D31.1",
+  "new_fact": "no categories; personality difficulty, mild, moderate, severe; five trait domains plus the borderline pattern; codes 6D10 and 6D11. Late onset qualifier and duration wording UNVERIFIED: remove them from cards d0902b-bb18 to bb21, c0902b-bb15 to bb19, hy0902b-b5. Write 6D11.1 in the table",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented illustrative cases that are not in the source must be cut unless they use only facts from the source and are labelled as examples. In particular: IDD as the official name (ICD-11: disorders of intellectual development; use that name in cards), harmful use definition, qualifiers by acute or insidious onset, GA34.41 and other codes, GCPN size, primary care version proposals, Horwitz first name, DSM subtypes of social phobia, mood proposals described as pending.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

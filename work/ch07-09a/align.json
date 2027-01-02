@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s0709a-a7",
+  "old_fact": "Medicare in-person visit within 6 months is required",
+  "new_fact": "waived through December 31, 2027. d0709a-aa30, c0709a-aa30, hy0709a-a7 and the exam callout must say it is on hold",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0709a-b2",
+  "old_fact": "online prescribing of controlled drugs under the pandemic waiver",
+  "new_fact": "special registration rule from January 1, 2027; temporary authority to August 15, 2027. Any card on this must match",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0709a-b4",
+  "old_fact": "gaming disorder status",
+  "new_fact": "ICD-11 official diagnosis; DSM-5-TR condition for further study. d0709a-bb13, c0709a-bb14, bb15, f0709a-bb08 must match",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: telephone 1885, 966, CARES Act day, 2002 modernization act, HITECH 12 months, fine ranges and thresholds, DEA pill figure, 96,000 deaths in 1920, Operation Disruptor, FDA 1996, first internet node, number of states with electronic prescribing. Delete guide notes that say a figure looks wrong; drop the garbled item from the guide instead.",
+  "new_fact": "keep as printed or drop",
+  "cards_must_change": false
+ }
+]

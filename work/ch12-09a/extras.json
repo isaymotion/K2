@@ -1,0 +1,212 @@
+{
+ "intro": "Molecular brain imaging uses PET and SPECT tracers to study brain chemistry in living people. In schizophrenia, most of this work has focused on dopamine. Scans can estimate how much dopamine is made, released and held at its receptors, but never measure it directly. The findings are group differences, not diagnostic tests.",
+ "objectives": [
+  "Describe the dopamine, serotonin and glutamate hypotheses and how imaging tests them",
+  "Define Bmax, KD and binding potential",
+  "Match common tracers to their targets and choose a D2 tracer for the striatum or the cortex",
+  "Interpret changes in tracer binding after amphetamine and after AMPT",
+  "Summarize the evidence on dopamine synthesis, release and D2 receptors in schizophrenia",
+  "Explain the tonic-phasic dopamine model",
+  "Counsel families that these scans show group differences and cannot diagnose one person"
+ ],
+ "summary": "How PET and SPECT tracers measure dopamine synthesis, release, receptors and transporters, what the results show in schizophrenia, and why no scan can diagnose it.",
+ "short": "Imaging: Methods and Dopamine",
+ "glossary": [
+  [
+   "Binding potential",
+   "An estimate of receptor density in a region, equal to Bmax divided by KD.",
+   "Section 12.9a"
+  ],
+  [
+   "Bmax",
+   "The theoretical density of a receptor in a brain region.",
+   "Section 12.9a"
+  ],
+  [
+   "KD",
+   "The equilibrium dissociation constant, which is the inverse of affinity and the concentration that fills half of the receptors.",
+   "Section 12.9a"
+  ],
+  [
+   "High specific activity",
+   "A tracer preparation in which very little unlabeled drug is injected with the labeled molecule.",
+   "Section 12.9a"
+  ],
+  [
+   "Partial volume effect",
+   "Blurring of the signal from small structures because the scanner has limited resolution.",
+   "Section 12.9a"
+  ],
+  [
+   "Pharmacologic challenge",
+   "Giving a drug expected to raise or lower a transmitter, then scanning to see the effect.",
+   "Section 12.9a"
+  ],
+  [
+   "AMPT",
+   "A drug, also called metyrosine, that depletes presynaptic dopamine by inhibiting tyrosine hydroxylase.",
+   "Section 12.9a"
+  ],
+  [
+   "Benzamides",
+   "A tracer class that includes raclopride, fallypride and IBZM, whose binding responds to dopamine in the synapse.",
+   "Section 12.9a"
+  ],
+  [
+   "Butyrophenones",
+   "A tracer class that includes NMSP and spiperone derivatives.",
+   "Section 12.9a"
+  ],
+  [
+   "FDOPA",
+   "Labeled fluorodopa, a dopamine precursor whose retention mainly reflects storage of fluorodopamine in vesicles.",
+   "Section 12.9a"
+  ],
+  [
+   "Dopa decarboxylase (DDC)",
+   "The presynaptic enzyme that turns FDOPA into fluorodopamine.",
+   "Section 12.9a"
+  ],
+  [
+   "VMAT2",
+   "The vesicular monoamine transporter, found in the membrane of terminal vesicles and imaged with [11C]DTBZ.",
+   "Section 12.9a"
+  ],
+  [
+   "Kicer",
+   "An index of dopamine synthesis capacity measured with FDOPA.",
+   "Section 12.9a"
+  ],
+  [
+   "Tonic dopamine",
+   "The steady, basal level of dopamine, mainly outside the synapse.",
+   "Section 12.9a"
+  ],
+  [
+   "Phasic dopamine",
+   "Episodic dopamine release, mainly within the synapse.",
+   "Section 12.9a"
+  ],
+  [
+   "Hypofrontality",
+   "Reduced frontal metabolism, suggested by FDG PET studies in schizophrenia.",
+   "Section 12.9a"
+  ],
+  [
+   "Delivery-dependent binding",
+   "Binding so strong that the signal reflects how much tracer arrived, not how many receptors there are.",
+   "Section 12.9a"
+  ]
+ ],
+ "lookalike": {
+  "id": "d2-tracers-1209a",
+  "title": "Three D2 tracers compared",
+  "summary": "NMSP, raclopride and fallypride all label D2-like receptors, but they differ in class, selectivity and best region.",
+  "items": [
+   "[11C]NMSP",
+   "[11C]raclopride",
+   "[18F]fallypride"
+  ],
+  "rows": [
+   [
+    "Chemical class",
+    "Butyrophenone, made from spiperone",
+    "Substituted benzamide",
+    "Substituted benzamide"
+   ],
+   [
+    "Receptors",
+    "D2, D3, D4 and 5-HT2A",
+    "D2 and D3",
+    "D2 and D3"
+   ],
+   [
+    "Affinity or binding potential",
+    "Very high affinity",
+    "About 3",
+    "0.5 to 1.5 in cortex"
+   ],
+   [
+    "Best use",
+    "Gave the first D2-like images in the human brain",
+    "Striatum, where receptors are dense",
+    "Cortex, where receptors are sparse"
+   ],
+   [
+    "Main problem",
+    "Not exclusive to dopamine receptors",
+    "Cortical signal too low for routine use",
+    "Striatal signal depends on delivery"
+   ],
+   [
+    "Response to synaptic dopamine",
+    "Probably not seen with this class",
+    "Binding falls when dopamine rises",
+    "Probably responds as raclopride does"
+   ]
+  ],
+  "keys": [
+   "Cortical signal with NMSP is mainly **5-HT2A**, not dopamine.",
+   "Use **raclopride** for the striatum and **fallypride** for the cortex.",
+   "Tracking changes in synaptic dopamine is probably unique to **benzamides**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-09a",
+    "sec": "s1209a-b2",
+    "label": "Choosing a D2 Tracer"
+   }
+  ]
+ },
+ "pretest": [
+  "c1209a-aa01",
+  "c1209a-aa04",
+  "c1209a-aa10",
+  "c1209a-aa20",
+  "c1209a-bb04",
+  "c1209a-bb05",
+  "c1209a-bb14",
+  "c1209a-bb21"
+ ],
+ "visual": {
+  "sec": "s1209a-b2",
+  "block": {
+   "type": "heatmap",
+   "title": "How well each D2 tracer suits each region",
+   "cols": [
+    "Striatum",
+    "Cortex"
+   ],
+   "rows": [
+    {
+     "label": "[11C]NMSP",
+     "v": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "[11C]raclopride",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "[18F]fallypride",
+     "v": [
+      1,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "No use",
+    "Poor fit: weak, delivery-dependent or mainly another receptor",
+    "Usable, but not exclusive to dopamine receptors",
+    "Best fit"
+   ],
+   "note": "A teaching summary of the tracer table above, not measured values. NMSP in cortex mainly labels 5-HT2A receptors."
+  }
+ }
+}

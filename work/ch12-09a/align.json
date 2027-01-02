@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1209a-b4",
+  "old_fact": "D2 up 12 percent, effect size 0.51",
+  "new_fact": "small rise, absent in drug-naive patients (Howes 2012). d1209a-bb12, c1209a-bb12, hy1209a-b4, d1209a-aa23 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1209a-b7",
+  "old_fact": "AMPT result worded as more dopamine after depletion",
+  "new_fact": "binding rises more in patients (19 versus 9 percent), which shows greater occupancy at baseline. d1209a-aa17, hy1209a-a5 and any b7 card must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: tonic dopamine direction (teach the Grace model as a model: low tonic, high phasic), first tracer named (align f1209a-aa02 and f1209a-bb05 or cut one), D4 as antidepressant target, DDC as rate limiting, prefrontal D1, ketamine and dopamine release, opioid and CB1 tracer labels, PHNO name, selective D3 tracer, two centers and three studies.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s0801b-b9",
+  "old_fact": "cosmetic surgery gives lasting benefit to some patients with dysmorphophobia; no avoidance in dysmorphophobia",
+  "new_fact": "cosmetic treatment rarely helps BDD; avoidance is common; d0801b-bb37, f0801b-bb23 and hy0801b-b9 must not teach benefit or absence of avoidance",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801b-c2",
+  "old_fact": "transient global amnesia and concussion can remove knowledge of identity",
+  "new_fact": "identity is preserved in TGA; loss of identity suggests dissociative amnesia. hy0801b-c7 last item and any card must follow this",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801b-c3",
+  "old_fact": "akinetic mutism = coma vigil, brainstem lesion, no consciousness",
+  "new_fact": "bilateral anterior cingulate or medial frontal lesions (or mesodiencephalic); awareness partly kept; coma vigil = vegetative state. Callout, look-alike table, hy0801b-c3, d0801b-cc14, c0801b-cc10 and any foundations card must teach the corrected fact",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801b-c7",
+  "old_fact": "psychogenic fugue as a separate disorder",
+  "new_fact": "dissociative amnesia with dissociative fugue (specifier). Cards use the current name with the old one in brackets",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented illustrative cases that are not in the source must be cut unless they use only facts from the source and are labelled as examples. In particular: Son of Sam (name no killer; the delusion claim was later reported as invented: cut the example or keep it without calling him psychotic, and no card), stages of change timing other than 6 months, delusion of doubles, command hallucinations adding no harm, 50 percent of migraine patients, agnosia as unawareness of body parts, emotional aprosody for faces, pareidolia as voluntary only, Alice in Wonderland source, percentages of hallucinations by disorder, ictal hallucinations always altering consciousness, SSRI trailing, koro in men only, syphilis and tactile hallucinations, amobarbital interviews and hidden observer (never as recommended practice), warts cured by hypnosis, stupor definition, one-third dissociative series, Ganser status.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

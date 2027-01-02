@@ -1,0 +1,227 @@
+{
+ "intro": "Dopamine is only part of what molecular imaging has measured in schizophrenia. PET and SPECT have also been used to study serotonin, acetylcholine, glutamate, cannabinoid and opioid receptors and brain inflammation, with many mixed results. The clearest practical lesson is about dosing: for D2 antagonists, benefit and side effects follow striatal D2 occupancy. These findings describe groups, and none of them is a diagnostic test for one person.",
+ "objectives": [
+  "Summarize what PET and SPECT show for serotonin, acetylcholine, glutamate, cannabinoid and opioid targets in schizophrenia",
+  "Explain how the ketamine challenge links NMDA blockade with dopamine release",
+  "Apply the 60 to 80 percent D2 occupancy window to dosing and side effects of D2 antagonists",
+  "Explain why clozapine, quetiapine and the partial agonists rarely cause extrapyramidal side effects",
+  "Interpret a low binding potential without assuming that receptors are lost",
+  "Describe how occupancy is calculated with and without a reference region",
+  "Explain to patients and families why imaging, gene variants and MRI subtypes do not yet guide individual care"
+ ],
+ "summary": "Imaging of serotonin, acetylcholine, glutamate, cannabinoid and other targets in schizophrenia, D2 occupancy and dosing, how occupancy is measured, and the links with genetics, MRI subtypes and clinical use.",
+ "short": "Other Targets and D2 Occupancy",
+ "glossary": [
+  [
+   "Radiotracer",
+   "A labeled compound that binds a chosen target so that PET or SPECT can measure it.",
+   "Section 12.9b"
+  ],
+  [
+   "Target engagement",
+   "Proof that a drug reaches and binds its intended receptor.",
+   "Section 12.9b"
+  ],
+  [
+   "Receptor occupancy",
+   "The percentage of target receptors bound by a drug, measured with PET or SPECT.",
+   "Section 12.9b"
+  ],
+  [
+   "Therapeutic window (D2)",
+   "For D2 antagonists, the range of 60 to 80 percent striatal D2 occupancy linked with adequate response before EPS become more likely.",
+   "Section 12.9b"
+  ],
+  [
+   "EC50",
+   "The drug concentration that gives half of the maximum effect, such as half-maximal occupancy.",
+   "Section 12.9b"
+  ],
+  [
+   "IC50",
+   "The concentration of a competitor that cuts tracer binding by 50 percent.",
+   "Section 12.9b"
+  ],
+  [
+   "Binding potential (BP)",
+   "A unitless ratio that compares receptor density with how tightly the receptors hold the tracer.",
+   "Section 12.9b"
+  ],
+  [
+   "Bmax",
+   "Receptor density: how many binding sites there are in total.",
+   "Section 12.9b"
+  ],
+  [
+   "KD",
+   "The ligand concentration that fills half the sites; a low KD means high affinity.",
+   "Section 12.9b"
+  ],
+  [
+   "VND",
+   "The distribution volume of the nondisplaceable (nonspecific) tracer, also called the partition coefficient.",
+   "Section 12.9b"
+  ],
+  [
+   "Reference region",
+   "A brain area where the tracer has no specific binding, used as a comparison when occupancy is calculated.",
+   "Section 12.9b"
+  ],
+  [
+   "AMPT",
+   "A drug that blocks dopamine synthesis and so removes part of the dopamine that competes with a D2 tracer.",
+   "Section 12.9b"
+  ],
+  [
+   "TREMBLE",
+   "A bolus PET method that uses arterial blood tracer levels and a transient equilibrium at the receptor.",
+   "Section 12.9b"
+  ],
+  [
+   "Ketamine challenge",
+   "Giving ketamine, an NMDA antagonist, as a human model of schizophrenia symptoms and to study dopamine release.",
+   "Section 12.9b"
+  ],
+  [
+   "TSPO",
+   "The standard PET target for neuroinflammation; people need genotyping first because binding affinity differs.",
+   "Section 12.9b"
+  ],
+  [
+   "GlyT1",
+   "Glycine transporter type 1; blocking it raises glycine at the glutamate synapse.",
+   "Section 12.9b"
+  ],
+  [
+   "Hyperbolic taper",
+   "A slow dose reduction in which each cut is a fraction of the latest dose, so that D2 blockade falls evenly.",
+   "Section 12.9b"
+  ],
+  [
+   "VNTR",
+   "A variable number of tandem repeats, a type of gene variant studied in the dopamine transporter gene.",
+   "Section 12.9b"
+  ],
+  [
+   "Epistasis",
+   "A situation in which the effect of one gene depends on another gene.",
+   "Section 12.9b"
+  ],
+  [
+   "Heterogeneity",
+   "Wide differences between people with the same diagnosis in genes, symptoms, course and treatment response.",
+   "Section 12.9b"
+  ]
+ ],
+ "lookalike": {
+  "id": "d2profiles-1209b",
+  "title": "Three D2 profiles of antipsychotics",
+  "summary": "All three groups act at D2 receptors, but they differ in how much they occupy, what that does and what limits the dose.",
+  "items": [
+   "Typical window antagonists (haloperidol, risperidone)",
+   "Low-affinity antagonists (clozapine, quetiapine)",
+   "Partial agonists (aripiprazole, brexpiprazole, cariprazine)"
+  ],
+  "rows": [
+   [
+    "Action at D2",
+    "Blocks the receptor",
+    "Blocks the receptor",
+    "Partly activates the receptor it occupies"
+   ],
+   [
+    "Striatal D2 occupancy",
+    "Climbs with dose and can pass 80 percent",
+    "Stays limited, even at very high doses",
+    "Very high at usual clinical doses"
+   ],
+   [
+    "EPS",
+    "More likely above about 80 percent occupancy",
+    "Rare",
+    "Rare, despite high occupancy"
+   ],
+   [
+    "What limits the dose",
+    "EPS",
+    "Anticholinergic, antihistaminic and alpha-adrenergic effects",
+    "Other effects such as psychomotor activation"
+   ],
+   [
+    "5-HT2A compared with D2",
+    "Risperidone: 5-HT2A is higher",
+    "Quetiapine: 5-HT2A is higher",
+    "5-HT2A is lower"
+   ]
+  ],
+  "keys": [
+   "Few EPS with a **nearly full** striatum points to a **partial agonist**.",
+   "Few EPS with **limited** striatal occupancy points to **clozapine or quetiapine**.",
+   "New stiffness or tremor after a dose increase of a D2 antagonist suggests occupancy above about **80 percent**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-09b",
+    "sec": "s1209b-a6",
+    "label": "D2 Occupancy and the Therapeutic Window"
+   },
+   {
+    "ch": "ch12-09b",
+    "sec": "s1209b-a7",
+    "label": "Exceptions to the D2 Window and Newer D2/D3 Drugs"
+   }
+  ]
+ },
+ "pretest": [
+  "c1209b-aa02",
+  "c1209b-aa09",
+  "c1209b-aa16",
+  "c1209b-aa21",
+  "c1209b-aa22",
+  "c1209b-bb09",
+  "c1209b-bb17",
+  "c1209b-bb30"
+ ],
+ "visual": {
+  "sec": "s1209b-b4",
+  "block": {
+   "type": "chronology",
+   "title": "How receptor binding and occupancy came to be measured",
+   "events": [
+    {
+     "year": 1913,
+     "label": "Michaelis and Menten: the steady-state binding equation"
+    },
+    {
+     "year": 1976,
+     "label": "Seeman and colleagues: antipsychotic IC50 values track clinical doses"
+    },
+    {
+     "year": 1986,
+     "label": "Wong and Farde: early D2 PET studies estimate receptor density"
+    },
+    {
+     "year": 1988,
+     "label": "Farde: first of two PET studies of D2 occupancy by antipsychotics (the second in 1992)"
+    },
+    {
+     "year": 1995,
+     "label": "Lassen and colleagues: Saturation plot"
+    },
+    {
+     "year": 2000,
+     "label": "Gjedde and Wong: Inhibition plot"
+    },
+    {
+     "year": 2010,
+     "label": "Cunningham and colleagues: Occupancy plot"
+    },
+    {
+     "year": 2017,
+     "label": "Phan and colleagues: Inhibition plot extended to protein binding"
+    }
+   ],
+   "note": "The three plots estimate nonspecific binding when no reference region is available."
+  }
+ }
+}

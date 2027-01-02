@@ -1,0 +1,227 @@
+{
+ "intro": "ICD-11 places mental disorders in Chapter 6 and describes each one in a standard format that was tested with clinicians around the world. The main changes affect psychotic, mood, stress-related, eating, addictive and personality disorders. Personality disorder is now rated by severity, and schizophrenia no longer has subtypes. ICD-11 and DSM-5 have moved closer together, but important differences remain.",
+ "objectives": [
+  "Describe the layout of ICD-11 Chapter 6 and the standard format of each entry",
+  "Compare the internet-based and clinic-based field trials of ICD-11",
+  "Apply the ICD-11 rules for schizophrenia, schizoaffective disorder, schizotypal disorder and acute and transient psychotic disorder",
+  "Contrast ICD-11 and DSM-5 on bereavement, mixed states, obsessive-compulsive disorder and gaming",
+  "Grade personality disorder as mild, moderate or severe and name the five trait domains",
+  "Sort stress-related, eating, impulse control and addictive behavior disorders into their ICD-11 groups",
+  "Explain what harmonization of ICD and DSM means and the strategies proposed to reach it"
+ ],
+ "summary": "How ICD-11 organizes and describes mental disorders, what changed for psychotic, mood, stress, eating, addictive and personality disorders, and how far ICD and DSM can be brought together.",
+ "short": "ICD-11 Disorders and Harmonizing",
+ "glossary": [
+  [
+   "Qualifier",
+   "The ICD-11 counterpart of the DSM-5 specifier: a marker for a feature of a disorder that is important enough to highlight.",
+   "Section 9.2b"
+  ],
+  [
+   "Content form",
+   "The shared template that gave every ICD-11 working group the same structure for describing a disorder.",
+   "Section 9.2b"
+  ],
+  [
+   "Boundary with normality",
+   "The heading in an ICD-11 entry that sets the threshold at which a picture becomes pathologic.",
+   "Section 9.2b"
+  ],
+  [
+   "Global Clinical Practice Network (GCPN)",
+   "A worldwide network through which mental health and primary care professionals take part in internet-based ICD-11 studies.",
+   "Section 9.2b"
+  ],
+  [
+   "ICD-11-PHC",
+   "The ICD-11 classification revised for primary care settings.",
+   "Section 9.2b"
+  ],
+  [
+   "Acute and transient psychotic disorder (ATPD)",
+   "A psychosis with sudden onset, brief duration and, above all, a polymorphic picture, lasting up to 3 months.",
+   "Section 9.2b"
+  ],
+  [
+   "Schizotypal disorder",
+   "A pattern of eccentricity, distorted thinking and perception, and reduced capacity for close relationships for at least 2 years, short of schizophrenia.",
+   "Section 9.2b"
+  ],
+  [
+   "Apprehensive expectation",
+   "A close relative of worry, with features of its own, recommended as a core feature of generalized anxiety disorder.",
+   "Section 9.2b"
+  ],
+  [
+   "Acute stress reaction",
+   "A normal response to an abnormal event, coded QE84.",
+   "Section 9.2b"
+  ],
+  [
+   "Adaptive fear",
+   "Normal fear while a trauma is still going on, which must be told apart from PTSD.",
+   "Section 9.2b"
+  ],
+  [
+   "Disorders of intellectual development",
+   "The ICD-11 heading that replaces mental retardation: developmental conditions with significant cognitive impairment and limits in learning, adaptive behavior and skills.",
+   "Section 9.2b"
+  ],
+  [
+   "Intellectual disability (ID)",
+   "The functioning and disability counterpart of the clinical condition, a term used in policy, administration and law.",
+   "Section 9.2b"
+  ],
+  [
+   "Gaming disorder",
+   "Impaired control over online or offline gaming that comes before other interests and daily activities for at least 12 months.",
+   "Section 9.2b"
+  ],
+  [
+   "Personality difficulty",
+   "A subthreshold ICD-11 code (QE50.7) that sits outside the personality disorder codes.",
+   "Section 9.2b"
+  ],
+  [
+   "Anankastic",
+   "A trait domain marked by a narrow focus on controlling one's own and others' behavior so that it fits a personal ideal.",
+   "Section 9.2b"
+  ],
+  [
+   "Dissocial",
+   "A trait domain marked by disregard for social duties, conventions and other people's rights and feelings.",
+   "Section 9.2b"
+  ],
+  [
+   "Harmonization",
+   "Making two classification systems similar or equivalent, without merging them into one.",
+   "Section 9.2b"
+  ],
+  [
+   "Self-stigma",
+   "Stigma turned on oneself, for example in people who receive aid because of a psychiatric diagnosis.",
+   "Section 9.2b"
+  ]
+ ],
+ "lookalike": {
+  "id": "icd11-psychoses-0902b",
+  "title": "Four ICD-11 psychotic disorders",
+  "summary": "Schizophrenia, schizoaffective disorder, schizotypal disorder and ATPD share features but differ in picture, mood and time.",
+  "items": [
+   "Schizophrenia",
+   "Schizoaffective disorder",
+   "Schizotypal disorder",
+   "Acute and transient psychotic disorder"
+  ],
+  "rows": [
+   [
+    "Code",
+    "6A20",
+    "6A21",
+    "6A22",
+    "6A23"
+   ],
+   [
+    "Core picture",
+    "At least two symptoms, one of them core",
+    "Full schizophrenia and a mood disorder together",
+    "Eccentricity with distorted thinking and perception",
+    "Changing, polymorphic psychosis"
+   ],
+   [
+    "Time",
+    "One month or more",
+    "Both components present together",
+    "At least 2 years",
+    "Up to 3 months"
+   ],
+   [
+    "Mood disorder",
+    "Not part of the definition",
+    "Required, at least moderate to severe",
+    "Not part of the definition",
+    "Not part of the definition"
+   ],
+   [
+    "Symptoms of schizophrenia",
+    "Full picture",
+    "Full picture",
+    "Below the threshold",
+    "Absent"
+   ]
+  ],
+  "keys": [
+   "Full schizophrenia together with a moderate or severe **mood disorder** points to **schizoaffective disorder**.",
+   "Sudden onset and a **polymorphic** picture without schizophrenic symptoms point to **ATPD**.",
+   "Long-standing **eccentricity** for 2 years or more that never reaches schizophrenia points to **schizotypal disorder**.",
+   "Loss of function is **not required** for schizophrenia in ICD-11."
+  ],
+  "links": [
+   {
+    "ch": "ch09-02b",
+    "sec": "s0902b-a6",
+    "label": "Schizophrenia in ICD-11"
+   },
+   {
+    "ch": "ch09-02b",
+    "sec": "s0902b-a7",
+    "label": "Schizoaffective, Schizotypal and Acute Transient Psychoses"
+   }
+  ]
+ },
+ "pretest": [
+  "c0902b-aa02",
+  "c0902b-aa07",
+  "c0902b-aa12",
+  "c0902b-aa18",
+  "c0902b-aa29",
+  "c0902b-bb05",
+  "c0902b-bb15",
+  "c0902b-bb26"
+ ],
+ "visual": {
+  "sec": "s0902b-b5",
+  "block": {
+   "type": "heatmap",
+   "title": "Personality disorder severity at a glance",
+   "cols": [
+    "Mild",
+    "Moderate",
+    "Severe"
+   ],
+   "rows": [
+    {
+     "label": "Relationship problems",
+     "v": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Work and role problems",
+     "v": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Harm to self or others",
+     "v": [
+      0,
+      2,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not typical",
+    "Present, but some function is kept",
+    "Marked",
+    "Severe"
+   ],
+   "note": "Moderate harm does not cause long-term damage or endanger life. Severe harm does."
+  }
+ }
+}

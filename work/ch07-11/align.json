@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s0711-a1",
+  "old_fact": "errors require negligence; adverse events are part of the disease process; errors usually lead to adverse events",
+  "new_fact": "adverse event = injury from care; most errors cause no injury; negligence is a legal subset. hy0711-a1, d0711-aa02, c0711-aa02, aa03, f0711-aa16 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0711-a7",
+  "old_fact": "5 percent of US suicides occur in hospital",
+  "new_fact": "48.5 to 64.9 a year (2018). hy0711-a7 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0711-b5",
+  "old_fact": "16-hour limit for first-year residents as current; hour limits set by CMS",
+  "new_fact": "2017: 24 hours plus 4 for handoff, 80-hour week, ACGME. hy0711-a4, f0711-aa09, hy0711-b5 and every card on hours must follow (also in a4)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0711-b1",
+  "old_fact": "restraint time rules",
+  "new_fact": "time limits as in the update; d0711-bb01, c0711-bb01, f0711-bb01, hy0711-b1 must agree",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: Zion death year, average resident hours, I-PASS dates, student notes, National Patient Safety Goals list year, HIPAA rule dates and penalties, Gaines, LCME interval, accreditation intervals, JCAHO name (Joint Commission), Cures Act date, access to psychotherapy notes.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

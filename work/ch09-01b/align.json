@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s0901b-a10",
+  "old_fact": "ICD-11 described as just published or under consideration",
+  "new_fact": "in effect since January 1, 2022; c0901b-aa28 and hy0901b-a10 must agree",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0901b-b2",
+  "old_fact": "AMPD criterion change printed as for OCD",
+  "new_fact": "UNVERIFIED: leave the disorder name out of the table row; no card",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented illustrative cases that are not in the source must be cut unless they use only facts from the source and are labelled as examples. In particular: Sing Lin (leave the name out), the APA signatory of the 2013 joint statement (say \"the APA\"), code counts 265, 361 and 438 and the totals of the anxiety disorder table, Autism Speaks lobbying claim (cut), the 100 threshold rule, antidopaminergic drugs harmful in PTSD (critics' opinion: no card), ADHD first recognized in the 1960s, WHO coordinating the US-UK project, SCAN expansion, CMAT expansion, RDoC construct lists as current, 2017 and 2018 supplement details, 1,921 participants.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

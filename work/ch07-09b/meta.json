@@ -1,0 +1,13 @@
+{
+ "intro": "Electronic care brings people closer to treatment, but each medium loses some clinical information and adds some risk. This entry covers record sharing, privacy, breaches and ransomware, and the clinical uses and limits of email, video and virtual reality. It then turns to consent, honest records, problematic internet use and the evidence for care at a distance.",
+ "objectives": [
+  "Recognize copy-and-paste, autopopulate and other record errors before they cause harm",
+  "Explain how HIPAA complaints are handled in the United States and when a case becomes criminal",
+  "Distinguish a data breach from ransomware and from a targeted attack on one record",
+  "Choose among email, video, virtual reality and in-person care, and name who may not be suited to virtual reality",
+  "Obtain consent for electronic treatment that covers data storage, limits and hacking",
+  "Assess problematic internet use and screen for the disorders that often come with it",
+  "Summarize the evidence for telepsychiatry, online CBT, virtual reality and electronic records"
+ ],
+ "seed": "c"
+}

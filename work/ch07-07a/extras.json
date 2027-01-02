@@ -1,0 +1,238 @@
+{
+ "intro": "Quantitative EEG (qEEG) measures the power and connectivity of brain rhythms and compares them with norms for age. Researchers use it to map probable sources, look for patterns linked to diagnoses and search for subtypes that respond differently to treatment. It remains a research tool in psychiatry: diagnosis, including that of ADHD, rests on clinical evaluation.",
+ "objectives": [
+  "Explain what qEEG adds to visual reading of the EEG",
+  "Describe the steps that turn a clean EEG into Z scores and multivariate scores",
+  "Read a qEEG color map and its main measure sets",
+  "Explain how the thalamus, cortex and limbic system produce and change EEG rhythms",
+  "Describe source localization and its limits",
+  "Distinguish classifiers from cluster analysis",
+  "Judge the evidence for the theta/beta ratio and neurofeedback in ADHD"
+ ],
+ "summary": "How qEEG turns brain rhythms into age-based scores, maps and probable sources, what research has found in dementia, concussion, psychosis and ADHD, and why it is not accepted for psychiatric diagnosis.",
+ "short": "qEEG: Methods and Diagnosis",
+ "glossary": [
+  [
+   "qEEG",
+   "Quantitative electroencephalography: computer analysis that turns the raw EEG into numbers and compares them with norms.",
+   "Section 7.7a"
+  ],
+  [
+   "10/20 system",
+   "The standard way to place 19 scalp electrodes at set percentages of arcs across the head.",
+   "Section 7.7a"
+  ],
+  [
+   "Absolute power",
+   "The amount of EEG power in a frequency band at one electrode.",
+   "Section 7.7a"
+  ],
+  [
+   "Relative power",
+   "The percentage of total EEG power that falls in one band.",
+   "Section 7.7a"
+  ],
+  [
+   "Coherence",
+   "A connectivity measure of how well activity in two regions is synchronized.",
+   "Section 7.7a"
+  ],
+  [
+   "Ground state",
+   "The stable resting pattern of brain electrical activity, held in place by a genetically based homeostatic system.",
+   "Section 7.7a"
+  ],
+  [
+   "Default mode network",
+   "The brain system that is active when a person is not attending to the outside world.",
+   "Section 7.7a"
+  ],
+  [
+   "Z score",
+   "The distance of a value from the norm for age, in standard deviations.",
+   "Section 7.7a"
+  ],
+  [
+   "Mahalanobis distance",
+   "A combined score of several features that corrects for features that correlate with each other.",
+   "Section 7.7a"
+  ],
+  [
+   "Maturational lag",
+   "A pattern that would be normal in a younger child but is late for the patient's age.",
+   "Section 7.7a"
+  ],
+  [
+   "Developmental deviation",
+   "A pattern that would not be normal at any age.",
+   "Section 7.7a"
+  ],
+  [
+   "Nucleus reticularis",
+   "A shell around much of the thalamus that releases GABA and slows the alpha pacemakers.",
+   "Section 7.7a"
+  ],
+  [
+   "Inverse solution",
+   "The calculation that estimates the most probable sources inside the brain from the scalp EEG.",
+   "Section 7.7a"
+  ],
+  [
+   "VARETA",
+   "Variable Resolution Electromagnetic Tomographic Analysis, a source imaging method with voxel norms.",
+   "Section 7.7a"
+  ],
+  [
+   "sLORETA",
+   "Standardized Low-Resolution Brain Electrical Tomography, a source imaging method with voxel norms.",
+   "Section 7.7a"
+  ],
+  [
+   "Region of interest",
+   "A brain area, chosen by anatomy or by significance, whose voxel values are summed up into one score.",
+   "Section 7.7a"
+  ],
+  [
+   "Cluster analysis",
+   "A method that searches for subtypes inside one diagnosis.",
+   "Section 7.7a"
+  ],
+  [
+   "Theta/beta ratio",
+   "A measure that rises when theta power increases and beta power decreases; it is not a reliable diagnostic marker of ADHD.",
+   "Section 7.7a"
+  ],
+  [
+   "Alpha reactivity",
+   "The change in alpha activity between eyes closed and eyes open.",
+   "Section 7.7a"
+  ],
+  [
+   "Neurofeedback",
+   "A nondrug treatment based on qEEG that has been tried in ADHD.",
+   "Section 7.7a"
+  ]
+ ],
+ "lookalike": {
+  "id": "qeegtools-0707a",
+  "title": "Classifier, cluster analysis or source localization",
+  "summary": "Three qEEG analyses that answer different questions: which group, which subtype, and where in the brain.",
+  "items": [
+   "Classifier",
+   "Cluster analysis",
+   "Source localization"
+  ],
+  "rows": [
+   [
+    "Question",
+    "Which known group does this person fit?",
+    "Are there subtypes inside one diagnosis?",
+    "Where in the brain does the activity arise?"
+   ],
+   [
+    "Starts from",
+    "Groups whose diagnoses are already known",
+    "Patients who look alike clinically",
+    "Scalp voltages or Z scores and an average MRI atlas"
+   ],
+   [
+    "Typical tools",
+    "Discriminant analysis, genetic algorithm, logistic regression, support vector machine",
+    "Cluster analysis of qEEG features",
+    "Inverse solution with VARETA or sLORETA"
+   ],
+   [
+    "Gives",
+    "Probability of belonging to a group",
+    "Subtypes (phenotypes)",
+    "Low-resolution three-dimensional image"
+   ],
+   [
+    "Example",
+    "Concussion biomarker built mainly on connectivity",
+    "Six clusters among 377 patients with psychosis",
+    "Theta excess in the hippocampal region in Alzheimer disease"
+   ],
+   [
+    "Main limit",
+    "Not a stand-alone diagnostic test",
+    "Link to treatment response in ADHD is preliminary",
+    "Shows the most probable source, not the patient's own anatomy"
+   ]
+  ],
+  "keys": [
+   "Diagnoses **known** at the start: **classifier**. Subtypes **unknown** at the start: **cluster analysis**.",
+   "A question about **where** calls for **source localization**.",
+   "None of the three replaces **clinical evaluation**."
+  ],
+  "links": [
+   {
+    "ch": "ch07-07a",
+    "sec": "s0707a-b1",
+    "label": "Multivariate scores and the brain signal space"
+   },
+   {
+    "ch": "ch07-07a",
+    "sec": "s0707a-b2",
+    "label": "From scalp to brain: qEEG tomographic images"
+   },
+   {
+    "ch": "ch07-07a",
+    "sec": "s0707a-b5",
+    "label": "Subtypes inside one diagnosis"
+   }
+  ]
+ },
+ "pretest": [
+  "c0707a-aa02",
+  "c0707a-aa15",
+  "c0707a-aa20",
+  "c0707a-aa25",
+  "c0707a-bb01",
+  "c0707a-bb08",
+  "c0707a-bb20",
+  "c0707a-bb24"
+ ],
+ "visual": {
+  "sec": "s0707a-a1",
+  "block": {
+   "type": "chronology",
+   "title": "From the first human EEG to today's evidence on qEEG",
+   "events": [
+    {
+     "year": 1924,
+     "label": "Hans Berger makes the first human EEG recording"
+    },
+    {
+     "year": 1929,
+     "label": "Berger publishes the recording"
+    },
+    {
+     "year": 1970,
+     "label": "Around this year, computers begin to record and analyze EEG"
+    },
+    {
+     "year": 1980,
+     "label": "The New York University qEEG database begins; it runs to 2015"
+    },
+    {
+     "year": 1997,
+     "label": "Neurology and neurophysiology bodies call qEEG investigational for psychiatric disorders"
+    },
+    {
+     "year": 2013,
+     "label": "FDA clears a theta/beta ratio device as an aid beside a full ADHD evaluation"
+    },
+    {
+     "year": 2016,
+     "label": "American Academy of Neurology advises against using the ratio to confirm ADHD outside research"
+    },
+    {
+     "year": 2025,
+     "label": "Meta-analysis of 38 trials finds no neurofeedback benefit on probably blinded ratings"
+    }
+   ],
+   "note": "Dates from 1924, 1929, 1997, 2013, 2016 and 2025 are in the update boxes of this entry."
+  }
+ }
+}

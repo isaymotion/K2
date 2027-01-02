@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s0902a-b2",
+  "old_fact": "First 2009 compared DSM-5 with ICD-11",
+  "new_fact": "DSM-IV-TR with ICD-10 DCR. hy0902a-b2, c0902a-bb08, f0902a-bb05, f0902a-bb06 must name the right editions",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0902a-b2",
+  "old_fact": "clinicians abroad use DSM more than ICD",
+  "new_fact": "about 70 percent of psychiatrists worldwide used ICD-10 most (2011). hy0902a-b2 and d0902a-bb07 must follow this; the guide sentence gives the corrected direction with \"(see the update)\"",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0902a-b4",
+  "old_fact": "CDDG as the manual title",
+  "new_fact": "final title CDDR (March 8, 2024); cards say \"CDDR (drafts: CDDG)\"",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented illustrative cases that are not in the source must be cut unless they use only facts from the source and are labelled as examples. In particular: 28 disorders in the primary care version, F50.01 and F50.02 as billable codes, ICD-10 codes never longer than four characters, ICD-10 approved in 1992 (say \"1990s\"), first Farr revision 1865, ICD-9-CM dating, TAG-MND name and 2007, GSPN, prototype matching as the ICD-11 method (not how ICD-11 is applied: no case may key it as current practice).",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

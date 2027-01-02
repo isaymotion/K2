@@ -1,0 +1,195 @@
+{
+ "intro": "DSM-5 drew strong public criticism over the growing number of diagnoses, the global spread of its categories and possible conflicts of interest. Brain-circuit models, RDoC and the dimensional parts of ICD-11 and DSM-5 offer other ways to describe mental disorders. This entry sets out both sides of these debates, the changes made to the manual since 2013, and what the history of diagnosis can teach.",
+ "objectives": [
+  "Explain how splitting of older disorders accounts for most of the growth in DSM diagnoses",
+  "Describe the main criticisms of the personality and sexual disorder categories",
+  "Identify conflicts of interest in diagnostic manuals and the minimum safeguard against them",
+  "Describe the purpose, domains and matrix of RDoC, and state why it is not used to diagnose patients",
+  "Summarize the arguments for and against RDoC and the NIMH and APA joint statement",
+  "Compare categorical diagnosis with the dimensional approaches in ICD-11 and DSM-5 Section III",
+  "Match Wernicke, Kraepelin, Jaspers and Wing to their ideas about diagnosis"
+ ],
+ "summary": "Criticism of DSM-5, conflicts of interest, brain circuits and RDoC, dimensional diagnosis in ICD-11 and the AMPD, updates up to DSM-5-TR, and lessons from the history of diagnosis.",
+ "short": "DSM-5 Debates and RDoC",
+ "glossary": [
+  [
+   "Medicalization",
+   "The growing treatment of ordinary parts of daily life as medical problems.",
+   "Section 9.1b"
+  ],
+  [
+   "Splitting",
+   "Dividing a traditional group of disorders into many subtypes, the main reason the number of DSM diagnoses has grown.",
+   "Section 9.1b"
+  ],
+  [
+   "Globalization of diagnosis",
+   "The spread of diagnostic categories from one country to others, which may change what is recognized there.",
+   "Section 9.1b"
+  ],
+  [
+   "Transparency policy",
+   "A rule that every possible conflict of interest is fully disclosed, the minimum safeguard for an expert panel.",
+   "Section 9.1b"
+  ],
+  [
+   "Research Domain Criteria (RDoC)",
+   "The NIMH dimensional framework for research on mental disorders, based on functions and not on symptom-based diagnoses.",
+   "Section 9.1b"
+  ],
+  [
+   "Construct",
+   "A specified dimension of function that forms a row of the RDoC matrix.",
+   "Section 9.1b"
+  ],
+  [
+   "Subconstruct",
+   "A narrower part of an RDoC construct.",
+   "Section 9.1b"
+  ],
+  [
+   "Domain",
+   "A group of related RDoC constructs, such as the cognitive systems.",
+   "Section 9.1b"
+  ],
+  [
+   "Unit of analysis",
+   "A class of variable, such as genes, circuits or self-reports, that forms a column of the RDoC matrix.",
+   "Section 9.1b"
+  ],
+  [
+   "Task paradigm",
+   "A standard laboratory test recommended for measuring an RDoC construct.",
+   "Section 9.1b"
+  ],
+  [
+   "Alternative model for personality disorders (AMPD)",
+   "The dimensional personality disorder model placed in Section III of DSM-5.",
+   "Section 9.1b"
+  ],
+  [
+   "AMPD criterion A",
+   "The level of personality functioning.",
+   "Section 9.1b"
+  ],
+  [
+   "AMPD criterion B",
+   "Maladaptive personality traits.",
+   "Section 9.1b"
+  ],
+  [
+   "PTSD Checklist (PCL)",
+   "A PTSD checklist with an older version, the PCL-C, and a DSM-5 version, the PCL-5.",
+   "Section 9.1b"
+  ],
+  [
+   "Present State Examination (PSE)",
+   "A semistructured interview developed by John Wing that describes symptoms and syndromes in detail and needs considerable training.",
+   "Section 9.1b"
+  ],
+  [
+   "Omics",
+   "Genomics, proteomics and metabolomics.",
+   "Section 9.1b"
+  ]
+ ],
+ "lookalike": {
+  "id": "systems-0901b",
+  "title": "DSM-5, RDoC and ICD-11: which system does what?",
+  "summary": "Three systems that all mention dimensions but differ in purpose and in where the dimensions sit.",
+  "items": [
+   "DSM-5",
+   "RDoC",
+   "ICD-11"
+  ],
+  "rows": [
+   [
+    "Main use",
+    "Clinical practice",
+    "Research design",
+    "Published classification, in effect since January 1, 2022 (see the update)"
+   ],
+   [
+    "Basic structure",
+    "Mainly categories, with some dimensions",
+    "Dimensions from normal to abnormal",
+    "Moving toward dimensions"
+   ],
+   [
+    "What is rated on dimensions",
+    "Personality pathology, in the alternative model",
+    "Functions such as acute threat, across units of analysis",
+    "Symptoms in psychotic disorders; personality disorder"
+   ],
+   [
+    "Where the dimensional part sits",
+    "Section III, outside the main body",
+    "The whole framework",
+    "Within the classification itself"
+   ],
+   [
+    "Used to diagnose patients now?",
+    "Yes",
+    "No",
+    "Yes"
+   ]
+  ],
+  "keys": [
+   "If the question is about **functions, circuits or constructs**, think of **RDoC**, which is for research.",
+   "**ICD-11** replaces the ICD-10 schizophrenia **subtypes** with symptom ratings.",
+   "The dimensional personality model is in **Section III** of DSM-5 but inside ICD-11's own classification."
+  ],
+  "links": [
+   {
+    "ch": "ch09-01b",
+    "sec": "s0901b-a6",
+    "label": "RDoC: origins, purpose and domains"
+   },
+   {
+    "ch": "ch09-01b",
+    "sec": "s0901b-a10",
+    "label": "ICD-11 and dimensional classification"
+   }
+  ]
+ },
+ "pretest": [
+  "c0901b-aa01",
+  "c0901b-aa10",
+  "c0901b-aa12",
+  "c0901b-aa16",
+  "c0901b-aa20",
+  "c0901b-aa28",
+  "c0901b-bb06",
+  "c0901b-bb14"
+ ],
+ "visual": {
+  "sec": "s0901b-a6",
+  "block": {
+   "type": "chronology",
+   "title": "RDoC and the DSM, 2009 to 2022",
+   "events": [
+    {
+     "year": 2009,
+     "label": "The NIMH launches RDoC"
+    },
+    {
+     "year": 2013,
+     "label": "DSM-5 is published; RDoC comes to wide notice through the NIMH Director's blog"
+    },
+    {
+     "year": 2018,
+     "label": "The RDoC positive valence domain is reorganized"
+    },
+    {
+     "year": 2019,
+     "label": "RDoC gains a sensorimotor domain"
+    },
+    {
+     "year": 2022,
+     "label": "DSM-5-TR is published in March"
+    }
+   ],
+   "note": "The NIMH and the APA called the two systems complementary, not competing."
+  }
+ }
+}

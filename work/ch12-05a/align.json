@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1205a-a2",
+  "old_fact": "pooled twin concordance from older studies",
+  "new_fact": "label as older; 33 percent and 7 percent in the 2018 register. d1205a-aa10, f1205a-aa07, hy1205a-a2 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1205a-a4",
+  "old_fact": "24 percent of variance explained",
+  "new_fact": "UNVERIFIED scale: no card or hy uses the percentage (d1205a-aa18, hy1205a-a4)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1205a-a1",
+  "old_fact": "primary = universal, secondary = selective, tertiary = indicated",
+  "new_fact": "UNVERIFIED pairing: remove it from d1205a-aa05, c1205a-aa05, hy1205a-a1; test another fact",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: ruptured membranes odds ratios, adoption percentages, two thirds of associations shared, 9 percent confidence interval (write 95%), 15 percent base rate explanation, tenfold family cannabis figure, migration ratios as older values, no self-medication, predictive value 1.27 percent.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

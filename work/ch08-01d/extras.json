@@ -1,0 +1,238 @@
+{
+ "intro": "Psychiatric illness shows itself in the body, in behavior, in relationships and in movement. Learn to read changes in sleep, appetite, energy, sexual drive and appearance, and to sort out aggression, self-injury and disturbed affect. Personality patterns, family systems and abnormal illness behavior follow, then the motor signs: catatonia, tics, drug-induced movement disorders, seizure-like events and compulsions.",
+ "objectives": [
+  "Recognize the main disturbances of sleep, appetite, energy and sexual drive, and separate psychiatric, medical and drug causes",
+  "Use appearance as a clue and test it against the history and mental status examination",
+  "Describe the continuum of aggression and the different routes to violence across disorders",
+  "Distinguish flat, inappropriate, labile and defensive affect, anhedonia and alexithymia",
+  "Compare personality traits, the three personality disorder clusters and personality change from frontal lobe damage",
+  "Separate malingering, factitious disorder and the unconscious forms of abnormal illness behavior",
+  "Tell apart catatonic signs, drug-induced movement disorders, neuroleptic malignant syndrome and serotonin syndrome"
+ ],
+ "summary": "Sleep, appetite, energy, sexual and appearance changes; aggression and self-injury; affect, personality, family and illness behavior; catatonia, tics, drug-induced movement disorders and compulsions.",
+ "short": "Somatic, Behavior, Motor Signs",
+ "glossary": [
+  [
+   "Cataplexy",
+   "Sudden loss of muscle strength with collapse while the person stays fully conscious, often set off by laughter.",
+   "Section 8d"
+  ],
+  [
+   "Hypnagogic hallucinations",
+   "Vivid visual experiences that arise while falling asleep.",
+   "Section 8d"
+  ],
+  [
+   "Kleine-Levin syndrome",
+   "Episodes of sleepiness alternating with confusion, ravenous hunger and prolonged sexual activity, typically in young men.",
+   "Section 8d"
+  ],
+  [
+   "Klüver-Bucy syndrome",
+   "Placidity, hypersexuality, hyperorality and increased appetite from bilateral temporal lobe dysfunction.",
+   "Section 8d"
+  ],
+  [
+   "Diogenes syndrome",
+   "Filthy appearance and severe self-neglect without shame in an older person.",
+   "Section 8d"
+  ],
+  [
+   "Irritability",
+   "An unpleasant state of inner unease that does not lessen after an outburst.",
+   "Section 8d"
+  ],
+  [
+   "Displaced rage",
+   "Rage turned on a substitute because it cannot be directed at whoever is causing the frustration.",
+   "Section 8d"
+  ],
+  [
+   "Anhedonia",
+   "Loss of pleasure from activities that are normally enjoyable.",
+   "Section 8d"
+  ],
+  [
+   "Alexithymia",
+   "Trouble identifying, describing and telling apart feelings, or separating them from bodily sensations.",
+   "Section 8d"
+  ],
+  [
+   "Affective lability",
+   "Rapid shifts of emotion, often within seconds to minutes.",
+   "Section 8d"
+  ],
+  [
+   "High expressed emotion",
+   "A family climate of personal criticism and emotional overinvolvement that makes relapse more likely.",
+   "Section 8d"
+  ],
+  [
+   "Abnormal illness behavior",
+   "A lasting, pathologic way of experiencing, judging and reacting to one's own health despite sound professional advice.",
+   "Section 8d"
+  ],
+  [
+   "Astasia-abasia",
+   "A markedly unsteady, nonphysiologic gait seen in conversion disorder.",
+   "Section 8d"
+  ],
+  [
+   "Stereotypy",
+   "A complex, organized gesture or posture repeated again and again that looks aimless but is thought to hold a private meaning.",
+   "Section 8d"
+  ],
+  [
+   "Waxy flexibility",
+   "Staying for a long time in the position the examiner has set.",
+   "Section 8d"
+  ],
+  [
+   "Negativism",
+   "Refusing to act as asked, or resisting when someone else tries to move a limb.",
+   "Section 8d"
+  ],
+  [
+   "Coprolalia",
+   "Sudden outbursts of obscene speech, found in less than one-third of people with Tourette disorder.",
+   "Section 8d"
+  ],
+  [
+   "Akathisia",
+   "Motor restlessness with inner distress, seen mainly with antipsychotics and some antidepressants.",
+   "Section 8d"
+  ],
+  [
+   "Rabbit syndrome",
+   "An uncommon extrapyramidal drug effect with fast, regular chewing movements that spare the tongue.",
+   "Section 8d"
+  ],
+  [
+   "Bruxism",
+   "Long-term jaw clenching, which can damage tooth enamel and the temporomandibular joint.",
+   "Section 8d"
+  ]
+ ],
+ "lookalike": {
+  "id": "eps-0801d",
+  "title": "Drug-induced movement disorders side by side",
+  "summary": "Four antipsychotic-related movement disorders that are easily confused, sorted by setting, body part and inner experience.",
+  "items": [
+   "Acute dystonia",
+   "Akathisia",
+   "Tardive dyskinesia",
+   "Rabbit syndrome"
+  ],
+  "rows": [
+   [
+    "What you see",
+    "Muscle spasm: twisted neck, eyes forced upward",
+    "Pacing, rocking from foot to foot, crossing and uncrossing the legs",
+    "Tongue thrusting, lip smacking, chewing, writhing fingers",
+    "Rapid, regular chewing"
+   ],
+   [
+    "Typical setting",
+    "Young male, soon after a conventional antipsychotic is started or raised",
+    "Antipsychotic or some antidepressants",
+    "Usually years of antipsychotic use",
+    "An uncommon extrapyramidal drug effect"
+   ],
+   [
+    "Main body part",
+    "Head or neck",
+    "Legs and whole body",
+    "Face, especially mouth and lips",
+    "Mouth, with the tongue spared"
+   ],
+   [
+    "Rhythm",
+    "Intermittent or sustained spasm",
+    "Restless and hard to stop",
+    "Slower and less regular than rabbit syndrome",
+    "Faster and more regular"
+   ],
+   [
+    "Easily mistaken for",
+    "A neurologic cause of dystonia",
+    "Anxiety from the primary illness",
+    "Rabbit syndrome",
+    "Tardive dyskinesia"
+   ]
+  ],
+  "keys": [
+   "**Timing** comes first: soon after a start or dose increase suggests dystonia, and years of use suggests tardive dyskinesia.",
+   "**Ask about inner restlessness**: present in akathisia, denied in pseudoakathisia.",
+   "**Look at the tongue**: still in rabbit syndrome, often thrusting in tardive dyskinesia."
+  ],
+  "links": [
+   {
+    "ch": "ch08-01d",
+    "sec": "s0801d-c3",
+    "label": "Dystonia, akathisia, tardive dyskinesia and rabbit syndrome"
+   }
+  ]
+ },
+ "pretest": [
+  "c0801d-aa06",
+  "c0801d-aa10",
+  "c0801d-aa23",
+  "c0801d-bb07",
+  "c0801d-bb13",
+  "c0801d-bb22",
+  "c0801d-cc12",
+  "c0801d-cc18"
+ ],
+ "visual": {
+  "sec": "s0801d-c4",
+  "block": {
+   "type": "heatmap",
+   "title": "NMS and serotonin syndrome: which signs separate them",
+   "cols": [
+    "Rigidity",
+    "Mutism",
+    "Myoclonus",
+    "Hyperreflexia",
+    "Shivering",
+    "Fever",
+    "Sweating",
+    "Confusion or delirium"
+   ],
+   "rows": [
+    {
+     "label": "NMS",
+     "v": [
+      3,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Serotonin syndrome",
+     "v": [
+      0,
+      0,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Not a typical feature",
+    "Found in both",
+    "Seen in this syndrome only",
+    "Key sign for this syndrome"
+   ],
+   "note": "Fever, sweating and a changed mental state do not separate the two. Use the drug history and the muscle signs."
+  }
+ }
+}

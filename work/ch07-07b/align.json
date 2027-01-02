@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s0707b-a7",
+  "old_fact": "neurofeedback supported for ADHD",
+  "new_fact": "no benefit on probably blinded ratings (Westwood 2025). d0707b-aa23 and hy0707b-a7 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0707b-b6",
+  "old_fact": "qEEG ready for clinical use",
+  "new_fact": "investigational for psychiatric diagnosis; no card keys it as standard practice",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0707b-b4",
+  "old_fact": "locus ceruleus releases serotonin and dopamine; ACH is an adrenal hormone released with norepinephrine",
+  "new_fact": "UNVERIFIED and wrong by standard anatomy: cut both statements from the guide text, and replace f0707b-bb14 and d0707b-bb18 with other facts",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: chronic pain in 35 percent, vast majority depressed, gamma loss with any anesthetic, prediction above 90 percent, key-lock in OCD, methylphenidate 10 mg test dose, microstate figures, gamma coherence as essential for consciousness, oxyhemoglobin.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

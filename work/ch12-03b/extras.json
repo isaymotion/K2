@@ -1,0 +1,214 @@
+{
+ "intro": "Schizophrenia follows a different course in different settings, and its burden reaches far beyond psychotic symptoms. Physical illness, substance use, suicide and victimization shorten or damage many lives, while lost work and family care make up much of the cost. Most people at clinical high risk never develop psychosis, but early recognition and early treatment improve outcome for those who do.",
+ "objectives": [
+  "Discuss possible reasons why the outcome of schizophrenia varies between developing and developed countries",
+  "Recognize the physical illnesses and substance use disorders that commonly accompany schizophrenia",
+  "Explain excess mortality and identify the periods and patient features that carry high suicide risk",
+  "Present violent offending and victimization together, without stigma",
+  "Apply the three clinical high-risk routes and counsel families about conversion to psychosis",
+  "Classify the direct and indirect costs of schizophrenia and describe the load carried by families",
+  "Describe how a shorter duration of untreated psychosis and coordinated specialty care improve outcome"
+ ],
+ "summary": "Why outcome varies, medical and substance comorbidity, excess mortality and suicide, offending and victimization, clinical high risk, psychotic experiences, costs, and early treatment.",
+ "short": "Schizophrenia burden II",
+ "glossary": [
+  [
+   "Expressed emotion (EE)",
+   "A feature of the family environment that predicts psychotic relapse over the short term.",
+   "Section 12.3b"
+  ],
+  [
+   "Murphy's criteria",
+   "Four features of stress that evokes schizophrenia: a demand to act, unclear information, persistence and no escape route.",
+   "Section 12.3b"
+  ],
+  [
+   "Standardized mortality ratio (SMR)",
+   "Deaths observed in a group compared with the deaths expected in the general population.",
+   "Section 12.3b"
+  ],
+  [
+   "22q11.2 deletion syndrome",
+   "A genetic syndrome, also called DiGeorge syndrome, in which about 25 percent of people have schizophrenia.",
+   "Section 12.3b"
+  ],
+  [
+   "Clinical high risk (CHR)",
+   "A state that may come before psychosis, reached through attenuated symptoms, brief intermittent psychosis, or genetic risk with functional decline.",
+   "Section 12.3b"
+  ],
+  [
+   "Attenuated psychotic symptoms (APS)",
+   "The clinical high-risk route based on weakened, subthreshold psychotic symptoms.",
+   "Section 12.3b"
+  ],
+  [
+   "Genetic risk and deterioration (GRD)",
+   "The clinical high-risk route based on genetic risk together with a marked drop in psychosocial functioning.",
+   "Section 12.3b"
+  ],
+  [
+   "Basic symptoms",
+   "Subjective disturbances in thinking, perception, attention, speech, drive and stress tolerance that may mark an earlier prodromal state.",
+   "Section 12.3b"
+  ],
+  [
+   "Psychotic experience (PE)",
+   "A subthreshold psychotic phenomenon reported by people who may never have a psychotic disorder.",
+   "Section 12.3b"
+  ],
+  [
+   "Direct nonmedical costs",
+   "Transport, food and lodging for health visits, and social services.",
+   "Section 12.3b"
+  ],
+  [
+   "Indirect costs",
+   "Lost productivity from illness and early death, in patients or caregivers.",
+   "Section 12.3b"
+  ],
+  [
+   "Funding imbalance effect",
+   "The finding that fewer than 50 percent of patients account for 97 percent of lifetime costs.",
+   "Section 12.3b"
+  ],
+  [
+   "Social breakdown syndrome",
+   "Gruenberg's term for a cluster of secondary impairments with loss of support networks and poor quality of life.",
+   "Section 12.3b"
+  ],
+  [
+   "Duration of untreated psychosis (DUP)",
+   "The time a person has psychosis before treatment; WHO recommends 12 weeks or lower.",
+   "Section 12.3b"
+  ],
+  [
+   "Coordinated specialty care (CSC)",
+   "An early psychosis service that combines psychotherapy, medication, family support, case management, and work and school support.",
+   "Section 12.3b"
+  ]
+ ],
+ "lookalike": {
+  "id": "la-risk-states-1203b",
+  "title": "Four states below or before psychotic disorder",
+  "summary": "Attenuated symptoms, genetic risk with decline, basic symptoms and psychotic experiences in the community overlap in name but differ in what you look for.",
+  "items": [
+   "Attenuated symptoms (APS)",
+   "Genetic risk with decline (GRD)",
+   "Basic symptoms",
+   "Community psychotic experiences"
+  ],
+  "rows": [
+   [
+    "Key feature",
+    "Attenuated psychotic symptoms",
+    "Genetic risk plus marked drop in functioning",
+    "Subjective changes in thinking, perception, attention and drive",
+    "Subthreshold experiences reported in surveys"
+   ],
+   [
+    "Meets CHR criteria alone?",
+    "Yes",
+    "Yes",
+    "No, a separate approach",
+    "No, not by itself"
+   ],
+   [
+    "How it is found",
+    "CAARMS or SIPS interview",
+    "CAARMS or SIPS interview",
+    "Basic symptom criteria",
+    "Population questionnaires"
+   ],
+   [
+    "What it may mean",
+    "Raised risk, but most do not convert",
+    "Raised risk, but most do not convert",
+    "May mark an earlier prodromal state",
+    "Vulnerability to mood, anxiety, substance use and psychotic disorders"
+   ]
+  ],
+  "keys": [
+   "Functional decline plus **genetic risk** can meet criteria even **without** psychotic symptoms.",
+   "**Basic symptoms** are private and subjective, and may come **earlier** than CHR symptoms.",
+   "**Help-seeking** people with CHR convert more often than people with CHR found in the **general population**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-03b",
+    "sec": "s1203b-a6",
+    "label": "Clinical high risk for psychosis"
+   },
+   {
+    "ch": "ch12-03b",
+    "sec": "s1203b-a7",
+    "label": "Psychotic experiences in the general population"
+   }
+  ]
+ },
+ "pretest": [
+  "c1203b-aa01",
+  "c1203b-aa06",
+  "c1203b-aa10",
+  "c1203b-aa14",
+  "c1203b-aa20",
+  "c1203b-aa25",
+  "c1203b-aa32",
+  "c1203b-aa37"
+ ],
+ "visual": {
+  "sec": "s1203b-a3",
+  "block": {
+   "type": "heatmap",
+   "title": "Substance use disorders in schizophrenia: pooled prevalence",
+   "cols": [
+    "Overall prevalence"
+   ],
+   "rows": [
+    {
+     "label": "Any substance use disorder",
+     "v": [
+      3
+     ]
+    },
+    {
+     "label": "Illicit drug use disorder",
+     "v": [
+      2
+     ]
+    },
+    {
+     "label": "Cannabis use disorder",
+     "v": [
+      2
+     ]
+    },
+    {
+     "label": "Alcohol use disorder",
+     "v": [
+      2
+     ]
+    },
+    {
+     "label": "Stimulant use disorder",
+     "v": [
+      1
+     ]
+    },
+    {
+     "label": "Opioid use disorder",
+     "v": [
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "None",
+    "Under 0.10",
+    "0.10 to 0.30",
+    "Over 0.30"
+   ],
+   "note": "Pooled from 123 studies published between 1990 and 2017. Exact values are in the prevalence table."
+  }
+ }
+}

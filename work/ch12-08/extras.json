@@ -1,0 +1,244 @@
+{
+ "intro": "Functional MRI shows which brain circuits work differently in groups of people with schizophrenia. This entry starts with the BOLD signal, perfusion imaging, study designs and statistics, and then the confounds that can mislead a reader. It goes on to findings in memory, sensory processing, emotion, medication, genetics and clinical risk. All of the results are group differences, and none is a test for one patient.",
+ "objectives": [
+  "Explain how the BOLD signal arises and how arterial spin labeling differs from it",
+  "Compare block and event-related designs and choose the one that fits a clinical question",
+  "Judge an fMRI report by its motion checks, statistical threshold, sample, medication and task performance",
+  "Describe the changes in frontotemporal activation and connectivity during memory tasks in schizophrenia",
+  "Contrast top-down and bottom-up limbic activation and link them to errors with threat faces",
+  "Discuss the limits of medication and candidate-gene imaging studies",
+  "Counsel families on what fMRI can and cannot show about the risk of psychosis"
+ ],
+ "summary": "How fMRI works, what can confound it, and what group studies show in schizophrenia and clinical risk: memory, emotion, connectivity, medication and genes.",
+ "short": "Functional Imaging",
+ "glossary": [
+  [
+   "BOLD imaging",
+   "Blood oxygenation level-dependent fMRI, in which a local fall in deoxyhemoglobin makes an active region look brighter.",
+   "Section 12.8"
+  ],
+  [
+   "Arterial spin labeling (ASL)",
+   "A perfusion method that magnetically tags the person's own arterial water and reports blood flow in mL/100 g/min.",
+   "Section 12.8"
+  ],
+  [
+   "Block design",
+   "A layout in which trials of one condition run together and their signal is summed over 20 seconds to minutes.",
+   "Section 12.8"
+  ],
+  [
+   "Event-related design",
+   "A layout with mixed stimuli in which the response is time-locked to each stimulus, so correct and incorrect trials can be separated.",
+   "Section 12.8"
+  ],
+  [
+   "Region-of-interest analysis",
+   "A measure of percentage signal change in chosen nodes of a hypothesized network.",
+   "Section 12.8"
+  ],
+  [
+   "Functional connectivity",
+   "The correlation over time of neural activity in different brain regions.",
+   "Section 12.8"
+  ],
+  [
+   "Graph theory",
+   "A way to study the brain as nodes joined by edges, within and between networks.",
+   "Section 12.8"
+  ],
+  [
+   "Community structure",
+   "How nodes group together in a network, including modularity and cohesiveness.",
+   "Section 12.8"
+  ],
+  [
+   "Habituation",
+   "Fading of a response with repetition, as when the amygdala signal drops quickly in passive viewing.",
+   "Section 12.8"
+  ],
+  [
+   "Endophenotype",
+   "An intermediate trait that can be measured and that serves as a marker related to illness.",
+   "Section 12.8"
+  ],
+  [
+   "Oddball task",
+   "A task that hides rare targets and unexpected novel items in a run of common stimuli.",
+   "Section 12.8"
+  ],
+  [
+   "Social cognition",
+   "The mental processes used to perceive, interpret and respond to social information.",
+   "Section 12.8"
+  ],
+  [
+   "Top-down activation",
+   "Brain activity driven by the task, such as naming an emotion.",
+   "Section 12.8"
+  ],
+  [
+   "Bottom-up activation",
+   "Brain activity driven by the stimulus itself, such as an angry or fearful face.",
+   "Section 12.8"
+  ],
+  [
+   "Structural equation modeling",
+   "A method that tests whether a causal model linking brain regions is rejected by the data.",
+   "Section 12.8"
+  ],
+  [
+   "COMT",
+   "Catechol-O-methyltransferase, an enzyme that breaks down dopamine.",
+   "Section 12.8"
+  ],
+  [
+   "Neuronal plasticity",
+   "The ability of neurons to change with activity in molecular, chemical, morphologic or physiologic ways.",
+   "Section 12.8"
+  ]
+ ],
+ "lookalike": {
+  "id": "fmrimethods-1208",
+  "title": "Block, event-related, ASL or connectivity?",
+  "summary": "Four kinds of fMRI result that are easy to mix up. Separate them by what is measured and which question is answered.",
+  "items": [
+   "Block BOLD",
+   "Event-related BOLD",
+   "ASL",
+   "Functional connectivity"
+  ],
+  "rows": [
+   [
+    "What is measured",
+    "Signal summed over a block of trials",
+    "Signal time-locked to each stimulus",
+    "Perfusion of brain tissue",
+    "Correlation of activity between regions over time"
+   ],
+   [
+    "Question answered",
+    "Which regions serve this task?",
+    "Which regions respond to this stimulus?",
+    "How much blood flows to this tissue?",
+    "Which regions rise and fall together?"
+   ],
+   [
+    "Result given as",
+    "Percentage signal change",
+    "Percentage signal change",
+    "mL/100 g/min",
+    "Strength of association"
+   ],
+   [
+    "Correct and incorrect trials",
+    "Mixed together",
+    "Can be separated",
+    "Not its purpose",
+    "Not its purpose"
+   ],
+   [
+    "Example",
+    "Circuit for naming facial emotion",
+    "Limbic response to each fearful face",
+    "Flow map of a healthy person",
+    "Default mode network at rest"
+   ]
+  ],
+  "keys": [
+   "If the report gives **mL/100 g/min**, it is **ASL**.",
+   "If it separates **correct from incorrect** trials, it is **event-related**.",
+   "If it speaks of regions that **fluctuate together**, it is **connectivity**, and this does not prove a direct wire."
+  ],
+  "links": [
+   {
+    "ch": "ch12-08",
+    "sec": "s1208-a2",
+    "label": "The BOLD Signal, Block and Event-Related Designs"
+   },
+   {
+    "ch": "ch12-08",
+    "sec": "s1208-a1",
+    "label": "Why fMRI, and How Perfusion Imaging Differs"
+   },
+   {
+    "ch": "ch12-08",
+    "sec": "s1208-a4",
+    "label": "Connectivity and Graph Theory"
+   }
+  ]
+ },
+ "pretest": [
+  "c1208-aa07",
+  "c1208-aa12",
+  "c1208-aa15",
+  "c1208-aa23",
+  "c1208-aa27",
+  "c1208-bb07",
+  "c1208-bb14",
+  "c1208-bb20"
+ ],
+ "visual": {
+  "sec": "s1208-a8",
+  "block": {
+   "type": "heatmap",
+   "title": "Simple input looks normal, complex input does not",
+   "cols": [
+    "Sensory or association areas",
+    "Motor areas",
+    "Frontal or prefrontal",
+    "Parietal",
+    "Right thalamus"
+   ],
+   "rows": [
+    {
+     "label": "Flashing checkerboard",
+     "v": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Sights and sounds together",
+     "v": [
+      0,
+      0,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Visual oddball: targets",
+     "v": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Visual oddball: novel items",
+     "v": [
+      3,
+      0,
+      3,
+      0,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not reported",
+    "Normal activation",
+    "Reduced activation",
+    "Increased activation"
+   ],
+   "note": "Group findings in schizophrenia. In the visual oddball, the circuits for targets and novel items were themselves underactive, while the areas shown here were overactive."
+  }
+ }
+}

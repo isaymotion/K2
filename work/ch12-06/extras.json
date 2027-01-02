@@ -1,0 +1,244 @@
+{
+ "intro": "No single lesion explains schizophrenia, and the whole brain usually looks normal after death. Careful measurement shows subtle group differences: less neuropil, smaller neurons, altered transmitter systems and disturbed energy use. Genes, environment and timing during brain development appear to shape them. Together they point to reduced connectivity, but none of them is a diagnostic test.",
+ "objectives": [
+  "Describe the gross and microscopic brain findings in schizophrenia and their limits",
+  "Explain why lower prefrontal volume reflects less neuropil and not fewer neurons",
+  "Compare the dopamine evidence from postmortem tissue and from living patients",
+  "Summarize the glutamate, GABA, acetylcholine and adenosine findings",
+  "Outline the changes in glycolysis, the TCA cycle and oxidative phosphorylation",
+  "Explain how genes, environment, epigenetic change and brain maturation may interact",
+  "Counsel patients and families that group findings cannot confirm a diagnosis or assign blame"
+ ],
+ "summary": "Postmortem and molecular findings in schizophrenia: brain regions, transmitter systems, energy use, development, epigenetics and inflammation, and what they can and cannot show.",
+ "short": "Neuropathology of Schizophrenia",
+ "glossary": [
+  [
+   "Neuropil",
+   "The mesh between cell bodies, which includes dendritic trees and axonal arbors.",
+   "Section 12.6"
+  ],
+  [
+   "Gliosis",
+   "A glial change reported in many patients in 1982 that several later studies did not support.",
+   "Section 12.6"
+  ],
+  [
+   "Gyrification",
+   "The folding of the cortex, which is often abnormal in schizophrenia.",
+   "Section 12.6"
+  ],
+  [
+   "Modified dopamine hypothesis",
+   "The view that dopamine is overactive in subcortical regions and underactive in the prefrontal cortex.",
+   "Section 12.6"
+  ],
+  [
+   "Glutamate hypothesis",
+   "The idea, based on the effects of NMDA receptor blockers such as PCP and ketamine, that faulty glutamate signaling contributes to schizophrenia.",
+   "Section 12.6"
+  ],
+  [
+   "Glutamic acid decarboxylase (GAD)",
+   "The enzyme that makes GABA from glutamate; its isoforms are GAD67 (gene GAD1) and GAD65 (gene GAD2).",
+   "Section 12.6"
+  ],
+  [
+   "Adenosine",
+   "A neuromodulator that restrains both glutamate and dopamine signaling through purinergic receptors such as A1 and A2A.",
+   "Section 12.6"
+  ],
+  [
+   "Epiphenomenon",
+   "A change that accompanies the illness, such as compensation, and is not the root problem.",
+   "Section 12.6"
+  ],
+  [
+   "Tricarboxylic acid (TCA) cycle",
+   "The last shared route by which cells oxidize fuel aerobically for energy.",
+   "Section 12.6"
+  ],
+  [
+   "Oxidative phosphorylation",
+   "The mitochondrial process that makes ATP with the electron transport chain and ATP synthase.",
+   "Section 12.6"
+  ],
+  [
+   "Laser capture microdissection",
+   "A method that cuts out chosen cells or layers so that they can be studied alone.",
+   "Section 12.6"
+  ],
+  [
+   "Polygenic risk score (PRS)",
+   "A sum of the risk from many gene variants that estimates overall genetic predisposition.",
+   "Section 12.6"
+  ],
+  [
+   "Copy number variation (CNV)",
+   "A rare type of risk variant with a large effect.",
+   "Section 12.6"
+  ],
+  [
+   "Biotype",
+   "A subgroup of patients defined by neurobiology.",
+   "Section 12.6"
+  ],
+  [
+   "DNA methyltransferases (DNMTs)",
+   "Enzymes that carry out DNA methylation and are overexpressed in prefrontal GABAergic neurons in schizophrenia.",
+   "Section 12.6"
+  ],
+  [
+   "WGCNA",
+   "Weighted gene co-expression network analysis, which finds modules of genes whose expression rises and falls together.",
+   "Section 12.6"
+  ],
+  [
+   "Neurologic soft signs",
+   "Visible deficits in motor coordination, sensory integration and developmental reflexes that suggest abnormal development but are not specific to schizophrenia.",
+   "Section 12.6"
+  ]
+ ],
+ "lookalike": {
+  "id": "transmitters-1206",
+  "title": "Four transmitter systems in schizophrenia",
+  "summary": "Each system is altered in its own way. Match the marker to the system and to the evidence behind it.",
+  "items": [
+   "Dopamine",
+   "Glutamate",
+   "GABA",
+   "Acetylcholine"
+  ],
+  "rows": [
+   [
+    "Main change",
+    "More synthesis, subcortical content and release",
+    "Less AMPA and GluN1",
+    "Less GAD67 messenger RNA",
+    "Fewer nicotinic and muscarinic receptors"
+   ],
+   [
+    "Where",
+    "Subcortical regions high, PFC low",
+    "Hippocampus; GluN1 also in temporal cortex and thalamus",
+    "PFC",
+    "Striatum, thalamus, hippocampus and frontal cortex"
+   ],
+   [
+    "Best evidence",
+    "Imaging in living patients",
+    "Postmortem receptor studies and the effects of NMDA blockers",
+    "Postmortem PFC",
+    "Postmortem receptor studies"
+   ],
+   [
+    "Clinical link",
+    "Positive symptoms; low PFC dopamine with cognitive deficits",
+    "PCP and ketamine can mimic schizophrenia",
+    "Cognitive dysfunction",
+    "Cognition and memory"
+   ],
+   [
+    "Cells or receptors to know",
+    "D2",
+    "NMDA (GluN1)",
+    "Parvalbumin and somatostatin interneurons",
+    "Alpha-7, alpha-4-beta-2, M1 and M4"
+   ]
+  ],
+  "keys": [
+   "**Dopamine** is the one best shown in **living** patients; postmortem tissue gives it little support.",
+   "**Glutamate** findings concern **receptors**; the key **GABA** finding concerns the **enzyme** GAD67.",
+   "**Acetylcholine** is the system with losses in **both** nicotinic and muscarinic receptor families."
+  ],
+  "links": [
+   {
+    "ch": "ch12-06",
+    "sec": "s1206-a6",
+    "label": "Dopamine: Strong in Living Patients, Weak in Postmortem Tissue"
+   },
+   {
+    "ch": "ch12-06",
+    "sec": "s1206-a7",
+    "label": "Glutamate and GABA"
+   },
+   {
+    "ch": "ch12-06",
+    "sec": "s1206-b1",
+    "label": "Acetylcholine, Adenosine and Primary Pathology"
+   }
+  ]
+ },
+ "pretest": [
+  "c1206-aa01",
+  "c1206-aa08",
+  "c1206-aa20",
+  "c1206-aa22",
+  "c1206-bb04",
+  "c1206-bb08",
+  "c1206-bb13",
+  "c1206-bb19"
+ ],
+ "visual": {
+  "sec": "s1206-b6",
+  "block": {
+   "type": "heatmap",
+   "title": "When each step of brain building is active",
+   "cols": [
+    "Second trimester",
+    "First 2 years",
+    "2 to 4 years",
+    "Adolescence",
+    "Third decade"
+   ],
+   "rows": [
+    {
+     "label": "Neuronal migration",
+     "v": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Peak synaptic density",
+     "v": [
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Synaptic pruning",
+     "v": [
+      0,
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Myelination",
+     "v": [
+      0,
+      3,
+      2,
+      2,
+      2
+     ]
+    }
+   ],
+   "legend": [
+    "Not a stated period",
+    "May continue",
+    "Ongoing",
+    "Main period"
+   ],
+   "note": "Normal development. Myelination follows a schedule that differs by region, and the PFC is still myelinating well into the second decade."
+  }
+ }
+}

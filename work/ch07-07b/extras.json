@@ -1,0 +1,225 @@
+{
+ "intro": "Quantitative EEG (qEEG) turns the EEG into numbers that can be compared with a normal ground state. This entry looks at what those numbers show in cognitive decline, chronic pain, psychosis and anesthesia, and how they have been used to study drugs and neurofeedback. It ends with a theory in which consciousness emerges from synchronized activity across the whole brain. qEEG remains investigational for psychiatric diagnosis.",
+ "objectives": [
+  "Recognize the qEEG pattern that accompanies cognitive decline and relate theta power to other imaging",
+  "Explain the thalamocortical dysrhythmia model of neuropathic pain and the evidence for it",
+  "Describe the qEEG subtypes, asymmetry and connectivity changes reported in psychosis",
+  "Trace the steps of the anesthetic cascade and the EEG changes from loss of consciousness to emergence",
+  "Apply the key-lock principle and the test-retest approach of pharmaco-EEG",
+  "Appraise neurofeedback, including the lack of benefit for ADHD on probably blinded ratings",
+  "Summarize how the exogenous, endogenous and modulatory systems are proposed to build conscious experience"
+ ],
+ "summary": "What qEEG shows in dementia, chronic pain, psychosis and anesthesia, how it is used in drug studies and neurofeedback, and a qEEG-based theory of consciousness.",
+ "short": "qEEG II: Uses and Consciousness",
+ "glossary": [
+  [
+   "Subjective cognitive impairment (SCI)",
+   "Memory complaints with no deficit on neurocognitive testing; the stage before mild cognitive impairment.",
+   "Section 7.7b"
+  ],
+  [
+   "Thalamocortical dysrhythmia (TCD)",
+   "A proposed mechanism of neuropathic pain, marked by theta-band overactivity in the thalamus and other pain matrix regions.",
+   "Section 7.7b"
+  ],
+  [
+   "Coherence",
+   "How closely activity in two brain regions moves together.",
+   "Section 7.7b"
+  ],
+  [
+   "Phase-locking",
+   "A number that expresses how well separate neuronal systems are synchronized in time.",
+   "Section 7.7b"
+  ],
+  [
+   "Anesthetic cascade",
+   "A theory in which general anesthesia blocks thalamocortical reverberation and uncouples frontal from posterior regions in a series of steps.",
+   "Section 7.7b"
+  ],
+  [
+   "Pharmaco-EEG",
+   "The study of how drugs change the EEG, including dose, timing and size of effect.",
+   "Section 7.7b"
+  ],
+  [
+   "Key-lock principle",
+   "Choosing a drug that shifts a normal person's EEG in the direction opposite to the patient's deviation.",
+   "Section 7.7b"
+  ],
+  [
+   "Neurofeedback (NFB)",
+   "Operant conditioning of the brain's electrical activity.",
+   "Section 7.7b"
+  ],
+  [
+   "Ground state",
+   "The brain's stable, homeostatically regulated resting electrical pattern.",
+   "Section 7.7b"
+  ],
+  [
+   "Perceptual frame",
+   "One moment of subjective experience, about 80 to 100 milliseconds long.",
+   "Section 7.7b"
+  ],
+  [
+   "Microstate",
+   "A scalp voltage pattern that holds briefly and then gives way to another.",
+   "Section 7.7b"
+  ],
+  [
+   "Global field power (GFP)",
+   "How much local voltages vary around the average for the whole scalp.",
+   "Section 7.7b"
+  ],
+  [
+   "Multiplexing",
+   "The proposal that each sense uses many parallel channels whose frames start at slightly different times.",
+   "Section 7.7b"
+  ],
+  [
+   "Remembered present",
+   "An instant of experience in which the present is joined with selected parts of the past.",
+   "Section 7.7b"
+  ],
+  [
+   "Mental chronometry",
+   "The timing of mental steps, marked by successive ERP peaks.",
+   "Section 7.7b"
+  ],
+  [
+   "Binding problem",
+   "The question of how scattered fragments of perception become one whole moment of experience.",
+   "Section 7.7b"
+  ],
+  [
+   "Coincidence detector",
+   "A pyramidal neuron that registers present and past input together.",
+   "Section 7.7b"
+  ]
+ ],
+ "lookalike": {
+  "id": "systems-0707b",
+  "title": "Exogenous, endogenous or state modulation?",
+  "summary": "Three systems are proposed to build each conscious moment. Separate them by what they carry and where they act.",
+  "items": [
+   "Exogenous system",
+   "Endogenous system",
+   "State modulation system"
+  ],
+  "rows": [
+   [
+    "What it carries",
+    "The environment, encoded by several senses",
+    "The most relevant and salient memories",
+    "Autonomic balance, endocrine and adrenal activity"
+   ],
+   [
+    "Where it acts",
+    "Basal dendrites of pyramidal neurons",
+    "Apical dendrites of pyramidal neurons",
+    "Both levels, through interneurons"
+   ],
+   [
+    "How it works",
+    "Splits an event into features, then recombines them",
+    "Auto-associative readout: likeness brings back a stored copy",
+    "Shifts firing thresholds to weigh reality against the past"
+   ],
+   [
+    "Interneurons that tune it",
+    "Fast-spiking basket cells",
+    "Low threshold spiking basket cells",
+    "It is made of interneurons itself"
+   ],
+   [
+    "If it fails",
+    "The present is taken in wrongly",
+    "Memories are brought back wrongly",
+    "Thresholds are biased in brief or lasting swings"
+   ]
+  ],
+  "keys": [
+   "**Basal is now, apical is then**: the outside world reaches basal dendrites, memory reaches apical dendrites.",
+   "If the same event feels different because of **mood or arousal**, think of **state modulation**.",
+   "If each part works but the pieces do not join, the problem is **binding**, not one of the three systems."
+  ],
+  "links": [
+   {
+    "ch": "ch07-07b",
+    "sec": "s0707b-b3",
+    "label": "Building the Remembered Present"
+   },
+   {
+    "ch": "ch07-07b",
+    "sec": "s0707b-b4",
+    "label": "Interneurons: Tuning the Present and the Past"
+   }
+  ]
+ },
+ "pretest": [
+  "c0707b-aa02",
+  "c0707b-aa05",
+  "c0707b-aa10",
+  "c0707b-aa18",
+  "c0707b-aa21",
+  "c0707b-aa24",
+  "c0707b-bb04",
+  "c0707b-bb19"
+ ],
+ "visual": {
+  "sec": "s0707b-b4",
+  "block": {
+   "type": "heatmap",
+   "title": "Who acts where on the pyramidal neuron",
+   "cols": [
+    "Basal dendrites",
+    "Apical dendrites"
+   ],
+   "rows": [
+    {
+     "label": "Exogenous system",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Endogenous system",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Fast-spiking (FS) cells",
+     "v": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Low threshold spiking (LTS) cells",
+     "v": [
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Long-range interneurons",
+     "v": [
+      1,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Not the stated target",
+    "Synchronizes distant groups of cells",
+    "Tunes the input",
+    "Delivers the main input"
+   ],
+   "note": "A proposed model. Drawn from the interneuron table here and the three-systems table in Building the Remembered Present."
+  }
+ }
+}

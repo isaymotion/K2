@@ -1,0 +1,153 @@
+{
+ "intro": "Schizophrenia combines lasting psychosis, variable cognitive dysfunction and deep psychosocial impairment. Its causes are not settled: dopamine explains how many drugs work better than it explains the illness itself. This entry covers the usual course, the search for mechanisms, and why medication is necessary but not sufficient.",
+ "objectives": [
+  "Describe the usual course of schizophrenia from early life to older age",
+  "Explain why people who share a psychotic diagnosis can differ so much",
+  "Separate the evidence for dopamine in drug action from the evidence for dopamine as a cause",
+  "Use the fever and dropsy comparisons to explain that psychosis can have many causes",
+  "Compare conventional diagnosis with the dimensional approach of RDoC",
+  "List the parts of comprehensive care and say when they matter most"
+ ],
+ "summary": "The course and heterogeneity of schizophrenia, what dopamine does and does not explain, symptom dimensions, and the case for early comprehensive care.",
+ "short": "Psychosis: introduction",
+ "glossary": [
+  [
+   "Heterogeneity",
+   "Wide differences among people with psychotic illness, almost as great within one diagnosis as between diagnoses.",
+   "Section 12.1"
+  ],
+  [
+   "Treatment hypothesis of dopamine",
+   "The idea that antipsychotics reduce psychosis by lowering dopamine transmission.",
+   "Section 12.1"
+  ],
+  [
+   "Dopamine hypothesis of cause",
+   "The idea that dopamine is the core pathophysiology of schizophrenia; support is inconsistent.",
+   "Section 12.1"
+  ],
+  [
+   "Chlorpromazine",
+   "The first antipsychotic, found partly by luck and later tied to dopamine receptor blockade.",
+   "Section 12.1"
+  ],
+  [
+   "Declarative memory",
+   "The kind of memory lost by H. M., served by the hippocampus and memory areas of the neocortex.",
+   "Section 12.1"
+  ],
+  [
+   "H. M.",
+   "Henry Molaison, whose loss of declarative memory drew intensive study to this function.",
+   "Section 12.1"
+  ],
+  [
+   "Dimensions of dysfunction",
+   "Kinds of impairment used to re-sort people into groups that are more alike biologically.",
+   "Section 12.1"
+  ],
+  [
+   "Research domain criteria (RDoC)",
+   "A research framework that starts from dimensions of normal brain function and tests whether symptom domains are independent.",
+   "Section 12.1"
+  ],
+  [
+   "Comprehensive care",
+   "Medication combined with cognitive remediation, psychosocial and behavioral treatment, family training and community involvement.",
+   "Section 12.1"
+  ],
+  [
+   "RAISE",
+   "Recovery After an Initial Schizophrenia Episode, a study linking early comprehensive treatment with better outcomes sooner.",
+   "Section 12.1"
+  ],
+  [
+   "Dropsy",
+   "An old diagnosis for severe edema, later traced to several different organ diseases.",
+   "Section 12.1"
+  ]
+ ],
+ "lookalike": {
+  "id": "dopamine-claims-1201",
+  "title": "Dopamine in treatment and dopamine as cause",
+  "summary": "Two claims about dopamine that are often treated as one.",
+  "items": [
+   "Dopamine in drug action",
+   "Dopamine as the cause"
+  ],
+  "rows": [
+   [
+    "What it claims",
+    "Dopamine-blocking drugs ease psychosis by lowering dopamine transmission",
+    "Dopamine is the core pathophysiology of schizophrenia"
+   ],
+   [
+    "Support",
+    "Consistent",
+    "Inconsistent and still being tested"
+   ],
+   [
+    "Where it came from",
+    "The effect of chlorpromazine and its link to receptor blockade",
+    "An extension of the treatment finding"
+   ],
+   [
+    "Main gap",
+    "How the blockade calms symptoms is not fully known",
+    "Too much dopamine is unlikely to explain cognitive dysfunction"
+   ]
+  ],
+  "keys": [
+   "A good drug response supports **drug action**, not **cause**.",
+   "Not every antipsychotic blocks dopamine: **xanomeline-trospium** has no direct D2 blockade (see the update)."
+  ],
+  "links": [
+   {
+    "ch": "ch12-01",
+    "sec": "s1201-a2",
+    "label": "Dopamine, cognition and disease mechanisms"
+   }
+  ]
+ },
+ "pretest": [
+  "c1201-aa01",
+  "c1201-aa03",
+  "c1201-aa04",
+  "c1201-aa05",
+  "c1201-aa06",
+  "c1201-aa08",
+  "c1201-aa09",
+  "c1201-aa10"
+ ],
+ "visual": {
+  "sec": "s1201-a1",
+  "block": {
+   "type": "heatmap",
+   "title": "Symptoms of schizophrenia across life",
+   "cols": [
+    "Early life",
+    "Late adolescence to early adulthood",
+    "Child-bearing years",
+    "Older age"
+   ],
+   "rows": [
+    {
+     "label": "Usual picture",
+     "v": [
+      0,
+      2,
+      3,
+      1
+     ]
+    }
+   ],
+   "legend": [
+    "Often not detectable",
+    "Often eases to some degree",
+    "Psychotic symptoms usually begin",
+    "At their worst"
+   ],
+   "note": "This is the usual pattern, not a forecast for one person."
+  }
+ }
+}

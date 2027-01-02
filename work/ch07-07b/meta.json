@@ -1,0 +1,13 @@
+{
+ "intro": "Quantitative EEG (qEEG) turns the EEG into numbers that can be compared with a normal ground state. This entry looks at what those numbers show in cognitive decline, chronic pain, psychosis and anesthesia, and how they have been used to study drugs and neurofeedback. It ends with a theory in which consciousness emerges from synchronized activity across the whole brain. qEEG remains investigational for psychiatric diagnosis.",
+ "objectives": [
+  "Recognize the qEEG pattern that accompanies cognitive decline and relate theta power to other imaging",
+  "Explain the thalamocortical dysrhythmia model of neuropathic pain and the evidence for it",
+  "Describe the qEEG subtypes, asymmetry and connectivity changes reported in psychosis",
+  "Trace the steps of the anesthetic cascade and the EEG changes from loss of consciousness to emergence",
+  "Apply the key-lock principle and the test-retest approach of pharmaco-EEG",
+  "Appraise neurofeedback, including the lack of benefit for ADHD on probably blinded ratings",
+  "Summarize how the exogenous, endogenous and modulatory systems are proposed to build conscious experience"
+ ],
+ "seed": "d"
+}

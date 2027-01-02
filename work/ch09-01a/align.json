@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s0901a-b6",
+  "old_fact": "PTSD combinations up more than 10-fold; added item called D3",
+  "new_fact": "about eightfold (79,794 to 636,120). Exam callout must use this; no card names D3",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0901a-b4",
+  "old_fact": "persistent complex bereavement disorder in Section III",
+  "new_fact": "prolonged grief disorder is in the main manual since DSM-5-TR; hy0901a-b4 and d0901a-bb15 say so",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented illustrative cases that are not in the source must be cut unless they use only facts from the source and are labelled as examples. In particular: numbers of diagnoses in any edition (108, 32 pages, 400, 12 Feighner diagnoses, 133 codes, 26 members), Dominique or Dominic Murphy (surname only), DSM-IV-R, Meyer as biopsychosocial, Stengel and Lewis dates, committee names (SAC), schizophrenia criterion A wording, MDD kappa 0.27 (say \"low\" without the figure in cards), hypochondriasis renamed, suicide disorder, six personality types in field trials, restless legs as a parasomnia, Robins and Guze not publishing, drug dates.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

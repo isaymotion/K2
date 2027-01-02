@@ -1,0 +1,22 @@
+[
+ {
+  "m": "AHRQ PSNet, Adverse Events, Near Misses, and Errors",
+  "label": "AHRQ Patient Safety Network primer: Adverse Events, Near Misses, and Errors",
+  "url": "https://psnet.ahrq.gov/primer/adverse-events-near-misses-and-errors"
+ },
+ {
+  "m": "AHRQ PSNet glossary, adverse event",
+  "label": "AHRQ Patient Safety Network: adverse event (any injury caused by medical care; does not imply error or negligence)",
+  "url": "https://psnet.ahrq.gov/taxonomy/term/3437"
+ },
+ {
+  "m": "Williams 2018, incidence of suicide in US hospitals",
+  "label": "Williams SC et al., Incidence and Method of Suicide in Hospitals in the United States, Jt Comm J Qual Patient Saf 2018",
+  "url": "https://www.pubmed.gov/30190221/"
+ },
+ {
+  "m": "ACGME, March 10, 2017 (revised Common Program Requirements, Section VI)",
+  "label": "ACGME news release, March 10, 2017: revised Common Program Requirements, Section VI",
+  "url": "https://acgme.org/newsroom/2017/3/acgme-releases-revised-common-program-requirements-section-vi-the-learning-and-working-environment-"
+ }
+]

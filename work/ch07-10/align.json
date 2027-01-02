@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s0710-a8",
+  "old_fact": "Executive Order 13166 in force",
+  "new_fact": "revoked March 1, 2025 by EO 14224; Title VI remains. hy0710-a8, d0710-aa37 must say so; c0710-aa30 stays if set before 2025",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0710-b3",
+  "old_fact": "the 15 standards credited to 2000",
+  "new_fact": "UNVERIFIED date for the table: cards give no year for the 15 standards",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: DSM-IV dated 1999 (leave the year out), Census counting claim (cut), ADHD direction, sample of 4,649 women, Breslow, Kleinman as leader, medical school accreditation tied to these standards, Joint Commission as sole gatekeeper, parity law limited to large employers, ACA outcomes, NCQA program name, savings that will follow, Berwick alone.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

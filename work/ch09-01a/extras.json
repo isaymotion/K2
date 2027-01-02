@@ -1,0 +1,221 @@
+{
+ "intro": "A diagnostic classification lets clinicians communicate and predict, even when a disorder has no reliable marker. This entry sets out the key terms, the DSM-5 definition of mental disorder, and the path from ancient ideas and early censuses to the ICD and the DSM. It then follows how DSM-5 was built, tested in field trials and changed, and where its critics see weak points.",
+ "objectives": [
+  "Explain the two main functions of a diagnostic classification and why psychiatry lacks firm markers",
+  "Define syndrome, disorder, disease, reliability and validity, and apply the DSM-5 definition of mental disorder",
+  "Trace the main steps from the 1840 census, Bertillon and the St. Louis group to the DSM and the ICD",
+  "Compare the views of Lewis, Wakefield, Horwitz and Murphy on how disorders should be defined",
+  "Describe the main weaknesses attributed to the DSM and how tight criteria can increase nonspecific diagnoses",
+  "Interpret the DSM-5 field trial kappas without confusing agreement with validity",
+  "List the key DSM-5 changes in psychotic, mood, trauma, somatic, substance use and personality disorders"
+ ],
+ "summary": "Key terms, the DSM-5 definition of mental disorder, the history of the DSM and ICD, and how DSM-5 was built, tested in field trials and changed.",
+ "short": "Classification I: Toward DSM-5",
+ "glossary": [
+  [
+   "Syndrome",
+   "A cluster of symptoms that different disease processes can produce.",
+   "Section 9.1a"
+  ],
+  [
+   "Disease",
+   "A condition whose cause is known and whose pathophysiology is well established.",
+   "Section 9.1a"
+  ],
+  [
+   "Categorical diagnosis",
+   "A diagnosis that says only that a condition is present or absent.",
+   "Section 9.1a"
+  ],
+  [
+   "Dimensional diagnosis",
+   "A diagnosis that places the person at some point along a continuum.",
+   "Section 9.1a"
+  ],
+  [
+   "Inter-rater reliability",
+   "Agreement on a diagnosis between at least two independent observers.",
+   "Section 9.1a"
+  ],
+  [
+   "Test-retest reliability",
+   "The same diagnosis when a patient is examined again within a reasonable period.",
+   "Section 9.1a"
+  ],
+  [
+   "Validity (of a diagnosis)",
+   "The degree to which a diagnosis matches a real entity, judged by cause and mechanism.",
+   "Section 9.1a"
+  ],
+  [
+   "Medical 203",
+   "The psychiatric classification issued by the Office of the Surgeon General during World War II.",
+   "Section 9.1a"
+  ],
+  [
+   "Present State Examination (PSE)",
+   "An instrument developed at the Maudsley hospital under John Wing that gives rich descriptions of psychiatric symptoms and signs.",
+   "Section 9.1a"
+  ],
+  [
+   "International Pilot Study of Schizophrenia (IPSS)",
+   "The study that reliably identified matching schizophrenia syndromes in nine countries.",
+   "Section 9.1a"
+  ],
+  [
+   "Research Diagnostic Criteria (RDC)",
+   "The 1970s criteria led by Robert Spitzer at Columbia, based largely on the St. Louis criteria.",
+   "Section 9.1a"
+  ],
+  [
+   "Neo-Kraepelinian",
+   "The approach of groups such as the St. Louis group that kept the Kraepelinian tradition of diagnosis alive in the United States.",
+   "Section 9.1a"
+  ],
+  [
+   "Harmful dysfunction",
+   "Wakefield's view that a disorder needs both harm to the person and a failure of an internal mechanism.",
+   "Section 9.1a"
+  ],
+  [
+   "Causal nosology",
+   "A classification that sorts disorders by their causes, as Murphy proposes.",
+   "Section 9.1a"
+  ],
+  [
+   "Not otherwise specified (NOS)",
+   "A nonspecific code used when a patient does not fit the full criteria of a listed disorder.",
+   "Section 9.1a"
+  ],
+  [
+   "Intraclass kappa",
+   "The field trial measure of how far one diagnosis predicts another made independently.",
+   "Section 9.1a"
+  ],
+  [
+   "Crosscutting symptom measures",
+   "Self-rated symptom dimensions, such as depression and anxiety, that occur across many diagnoses.",
+   "Section 9.1a"
+  ],
+  [
+   "PROMIS",
+   "The NIH-sponsored Patient-Reported Outcome Measurement Information System, which supplied most crosscutting measures.",
+   "Section 9.1a"
+  ],
+  [
+   "WHODAS",
+   "An instrument in Section III of DSM-5 for assessing functional disability.",
+   "Section 9.1a"
+  ],
+  [
+   "MATRICS",
+   "The NIMH project that brought attention to cognitive problems in schizophrenia.",
+   "Section 9.1a"
+  ]
+ ],
+ "lookalike": {
+  "id": "rel-val-0901a",
+  "title": "Inter-rater reliability, test-retest reliability and validity",
+  "summary": "Three properties of a diagnosis that are often run together. The first two are about agreement; only the third is about whether the entity is real.",
+  "items": [
+   "Inter-rater reliability",
+   "Test-retest reliability",
+   "Validity"
+  ],
+  "rows": [
+   [
+    "Question",
+    "Do different observers agree?",
+    "Is the result stable?",
+    "Is the entity real?"
+   ],
+   [
+    "How it is shown",
+    "At least two independent observers reach the same conclusion",
+    "The same patient gets the same diagnosis when examined again",
+    "The diagnosis maps onto etiology and pathophysiology"
+   ],
+   [
+    "What changes",
+    "The observer",
+    "The occasion",
+    "Neither: the test is cause and mechanism"
+   ],
+   [
+    "Tested in the DSM-5 field trials",
+    "Yes, with two independent clinicians",
+    "Yes, on two separate occasions",
+    "No"
+   ]
+  ],
+  "keys": [
+   "If the question is about **two clinicians**, think **inter-rater**. If it is about **two occasions**, think **test-retest**.",
+   "If the question is about **cause or mechanism**, think **validity**.",
+   "A high **kappa** shows agreement. It **never** proves that the category is real."
+  ],
+  "links": [
+   {
+    "ch": "ch09-01a",
+    "sec": "s0901a-a2",
+    "label": "Key terms and the DSM-5 definition of mental disorder"
+   },
+   {
+    "ch": "ch09-01a",
+    "sec": "s0901a-b3",
+    "label": "Approving Changes and the DSM-5 Field Trials"
+   }
+  ]
+ },
+ "pretest": [
+  "c0901a-aa07",
+  "c0901a-aa09",
+  "c0901a-aa16",
+  "c0901a-aa23",
+  "c0901a-aa28",
+  "c0901a-bb02",
+  "c0901a-bb20",
+  "c0901a-bb26"
+ ],
+ "visual": {
+  "sec": "s0901a-a4",
+  "block": {
+   "type": "chronology",
+   "title": "From census to DSM and ICD",
+   "events": [
+    {
+     "year": 1840,
+     "label": "U.S. census records mental illness in a single category"
+    },
+    {
+     "year": 1844,
+     "label": "Asylum superintendents form the society that becomes the APA"
+    },
+    {
+     "year": 1880,
+     "label": "Census uses seven categories of mental illness"
+    },
+    {
+     "year": 1893,
+     "label": "Bertillon presents his classification of causes of death in Chicago"
+    },
+    {
+     "year": 1900,
+     "label": "International conference agrees to revise it every 10 years"
+    },
+    {
+     "year": 1921,
+     "label": "The society takes the name American Psychiatric Association"
+    },
+    {
+     "year": 1948,
+     "label": "WHO takes charge of the ICD; U.S. nomenclatures are in confusion"
+    },
+    {
+     "year": 1952,
+     "label": "First edition of the DSM"
+    }
+   ],
+   "note": "The ICD line began with causes of death. Its sixth revision was the first with a section on mental disorders."
+  }
+ }
+}

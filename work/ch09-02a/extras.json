@@ -1,0 +1,234 @@
+{
+ "intro": "The ICD is the World Health Organization's classification of diseases, and it is used for clinical, epidemiologic and administrative work across the world. Learn where it sits in the WHO family, how it grew from a list of causes of death, and how ICD-10 and ICD-11 are laid out. Then compare it with DSM and see how clinical utility, culture and a new definition shaped the ICD-11 mental disorders chapter.",
+ "objectives": [
+  "Describe the uses of the ICD and its role in coding and billing in the United States.",
+  "Distinguish reference, derived and related classifications in the WHO family and give examples of each.",
+  "Trace the history of the ICD from the causes-of-death lists of Farr and Bertillon to ICD-9.",
+  "Decode an ICD-10 code and locate mental disorders in ICD-10 and ICD-11.",
+  "Compare ICD and DSM by purpose, governance, format and main advantage.",
+  "Explain why ICD-10 was revised and how clinical utility guided ICD-11.",
+  "Apply cultural information and the ICD-11 definition of mental disorder when assessing a patient."
+ ],
+ "summary": "The WHO classification family, ICD history from causes of death to ICD-11, ICD-10 codes and versions, how ICD and DSM differ, and how clinical utility, culture and a new definition shaped the ICD-11 mental disorders chapter.",
+ "short": "ICD-11: History and DSM",
+ "glossary": [
+  [
+   "WHO-FIC",
+   "The WHO family of international classifications, a set of reference, derived and related systems with the ICD at its core.",
+   "Section 9.2a"
+  ],
+  [
+   "Reference classification",
+   "A WHO system that covers the basic parameters of health, such as disease, functioning and interventions: the ICD, ICF and ICHI.",
+   "Section 9.2a"
+  ],
+  [
+   "Derived classification",
+   "A specialized system made by selecting and rearranging parts of a reference classification and adding new items.",
+   "Section 9.2a"
+  ],
+  [
+   "Related classification",
+   "A system that describes other aspects of health or care and may come from other WHO groups or from outside WHO.",
+   "Section 9.2a"
+  ],
+  [
+   "ICF",
+   "The WHO reference classification of functioning and disability.",
+   "Section 9.2a"
+  ],
+  [
+   "Clinical Modification (CM)",
+   "The United States version of the ICD, made because ICD-9 codes were judged too unspecific for clinical use.",
+   "Section 9.2a"
+  ],
+  [
+   "ILCD",
+   "Short for International List of Causes of Death, the name under which Bertillon's classification was officially recommended.",
+   "Section 9.2a"
+  ],
+  [
+   "Dagger and asterisk",
+   "Two ICD symbols: the dagger marks the underlying disease and the asterisk marks its manifestations.",
+   "Section 9.2a"
+  ],
+  [
+   "ICD-10 PHC",
+   "The primary care version of ICD-10, shaped by exchanges between general practitioners and psychiatrists.",
+   "Section 9.2a"
+  ],
+  [
+   "ICD-10 DCR",
+   "The Diagnostic Criteria for Research, an ICD-10 version with exact wording, narrower definitions and fixed symptom thresholds.",
+   "Section 9.2a"
+  ],
+  [
+   "Clinical description",
+   "A short narrative of a disorder's main features, used by the ICD to help the person making the diagnosis.",
+   "Section 9.2a"
+  ],
+  [
+   "Operational criteria",
+   "A list of criteria with rules on how many, and in which combinations, are needed for a diagnosis, as used in DSM.",
+   "Section 9.2a"
+  ],
+  [
+   "Essential features",
+   "Features that a clinician would reasonably expect in every case of a disorder.",
+   "Section 9.2a"
+  ],
+  [
+   "CDDR",
+   "Clinical Descriptions and Diagnostic Requirements, the final title of the ICD-11 clinical manual for mental disorders (drafts: CDDG).",
+   "Section 9.2a"
+  ],
+  [
+   "Reification",
+   "Treating a category as a real thing when it lacks acceptable reliability and validity.",
+   "Section 9.2a"
+  ],
+  [
+   "Lifespan approach",
+   "The ICD-11 arrangement in which disorders are no longer separated by age of onset.",
+   "Section 9.2a"
+  ],
+  [
+   "Trúng gió",
+   "A Vietnamese cultural concept that links panic or anxiety to wind in the air.",
+   "Section 9.2a"
+  ],
+  [
+   "Khyâl cap",
+   "A Cambodian cultural concept that links panic to exertion or standing up.",
+   "Section 9.2a"
+  ],
+  [
+   "Ataque de nervios",
+   "A Latin American cultural concept linked to interpersonal conflict; it may name panic, partial overlap with panic, or an anger outburst.",
+   "Section 9.2a"
+  ]
+ ],
+ "lookalike": {
+  "id": "icd-dsm-0902a",
+  "title": "ICD or DSM?",
+  "summary": "Both classify mental disorders, and a code may link them, but they were built by different bodies for different aims.",
+  "items": [
+   "ICD",
+   "DSM"
+  ],
+  "rows": [
+   [
+    "Owner",
+    "World Health Organization",
+    "American Psychiatric Association"
+   ],
+   [
+    "Status",
+    "Official world classification",
+    "National classification of the United States"
+   ],
+   [
+    "How disorders are defined",
+    "Clinical descriptions",
+    "Operational criteria"
+   ],
+   [
+    "Intended users",
+    "All kinds of health professionals",
+    "Mainly psychiatrists and psychologists"
+   ],
+   [
+    "Main advantage",
+    "Clinical use",
+    "Research"
+   ],
+   [
+    "Cost",
+    "Free, with open access",
+    "Property of the APA"
+   ],
+   [
+    "Mixed anxiety and depressive symptoms",
+    "Has a category",
+    "Has not accepted the category"
+   ]
+  ],
+  "keys": [
+   "A **short narrative** of the main features points to **ICD**. A **counted list** points to **DSM**.",
+   "Use for reporting illness is **mandatory** in countries that agreed to use **ICD**. **DSM** answers to the **APA**.",
+   "A shared code is a **link for coding**, not proof that the definitions match."
+  ],
+  "links": [
+   {
+    "ch": "ch09-02a",
+    "sec": "s0902a-b1",
+    "label": "Two Systems Built for Two Purposes"
+   },
+   {
+    "ch": "ch09-02a",
+    "sec": "s0902a-b2",
+    "label": "ICD versus DSM, Head to Head"
+   }
+  ]
+ },
+ "pretest": [
+  "c0902a-aa02",
+  "c0902a-aa07",
+  "c0902a-aa14",
+  "c0902a-aa18",
+  "c0902a-bb07",
+  "c0902a-bb14",
+  "c0902a-bb19",
+  "c0902a-bb25"
+ ],
+ "visual": {
+  "sec": "s0902a-a4",
+  "block": {
+   "type": "chronology",
+   "title": "From causes of death to the ICD",
+   "events": [
+    {
+     "year": 1853,
+     "label": "First International Statistical Congress: interest in one list of causes of death for all countries"
+    },
+    {
+     "year": 1855,
+     "label": "William Farr presents five groups of disease"
+    },
+    {
+     "year": 1893,
+     "label": "Alphonse Bertillon presents a list with two main groups"
+    },
+    {
+     "year": 1929,
+     "label": "ISI and League of Nations commission revises the list"
+    },
+    {
+     "year": 1938,
+     "label": "A second joint commission revision"
+    },
+    {
+     "year": 1946,
+     "label": "WHO is asked to prepare a list for morbidity"
+    },
+    {
+     "year": 1948,
+     "label": "WHO carries out the revisions from this point"
+    },
+    {
+     "year": 1965,
+     "label": "8th revision conference, Geneva"
+    },
+    {
+     "year": 1975,
+     "label": "9th revision conference, Geneva: the ICD family begins"
+    },
+    {
+     "year": 1989,
+     "label": "10th revision conference, Geneva"
+    }
+   ],
+   "note": "The list began with deaths and took in illness later."
+  }
+ }
+}

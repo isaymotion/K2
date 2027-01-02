@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1204-a2",
+  "old_fact": "PGC sample numbers as printed from the preprint",
+  "new_fact": "about 76,800 cases, 243,600 controls, 287 loci. Cards use these",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1204-a1",
+  "old_fact": "identical twin concordance around half",
+  "new_fact": "33 percent in the largest register (older studies about half); heritability 79 percent. d1204-aa24, c1204-aa25, f1204-aa02, hy1204-a1, hy1204-a7 must give the newer figure or both with labels",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: CNV odds ratios 3 to 58, CNV significance threshold, 22q11.2 size, SETD1A ratio, SCHEMA correction, testing criteria still undeveloped.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

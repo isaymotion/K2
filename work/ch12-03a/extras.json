@@ -1,0 +1,216 @@
+{
+ "intro": "Schizophrenia has been found in every population studied, and its core picture looks much the same across cultures. Reported rates still differ with the method used, the size of the area, migration, ethnicity and descent from few founders. Course varies even more than frequency: the WHO studies found better outcomes in developing countries, a finding that is now disputed.",
+ "objectives": [
+  "Explain how DALYs combine early death and disability, and what they miss in schizophrenia",
+  "Trace the concept of schizophrenia from Pinel to Kraepelin and Bleuler",
+  "Distinguish what is shared and what varies in schizophrenia across cultures",
+  "Separate schizophrenia from infection-related, epileptic and other look-alike psychoses",
+  "Interpret prevalence and incidence figures in light of the method behind them",
+  "Discuss why rates differ in migrants, ethnic minorities and genetic isolates",
+  "Counsel families about the wide range of outcomes, using the WHO findings with care"
+ ],
+ "summary": "Burden measures, history of the concept, diagnosis across cultures, prevalence and incidence, WHO studies, migrants, minorities, genetic isolates, and course and outcome in different countries.",
+ "short": "Schizophrenia burden I",
+ "glossary": [
+  [
+   "Disability-adjusted life year (DALY)",
+   "One healthy year lost; the sum of years lost to early death and healthy years lost to disability.",
+   "Section 12.3a"
+  ],
+  [
+   "Years of life lost (YLL)",
+   "Years lost because people die early.",
+   "Section 12.3a"
+  ],
+  [
+   "Years lived with disability (YLD)",
+   "Healthy years lost because people live with disability.",
+   "Section 12.3a"
+  ],
+  [
+   "Genome-wide association study (GWAS) locus",
+   "A stretch of the genome linked to risk by comparing large groups, which does not diagnose one person.",
+   "Section 12.3a"
+  ],
+  [
+   "Dementia praecox",
+   "Kraepelin's 1896 name for the condition that Bleuler later renamed schizophrenia.",
+   "Section 12.3a"
+  ],
+  [
+   "Comparative psychiatry",
+   "The systematic cross-cultural study of personality traits and mental disorders, proposed by Kraepelin.",
+   "Section 12.3a"
+  ],
+  [
+   "Phenotypic comparability",
+   "The idea that symptoms form a replicable pattern across groups, with broadly predictable course, outcome and treatment response.",
+   "Section 12.3a"
+  ],
+  [
+   "Interictal psychosis",
+   "A chronic psychosis that occurs between seizures in epilepsy and is hard to tell from schizophrenia.",
+   "Section 12.3a"
+  ],
+  [
+   "Point prevalence",
+   "Cases present at one moment for every 1,000 persons at risk.",
+   "Section 12.3a"
+  ],
+  [
+   "Lifetime prevalence",
+   "Cases now or in the past, found by adding past episodes to the current mental state.",
+   "Section 12.3a"
+  ],
+  [
+   "Incidence",
+   "The yearly number of first-onset cases per 1,000 people in a defined population.",
+   "Section 12.3a"
+  ],
+  [
+   "Nuclear schizophrenia",
+   "The narrow case definition in the WHO Ten-Country Study, based on Schneider's first-rank symptoms.",
+   "Section 12.3a"
+  ],
+  [
+   "First contact",
+   "A person's first-ever contact with any helping agency, used as a stand-in for the onset of illness.",
+   "Section 12.3a"
+  ],
+  [
+   "Genetic isolate",
+   "A population descended from a few founders, with marriage mostly inside the group and few newcomers over many generations.",
+   "Section 12.3a"
+  ],
+  [
+   "Panmictic population",
+   "A large outbred population in which, in theory, anyone could be a partner.",
+   "Section 12.3a"
+  ],
+  [
+   "Bottleneck",
+   "A sharp fall in population size from war, famine, epidemic or persecution that can start a young isolate.",
+   "Section 12.3a"
+  ],
+  [
+   "International Pilot Study of Schizophrenia (IPSS)",
+   "The earliest WHO multicenter study, which recruited people from hospitals.",
+   "Section 12.3a"
+  ],
+  [
+   "International Study of Schizophrenia (ISoS)",
+   "The long-term (15 and 25 years) follow-up of the earlier WHO cohorts, with added groups from China, Hong Kong and India.",
+   "Section 12.3a"
+  ]
+ ],
+ "lookalike": {
+  "id": "la-rates-1203a",
+  "title": "Four ways to count schizophrenia",
+  "summary": "Point, period and lifetime prevalence and incidence all describe how common schizophrenia is, but each counts different people.",
+  "items": [
+   "Point prevalence",
+   "Period prevalence",
+   "Lifetime prevalence",
+   "Incidence"
+  ],
+  "rows": [
+   [
+    "What is counted",
+    "Cases at one moment",
+    "Cases over a set stretch of time",
+    "Current cases plus past episodes",
+    "New first-onset cases in a year"
+   ],
+   [
+    "Median in large reviews, per 1,000",
+    "4.6",
+    "3.3 (see the update)",
+    "4.0 (see the update)",
+    "0.15 a year (studies from 1965 to 2001)"
+   ],
+   [
+    "Person in long remission",
+    "Easily missed",
+    "Counted only if ill in that time",
+    "Counted, if past episodes are asked about",
+    "Not counted; the onset is past"
+   ],
+   [
+    "Example survey or design",
+    "Bali, Indonesia (2005)",
+    "United Kingdom, 12-month (1997)",
+    "Butajira, Ethiopia (2003)",
+    "First-contact study"
+   ]
+  ],
+  "keys": [
+   "**Incidence** counts people who **fall ill**; **prevalence** counts people who **are or have been ill**.",
+   "For **risk factors**, choose **incidence**, because it sits closer in time to what came before the illness.",
+   "Check the **unit**: reviews often use per **1,000**, while GBD rates use per **100,000**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-03a",
+    "sec": "s1203a-a6",
+    "label": "Prevalence: How Many People Have It"
+   },
+   {
+    "ch": "ch12-03a",
+    "sec": "s1203a-a7",
+    "label": "Incidence: How Many New Cases Appear"
+   }
+  ]
+ },
+ "pretest": [
+  "c1203a-aa02",
+  "c1203a-aa13",
+  "c1203a-aa19",
+  "c1203a-aa27",
+  "c1203a-bb05",
+  "c1203a-bb10",
+  "c1203a-bb19",
+  "c1203a-bb25"
+ ],
+ "visual": {
+  "sec": "s1203a-a3",
+  "block": {
+   "type": "chronology",
+   "title": "Schizophrenia across cultures: key dates",
+   "events": [
+    {
+     "year": 1896,
+     "label": "Kraepelin formulates dementia praecox"
+    },
+    {
+     "year": 1903,
+     "label": "Kraepelin visits Buitenzorg Hospital in Java"
+    },
+    {
+     "year": 1908,
+     "label": "Munich clinic records dementia praecox in 9.1 percent of men and 7.3 percent of women first admitted"
+    },
+    {
+     "year": 1953,
+     "label": "Carothers publishes his racist frontal lobe claim"
+    },
+    {
+     "year": 1960,
+     "label": "WHO multicenter research begins during the 1960s"
+    },
+    {
+     "year": 1992,
+     "label": "WHO Ten-Country Study is published"
+    },
+    {
+     "year": 2006,
+     "label": "AESOP study reports high rates in African-Caribbean and Black African people in the United Kingdom"
+    },
+    {
+     "year": 2007,
+     "label": "ISoS reports 15-year and 25-year outcomes"
+    }
+   ],
+   "note": "The 1960 entry stands for the decade, not an exact year."
+  }
+ }
+}

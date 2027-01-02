@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s0801a-a8",
+  "old_fact": "serotonin receptor promoter polymorphism; short allele raises depression under stress, strong evidence",
+  "new_fact": "it is the serotonin TRANSPORTER promoter (5-HTTLPR) and the finding was not supported in large samples (Border 2019). hy0801a-a8, c0801a-aa27, f0801a-aa19 and the a8 exam callout must be rewritten (test that the early single-gene finding did not replicate, or another fact of the section)",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801a-b4",
+  "old_fact": "more than 60 percent of patients treated for personality pathology met DSM-IV-TR criteria",
+  "new_fact": "reversed: 39.4 percent met criteria, about 60 percent did not (Westen 1998). In the guide sentence write the corrected direction with \"(see the update)\"; d0801a-bb14 and any other card must match",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented illustrative cases that are not in the source must be cut unless they use only facts from the source and are labelled as examples. In particular: DSM-5 as a dimensional replacement (it stays mainly categorical), lack of rating scales, PANDAS causation, prenatal influenza and smoking, intelligence subtypes, 14% and 58%, Cluster B and HIV, palilalia (usually repetition of one's own words, seen in neurologic disease: do not test it as a schizophrenia sign), dysthymia merged with major depression, tangentiality as mild derailment, thought broadcasting always pathologic, stereotypy.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

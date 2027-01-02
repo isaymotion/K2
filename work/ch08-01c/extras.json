@@ -1,0 +1,261 @@
+{
+ "intro": "This entry covers six areas of descriptive psychopathology: the self, memory, language, will, mood and anxiety. It shows how to name a disturbance precisely, such as which element of the self has failed or which stage of memory is impaired. It then sets normal sadness, elation and anxiety beside their clinical forms, including grief, mania, panic attacks and phobias.",
+ "objectives": [
+  "Match a complaint to the disturbed element of the self: integrity, continuity, boundaries or activity",
+  "Locate a memory problem in registration, retention or recall, and separate anterograde from retrograde amnesia",
+  "Distinguish confabulation, pseudologia fantastica and déjà vu",
+  "Classify aphasias as fluent or nonfluent, and recognize speech patterns of mania and schizophrenia",
+  "Describe heightened and diminished will in mania, schizophrenia, depression, OCD and anorexia nervosa",
+  "Differentiate normal bereavement from prolonged grief and a depressive disorder, and assess suicide risk",
+  "Separate fear, trait, state, free-floating and situational anxiety, and tell panic attacks from panic disorder and phobias"
+ ],
+ "summary": "How to recognize and name disturbances of the self, memory, language and will, and how to tell normal sadness, elation and anxiety from depression, mania, panic attacks and phobias.",
+ "short": "Self, Memory, Mood and Anxiety",
+ "glossary": [
+  [
+   "Ego-ideal",
+   "A fantasy of the best person one could ever hope to become.",
+   "Section 8c"
+  ],
+  [
+   "False self",
+   "A limited surface persona built to adapt to a hostile world, which leaves out basic needs, wants, values and beliefs.",
+   "Section 8c"
+  ],
+  [
+   "Passivity phenomena",
+   "Severe, psychotic loss of the sense of being the agent, seen in schizophrenia.",
+   "Section 8c"
+  ],
+  [
+   "Pseudologia fantastica",
+   "Compulsive lying, usually self-aggrandizing, in which patients also seem to be trying to convince themselves.",
+   "Section 8c"
+  ],
+  [
+   "Anterograde amnesia",
+   "Inability to learn new information from an event onward.",
+   "Section 8c"
+  ],
+  [
+   "Retrograde amnesia",
+   "Impaired recall of memories formed before an event, reaching back for a variable period.",
+   "Section 8c"
+  ],
+  [
+   "Confabulation",
+   "Filling memory gaps with inaccurate information, thought to stem from poor self-monitoring due to frontal lobe dysfunction.",
+   "Section 8c"
+  ],
+  [
+   "Hypermnesia",
+   "Memory of unusual detail and vividness.",
+   "Section 8c"
+  ],
+  [
+   "Jamais vu",
+   "The feeling that something one has in fact seen before has never been seen.",
+   "Section 8c"
+  ],
+  [
+   "Pseudodementia",
+   "The usual name for the cognitive disturbance of a severe major depressive episode.",
+   "Section 8c"
+  ],
+  [
+   "Allusory speech",
+   "Vague speech that gives the listener too few cues and details.",
+   "Section 8c"
+  ],
+  [
+   "Aprosodia",
+   "Impairment of the nonverbal side of speech, such as melody, intonation, stress and timing.",
+   "Section 8c"
+  ],
+  [
+   "Abulia",
+   "Absent, lost or impaired ability to will something or to carry out what one has in mind.",
+   "Section 8c"
+  ],
+  [
+   "Affect",
+   "The moment-to-moment feeling state that the clinician can observe.",
+   "Section 8c"
+  ],
+  [
+   "Mood",
+   "A sustained or prevailing inner feeling tone that the patient reports.",
+   "Section 8c"
+  ],
+  [
+   "Subintentional suicide",
+   "Death that follows when a gesture goes wrong or when reckless behavior proves fatal.",
+   "Section 8c"
+  ],
+  [
+   "Hyperthymic personality",
+   "Lasting high energy, confidence and intensity without the episodes or impairment of hypomania.",
+   "Section 8c"
+  ],
+  [
+   "Free-floating anxiety",
+   "A persistently anxious mood with no known cause, set off by many different thoughts and events.",
+   "Section 8c"
+  ],
+  [
+   "Limited-symptom panic attack",
+   "A milder panic attack with fewer physical symptoms, which may be an aborted full attack.",
+   "Section 8c"
+  ],
+  [
+   "Agoraphobia",
+   "A complex phobia whose name means fear of the marketplace; it can occur with or without panic disorder.",
+   "Section 8c"
+  ]
+ ],
+ "lookalike": {
+  "id": "falsestory-0801c",
+  "title": "Confabulation, pseudologia fantastica, impostor syndrome or déjà vu?",
+  "summary": "In all four, something untrue is told, acted or felt. Separate them by what is false and why.",
+  "items": [
+   "Confabulation",
+   "Pseudologia fantastica",
+   "Impostor syndrome",
+   "Déjà vu"
+  ],
+  "rows": [
+   [
+    "What is false",
+    "The answers given to fill memory gaps",
+    "The stories told about oneself",
+    "The identity itself",
+    "The feeling of having been here before"
+   ],
+   [
+    "What the person does",
+    "Answers with inaccurate information",
+    "Lies compulsively, in ways that look grand",
+    "Acts out the fantasy as another person",
+    "Reports sudden familiarity with something new"
+   ],
+   [
+    "Likely basis",
+    "Frontal lobe dysfunction and poor self-monitoring",
+    "A strong effort to convince oneself",
+    "A wish for the fantasy to be real, with shame about the true self",
+    "A false impression that the present was already stored in memory"
+   ],
+   [
+    "Where it is met",
+    "Wernicke-Korsakoff syndrome; disease of the frontal lobes, thalamus or mammillary bodies",
+    "An extreme inconsistency in the sense of self",
+    "An extreme inconsistency in the sense of self",
+    "Everyday life; may increase with fatigue, intoxication or seizures"
+   ]
+  ],
+  "keys": [
+   "If the false answer **fills a memory gap**, think of **confabulation**.",
+   "If the tale is **self-aggrandizing and compulsive**, think of **pseudologia fantastica**.",
+   "If the person **takes on another identity**, think of **impostor syndrome**.",
+   "If a **new** experience simply **feels familiar**, it is **déjà vu**."
+  ],
+  "links": [
+   {
+    "ch": "ch08-01c",
+    "sec": "s0801c-a6",
+    "label": "Vivid, false and misplaced memories"
+   },
+   {
+    "ch": "ch08-01c",
+    "sec": "s0801c-a2",
+    "label": "Disorders of the sense of self"
+   }
+  ]
+ },
+ "pretest": [
+  "c0801c-aa01",
+  "c0801c-aa17",
+  "c0801c-aa22",
+  "c0801c-aa28",
+  "c0801c-bb06",
+  "c0801c-bb13",
+  "c0801c-bb25",
+  "c0801c-bb29"
+ ],
+ "visual": {
+  "sec": "s0801c-a2",
+  "block": {
+   "type": "heatmap",
+   "title": "Which element of the self is disturbed",
+   "cols": [
+    "Integrity",
+    "Continuity",
+    "Boundaries",
+    "Activity"
+   ],
+   "rows": [
+    {
+     "label": "Dissociative amnesia and fugue",
+     "v": [
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Depersonalization",
+     "v": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "label": "Passivity phenomena in schizophrenia",
+     "v": [
+      0,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Other psychotic states",
+     "v": [
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Dissociative identity disorder",
+     "v": [
+      2,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "Severe borderline personality disorder",
+     "v": [
+      2,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not named as a feature",
+    "Mild disturbance",
+    "Characteristic disturbance",
+    "Severe disturbance"
+   ],
+   "note": "Boundary disturbance may be seen in all psychotic states, and discontinuity in dissociative states generally."
+  }
+ }
+}

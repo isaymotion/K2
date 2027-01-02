@@ -1,0 +1,5 @@
+Why-not review, ch09-02b part 1 (57 cases)
+
+1. c0902b-aa22 (keyed Schizophrenia), with guide s0902b-a7 table "Sorting psychoses" and its caution: likely conflicts with released ICD-11. The guide models ATPD on ICD-10 F23.0 ("without schizophrenic symptoms") and sends any acute polymorphic psychosis with schizophrenic features lasting over 4 weeks to schizophrenia. The released 6A23 allows delusions, hallucinations and disorganized thinking when they change rapidly, up to 3 months (source: https://www.findacode.com/icd-11/code-284410555.html, a secondary copy of the WHO text; confirm against the CDDR, https://who.int/publications/i/item/9789240077263). The stem says "clear schizophrenic features" persist at week 6 but does not say the picture stopped shifting. Suggested: add to the stem that the symptoms are now stable and no longer polymorphic, and consider an update box on s0902b-a7. The why-not lines for aa22 follow the current guide; recheck option 1 if the guide changes.
+
+No other stem, choice or keyed answer looked wrong.

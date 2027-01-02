@@ -1,0 +1,13 @@
+{
+ "intro": "Functional MRI shows which brain circuits work differently in groups of people with schizophrenia. This entry starts with the BOLD signal, perfusion imaging, study designs and statistics, and then the confounds that can mislead a reader. It goes on to findings in memory, sensory processing, emotion, medication, genetics and clinical risk. All of the results are group differences, and none is a test for one patient.",
+ "objectives": [
+  "Explain how the BOLD signal arises and how arterial spin labeling differs from it",
+  "Compare block and event-related designs and choose the one that fits a clinical question",
+  "Judge an fMRI report by its motion checks, statistical threshold, sample, medication and task performance",
+  "Describe the changes in frontotemporal activation and connectivity during memory tasks in schizophrenia",
+  "Contrast top-down and bottom-up limbic activation and link them to errors with threat faces",
+  "Discuss the limits of medication and candidate-gene imaging studies",
+  "Counsel families on what fMRI can and cannot show about the risk of psychosis"
+ ],
+ "seed": "g"
+}

@@ -1,0 +1,13 @@
+{
+ "intro": "Molecular brain imaging uses PET and SPECT tracers to study brain chemistry in living people. In schizophrenia, most of this work has focused on dopamine. Scans can estimate how much dopamine is made, released and held at its receptors, but never measure it directly. The findings are group differences, not diagnostic tests.",
+ "objectives": [
+  "Describe the dopamine, serotonin and glutamate hypotheses and how imaging tests them",
+  "Define Bmax, KD and binding potential",
+  "Match common tracers to their targets and choose a D2 tracer for the striatum or the cortex",
+  "Interpret changes in tracer binding after amphetamine and after AMPT",
+  "Summarize the evidence on dopamine synthesis, release and D2 receptors in schizophrenia",
+  "Explain the tonic-phasic dopamine model",
+  "Counsel families that these scans show group differences and cannot diagnose one person"
+ ],
+ "seed": "d"
+}

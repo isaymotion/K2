@@ -1,0 +1,92 @@
+{
+ "ch07-06b": [
+  {
+   "sec": "s0706b-a5",
+   "block": {
+    "type": "update",
+    "year": 2010,
+    "title": "Correction: for a fresh ischemic stroke, diffusion MRI sees more",
+    "text": "CT is listed as favored for an acute infarct, but it often misses one in the first hours. In a head-to-head study of emergency patients, MRI detected acute stroke in **83 percent** and CT in **26 percent**; the two were alike for **acute bleeding**. The American Academy of Neurology (2010) rates **diffusion-weighted MRI** as more useful than plain CT for ischemic stroke within **12 hours** of onset. CT is still usually done **first**, because it is fast, widely available and good at **ruling out hemorrhage**. A normal early CT does not exclude a stroke.",
+    "source": "Chalela 2007, MRI and CT in emergency assessment of acute stroke; AAN guideline 2010, diffusion and perfusion MRI in acute ischemic stroke"
+   }
+  }
+ ],
+ "ch07-08a": [
+  {
+   "sec": "s0708a-a8",
+   "block": {
+    "type": "update",
+    "year": 2004,
+    "title": "Correction: the BASIS-24 has six subscales",
+    "text": "The five areas listed belong to the older **BASIS-32**. The **BASIS-24** (Eisen and colleagues, 2004) has **24 items in six domains**: **depression and functioning, relationships, self-harm, emotional lability, psychosis, and substance abuse**. Look at the **self-harm** score first when you read a result.",
+    "source": "Eisen 2004, BASIS-24 reliability and validity; Center for Deployment Psychology, BASIS metrics sheet"
+   }
+  },
+  {
+   "sec": "s0708a-b4",
+   "block": {
+    "type": "update",
+    "year": 2019,
+    "title": "When an AIMS total is reported",
+    "text": "Clinics usually follow each body area and the global severity item. Drug trials do report a total: the sum of **items 1 to 7** (face and mouth, limbs, trunk), from **0 to 28**. Items 8 to 10 are global judgments and items 11 and 12 concern the teeth; they are **not** added.",
+    "source": "AIMS and Simpson-Angus scoring, trial analysis plan NCT02970929"
+   }
+  }
+ ],
+ "ch58-01": [
+  {
+   "sec": "s5801-a5",
+   "block": {
+    "type": "update",
+    "year": 2024,
+    "title": "HIPAA covers more than electronic records",
+    "text": "The Privacy Rule protects identifiable health information held by a covered provider, plan or clearinghouse in **any form: electronic, paper or spoken**. What makes a provider covered is sending standard transactions, such as claims, electronically. **Psychotherapy notes** kept apart from the chart get extra protection: their use or release generally needs the patient's **written authorization**, and patients have no right of access to them under this rule. This is US law; in the Philippines the Data Privacy Act applies.",
+    "source": "HHS, Summary of the HIPAA Privacy Rule"
+   }
+  },
+  {
+   "sec": "s5801-b3",
+   "block": {
+    "type": "update",
+    "year": 2019,
+    "title": "Later rulings on intellectual disability and dementia",
+    "text": "**Hall v. Florida (2014)** struck down a rigid **IQ cut-off**: a score is a range, not a point. **Moore v. Texas (2017)** rejected a state test that ignored current **medical standards** for intellectual disability. **Madison v. Alabama (2019)** applied the competence-for-execution rule to **dementia**: forgetting the crime is not enough by itself, and the question is whether the person can reach a **rational understanding** of why the state wants to carry out the sentence, whatever the diagnosis.",
+    "source": "Cornell LII, limits on the death penalty: cognitively disabled; Madison v. Alabama (2019), Justia summary"
+   }
+  },
+  {
+   "sec": "s5801-b5",
+   "block": {
+    "type": "update",
+    "year": 2021,
+    "title": "After Miller: Montgomery and Jones",
+    "text": "**Montgomery v. Louisiana (2016)** made Miller **retroactive**. **Jones v. Mississippi (2021)** held that a judge who has discretion may sentence a person under 18 convicted of homicide to life without parole **without a separate finding of permanent incorrigibility**. A **mandatory** sentence of that kind is still barred.",
+    "source": "Jones v. Mississippi (2021), Cornell LII"
+   }
+  }
+ ],
+ "ch58-02": [
+  {
+   "sec": "s5802-b1",
+   "block": {
+    "type": "update",
+    "year": 2010,
+    "title": "The fourth topic is called contextual features",
+    "text": "In the authors' own textbook, *Clinical Ethics*, the model is the **four topics** method: **medical indications, patient preferences, quality of life and contextual features**. The last topic is wider than money: it takes in family, law, religion, conflicts of interest and fair use of resources. Each topic has its principle: **beneficence and nonmaleficence** for the first, **autonomy** for the second, all three for quality of life, and **justice and fairness** for the last.",
+    "source": "University of Washington bioethics tools, four topics"
+   }
+  }
+ ],
+ "ch13-05": [
+  {
+   "sec": "s1305-a4",
+   "block": {
+    "type": "update",
+    "year": 2018,
+    "title": "Why two figures for mental illness in suicide",
+    "text": "Psychological autopsies find a mental disorder in about **90 percent** of people who die by suicide. A US report on **27 states in 2015** found that **54 percent** had **no known** mental health condition. Both can be true. The first method interviews relatives in depth; the second counts what death and police records noted, so **undiagnosed** illness is missed. For practice: many people at risk have **never been diagnosed**, and losses, conflict and other crises matter too. Ask about suicide in general medical care, not only in psychiatry.",
+    "source": "CDC MMWR, June 2018 (suicide, 27 states); AFSP, Does mental illness play a role in suicide?"
+   }
+  }
+ ]
+}

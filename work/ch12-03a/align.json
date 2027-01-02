@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1203a-a6",
+  "old_fact": "period 3.0 and lifetime prevalence 7.2",
+  "new_fact": "4.6 point, 3.3 period, 4.0 lifetime prevalence, 7.2 lifetime morbid risk. Exam callout, hy1203a-a6, d1203a-aa22 must use these",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1203a-b6",
+  "old_fact": "better outcome in developing countries as settled",
+  "new_fact": "WHO finding, disputed since 2008. hy1203a-b6, d1203a-bb24 to bb27, c1203a-bb23 to bb26 must say \"in the WHO studies\"",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1203a-a1",
+  "old_fact": "108 loci as the largest and most recent",
+  "new_fact": "287 loci (2022); drop heritability-explained claims from cards",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: Australian survey rates, metabolic syndrome 60.8 percent, DALY legend, conduct disorder rank, Lambo details, self-harm change, Moscow narrow row (leave the row out of cards), only comparable study, steady improvement over the century, racial disparity ratios, Hutterite and Palau figures, Finland isolate numbers.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "sec": "s0801d-c5",
+  "old_fact": "conversion seizures shown by kept awareness and no incontinence",
+  "new_fact": "video-EEG is the gold standard, no sign is decisive, both can coexist; exam and caution callouts, hy0801d-c5, d0801d-cc23, c0801d-cc23 must follow this; bruxism in delta sleep and the benzodiazepine link untested",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801d-c4",
+  "old_fact": "no management; serotonin syndrome probably hypothalamic; clonus absent",
+  "new_fact": "stop the drug, emergency care, CK and low iron for NMS, clonus and hyperreflexia for serotonin syndrome. Add one high-yield item each; no card on the hypothalamus",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801d-a8",
+  "old_fact": "intermittent explosive disorder typically after alcohol, equated with pathologic intoxication",
+  "new_fact": "UNVERIFIED and doubtful (episodes due to a substance are excluded from the diagnosis): c0801d-aa28, d0801d-aa33, f0801d-aa20 and hy0801d-a8 must not teach the alcohol link as defining; test that the outburst is grossly out of proportion to the trigger if the source says so",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801d-a6",
+  "old_fact": "Wilson disease pigment printed as pupillary",
+  "new_fact": "write \"corneal (Kayser-Fleischer) ring\" only if a card needs it; otherwise leave the detail out of the guide",
+  "cards_must_change": false
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented illustrative cases that are not in the source must be cut unless they use only facts from the source and are labelled as examples. In particular: the childhood triad and later violence, family violence as the most common setting for homicide, battered children becoming battering adults (never as a prediction), 50 percent hyposexuality in epilepsy, sleep apnea from the soft palate only, tattoos as deviance (cut), rape as displaced frustration (cut), restraint in Lesch-Nyhan as routine, high expressed emotion components, attachment cost figures, catatonia as mainly schizophrenic, tics caused by stimulants, elective mutism (selective mutism today), waddling gait, asterixis only in liver disease, DRD2 Taq1 and reward deficiency, melanocortin and binge eating, the record review percentages.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

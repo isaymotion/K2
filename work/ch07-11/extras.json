@@ -1,0 +1,231 @@
+{
+ "intro": "Medical error is common and hard to reduce, and psychiatry has its own risks: locked units, look-alike drug names, restraint, and suicide on the ward. Most causes lie in systems such as handoffs, records and workload, not only in one person. Prevention depends on clear orders, structured handoffs, easy reporting without blame, and honest disclosure to the patient. US rules on privacy, work hours and hospital oversight are labelled as such.",
+ "objectives": [
+  "Distinguish a medical error from an adverse event and from negligence.",
+  "Classify errors in general medicine and on inpatient psychiatry units.",
+  "Identify the main causes of medication, handoff and record-keeping errors.",
+  "Write safe orders, including as-needed orders, without dangerous abbreviations.",
+  "Apply the safeguards for restraint, seclusion and the suicidal inpatient.",
+  "Use I-PASS and medication reconciliation to make transitions of care safer.",
+  "Disclose an error to a patient with an explanation and a genuine apology."
+ ],
+ "summary": "Types and causes of medical error in medicine and psychiatry, drug name mix-ups, restraint and suicide risk, safer handoffs, reporting without blame, disclosure, privacy and oversight.",
+ "short": "Medical Error",
+ "glossary": [
+  [
+   "Adverse event",
+   "An injury caused by medical care, which can happen with or without an error.",
+   "Section 7.11"
+  ],
+  [
+   "Error of execution",
+   "An error in which a sound plan was not carried out as meant.",
+   "Section 7.11"
+  ],
+  [
+   "Error of planning",
+   "An error in which the plan itself was wrong for the goal.",
+   "Section 7.11"
+  ],
+  [
+   "Error of commission",
+   "Harm from an act that was wrong, or from a right act that was badly performed.",
+   "Section 7.11"
+  ],
+  [
+   "Error of omission",
+   "A step the patient clearly needed for healing was left out.",
+   "Section 7.11"
+  ],
+  [
+   "Contextual error",
+   "The team misses social factors that will block treatment after discharge.",
+   "Section 7.11"
+  ],
+  [
+   "Systematic error",
+   "An error caused by a flaw in the hospital system or in passing on information, usually with no single person to blame.",
+   "Section 7.11"
+  ],
+  [
+   "Preventive error",
+   "In the Cullen scheme, a failure to offer needed preventive care, to monitor treatment, or to keep safety protocols running.",
+   "Section 7.11"
+  ],
+  [
+   "Work compression",
+   "Doing the same amount of work in less time, linked to poorer performance and lower satisfaction.",
+   "Section 7.11"
+  ],
+  [
+   "Handoff",
+   "The exchange of patient information from staff going off shift to staff coming on.",
+   "Section 7.11"
+  ],
+  [
+   "Polypharmacy",
+   "Taking several medications every day, which raises the risk of drug interactions.",
+   "Section 7.11"
+  ],
+  [
+   "Medication reconciliation",
+   "Building the most accurate list of a patient's drugs, with name, dosage, frequency and route, and prescribing from it.",
+   "Section 7.11"
+  ],
+  [
+   "I-PASS",
+   "A five-part handoff format: how sick the patient is, the story, the tasks, what might happen and what to do, and a summing up by the receiver.",
+   "Section 7.11"
+  ],
+  [
+   "Sentinel event",
+   "A serious, preventable and often fatal adverse event in a hospital.",
+   "Section 7.11"
+  ],
+  [
+   "No-blame culture",
+   "A culture that looks for system failures instead of a guilty person while keeping everyone accountable.",
+   "Section 7.11"
+  ],
+  [
+   "Therapeutic privilege",
+   "A physician's right to withhold information when, in the physician's opinion, telling would cause the patient irreparable harm.",
+   "Section 7.11"
+  ],
+  [
+   "Hidden curriculum",
+   "Influences in an organization's structure and culture that may teach trainees to keep quiet.",
+   "Section 7.11"
+  ],
+  [
+   "Tall man letters",
+   "Mixed-case lettering that makes the different parts of look-alike drug names stand out.",
+   "Section 7.11"
+  ],
+  [
+   "Utilization review",
+   "An in-house check on whether an admission was indicated, treatment is appropriate and the stay is too long.",
+   "Section 7.11"
+  ],
+  [
+   "Never event",
+   "An event in care that should never happen.",
+   "Section 7.11"
+  ]
+ ],
+ "lookalike": {
+  "id": "error-types-0711",
+  "title": "Which type of medical error is it?",
+  "summary": "Five error types that are easily confused when a case is reviewed.",
+  "items": [
+   "Commission",
+   "Omission",
+   "Communication",
+   "Contextual",
+   "Diagnostic"
+  ],
+  "rows": [
+   [
+    "What goes wrong",
+    "A harmful act: wrong, or right but badly performed",
+    "A clearly needed step is left out",
+    "Information does not get across",
+    "Social factors are missed",
+    "The wrong diagnosis is made"
+   ],
+   [
+    "Example",
+    "A correct procedure done with poor technique",
+    "A needed treatment is never started",
+    "A key result is not passed to the next team",
+    "A plan needs transport the patient does not have",
+    "One illness is labelled as another"
+   ],
+   [
+    "Question to ask",
+    "Was something done?",
+    "Was something left undone?",
+    "Was something not conveyed?",
+    "Was the patient's social life overlooked?",
+    "Was the patient misdiagnosed?"
+   ],
+   [
+    "Who or what is involved",
+    "A team member's action",
+    "A step needed for healing",
+    "Two or more providers, or provider and patient",
+    "The patient's life after discharge",
+    "Treatment that is unsuitable or delayed as a result"
+   ]
+  ],
+  "keys": [
+   "**Commission** is an act that harms; **omission** is a needed act that was never done.",
+   "**Communication** errors lie between people; **contextual** errors lie in the patient's social situation after discharge.",
+   "**Diagnostic** error includes calling a physical illness psychiatric, and the reverse."
+  ],
+  "links": [
+   {
+    "ch": "ch07-11",
+    "sec": "s0711-a2",
+    "label": "Types of error in general medicine"
+   },
+   {
+    "ch": "ch07-11",
+    "sec": "s0711-a3",
+    "label": "Types of error specific to psychiatry"
+   }
+  ]
+ },
+ "pretest": [
+  "c0711-aa05",
+  "c0711-aa12",
+  "c0711-aa24",
+  "c0711-aa28",
+  "c0711-bb01",
+  "c0711-bb19",
+  "c0711-bb25",
+  "c0711-cc17"
+ ],
+ "visual": {
+  "sec": "s0711-a1",
+  "block": {
+   "type": "chronology",
+   "title": "Milestones in patient safety (United States)",
+   "events": [
+    {
+     "year": 1991,
+     "label": "Harvard Medical Practice Study: up to 1.3 million hospital patients injured"
+    },
+    {
+     "year": 1996,
+     "label": "HIPAA passed"
+    },
+    {
+     "year": 1999,
+     "label": "Institute of Medicine: 44,000 to 98,000 possible deaths a year from error"
+    },
+    {
+     "year": 2002,
+     "label": "Quality improvement organizations replace peer review organizations"
+    },
+    {
+     "year": 2006,
+     "label": "CMS requires more staff training in restraint and seclusion"
+    },
+    {
+     "year": 2009,
+     "label": "HITECH Act promotes electronic records"
+    },
+    {
+     "year": 2011,
+     "label": "ACGME duty-hour rules take effect (later revised; see the update)"
+    },
+    {
+     "year": 2019,
+     "label": "Updated ISMP list of confused drug names"
+    }
+   ],
+   "note": "US reports, laws and programs mentioned in this entry."
+  }
+ }
+}

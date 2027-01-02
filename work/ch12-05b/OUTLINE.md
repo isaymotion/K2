@@ -1,0 +1,13 @@
+# Section 12.5b, Clinical Epidemiology of Psychosis II: High-Risk Models, Course and a New Framework: outline
+
+App entry: ch12-05b (number 12.5b). Entry code 1205b. High-risk models, course and outcome, risk factors for persistence, and proneness-persistence-impairment and network models
+Source text marks bold with <b>...</b>, so headings are visible; `[[page N]]` marks PDF pages. Ignore the author line, drop-cap fragments, credit lines and image markers. Tables that extracted as text are in your chunk (rows may be run together: use only what is clearly legible).
+Names, years, sample sizes, odds ratios, percentages and doses exactly as printed; flag any that look wrong, dated or garbled (drug approvals, gene findings, prevalence, laws, program names, guideline years). Private temp file names only (include your entry and job in every /tmp name). Research claims stay attributed and hedged; animal and imaging findings are group differences, never diagnostic tests. Use person-first wording (people with schizophrenia). Cases must be clinical: a resident explaining a risk to a family, reading a report, choosing what a finding does or does not show. Figures you may view: /home/claude/k2src/png/p4851.png, p4858.png, p4859.png. Tables are text.
+Overlap source for every job: /home/claude/k2src/ch12-05b-clean.txt
+Each job writes ONE part: `({title, sections})` in its g file and `({hy, dx, cs, ph, fd})` in its c file. Choose a short part title that names the topic.
+
+## JOB A: source /home/claude/k2work/ch12-05b/src/s1.txt (about 5838 words)
+Write /home/claude/k2work/ch12-05b/g1.js + /home/claude/k2work/ch12-05b/c1.js
+  Section ids: s1205b-a1, s1205b-a2, ... (you decide how many, following the headings: HIGH-RISK MODELS OF PSYCHOSIS ONSET | THE COURSE AND OUTCOME OF PSYCHOSIS SPECTRUM DISORDER | Prognostic Pessimism and Psychosis: Does the Evidence Stack Up? | Table 12.5–5. World Health Organization Life Chart Description of Clinical Symptom Course | Table 12.5–6. Variation in Proportion of Good Outcome due to Variation in Outcome | Broad Pattern of Course and Outcome | Table 12.5–7. Variation in Proportion of Poor Outcome due to Variation in Outcome | Risk Factor for the Persistence of Psychosis (5 Years’ Follow-Up) | TOWARD AN EMPIRICALLY BASED MODEL OF PSYCHOSIS SPECTRUM DISORDER: A WORK IN PROGRESS | Neurodevelopmental Model of Psychosis Spectrum Disorder | Epidemiologic Psychosis Prone)
+  Card ids: d1205b-aaNN, c1205b-aaNN, p1205b-aaNN, f1205b-aaNN (NN from 01, no gaps); hy ids hy1205b-a1, hy1205b-a2, ... (one hy topic per guide section)
+  Tags: use your guide section titles (shortened to 2 to 4 words) as the card tags.

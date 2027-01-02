@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s0709b-b4",
+  "old_fact": "no comparisons between online and face-to-face therapy",
+  "new_fact": "31 randomized trials show similar effects for therapist-supported internet CBT. Delete the guide sentence that comparisons are lacking; f0709b-bb13 and hy0709b-b4 must match",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0709b-b2",
+  "old_fact": "internet gaming not yet a diagnosis; online therapy inadequate for internet addiction",
+  "new_fact": "gaming disorder is official in ICD-11; d0709b-bb06 and c0709b-bb06 must not key that online therapy is inadequate",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: 78 million records, flicker range, enforcement totals, network names, Taiwan prevalence, fraud percentage, documentation hours, New York executive order, Shapiro first name, Weirs, refrigerator anecdote (cut), Moore law claims.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

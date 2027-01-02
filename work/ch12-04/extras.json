@@ -1,0 +1,225 @@
+{
+ "intro": "Schizophrenia runs in families, and most of that family risk is genetic. The risk comes from many common variants of small effect, together with rare copy number and coding variants of large effect. This entry explains how each kind was found, where the findings meet, and how to talk about genetic risk without overstating it.",
+ "objectives": [
+  "Explain what family, twin and adoption studies each show about schizophrenia",
+  "Tell heritability from personal risk when counseling a family",
+  "Compare genome-wide association, copy number and sequencing studies by the variants they find",
+  "Judge a genetic claim by its sample size, threshold and type of variant",
+  "Counsel carriers of risk copy number variants on all serious outcomes, not schizophrenia alone",
+  "Describe how common and rare risk add up in the liability threshold model",
+  "Explain pleiotropy and the neurodevelopmental spectrum"
+ ],
+ "summary": "Family, twin and adoption evidence, common variants, copy number variants and sequencing in schizophrenia, how they converge on the synapse, and what to tell families.",
+ "short": "Genetics of schizophrenia",
+ "glossary": [
+  [
+   "Concordance rate",
+   "How often both twins of a pair are affected, or how often the co-twin of an affected person is affected too.",
+   "Section 12.4"
+  ],
+  [
+   "Heritability",
+   "The share of variation in a trait across a population that genes account for; it is not one person's risk.",
+   "Section 12.4"
+  ],
+  [
+   "Equal environment assumption",
+   "The belief that identical and fraternal pairs have equally similar surroundings; it has been challenged.",
+   "Section 12.4"
+  ],
+  [
+   "Common allele",
+   "A variant seen in more than 1 percent of the general population.",
+   "Section 12.4"
+  ],
+  [
+   "Genome-wide association study",
+   "A study that tests common variants across the whole genome for a link with a trait.",
+   "Section 12.4"
+  ],
+  [
+   "Genome-wide significance",
+   "The strict level (P < 5 × 10⁻⁸) used because so many tests are run at once.",
+   "Section 12.4"
+  ],
+  [
+   "Manhattan plot",
+   "A graph of association strength against position along the chromosomes.",
+   "Section 12.4"
+  ],
+  [
+   "Linkage disequilibrium",
+   "The joint inheritance of nearby variants, which hides which one is causal.",
+   "Section 12.4"
+  ],
+  [
+   "Fine mapping",
+   "A method that helps choose the most likely causal genes within an associated locus.",
+   "Section 12.4"
+  ],
+  [
+   "Polygenic risk score",
+   "A sum of the effects of very many common alleles; it is not a diagnostic test.",
+   "Section 12.4"
+  ],
+  [
+   "Copy number variant (CNV)",
+   "A deletion or duplication of a DNA segment longer than 1 kb.",
+   "Section 12.4"
+  ],
+  [
+   "Low-copy repeats",
+   "Long stretches of near-identical DNA beside a segment that can misalign and cause its loss or gain.",
+   "Section 12.4"
+  ],
+  [
+   "Penetrance",
+   "How often carriers of a variant develop a disorder linked to it.",
+   "Section 12.4"
+  ],
+  [
+   "Exome sequencing",
+   "Reading the protein-coding parts of the genome to find rare coding variants.",
+   "Section 12.4"
+  ],
+  [
+   "Rare coding variants",
+   "Rare single nucleotide variants and small insertions or deletions in protein-coding DNA.",
+   "Section 12.4"
+  ],
+  [
+   "Liability threshold model",
+   "The view that common and rare risk add together until a threshold for illness is reached.",
+   "Section 12.4"
+  ],
+  [
+   "Pleiotropy",
+   "The same genetic variants leading to different diagnoses.",
+   "Section 12.4"
+  ],
+  [
+   "Neurodevelopmental spectrum",
+   "A model that places intellectual disability, autism spectrum disorder and schizophrenia on one continuum.",
+   "Section 12.4"
+  ]
+ ],
+ "lookalike": {
+  "id": "gene-methods-1204",
+  "title": "Three ways to find genetic risk",
+  "summary": "Genome-wide association, copy number and sequencing studies look for different kinds of variant.",
+  "items": [
+   "Genome-wide association",
+   "Copy number analysis",
+   "Exome sequencing"
+  ],
+  "rows": [
+   [
+    "Variant found",
+    "Common single nucleotide polymorphisms",
+    "Deletions and duplications over 1 kb",
+    "Rare single nucleotide variants and small insertions or deletions"
+   ],
+   [
+    "Frequency",
+    "More than 1 percent of people",
+    "Rare",
+    "Rare"
+   ],
+   [
+    "Effect on one person",
+    "Small",
+    "Large",
+    "Large for the leading genes"
+   ],
+   [
+    "Example",
+    "A locus that contains DRD2",
+    "22q11.2 deletion",
+    "SETD1A"
+   ],
+   [
+    "Main caution",
+    "A locus is not a proven gene",
+    "Each also raises the risk of other developmental disorders",
+    "The type of variant matters as well as the gene"
+   ]
+  ],
+  "keys": [
+   "**Common** variants have **small** effects; **rare** variants can have **large** ones.",
+   "Arrays detect SNPs and CNVs but **miss** rare single nucleotide variants and small **indels**.",
+   "All three methods point to the **synapse**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-04",
+    "sec": "s1204-a2",
+    "label": "Genome-wide association studies"
+   },
+   {
+    "ch": "ch12-04",
+    "sec": "s1204-a4",
+    "label": "Copy number variants"
+   },
+   {
+    "ch": "ch12-04",
+    "sec": "s1204-a5",
+    "label": "Sequencing studies"
+   }
+  ]
+ },
+ "pretest": [
+  "c1204-aa01",
+  "c1204-aa06",
+  "c1204-aa08",
+  "c1204-aa10",
+  "c1204-aa14",
+  "c1204-aa16",
+  "c1204-aa19",
+  "c1204-aa25"
+ ],
+ "visual": {
+  "sec": "s1204-a2",
+  "block": {
+   "type": "heatmap",
+   "title": "Which method finds which variant",
+   "cols": [
+    "Common SNPs",
+    "Deletions and duplications over 1 kb",
+    "Rare coding variants"
+   ],
+   "rows": [
+    {
+     "label": "Genome-wide association",
+     "v": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "label": "CNV analysis of array data",
+     "v": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Exome sequencing",
+     "v": [
+      0,
+      0,
+      2
+     ]
+    }
+   ],
+   "legend": [
+    "Not what this method is used for",
+    "Finds them; small effect on risk",
+    "Finds them; large effect for the leading genes",
+    "Finds them; large effect on risk"
+   ],
+   "note": "Shading shows the size of effect of the variants each method is used to find."
+  }
+ }
+}

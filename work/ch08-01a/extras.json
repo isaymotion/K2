@@ -1,0 +1,73 @@
+{
+ "intro": "Psychiatric signs and symptoms are variations of normal functioning, shaped by the person's strengths, culture, body and circumstances. Start here to see why clinicians disagree, why most symptoms are nonspecific, and how genes, physical illness, life events and support change the picture. Then learn to recognize and name disturbances in the rate, continuity, control and complexity of thought.",
+ "objectives": [
+  "Explain how concept-driven perception, information variance and intuition affect the reliability of an assessment.",
+  "Recognize that symptoms such as depressed mood, apathy and first-rank symptoms are nonspecific.",
+  "Identify medical illness and life events that can produce or unmask psychiatric symptoms.",
+  "Judge whether a phenomenon is abnormal by weighing culture, context and impairment.",
+  "Distinguish state from trait, and symptomatic from functional recovery.",
+  "Differentiate circumstantiality, tangentiality, flight of ideas and loose associations.",
+  "Separate thought blocking, thought passivity and obsessions by asking about the inner experience."
+ ],
+ "summary": "Why signs and symptoms need a broad clinical view: reliability, ambiguity, biologic and life-event influences, culture, and how to name disturbances in the flow, form and control of thought.",
+ "short": "Approach, Causes and Thinking",
+ "glossary": [
+  ["Concept-driven perception", "Noticing mainly the findings that fit one's theory and available treatments.", "Section 8a"],
+  ["Information variance", "Differences in what examiners learn from the same patient, partly because no one can ask every question.", "Section 8a"],
+  ["Apathy", "Little spontaneity, initiation or emotionality, with low activity and low interest in friends, family and hobbies.", "Section 8a"],
+  ["State dependent", "Limited to specific settings or to certain internal states, such as intoxication or anger.", "Section 8a"],
+  ["Trait", "An enduring characteristic of the person, in contrast to a time-limited state.", "Section 8a"],
+  ["Gene-environment interaction", "A person's genetic makeup moderates the response to environmental insults.", "Section 8a"],
+  ["Cognitive style", "A person's usual way of handling information and making decisions.", "Section 8a"],
+  ["Primary process", "Primitive, wish-led thinking that disregards logic and linear time, as in dreams and psychosis.", "Section 8a"],
+  ["Secondary process", "Logical thinking that uses linear time, abstract categories and deductive rules.", "Section 8a"],
+  ["Formal thought disorder", "In its usual sense, marked abnormality in the form, flow or connectivity of thought.", "Section 8a"],
+  ["Thought blocking", "A sudden break in the train of thought that stops speech in midsentence.", "Section 8a"],
+  ["Flight of ideas", "Thought so fast that it changes direction often and rapidly, with links that can still be understood.", "Section 8a"],
+  ["Circumstantiality", "Speech with many detours and needless detail that returns to the point without prompting.", "Section 8a"],
+  ["Tangentiality", "Thought that drifts ever further from the intended point and never returns.", "Section 8a"],
+  ["Loose associations", "Thoughts with no apparent logical link, which the listener cannot follow.", "Section 8a"],
+  ["Perseveration", "Repeating a phrase or sentence after it has stopped being relevant.", "Section 8a"],
+  ["Thought broadcasting", "The experience that one's thoughts escape and can be heard by others.", "Section 8a"],
+  ["Obsession", "A stereotyped, repetitive, persistent thought that the patient knows is his or her own.", "Section 8a"],
+  ["Concrete thinking", "A disturbance in forming abstract concepts, shown by literal mindedness.", "Section 8a"]
+ ],
+ "lookalike": {
+  "id": "thought-control-0801a",
+  "title": "Blocked, taken, inserted or obsessional?",
+  "summary": "Four thought symptoms that are told apart by the patient's own account.",
+  "items": ["Thought blocking", "Thought withdrawal", "Thought insertion", "Obsession"],
+  "rows": [
+   ["What is disturbed", "The train of thought, which breaks", "The control of thought", "The control of thought", "The control of thought, which is only partial"],
+   ["Patient's account", "The thought just stopped", "An alien force took it on purpose", "It was put in from outside", "It is my own, and it keeps coming back"],
+   ["Source", "No outside force", "Outside force", "Outside force", "Own mind"],
+   ["Clue for the observer", "Sudden silence in midsentence", "May look identical to blocking", "A delusion of control may explain it", "Linked rituals such as cleaning or checking"],
+   ["Typical link", "Seen in schizophrenia", "More likely in schizophrenia, not pathognomonic", "More likely in schizophrenia, not pathognomonic", "OCD themes such as contamination or symmetry"]
+  ],
+  "keys": [
+   "After a sudden silence, **ask what just happened**. Only the patient's explanation separates blocking from withdrawal.",
+   "Ask **whose thought it is**. An obsession is the patient's own; an inserted thought comes from outside.",
+   "Passivity symptoms are **nonspecific**. They raise the likelihood of schizophrenia but do not prove it."
+  ],
+  "links": [
+   { "ch": "ch08-01a", "sec": "s0801a-b6", "label": "Flow and form: rate of thought" },
+   { "ch": "ch08-01a", "sec": "s0801a-b8", "label": "Control of thought: passivity and obsessions" }
+  ]
+ },
+ "pretest": ["c0801a-aa01", "c0801a-aa11", "c0801a-aa20", "c0801a-aa23", "c0801a-bb01", "c0801a-bb08", "c0801a-bb20", "c0801a-bb29"],
+ "visual": {
+  "sec": "s0801a-a4",
+  "block": {
+   "type": "heatmap",
+   "title": "One symptom, many settings",
+   "cols": ["Schizophrenia", "Depressive and bipolar disorders", "Some personality disorders", "Medical or substance-related states", "Low dopaminergic tone"],
+   "rows": [
+    { "label": "Depressed mood", "v": [1, 3, 1, 1, 0] },
+    { "label": "First-rank symptoms", "v": [3, 2, 0, 0, 0] },
+    { "label": "Apathy", "v": [0, 2, 0, 0, 2] }
+   ],
+   "legend": ["Not named in this section", "Can occur", "Occurs often or with some frequency", "Classic association"],
+   "note": "No row belongs to one disorder alone. Zero means only that the link is not named here, not that it never occurs. Low dopaminergic tone includes early cocaine abstinence, frontotemporal dementias, Parkinson disease and progressive supranuclear palsy."
+  }
+ }
+}

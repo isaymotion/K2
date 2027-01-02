@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s1209b-b2",
+  "old_fact": "average D2 elevations; AMPT lowers binding in patients",
+  "new_fact": "Howes 2012 and Abi-Dargham 2000 as in the update. hy1209b-b2 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1209b-b6",
+  "old_fact": "COMT, DAT and GRM3 variants as risk genes",
+  "new_fact": "not supported as candidate genes; cards describe imaging research only",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1209b-b8",
+  "old_fact": "every effective drug needs D2 occupancy",
+  "new_fact": "xanomeline-trospium is the exception. Cards on the 60 to 80 percent window say \"for D2 antagonists\"",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: Bmax formula, NMSP affinity direction, antidepressants at 60 to 80 percent dopamine occupancy (cut), partial agonists, aripiprazole dose range, blonanserin values, lumateperidone label, LB-102 status, CB1 sex differences, SERT tracer labels, mGlu2/3 agonists as treatment, Chand subtype details, other occupancy ranges beside 60 to 80 percent.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

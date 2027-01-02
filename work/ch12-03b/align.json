@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1203b-a4",
+  "old_fact": "life expectancy 65.7 years and other single figures",
+  "new_fact": "14.5 years of potential life lost; gap not narrowing. hy1203b-a4 uses these and drops 65.7",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1203b-a6",
+  "old_fact": "transition rates as printed",
+  "new_fact": "about 25 percent at 3 years, 35 percent at 10 years. Any card with a transition rate must use these",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: cannabis twofold, direct costs as 7 to 12 percent of GNP (cut the note), 18.7 and 16.3 years credited to heart disease, SMR 2.54, 22 times suicide risk, expansion of SIPS and BIPS, loss least in Asia.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "sec": "s1205b-a2",
+  "old_fact": "transition 10 to 15 percent over 2 years",
+  "new_fact": "about 25 percent at 3 years and 35 percent at 10 years. hy1205b-a2, d1205b-aa06, c1205b-aa04 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: outcome percentages that do not add to 100, the 90 percent and 80 percent figures, plateau timing, critical period as not confirmed, absence of brain inflammation, polygenic score unrelated to course.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

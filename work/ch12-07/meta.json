@@ -1,0 +1,13 @@
+{
+ "intro": "Structural imaging shows that the brain differs, on average, between people with schizophrenia and people without it. The differences are mostly small, and they appear in gray matter on structural MRI and in white matter on diffusion MRI. They are seen in people at risk, at the first episode and in chronic illness. They describe groups, and no scan can yet diagnose schizophrenia or predict psychosis in one person.",
+ "objectives": [
+  "Trace how CT and MRI renewed the search for brain differences in schizophrenia",
+  "List the most replicated structural MRI findings and explain what a share of studies means",
+  "Compare gray matter findings in high-risk, first-episode and chronic groups",
+  "Explain what fractional anisotropy, free water and tissue FA measure, and what a low FA cannot prove",
+  "Describe the evidence on antipsychotic medication and gray and white matter, with its limits",
+  "Explain to a patient or family why a scan cannot diagnose schizophrenia or forecast psychosis",
+  "Contrast case-control, normative, big data and precision medicine approaches"
+ ],
+ "seed": "e"
+}

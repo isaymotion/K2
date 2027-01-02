@@ -1,0 +1,233 @@
+{
+ "intro": "Structural imaging shows that the brain differs, on average, between people with schizophrenia and people without it. The differences are mostly small, and they appear in gray matter on structural MRI and in white matter on diffusion MRI. They are seen in people at risk, at the first episode and in chronic illness. They describe groups, and no scan can yet diagnose schizophrenia or predict psychosis in one person.",
+ "objectives": [
+  "Trace how CT and MRI renewed the search for brain differences in schizophrenia",
+  "List the most replicated structural MRI findings and explain what a share of studies means",
+  "Compare gray matter findings in high-risk, first-episode and chronic groups",
+  "Explain what fractional anisotropy, free water and tissue FA measure, and what a low FA cannot prove",
+  "Describe the evidence on antipsychotic medication and gray and white matter, with its limits",
+  "Explain to a patient or family why a scan cannot diagnose schizophrenia or forecast psychosis",
+  "Contrast case-control, normative, big data and precision medicine approaches"
+ ],
+ "summary": "CT, structural MRI and diffusion MRI findings in people at risk, in a first episode and with chronic schizophrenia, what they mean for patients and families, and where imaging research goes next.",
+ "short": "Structural Imaging",
+ "glossary": [
+  [
+   "Segmentation",
+   "Sorting a brain image by tissue: cerebrospinal fluid, gray matter and white matter.",
+   "Section 12.7"
+  ],
+  [
+   "Parcellation",
+   "Dividing the brain into named regions, now usually with an atlas and software.",
+   "Section 12.7"
+  ],
+  [
+   "Region of interest (ROI) tracing",
+   "Outlining a structure by hand, which is slower and less reliable than automated methods.",
+   "Section 12.7"
+  ],
+  [
+   "Multimodal imaging",
+   "Combining imaging methods, such as structural and functional MRI, in the same participants.",
+   "Section 12.7"
+  ],
+  [
+   "Diffusion MRI (dMRI)",
+   "MRI that measures water diffusion and gives an indirect view of white matter microstructure.",
+   "Section 12.7"
+  ],
+  [
+   "Diffusion tensor imaging (DTI)",
+   "The first fully quantitative diffusion method for estimating white matter microstructure, introduced in 1994.",
+   "Section 12.7"
+  ],
+  [
+   "Fractional anisotropy (FA)",
+   "The main DTI measure, which responds to myelin thickness, axon number and density, fiber coherence and extracellular water.",
+   "Section 12.7"
+  ],
+  [
+   "Free water (FW)",
+   "Water that moves without restriction in the extracellular space, where a rise may relate to immune activation.",
+   "Section 12.7"
+  ],
+  [
+   "Tissue FA (FAt)",
+   "The part of the free water model that measures restricted water movement close to cell processes.",
+   "Section 12.7"
+  ],
+  [
+   "Harmonization",
+   "Removal of site, scanner and sequence effects from the raw diffusion signal so that scans can be analyzed together.",
+   "Section 12.7"
+  ],
+  [
+   "Mega-analysis",
+   "A pooled analysis of raw data from comparable studies, unlike a meta-analysis, which pools summary statistics.",
+   "Section 12.7"
+  ],
+  [
+   "Accelerated aging hypothesis",
+   "The idea that tissue loss in chronic schizophrenia is an exaggerated form of normal age-related decline.",
+   "Section 12.7"
+  ],
+  [
+   "Clinical high risk (CHR)",
+   "A state of subthreshold psychotic symptoms that raises the risk of a psychotic illness.",
+   "Section 12.7"
+  ],
+  [
+   "Gyrification",
+   "The folding of the cortex, where an abnormal pattern may signal a prenatal or perinatal developmental problem.",
+   "Section 12.7"
+  ],
+  [
+   "Normative modeling",
+   "A method that measures how far one person lies from a normal range.",
+   "Section 12.7"
+  ],
+  [
+   "NODDI",
+   "Neurite orientation dispersion and density imaging, a multishell diffusion model with several water compartments.",
+   "Section 12.7"
+  ],
+  [
+   "Biotypes",
+   "Subgroups along the psychosis spectrum defined by imaging and electrophysiology.",
+   "Section 12.7"
+  ],
+  [
+   "Precision medicine",
+   "Care and research that focus on the individual and not on the average patient.",
+   "Section 12.7"
+  ]
+ ],
+ "lookalike": {
+  "id": "imaging-stages-1207",
+  "title": "Imaging findings by risk group and illness stage",
+  "summary": "Four groups that are easy to mix up when reading imaging studies of schizophrenia.",
+  "items": [
+   "Familial high risk",
+   "Clinical high risk",
+   "First episode",
+   "Chronic illness"
+  ],
+  "rows": [
+   [
+    "Who is included",
+    "Unaffected people with an affected relative",
+    "People with subthreshold symptoms",
+    "People near their first psychotic episode, usually within 5 years",
+    "People with long illness, mostly medicated for years"
+   ],
+   [
+    "What the group helps to show",
+    "Inherited, trait-related features",
+    "State-related features before onset",
+    "What is present at the transition to illness",
+    "The effects of long illness, aging and medication"
+   ],
+   [
+    "Gray matter",
+    "Converters lose cortical thickness, while nonconverters and controls gain thickness or area",
+    "No baseline difference in NAPLS, then faster right frontal loss in converters",
+    "Already reduced, with faster loss in the first few years",
+    "Faster loss from age 20 to 45, slowing after 50"
+   ],
+   [
+    "White matter",
+    "Higher frontostriatal FA in adolescents, without the usual rise with age",
+    "Lower FAt and normal FW in the Tang study",
+    "FW raised widely, FAt low in a few tracts",
+    "Widespread low FA with faster age-related decline"
+   ],
+   [
+    "Main confounder or limit",
+    "Genes may interact with environment",
+    "Very mixed group and inconsistent results",
+    "Early white matter results are less consistent than in chronic illness",
+    "Years of medication and years of illness"
+   ]
+  ],
+  "keys": [
+   "**Symptoms or relatives?** Subthreshold symptoms mean clinical high risk. A well person with an affected relative is at familial high risk.",
+   "**Free water** separates at-risk from first-episode groups. It was normal in the Tang high-risk study and raised widely in the first episode.",
+   "**Direction of FA** is the clue to familial risk. It was higher in adolescents with an affected parent and lower in illness.",
+   "**Repeat scans** matter most in high-risk groups, because baseline scans did not separate converters from nonconverters."
+  ],
+  "links": [
+   {
+    "ch": "ch12-07",
+    "sec": "s1207-b3",
+    "label": "Clinical High Risk: Who Converts and What Changes"
+   },
+   {
+    "ch": "ch12-07",
+    "sec": "s1207-b4",
+    "label": "Familial and Genetic High Risk"
+   },
+   {
+    "ch": "ch12-07",
+    "sec": "s1207-c6",
+    "label": "Familial Risk, NODDI and the Diffusion Summary"
+   }
+  ]
+ },
+ "pretest": [
+  "c1207-aa01",
+  "c1207-aa09",
+  "c1207-aa20",
+  "c1207-bb01",
+  "c1207-bb10",
+  "c1207-bb20",
+  "c1207-cc01",
+  "c1207-cc17"
+ ],
+ "visual": {
+  "sec": "s1207-a1",
+  "block": {
+   "type": "chronology",
+   "title": "Milestones in structural imaging of schizophrenia",
+   "events": [
+    {
+     "year": 1976,
+     "label": "Johnstone: first CT study finds enlarged lateral ventricles"
+    },
+    {
+     "year": 1994,
+     "label": "Diffusion tensor imaging is introduced"
+    },
+    {
+     "year": 2001,
+     "label": "Shenton: review of 193 structural MRI studies"
+    },
+    {
+     "year": 2003,
+     "label": "Mansfield and Lauterbur share the Nobel Prize for work behind MRI"
+    },
+    {
+     "year": 2011,
+     "label": "Andreasen: Iowa Longitudinal Study of first-episode psychosis"
+    },
+    {
+     "year": 2015,
+     "label": "Cannon: NAPLS finds faster right frontal loss in converters"
+    },
+    {
+     "year": 2017,
+     "label": "Cropley: faster age-related gray and white matter decline"
+    },
+    {
+     "year": 2018,
+     "label": "Xiao: lower FA in never-treated than in treated chronic illness"
+    },
+    {
+     "year": 2019,
+     "label": "Ding: mixed results in a meta-analysis of at-risk groups"
+    }
+   ],
+   "note": "The findings are differences between groups. None is a diagnostic test."
+  }
+ }
+}

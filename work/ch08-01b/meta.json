@@ -1,0 +1,13 @@
+{
+ "intro": "Four parts of the mental status examination are covered here: what a person believes, how well the person judges, what the person perceives and how conscious the person is. Each sign has a precise name, and many of them look alike at the bedside. Most are not specific to one diagnosis, so describe the sign first, then weigh culture, medical causes and risk.",
+ "objectives": [
+  "Distinguish an overvalued idea, an idea of reference and a delusion",
+  "Describe a delusion by its structure, conviction, onset and effect on behavior",
+  "Assess judgment and insight with questions about real decisions",
+  "Tell illusions, hallucinations and related perceptual signs apart",
+  "Assess command hallucinations, including how well the patient can resist them",
+  "Recognize torpor, coma, akinetic mutism, twilight states and delirium",
+  "Identify dissociative amnesia, dissociative identity disorder, Ganser syndrome, depersonalization and derealization"
+ ],
+ "seed": "b"
+}

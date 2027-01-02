@@ -1,0 +1,13 @@
+{
+ "intro": "Dopamine is only part of what molecular imaging has measured in schizophrenia. PET and SPECT have also been used to study serotonin, acetylcholine, glutamate, cannabinoid and opioid receptors and brain inflammation, with many mixed results. The clearest practical lesson is about dosing: for D2 antagonists, benefit and side effects follow striatal D2 occupancy. These findings describe groups, and none of them is a diagnostic test for one person.",
+ "objectives": [
+  "Summarize what PET and SPECT show for serotonin, acetylcholine, glutamate, cannabinoid and opioid targets in schizophrenia",
+  "Explain how the ketamine challenge links NMDA blockade with dopamine release",
+  "Apply the 60 to 80 percent D2 occupancy window to dosing and side effects of D2 antagonists",
+  "Explain why clozapine, quetiapine and the partial agonists rarely cause extrapyramidal side effects",
+  "Interpret a low binding potential without assuming that receptors are lost",
+  "Describe how occupancy is calculated with and without a reference region",
+  "Explain to patients and families why imaging, gene variants and MRI subtypes do not yet guide individual care"
+ ],
+ "seed": "a"
+}

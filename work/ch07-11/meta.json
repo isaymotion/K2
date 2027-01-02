@@ -1,0 +1,13 @@
+{
+ "intro": "Medical error is common and hard to reduce, and psychiatry has its own risks: locked units, look-alike drug names, restraint, and suicide on the ward. Most causes lie in systems such as handoffs, records and workload, not only in one person. Prevention depends on clear orders, structured handoffs, easy reporting without blame, and honest disclosure to the patient. US rules on privacy, work hours and hospital oversight are labelled as such.",
+ "objectives": [
+  "Distinguish a medical error from an adverse event and from negligence.",
+  "Classify errors in general medicine and on inpatient psychiatry units.",
+  "Identify the main causes of medication, handoff and record-keeping errors.",
+  "Write safe orders, including as-needed orders, without dangerous abbreviations.",
+  "Apply the safeguards for restraint, seclusion and the suicidal inpatient.",
+  "Use I-PASS and medication reconciliation to make transitions of care safer.",
+  "Disclose an error to a patient with an explanation and a genuine apology."
+ ],
+ "seed": "f"
+}

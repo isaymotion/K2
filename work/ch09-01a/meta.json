@@ -1,0 +1,13 @@
+{
+ "intro": "A diagnostic classification lets clinicians communicate and predict, even when a disorder has no reliable marker. This entry sets out the key terms, the DSM-5 definition of mental disorder, and the path from ancient ideas and early censuses to the ICD and the DSM. It then follows how DSM-5 was built, tested in field trials and changed, and where its critics see weak points.",
+ "objectives": [
+  "Explain the two main functions of a diagnostic classification and why psychiatry lacks firm markers",
+  "Define syndrome, disorder, disease, reliability and validity, and apply the DSM-5 definition of mental disorder",
+  "Trace the main steps from the 1840 census, Bertillon and the St. Louis group to the DSM and the ICD",
+  "Compare the views of Lewis, Wakefield, Horwitz and Murphy on how disorders should be defined",
+  "Describe the main weaknesses attributed to the DSM and how tight criteria can increase nonspecific diagnoses",
+  "Interpret the DSM-5 field trial kappas without confusing agreement with validity",
+  "List the key DSM-5 changes in psychotic, mood, trauma, somatic, substance use and personality disorders"
+ ],
+ "seed": "f"
+}

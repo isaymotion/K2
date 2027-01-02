@@ -1,0 +1,13 @@
+{
+ "intro": "Schizophrenia runs in families, and most of that family risk is genetic. The risk comes from many common variants of small effect, together with rare copy number and coding variants of large effect. This entry explains how each kind was found, where the findings meet, and how to talk about genetic risk without overstating it.",
+ "objectives": [
+  "Explain what family, twin and adoption studies each show about schizophrenia",
+  "Tell heritability from personal risk when counseling a family",
+  "Compare genome-wide association, copy number and sequencing studies by the variants they find",
+  "Judge a genetic claim by its sample size, threshold and type of variant",
+  "Counsel carriers of risk copy number variants on all serious outcomes, not schizophrenia alone",
+  "Describe how common and rare risk add up in the liability threshold model",
+  "Explain pleiotropy and the neurodevelopmental spectrum"
+ ],
+ "seed": "d"
+}

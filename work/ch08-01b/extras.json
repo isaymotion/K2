@@ -1,0 +1,235 @@
+{
+ "intro": "Four parts of the mental status examination are covered here: what a person believes, how well the person judges, what the person perceives and how conscious the person is. Each sign has a precise name, and many of them look alike at the bedside. Most are not specific to one diagnosis, so describe the sign first, then weigh culture, medical causes and risk.",
+ "objectives": [
+  "Distinguish an overvalued idea, an idea of reference and a delusion",
+  "Describe a delusion by its structure, conviction, onset and effect on behavior",
+  "Assess judgment and insight with questions about real decisions",
+  "Tell illusions, hallucinations and related perceptual signs apart",
+  "Assess command hallucinations, including how well the patient can resist them",
+  "Recognize torpor, coma, akinetic mutism, twilight states and delirium",
+  "Identify dissociative amnesia, dissociative identity disorder, Ganser syndrome, depersonalization and derealization"
+ ],
+ "summary": "Delusions and other abnormal beliefs, judgment and insight, illusions and hallucinations, body image, levels and altered states of consciousness, and dissociation.",
+ "short": "Delusions, Perception, Awareness",
+ "glossary": [
+  [
+   "Ego-dystonic (ego-alien)",
+   "An idea or impulse that clashes with the person's central values.",
+   "Section 8b"
+  ],
+  [
+   "Overvalued idea",
+   "An unreasonable, sustained belief held with little or no insight, but less patently unbelievable than most delusions.",
+   "Section 8b"
+  ],
+  [
+   "Idea of reference",
+   "A real event or remark wrongly taken to be about oneself, often held less firmly than a delusion.",
+   "Section 8b"
+  ],
+  [
+   "Delusion",
+   "A fixed, false belief that resists contrary evidence and does not fit the person's education, social world and culture.",
+   "Section 8b"
+  ],
+  [
+   "Autochthonous delusion",
+   "A primary delusion that arrives whole and in an instant, with no identifiable lead-up.",
+   "Section 8b"
+  ],
+  [
+   "Delusional percept",
+   "A normal perception that is given a delusional meaning of great personal importance.",
+   "Section 8b"
+  ],
+  [
+   "Delusional mood (atmosphere)",
+   "A perplexed, uncanny feeling that something vague involves the patient, usually followed by full delusions.",
+   "Section 8b"
+  ],
+  [
+   "Capgras syndrome",
+   "The delusion that an exact double has taken the place of someone close.",
+   "Section 8b"
+  ],
+  [
+   "Frégoli phenomenon",
+   "The delusion that strangers are really familiar people.",
+   "Section 8b"
+  ],
+  [
+   "Folie à deux",
+   "A delusion shared by a couple.",
+   "Section 8b"
+  ],
+  [
+   "Illusion",
+   "A misinterpretation of a real sensory stimulus.",
+   "Section 8b"
+  ],
+  [
+   "Hallucination",
+   "A perception that has no matching sensory stimulus.",
+   "Section 8b"
+  ],
+  [
+   "Functional hallucination",
+   "A rare hallucination that appears only alongside a particular real perception, such as running water.",
+   "Section 8b"
+  ],
+  [
+   "Formication",
+   "The feeling of bugs crawling over the skin, common in alcohol withdrawal and cocaine intoxication.",
+   "Section 8b"
+  ],
+  [
+   "Hallucinosis",
+   "Active hallucination in a person who is alert and well oriented.",
+   "Section 8b"
+  ],
+  [
+   "Anosognosia",
+   "Denial of an obvious motor or sensory deficit after brain damage.",
+   "Section 8b"
+  ],
+  [
+   "Akinetic mutism",
+   "An awake state with very little movement or speech because the drive to act is lost; awareness is at least partly kept.",
+   "Section 8b"
+  ],
+  [
+   "Twilight state",
+   "A dreamlike state in an awake person, with poor attention and drifting alertness.",
+   "Section 8b"
+  ],
+  [
+   "Depersonalization",
+   "A feeling that the self is unreal or detached from the body.",
+   "Section 8b"
+  ],
+  [
+   "Derealization",
+   "A feeling that the surrounding world is unreal while the self feels real.",
+   "Section 8b"
+  ]
+ ],
+ "lookalike": {
+  "id": "perception-0801b",
+  "title": "Illusion, hallucination and their neighbors",
+  "summary": "Five perceptual signs, told apart by what the real stimulus is doing and where the experience seems to come from.",
+  "items": [
+   "Illusion",
+   "Hallucination",
+   "Functional hallucination",
+   "Negative hallucination",
+   "Pseudohallucination"
+  ],
+  "rows": [
+   [
+    "Real stimulus",
+    "Present and misread",
+    "No matching stimulus",
+    "Present, but only a trigger",
+    "Present, but not perceived",
+    "No matching stimulus"
+   ],
+   [
+    "What goes wrong",
+    "The stimulus is turned into something else",
+    "Something is added",
+    "Something is added only alongside that stimulus",
+    "Something is left out",
+    "A voice or image is felt to be inside the mind, or its reality is doubted"
+   ],
+   [
+    "Example",
+    "A shadow is taken for a monster",
+    "A voice is heard in a silent room",
+    "A voice is heard only while a tap runs",
+    "A chair in plain view is not seen under hypnosis",
+    "Loud, alien voices that the patient places inside the mind"
+   ],
+   [
+    "Setting to think of",
+    "Fatigue, high arousal, drug intoxication",
+    "Psychosis, mood and substance use disorders, delirium, grief, sensory loss",
+    "Rare; one specific sound, color or place",
+    "Hypnosis",
+    "Ask where the voice is and whether it is doubted"
+   ]
+  ],
+  "keys": [
+   "Ask first whether a **real stimulus** was there. Misread means **illusion**; none means **hallucination**.",
+   "In a **functional** hallucination the real sound is still heard as itself. In an **illusion** it is changed into something else.",
+   "A **negative** hallucination takes away something that is present.",
+   "When the patient only doubts that the experience is real, **partial hallucination** is the better name."
+  ],
+  "links": [
+   {
+    "ch": "ch08-01b",
+    "sec": "s0801b-b2",
+    "label": "Illusions"
+   },
+   {
+    "ch": "ch08-01b",
+    "sec": "s0801b-b6",
+    "label": "Touch, smell, taste and special types of hallucination"
+   }
+  ]
+ },
+ "pretest": [
+  "c0801b-aa09",
+  "c0801b-aa13",
+  "c0801b-aa25",
+  "c0801b-bb09",
+  "c0801b-bb19",
+  "c0801b-bb30",
+  "c0801b-cc10",
+  "c0801b-cc34"
+ ],
+ "visual": {
+  "sec": "s0801b-a3",
+  "block": {
+   "type": "heatmap",
+   "title": "Which delusions lean toward which disorder",
+   "cols": [
+    "Schizophrenia",
+    "Mania",
+    "Depression"
+   ],
+   "rows": [
+    {
+     "label": "Control; delusional percepts",
+     "v": [
+      3,
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Grandiose",
+     "v": [
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Poverty",
+     "v": [
+      2,
+      0,
+      3
+     ]
+    }
+   ],
+   "legend": [
+    "Not listed here",
+    "Also seen, less often (when psychotic)",
+    "Also seen",
+    "Seen most"
+   ],
+   "note": "These are leanings, not proof. Each type can appear in the other group of disorders."
+  }
+ }
+}

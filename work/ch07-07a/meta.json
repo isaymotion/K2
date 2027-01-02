@@ -1,0 +1,13 @@
+{
+ "intro": "Quantitative EEG (qEEG) measures the power and connectivity of brain rhythms and compares them with norms for age. Researchers use it to map probable sources, look for patterns linked to diagnoses and search for subtypes that respond differently to treatment. It remains a research tool in psychiatry: diagnosis, including that of ADHD, rests on clinical evaluation.",
+ "objectives": [
+  "Explain what qEEG adds to visual reading of the EEG",
+  "Describe the steps that turn a clean EEG into Z scores and multivariate scores",
+  "Read a qEEG color map and its main measure sets",
+  "Explain how the thalamus, cortex and limbic system produce and change EEG rhythms",
+  "Describe source localization and its limits",
+  "Distinguish classifiers from cluster analysis",
+  "Judge the evidence for the theta/beta ratio and neurofeedback in ADHD"
+ ],
+ "seed": "f"
+}

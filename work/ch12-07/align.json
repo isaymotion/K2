@@ -1,0 +1,20 @@
+[
+ {
+  "sec": "s1207-b3",
+  "old_fact": "conversion less than one third",
+  "new_fact": "about 25 percent at 3 years and 35 percent at 10 years. hy1207-b3, d1207-bb13, c1207-bb10 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s1207-b5",
+  "old_fact": "over 100 genes",
+  "new_fact": "287 loci (loci, not genes). hy1207-b5 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: ENIGMA control count, who coined which term, ventricle and septum percentages, Iowa rates, Ding regions, peak FA ages, corpus callosum effect size, maturation ages, medication effects on brain volume as settled, Di Biase and Tang as consistent.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

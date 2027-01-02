@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s0707a-a1",
+  "old_fact": "first human EEG 1928; 10/20 system 1938",
+  "new_fact": "first recording 1924, published 1929; the year of the 10/20 system is UNVERIFIED and must leave cards",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0707a-b4",
+  "old_fact": "qEEG classifiers as accurate as CT or MRI; biomarkers of diagnosis",
+  "new_fact": "research tool; not accepted for psychiatric diagnosis (AAN and ACNS 1997; AAN 2016). Exam callout and hy must say so; no case keys qEEG as the way to diagnose",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0707a-b6",
+  "old_fact": "theta/beta ratio and neurofeedback presented favorably",
+  "new_fact": "ratio not diagnostic outside research; neurofeedback showed no benefit on probably blinded ratings (38 trials). d0707a-bb22 to bb29, c0707a-bb24, bb28, bb29, f0707a-bb16 and hy0707a-b6 must follow",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented cases must be labelled as examples and use only facts from the source. In particular: independence of norms from ethnicity, band limits, GDS expansion, AAP 2004 praise, ADHD network meta-analysis, Brodmann 27, glutamine, cordance as connectivity.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

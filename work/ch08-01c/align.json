@@ -1,0 +1,26 @@
+[
+ {
+  "sec": "s0801c-b7",
+  "old_fact": "up to 30 percent of people have panic attacks each year",
+  "new_fact": "lifetime 13.2 percent (attacks), 1.7 percent (disorder) in the World Mental Health Surveys; hy0801c-b7, d0801c-bb33, c0801c-bb32 must use these or drop the figure",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801c-b2",
+  "old_fact": "bereavement timeline; prolonged if more than 1 year",
+  "new_fact": "DSM-5-TR prolonged grief disorder: 12 months in adults, 6 months in children and adolescents; ICD-11: 6 months. Cards d0801c-bb07, bb08, c0801c-bb05, bb07 and hy0801c-b2 must agree",
+  "cards_must_change": true
+ },
+ {
+  "sec": "s0801c-a2",
+  "old_fact": "transsexualism as a syndrome of the self",
+  "new_fact": "teach only current terms and that gender identity itself is not a disorder; cards d0801c-aa08, f0801c-aa05 and hy0801c-a2 must be rewritten that way; drop the sex ratio and surgery claims from cards",
+  "cards_must_change": true
+ },
+ {
+  "sec": "all",
+  "old_fact": "UNVERIFIED (kept as printed, never a card or case answer, a high-yield item or an exam callout): every other item that the drafters' report-*.md files list as looking wrong, dated, garbled or contradictory. Read those reports. Invented illustrative cases that are not in the source must be cut unless they use only facts from the source and are labelled as examples. In particular: dementia needing memory loss plus more than one sphere, paramnesia, short-term memory lasting up to 2 days, working memory buffers, ECT memory effects limited to anterograde loss, stuttering ratio, hypnotic testimony, amotivational syndrome as proven, 12 percent mania on levodopa, beta-blockers and reserpine, left anterior stroke and depression, self-injury that never burns out, steroid figures, stranger anxiety age, limited and generalized social anxiety types, 5-HIAA, cognitive triad wording (Beck: self, world, future), attack duration of hours.",
+  "new_fact": "keep as printed",
+  "cards_must_change": false
+ }
+]

@@ -1,0 +1,220 @@
+{
+ "intro": "Psychiatric care now runs through email, telephone, video visits, apps and electronic records, and the COVID-19 pandemic sped up the change. Each channel alters what you can observe, what is left behind as a record, and which rules apply. This entry covers US privacy and records law, telepsychiatry, online information and drug sales, problem internet use, virtual reality therapy, and the burden of electronic records. Payment, licensing and prescribing rules are US law and change often, so check the current rule.",
+ "objectives": [
+  "Define the main terms of electronic care, including telepsychiatry, asynchronous contact, unmet online therapy and hybrid therapy.",
+  "Apply US privacy rules on protected health information, business associates, breaches and patient access to notes.",
+  "Choose between email, telephone, video and in-person contact, knowing what each one shows and leaves on record.",
+  "Weigh the evidence for telepsychiatry and mental health apps, including their limits and possible harms.",
+  "Identify the licensing, payment and malpractice questions to settle before treating a patient at a distance.",
+  "Distinguish enthusiastic gaming from gaming disorder, and compare its status in DSM-5-TR and ICD-11.",
+  "Recognize problems that arise online, such as counterfeit pills, cyberbullying, sociogenic tics and compulsive use, and plan a first response."
+ ],
+ "summary": "Email, phone, video visits, apps, the internet and electronic records in psychiatry: US privacy law, telepsychiatry evidence, online risks, gaming disorder, virtual reality therapy and record burden.",
+ "short": "Telepsychiatry, Internet, EHRs",
+ "glossary": [
+  [
+   "Telepsychiatry",
+   "Psychiatric practice carried out at a distance through television, with picture as well as sound.",
+   "Section 7.9a"
+  ],
+  [
+   "Asynchronous contact",
+   "Electronic contact with a delay between one message and the reply.",
+   "Section 7.9a"
+  ],
+  [
+   "Unmet online therapy",
+   "Therapy between two people who have never met in person.",
+   "Section 7.9a"
+  ],
+  [
+   "Hybrid therapy",
+   "A mix of treatment formats, usually face-to-face visits plus something else.",
+   "Section 7.9a"
+  ],
+  [
+   "Protected health information (PHI)",
+   "Any health information tied to a specific person.",
+   "Section 7.9a"
+  ],
+  [
+   "Covered entity",
+   "A health plan, a clearinghouse, or a provider who sends HIPAA transactions such as claims electronically.",
+   "Section 7.9a"
+  ],
+  [
+   "Business associate",
+   "An outside party that helps a covered entity with its health care work, bound to HIPAA by a written contract or similar arrangement.",
+   "Section 7.9a"
+  ],
+  [
+   "Granularity",
+   "Control by the patient over each item of PHI and over each person or agency that receives it.",
+   "Section 7.9a"
+  ],
+  [
+   "Part 2",
+   "US rules that give extra privacy protection to records of federally funded drug and alcohol treatment.",
+   "Section 7.9a"
+  ],
+  [
+   "Meaningful Use",
+   "A US program that paid providers to adopt certified electronic records and show that they used them to improve care.",
+   "Section 7.9a"
+  ],
+  [
+   "Interoperability",
+   "The ability to move health information to other devices or systems and use it there.",
+   "Section 7.9a"
+  ],
+  [
+   "Open Notes",
+   "The 21st Century Cures Act rules under which eight types of clinical notes must be open to patients free of charge, with specified exceptions.",
+   "Section 7.9a"
+  ],
+  [
+   "Moderated support group",
+   "An online group in which a professional is present or reviews posts.",
+   "Section 7.9a"
+  ],
+  [
+   "Flaming",
+   "An angry outburst in an online message.",
+   "Section 7.9a"
+  ],
+  [
+   "Dark web",
+   "Sites where identities are encrypted, used among other things to trade illegal drugs.",
+   "Section 7.9a"
+  ],
+  [
+   "Gaming disorder",
+   "An official ICD-11 diagnosis in which online or offline gaming brings marked distress or significant impairment.",
+   "Section 7.9a"
+  ],
+  [
+   "Engagement-based ranking",
+   "Use of artificial intelligence to rank content so that users stay online longer.",
+   "Section 7.9a"
+  ],
+  [
+   "Sociogenic illness",
+   "Illness spread by social influence, such as Tourette-like tics after watching tic videos on social media.",
+   "Section 7.9a"
+  ],
+  [
+   "Cybersickness",
+   "Feeling ill from a virtual reality simulation.",
+   "Section 7.9a"
+  ]
+ ],
+ "lookalike": {
+  "id": "privacy-rules-0709a",
+  "title": "HIPAA, HITECH, Part 2 and Open Notes",
+  "summary": "Four sets of US rules on health records that are easy to mix up.",
+  "items": [
+   "HIPAA",
+   "HITECH Act",
+   "Part 2",
+   "Open Notes (Cures Act)"
+  ],
+  "rows": [
+   [
+    "Main job",
+    "Protects PHI and defines the key terms",
+    "Pays for the spread of electronic records and sharpens HIPAA",
+    "Adds protection for substance use treatment records",
+    "Lets patients read their clinical notes"
+   ],
+   [
+    "Key date",
+    "Passed in 1996",
+    "Passed in 2009; folded into HIPAA in 2013",
+    "Brought closer to HIPAA in 2024",
+    "In effect April 5, 2021"
+   ],
+   [
+    "Who or what it covers",
+    "Health plans, clearinghouses and providers who bill electronically",
+    "Providers adopting certified records, and the security of electronic data",
+    "Federally funded drug and alcohol treatment programs",
+    "Eight types of clinical notes"
+   ],
+   [
+    "Detail to remember",
+    "Does not say who owns PHI",
+    "Subtitle D deals with privacy and security",
+    "Records cannot be used against the patient in legal proceedings without consent or a court order",
+    "Notes may not be blocked and must be free, with specified exceptions"
+   ],
+   [
+    "Typical question",
+    "Is there a contract with the transcriptionist?",
+    "Was meaningful use shown, or was the system only bought?",
+    "Was the patient treated in a federally funded addiction program?",
+    "Can the clinic charge for the notes?"
+   ]
+  ],
+  "keys": [
+   "**HIPAA** protects the information; **HITECH** pushed the technology and tightened HIPAA.",
+   "Addiction treatment with federal funds should make you think of **Part 2**.",
+   "A patient asking to read a note is an **Open Notes** question: no blocking and no fee, apart from the exceptions."
+  ],
+  "links": [
+   {
+    "ch": "ch07-09a",
+    "sec": "s0709a-a2",
+    "label": "HIPAA and Protected Health Information"
+   },
+   {
+    "ch": "ch07-09a",
+    "sec": "s0709a-a3",
+    "label": "HITECH, Breaches, EHR Certification and Open Notes"
+   }
+  ]
+ },
+ "pretest": [
+  "c0709a-aa04",
+  "c0709a-aa15",
+  "c0709a-aa26",
+  "c0709a-aa30",
+  "c0709a-bb06",
+  "c0709a-bb14",
+  "c0709a-bb18",
+  "c0709a-bb27"
+ ],
+ "visual": {
+  "sec": "s0709a-a7",
+  "block": {
+   "type": "chronology",
+   "title": "Telemedicine and its funding in the United States",
+   "events": [
+    {
+     "year": 1906,
+     "label": "First recorded telemedicine: ECGs sent by telephone"
+    },
+    {
+     "year": 1993,
+     "label": "American Telemedicine Association founded"
+    },
+    {
+     "year": 1999,
+     "label": "Medicare begins to pay for telemedicine"
+    },
+    {
+     "year": 2015,
+     "label": "Texas and Maryland restrict telemedicine sharply"
+    },
+    {
+     "year": 2018,
+     "label": "Joint best practices for mental health care by videoconference; Farm Bill funds telemedicine grants"
+    },
+    {
+     "year": 2020,
+     "label": "Pandemic surge; CARES Act creates the FCC COVID-19 Telehealth Program; December law widens Medicare telemental health"
+    }
+   ],
+   "note": "Drawn from the milestones and funding steps in this entry. Medicare's in-person visit rule is now on hold (see the update)."
+  }
+ }
+}

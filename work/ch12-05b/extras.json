@@ -1,0 +1,238 @@
+{
+ "intro": "Psychosis rarely starts from nothing. Anxiety, depression and other nonpsychotic problems often come first, and only a minority of people at clinical high risk go on to a psychotic disorder. Once psychosis begins, its course varies widely, and the view that schizophrenia always deteriorates rests largely on biased samples. Newer models explain how common, passing experiences can persist and become disabling when environmental risk adds to genetic liability.",
+ "objectives": [
+  "Compare clinical high-risk, population cohort and follow-back designs for studying the onset of psychosis",
+  "Distinguish homotypic from heterotypic prediction and explain why nonpsychotic symptoms matter",
+  "Identify Berkson bias and other reasons why outcome studies disagree",
+  "Classify a patient's symptom course with the five WHO Life Chart types",
+  "Assess clinical, social and existential outcome as separate domains",
+  "Counsel a patient or family about the varied course of psychosis and the limits of prediction",
+  "Explain the neurodevelopmental, proneness-persistence-impairment and integrated models"
+ ],
+ "summary": "How psychosis onset is studied, why outcome findings disagree, the varied course of psychosis, predictors of persistence, and neurodevelopmental, proneness-persistence-impairment and integrated models.",
+ "short": "Psychosis: risk, course, models",
+ "glossary": [
+  [
+   "Heterotypic prediction",
+   "One type of psychopathology, such as anxiety or depression, leads to a different type, such as psychotic disorder.",
+   "Section 12.5b"
+  ],
+  [
+   "Homotypic prediction",
+   "Like predicts like: attenuated psychosis leads to psychotic disorder.",
+   "Section 12.5b"
+  ],
+  [
+   "Attenuated psychotic symptoms",
+   "Milder, subthreshold forms of psychotic symptoms, also called psychotic experiences.",
+   "Section 12.5b"
+  ],
+  [
+   "Clinical high-risk approach",
+   "Research that recruits selected, help-seeking people with attenuated psychotic symptoms; also called ultra-high-risk.",
+   "Section 12.5b"
+  ],
+  [
+   "Follow-back study",
+   "A study of people who already have a psychotic disorder that traces the symptoms that came before it.",
+   "Section 12.5b"
+  ],
+  [
+   "Transition",
+   "In high-risk research, a set rise in positive symptoms on a rating scale, which is not the same as a clinical diagnosis.",
+   "Section 12.5b"
+  ],
+  [
+   "Berkson bias",
+   "Skew toward the worst outcomes that arises when a sample is drawn from hospital or clinic patients; also called hospital bias.",
+   "Section 12.5b"
+  ],
+  [
+   "Point of rarity",
+   "A natural gap that would separate one disorder from another; none is found between the psychotic disorders.",
+   "Section 12.5b"
+  ],
+  [
+   "Psychosis spectrum",
+   "The closely related affective and nonaffective psychotic disorders taken together.",
+   "Section 12.5b"
+  ],
+  [
+   "Attrition",
+   "Loss of participants during follow-up through death, migration, refusal or loss of contact.",
+   "Section 12.5b"
+  ],
+  [
+   "Existential recovery",
+   "Regaining perspective and a meaningful life in spite of ongoing problems.",
+   "Section 12.5b"
+  ],
+  [
+   "WHO Life Chart",
+   "A set of five descriptors that classify symptom course by number of episodes and completeness of remission.",
+   "Section 12.5b"
+  ],
+  [
+   "Benign metamorphosis",
+   "The long-term trend toward milder illness that was evident before antipsychotics arrived.",
+   "Section 12.5b"
+  ],
+  [
+   "Metacognition",
+   "Thinking about one's own thinking.",
+   "Section 12.5b"
+  ],
+  [
+   "Neurodevelopmental hypothesis",
+   "The view that psychosis is the behavioral result of subtle deviations in early brain development.",
+   "Section 12.5b"
+  ],
+  [
+   "Proneness-persistence-impairment model",
+   "A model in which transient psychotic symptoms persist with added environmental exposure and then lead to dysfunction and psychotic disorder.",
+   "Section 12.5b"
+  ],
+  [
+   "Integrated model",
+   "An extension of the neurodevelopmental model that adds social, experiential, cognitive, neurobiologic and gene-environment hypotheses.",
+   "Section 12.5b"
+  ]
+ ],
+ "lookalike": {
+  "id": "la-onset-designs-1205b",
+  "title": "Three study designs for the onset of psychosis",
+  "summary": "A transition rate means little until you know which design produced it.",
+  "items": [
+   "Clinical high-risk study",
+   "Population cohort",
+   "Follow-back sample"
+  ],
+  "rows": [
+   [
+    "Who is sampled",
+    "Selected help-seekers",
+    "Representative population",
+    "Representative patients"
+   ],
+   [
+    "Enriched for risk?",
+    "Yes",
+    "No",
+    "No"
+   ],
+   [
+    "Type of prediction",
+    "Homotypic",
+    "Homotypic and heterotypic",
+    "Homotypic and heterotypic"
+   ],
+   [
+    "Nonpsychotic problems",
+    "Used to exclude",
+    "Essential mechanism",
+    "Essential mechanism"
+   ],
+   [
+    "Yearly transition rate",
+    "Under 10%",
+    "Under 1%",
+    "100% by definition"
+   ],
+   [
+    "Follow-up",
+    "Mostly 1 to 3 years",
+    "Mostly 5 to 20 years",
+    "Looks back"
+   ]
+  ],
+  "keys": [
+   "Recruitment through **advertising or a prodromal clinic** points to a **clinical high-risk** study.",
+   "If **everyone already has** a psychotic disorder, it is a **follow-back** sample and cannot give a risk.",
+   "A **representative** sample with a transition rate **under 1%** a year is a **population cohort**."
+  ],
+  "links": [
+   {
+    "ch": "ch12-05b",
+    "sec": "s1205b-a1",
+    "label": "Three Ways to Study How Psychosis Begins"
+   },
+   {
+    "ch": "ch12-05b",
+    "sec": "s1205b-a2",
+    "label": "Clinical High-Risk and Population Cohorts: Strengths and Limits"
+   }
+  ]
+ },
+ "pretest": [
+  "c1205b-aa03",
+  "c1205b-aa08",
+  "c1205b-aa12",
+  "c1205b-aa16",
+  "c1205b-aa20",
+  "c1205b-aa28",
+  "c1205b-aa31",
+  "c1205b-aa39"
+ ],
+ "visual": {
+  "sec": "s1205b-a9",
+  "block": {
+   "type": "heatmap",
+   "title": "Two possible groups of risk effects",
+   "cols": [
+    "Developmental group",
+    "Social adversity group"
+   ],
+   "rows": [
+    {
+     "label": "Insidious onset",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Acute onset",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Negative symptoms",
+     "v": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Cognitive alterations",
+     "v": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Remitting course",
+     "v": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Functional decline",
+     "v": [
+      3,
+      0
+     ]
+    }
+   ],
+   "legend": [
+    "Not part of the profile",
+    "Less prominent",
+    "Moderate",
+    "Typical of the profile"
+   ],
+   "note": "This grouping is a hypothesis. It describes groups and cannot forecast one person's course."
+  }
+ }
+}

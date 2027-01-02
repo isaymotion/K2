@@ -1,0 +1,62 @@
+[
+ {
+  "m": "Chalela 2007, MRI and CT in emergency assessment of acute stroke",
+  "label": "Chalela JA et al., Magnetic resonance imaging and computed tomography in emergency assessment of patients with suspected acute stroke, Lancet 2007 (PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1859855"
+ },
+ {
+  "m": "AAN guideline 2010, diffusion and perfusion MRI in acute ischemic stroke",
+  "label": "American Academy of Neurology evidence-based guideline: diffusion and perfusion MRI for the diagnosis of acute ischemic stroke, Neurology 2010 (PMC)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2905927"
+ },
+ {
+  "m": "Eisen 2004, BASIS-24 reliability and validity",
+  "label": "Eisen SV et al., The revised Behavior and Symptom Identification Scale: reliability and validity, Medical Care 2004 (abstract, Harvard)",
+  "url": "https://hcp.hms.harvard.edu/publication/revised-behavior-and-symptom-identification-scale-basis-24-reliability-and-validity"
+ },
+ {
+  "m": "Center for Deployment Psychology, BASIS metrics sheet",
+  "label": "Center for Deployment Psychology: BASIS-24 and BASIS-32, versions and subscales",
+  "url": "https://deploymentpsych.org/sites/default/files/member_resource/COP_Toolkit/Metrics_Series-Behavior_and_Symptom_Identification_Scale_BASIS.pdf"
+ },
+ {
+  "m": "AIMS and Simpson-Angus scoring, trial analysis plan NCT02970929",
+  "label": "ClinicalTrials.gov, NCT02970929 statistical analysis plan: how the AIMS total (items 1 to 7) is scored",
+  "url": "https://cdn.clinicaltrials.gov/large-docs/29/NCT02970929/SAP_001.pdf"
+ },
+ {
+  "m": "HHS, Summary of the HIPAA Privacy Rule",
+  "label": "US Department of Health and Human Services: Summary of the HIPAA Privacy Rule",
+  "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations"
+ },
+ {
+  "m": "Cornell LII, limits on the death penalty: cognitively disabled",
+  "label": "Cornell Legal Information Institute, Constitution Annotated: limitations on the death penalty, cognitively disabled (Atkins, Hall, Moore)",
+  "url": "https://www.law.cornell.edu/constitution-conan/amendment-8/limitations-on-imposition-of-the-death-penalty-cognitively-disabled"
+ },
+ {
+  "m": "Madison v. Alabama (2019), Justia summary",
+  "label": "Madison v. Alabama (February 27, 2019), Justia opinion summary",
+  "url": "https://civilrightsopinions.justia.com/2019/02/27/madison-v-alabama/"
+ },
+ {
+  "m": "Jones v. Mississippi (2021), Cornell LII",
+  "label": "Jones v. Mississippi (April 22, 2021), syllabus, Cornell Legal Information Institute",
+  "url": "https://law.cornell.edu/supremecourt/text/18-1259"
+ },
+ {
+  "m": "University of Washington bioethics tools, four topics",
+  "label": "University of Washington, Bioethics Tools: the four topics, adapted from Jonsen, Siegler and Winslade, Clinical Ethics, 7th edition",
+  "url": "https://depts.washington.edu/bhdept/ethics-medicine/bioethics-tools"
+ },
+ {
+  "m": "CDC MMWR, June 2018 (suicide, 27 states)",
+  "label": "CDC MMWR, June 2018: Vital Signs, trends in state suicide rates and contributing circumstances in 27 states, 2015",
+  "url": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6722a1.htm"
+ },
+ {
+  "m": "AFSP, Does mental illness play a role in suicide?",
+  "label": "American Foundation for Suicide Prevention: does mental illness play a role in suicide? (psychological autopsy and the CDC figure)",
+  "url": "https://afsp.org/story/ask-dr-jill-does-mental-illness-play-a-role-in-suicide"
+ }
+]

@@ -1,0 +1,233 @@
+{
+ "intro": "Cultural competency is the capacity of clinicians and organizations to work well with people whose values, views and languages differ from the mainstream. Structural competency adds the institutions and policies that create unequal health. This entry covers the evidence on disparities in US mental health care, models of training, the CLAS standards, and the practical steps that agencies and programs can take and measure.",
+ "objectives": [
+  "Define cultural group, cultural identity, cultural competency and structural competency.",
+  "Describe disparities in access, use and satisfaction found in US mental health studies from 2010 to 2014.",
+  "Compare cultural expertise, cultural sensitivity and cultural humility as models of training.",
+  "Use cultural activation prompts at the first meeting, in care planning and in recovery planning.",
+  "Explain the US legal basis for language access and the themes of the 15 CLAS standards.",
+  "Identify what an organization and a program must do to show cultural competency.",
+  "Distinguish service delivery outcomes from recovery outcomes when comparing cultural groups."
+ ],
+ "summary": "How culture and social structure shape psychiatric care: disparities, training models, language access and CLAS standards, and how agencies and programs build and measure cultural competency.",
+ "short": "Cultural Competency in Services",
+ "glossary": [
+  [
+   "Cultural group",
+   "A group whose members share and reinforce activities, ideas and traditions, and whose views can change with time and place.",
+   "Section 7.10"
+  ],
+  [
+   "Cultural identity",
+   "The idea that each person belongs to several cultural groups, whose intersection shapes how that person sees the world.",
+   "Section 7.10"
+  ],
+  [
+   "Cultural competency",
+   "The capacity of a person or organization to function effectively given the cultural beliefs, behaviors and needs of consumers and their communities.",
+   "Section 7.10"
+  ],
+  [
+   "Structural competency",
+   "A construct from Metzl and Hansen that looks at the institutional and policy-level causes of unequal treatment and health.",
+   "Section 7.10"
+  ],
+  [
+   "Structural humility",
+   "Seeking partners with other expertise, including community organizing, and being patient with slow structural change.",
+   "Section 7.10"
+  ],
+  [
+   "Cultural expertise",
+   "A training model whose goal is to learn what patients' cultural groups believe and do.",
+   "Section 7.10"
+  ],
+  [
+   "Cultural sensitivity",
+   "A training model that asks each patient what is relevant and makes clinicians aware of their own biases.",
+   "Section 7.10"
+  ],
+  [
+   "Cultural humility",
+   "An attitude of learning from each patient, with provider self-evaluation, patient empowerment and community partnership.",
+   "Section 7.10"
+  ],
+  [
+   "Cultural Formulation",
+   "A DSM-IV appendix guide to interviewing and diagnosis that asks how patients understand their problem in cultural terms.",
+   "Section 7.10"
+  ],
+  [
+   "Three C's",
+   "Call, cause and course: the parts of Kleinman's explanatory model.",
+   "Section 7.10"
+  ],
+  [
+   "Cultural activation",
+   "A consumer's recognition that cultural information matters to providers, together with the ability to pass it on.",
+   "Section 7.10"
+  ],
+  [
+   "CLAS standards",
+   "National standards for care that fits patients' culture and language, from the US Office of Minority Health.",
+   "Section 7.10"
+  ],
+  [
+   "Limited English proficiency (LEP)",
+   "Limited ability in English, which calls for interpreters, bilingual staff or translated materials.",
+   "Section 7.10"
+  ],
+  [
+   "Limited reading skills (LRS)",
+   "Difficulty with reading, which calls for a different format or medium and not only translation.",
+   "Section 7.10"
+  ],
+  [
+   "Multicultural skills training (MST)",
+   "A practice-based model from Altschul and Brooks-Harris that helps providers adapt what they already do to culturally diverse clients.",
+   "Section 7.10"
+  ],
+  [
+   "Multicultural Counseling Inventory",
+   "A 40-item clinician self-rating scale with four subscales: skills, awareness, relationship and knowledge.",
+   "Section 7.10"
+  ],
+  [
+   "Engagement",
+   "Receiving a sufficient dose of a program to gain its maximum benefit.",
+   "Section 7.10"
+  ],
+  [
+   "Peer staff",
+   "Paid or volunteer workers from the client's cultural group who have mental health experience.",
+   "Section 7.10"
+  ],
+  [
+   "Triple aim",
+   "Three goals of health care reform: better population health, higher quality of care and lower cost.",
+   "Section 7.10"
+  ]
+ ],
+ "lookalike": {
+  "id": "cultural-models-0710",
+  "title": "Expertise, sensitivity, humility and structural competency",
+  "summary": "Four ways to think about culture and inequality in care that sound alike but ask for different actions.",
+  "items": [
+   "Cultural expertise",
+   "Cultural sensitivity",
+   "Cultural humility",
+   "Structural competency"
+  ],
+  "rows": [
+   [
+    "Main goal",
+    "Know the beliefs and behaviors of a group",
+    "Understand each patient's wider psychosocial context",
+    "Take the attitude of a learner with each patient",
+    "Change the institutions and policies that drive inequality"
+   ],
+   [
+    "Focus",
+    "The cultural group",
+    "The individual patient and the clinician's biases",
+    "The patient, the clinician and the community",
+    "Institutions, policies and social determinants"
+   ],
+   [
+    "In practice",
+    "Translation services and cultural consultants",
+    "Ask the patient what is relevant",
+    "Self-evaluation, patient voice, community partnership",
+    "Add transport and social services; work with housing, education and legal aid"
+   ],
+   [
+    "Key word",
+    "Knowledge",
+    "Self-awareness",
+    "Attitude",
+    "Structure"
+   ],
+   [
+    "Who proposed it",
+    "A model that emerged in medical schools",
+    "A model that emerged in medical schools",
+    "Pediatricians",
+    "Jonathan Metzl and Helena Hansen"
+   ]
+  ],
+  "keys": [
+   "Learning **facts about a group** is expertise; asking **this patient** is sensitivity.",
+   "**Humility** extends sensitivity with patient empowerment and **community partnership**.",
+   "If the action changes **services, institutions or policy**, it is **structural** competency.",
+   "**Structural humility** is about partners from other fields and slow change; **cultural humility** is about learning from the patient."
+  ],
+  "links": [
+   {
+    "ch": "ch07-10",
+    "sec": "s0710-a6",
+    "label": "Cultural awareness of caregivers: models of training"
+   },
+   {
+    "ch": "ch07-10",
+    "sec": "s0710-a3",
+    "label": "Structural competency: institutional drivers of inequality"
+   }
+  ]
+ },
+ "pretest": [
+  "c0710-aa04",
+  "c0710-aa08",
+  "c0710-aa16",
+  "c0710-aa23",
+  "c0710-bb01",
+  "c0710-bb08",
+  "c0710-bb25",
+  "c0710-cc13"
+ ],
+ "visual": {
+  "sec": "s0710-a8",
+  "block": {
+   "type": "chronology",
+   "title": "US milestones in culturally fair care",
+   "events": [
+    {
+     "year": 1964,
+     "label": "Title VI (Civil Rights Act) bars discrimination by race, color or national origin in federally funded programs"
+    },
+    {
+     "year": 1978,
+     "label": "The presidential Commission on Mental Health names racial and ethnic disparities"
+    },
+    {
+     "year": 1990,
+     "label": "Americans with Disabilities Act requires accessible programs, including for psychiatric conditions"
+    },
+    {
+     "year": 2000,
+     "label": "First CLAS standards published; Executive Order 13166 on language access signed"
+    },
+    {
+     "year": 2001,
+     "label": "Surgeon General's supplement endorses cultural competency to reduce disparities"
+    },
+    {
+     "year": 2008,
+     "label": "Federal mental health parity law"
+    },
+    {
+     "year": 2010,
+     "label": "Affordable Care Act passed"
+    },
+    {
+     "year": 2013,
+     "label": "CLAS standards revised; governance, leadership and workforce added"
+    },
+    {
+     "year": 2025,
+     "label": "Executive Order 13166 revoked; Title VI remains (see the update)"
+    }
+   ],
+   "note": "All are United States events."
+  }
+ }
+}
